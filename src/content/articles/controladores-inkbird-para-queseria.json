@@ -1,0 +1,238 @@
+{
+  "id": 247,
+  "slug": "controladores-inkbird-para-queseria",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "maduracion-cavas-conservacion",
+  "title": "Controladores Inkbird para Quesería: ITC-308, IHC-200 y más",
+  "metaDescription": "Guía completa de Controladores Inkbird para Quesería: comparamos sus modelos reales (Inkbird ITC-308 WiFi y Inkbird IHC-200) y qué gama elegir en Amazon Es",
+  "primaryKeyword": "controladores inkbird cava quesos",
+  "secondaryKeywords": [
+    "inkbird itc-308 wifi",
+    "inkbird ihc-200",
+    "inkbird itc-608t",
+    "amazon espana",
+    "queseria artesanal"
+  ],
+  "searchIntentSummary": "Página transaccional (brand) optimizada para \"controladores inkbird cava quesos\" con modelos reales de Amazon",
+  "amazonBrandsModels": [
+    "Inkbird ITC-308 WiFi",
+    "Inkbird IHC-200",
+    "Inkbird ITC-608T",
+    "Inkbird IBT-4XS"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-01",
+  "publishedAt": "2027-04-01",
+  "updatedAt": "2027-04-01",
+  "readTime": "8 min de lectura",
+  "wordCount": 1465,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "Para transformar un frigorífico doméstico o arcón en una cava de maduración de quesos (10 °C - 13 °C y 85 %-92 % HR) sin cableados complejos, la pareja estándar es el Inkbird ITC-308 WiFi para controlar el compresor de frío (con protección de retardo) y el Inkbird IHC-200 para automatizar el humidificador ultrasónico. Si prefieres un solo equipo dual que gobierne temperatura y humedad a la vez, elige el Inkbird ITC-608T; y para controlar la cocción de leche y cuajada en cuba, el Inkbird IBT-4XS.",
+  "comparisonTable": {
+    "caption": "Comparativa de controladores y termómetros Inkbird para quesería artesanal",
+    "headers": [
+      "Modelo Inkbird",
+      "Variable controlada",
+      "Enchufes / Relés",
+      "Aplicación en quesería",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Inkbird ITC-308 WiFi",
+        "Temperatura (-40 °C a 100 °C)",
+        "2 tomas (Frío + Calor)",
+        "Termostato de cava/nevera con alertas app",
+        "36 € - 48 €"
+      ],
+      [
+        "Inkbird IHC-200",
+        "Humedad (5 % a 99 % HR)",
+        "2 tomas (Humid. + Deshumid.)",
+        "Control humidificador cava de quesos",
+        "34 € - 45 €"
+      ],
+      [
+        "Inkbird ITC-608T",
+        "Temp. + Humedad simultáneas",
+        "2 tomas configurables",
+        "Cava todo-en-uno o cámara fermentación",
+        "60 € - 80 €"
+      ],
+      [
+        "Inkbird IBT-4XS",
+        "Termómetro Bluetooth 4 sondas",
+        "Sin relés (solo lectura)",
+        "Pasteurización y cocción de cuajada",
+        "35 € - 48 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Inkbird ITC-308 WiFi",
+      "badge": "Rey de la cava",
+      "bestFor": "Mantener un frigorífico convencional o arcón a 11 °C - 13 °C constantes con alertas en el móvil",
+      "priceRange": "36 € - 48 €",
+      "keySpecs": [
+        "Doble relé automático: toma de refrigeración (Cooling) y calefacción (Heating)",
+        "Retardo de compresor configurable (Compressor Delay) de 0 a 10 min",
+        "Conectividad WiFi 2,4 GHz con gráficas y alarmas fuera de rango"
+      ],
+      "pros": [
+        "Instalación Plug & Play: enchufas la nevera directamente sin tocar cables",
+        "La protección de retardo evita quemar el compresor del frigorífico",
+        "Sonda sumergible calibrable para colocar en botella de agua o al aire"
+      ],
+      "cons": [
+        "Solo funciona en redes WiFi de 2,4 GHz (no 5 GHz)",
+        "No controla humedad (requiere acompañarse del IHC-200)"
+      ],
+      "analysis": "Un frigorífico doméstico estándar enfría a 3 °C - 5 °C, demasiado frío para madurar quesos (detiene las enzimas y la flora de corteza). El Inkbird ITC-308 WiFi soluciona esto en dos minutos: enchufas la nevera a la toma 'Cooling', metes la sonda por la goma de la puerta y programas 12 °C con un diferencial de 1 °C. Su función más valiosa para queseros es el retardo de compresor (recomendado en 5-7 minutos), que protege el motor de arranques continuos. Además, la versión WiFi te avisa al teléfono si alguien dejó la puerta mal cerrada o si la temperatura sube por un corte de luz.",
+      "queryES": "Inkbird ITC-308 WiFi Termostato Enchufe",
+      "queryUS": "Inkbird ITC-308 WiFi Temperature Controller"
+    },
+    {
+      "name": "Inkbird IHC-200",
+      "badge": "Control de humedad",
+      "bestFor": "Evitar cortezas agrietadas o encharcadas automatizando un humidificador en la cava",
+      "priceRange": "34 € - 45 €",
+      "keySpecs": [
+        "Dos salidas independientes: Work 1 (Humidificación) y Work 2 (Deshumidificación)",
+        "Rango de medición 5 % - 99 % HR con precisión de ±3 % HR",
+        "Calibración manual y alarma de exceso de humedad"
+      ],
+      "pros": [
+        "Mantiene el 85 %-92 % HR exacto según el estilo de queso",
+        "Permite conectar un pequeño ventilador extractor en la segunda toma",
+        "Sonda larga dedicada resistente a ambientes húmedos"
+      ],
+      "cons": [
+        "El sensor capacitivo de humedad pierde precisión si le cae agua líquida encima",
+        "Modelo base sin WiFi (existe variante WiFi aparte)"
+      ],
+      "analysis": "Controlar la temperatura sin controlar la humedad convierte una nevera modificada en un deshidratador que agrieta los quesos curados en dos semanas. El Inkbird IHC-200 completa el montaje conectando un humidificador ultrasónico sencillo (de botón mecánico) a la toma de humidificación. En cuanto el compresor de la nevera arranca y condensa agua bajando la humedad al 78 %, el IHC-200 activa el humidificador unos segundos hasta recuperar el 88 % objetivo. Si colocas la sonda en una zona protegida del chorro directo de niebla, obtendrás cortezas sanas y flexibles durante meses.",
+      "queryES": "Inkbird IHC-200 Controlador Humedad Enchufe",
+      "queryUS": "Inkbird IHC-200 Humidity Controller"
+    },
+    {
+      "name": "Inkbird ITC-608T",
+      "badge": "Todo en uno 2 en 1",
+      "bestFor": "Gobernar temperatura y humedad desde un único aparato con programación por tramos horarios",
+      "priceRange": "60 € - 80 €",
+      "keySpecs": [
+        "Admite sonda de temperatura y sonda de humedad intercambiables o duales",
+        "Hasta 12 tramos programables (día/noche o rampas de fermentación)",
+        "Potencia máxima de 1.800 W (apto también para esterilizadores o mantas térmicas)"
+      ],
+      "pros": [
+        "Un solo dispositivo compacto si prefieres menos enchufes y cables",
+        "Permite programar cambios de temperatura automáticos para fermentación",
+        "Mayor capacidad de carga eléctrica (15 A) que el ITC-308"
+      ],
+      "cons": [
+        "En modo dual T+HR solo queda una toma para frío y otra para humedad (sin calor)",
+        "Curva de configuración de menús algo menos intuitiva al principio"
+      ],
+      "analysis": "El Inkbird ITC-608T está pensado para quienes buscan un controlador único más robusto capaz de gestionar a la vez la nevera (toma 1) y el humidificador (toma 2) cuando el cuarto donde está la cava no requiere calefacción invernal. Además, su capacidad de hasta 15 amperios y sus 12 etapas programables permiten aprovecharlo también fuera de la cava, por ejemplo para mantener una cuba térmica o una cámara de fermentación láctica a 24 °C durante 18 horas antes de bajar automáticamente a 12 °C.",
+      "queryES": "Inkbird ITC-608T Controlador Temperatura Humedad",
+      "queryUS": "Inkbird ITC-608T Temperature and Humidity Controller"
+    },
+    {
+      "name": "Inkbird IBT-4XS",
+      "badge": "Para la olla / cuba",
+      "bestFor": "Vigilar la temperatura interna de la leche, el baño maría y el suero desde el móvil",
+      "priceRange": "35 € - 48 €",
+      "keySpecs": [
+        "4 puertos para sondas de acero inoxidable con cable trenzado",
+        "Batería recargable USB-C y base magnética potente",
+        "App Bluetooth con gráficas de temperatura y alarmas personalizadas"
+      ],
+      "pros": [
+        "Mide hasta 4 puntos a la vez (leche, agua baño maría, suero, ambiente)",
+        "Gráficas en tiempo real para verificar curvas de pasteurización a 63 °C",
+        "Imán trasero cómodo para fijar a la campana extractora"
+      ],
+      "cons": [
+        "No actúa sobre enchufes (es solo monitorización)",
+        "Las uniones sonda-cable no deben sumergirse por completo en leche"
+      ],
+      "analysis": "Mientras los ITC/IHC cuidan tus quesos durante semanas en la cava, el Inkbird IBT-4XS resuelve la parte más delicada del día de elaboración: el control térmico en la olla. Poder ver en el móvil la curva exacta de calentamiento para comprobar que la leche subió a 32 °C sin picos y que sostuvo 63 °C durante 30 minutos aporta una tranquilidad enorme cuando trabajas lotes grandes de 15 o 20 litros.",
+      "queryES": "Inkbird IBT-4XS Termometro Bluetooth 4 Sondas",
+      "queryUS": "Inkbird IBT-4XS Bluetooth Thermometer 4 Probes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-montar-cava-con-inkbird",
+      "heading": "Cómo configurar el dúo ITC-308 + IHC-200 paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Montar una cava de maduración fiable a partir de un frigorífico de segunda mano (preferiblemente sin congelador interior o de frío estático, no No Frost agresivo) lleva menos de diez minutos con Inkbird:",
+        "Enchufa el cable del frigorífico a la toma 'Cooling' del Inkbird ITC-308. Ajusta el objetivo (TS) a 12,0 °C, el diferencial de frío (CD) a 1,0 °C y el retardo de compresor (PT) a 6 minutos. Después, introduce un humidificador ultrasónico sencillo en el estante inferior enchufado a 'Work 1' del Inkbird IHC-200, fijando el objetivo en 88 % HR con diferencial del 3 %."
+      ],
+      "callout": {
+        "label": "Truco de la botella de agua para el ITC-308",
+        "text": "Si dejas la sonda de temperatura al aire, cada vez que abras la puerta del frigorífico saltará el compresor. Sumerge la sonda estanca dentro de un botellín de agua cerrado de 250 ml: medirá la masa térmica real equivalente a un queso."
+      }
+    },
+    {
+      "id": "donde-colocar-las-sondas-en-la-cava",
+      "heading": "Ubicación correcta de sondas para evitar lecturas falsas",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico consiste en colgar la sonda de humedad del IHC-200 justo encima de la boquilla del humidificador o pegada a la pared fría trasera. En ambos puntos la condensación saturará el sensor al 99 % y detendrá el sistema mientras tus quesos se secan en la balda superior.",
+        "Coloca la sonda de humedad a media altura, en el centro de la cava, protegida de gotas directas y lejos del chorro de niebla."
+      ]
+    },
+    {
+      "id": "calefaccion-invernal-en-garajes",
+      "heading": "Qué conectar a la toma de calor (Heating) si tu cava está en un garaje frío",
+      "level": 2,
+      "paragraphs": [
+        "En invierno, si tienes la cava en un garaje o trastero que baja de 8 °C, el frigorífico no enfriará pero los quesos se quedarán helados y dejarán de madurar. Gracias al doble relé del ITC-308, puedes enchufar una pequeña manta térmica de terrario o bombilla cerámica de baja potencia (25-40 W) en la toma 'Heating' para mantener esos 11 °C - 12 °C estables todo el año."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-calibracion-anual",
+      "heading": "Calibración de sondas y limpieza del humidificador",
+      "level": 2,
+      "paragraphs": [
+        "Una vez cada seis meses, comprueba la sonda de humedad con la prueba de la sal húmeda (en un tarro cerrado con sal de mesa apenas humedecida debe estabilizarse en el 75 % HR tras 6 horas) y ajusta el parámetro de calibración del IHC-200 si hubiera desviación. Limpia también el depósito del humidificador cada semana con agua y unas gotas de vinagre o desinfectante para evitar dispersar mohos por toda la cava."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué Inkbird necesitas según tu proyecto quesero",
+    "paragraphs": [
+      "Si estás montando tu primera cava de maduración en casa con un frigorífico o vinoteca, la combinación ganadora es comprar por separado el Inkbird ITC-308 WiFi y el Inkbird IHC-200. Te ofrecen independencia total, doble relé tanto para frío/calor como para humidificación/ventilación, y avisos al móvil ante cualquier fallo eléctrico.",
+      "Si tu cava está dentro de casa a temperatura ambiente constante de 20 °C y no necesitas conectar calefacción ni extractor, el Inkbird ITC-608T simplifica el montaje en un solo aparato robusto. Por último, deja el Inkbird IBT-4XS para la cocina si quieres monitorizar desde el teléfono la pasteurización y cocción de lotes grandes sin estar mirando la olla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Inkbird ITC-308 funciona con vinotecas de placa Peltier (termoeléctricas)?",
+      "answer": "Sí, aunque al encender y apagar la corriente completa pueden reiniciar la pantalla de algunas vinotecas digitales al valor por defecto de fábrica (18 °C). Verifica que tu vinoteca conserve su última temperatura tras desenchufarla o ajústala siempre al mínimo antes de conectarla al ITC-308."
+    },
+    {
+      "question": "¿Qué pasa si el humidificador que conecto al IHC-200 tiene botón táctil electrónico?",
+      "answer": "No funcionará: cuando el IHC-200 corte y devuelva la corriente, un humidificador con botón electrónico se quedará en 'Standby' esperando que alguien pulse el dedo. Usa siempre humidificadores con interruptor mecánico físico (ON/OFF o ruleta)."
+    },
+    {
+      "question": "¿Puedo usar el ITC-308 para controlar una olla eléctrica de pasteurizar leche?",
+      "answer": "Sí, hasta la potencia máxima admitida (aprox. 2.200 W en modelos EU de 10 A), aunque la sonda estándar de goma tiene un límite térmico y conviene revisar las especificaciones del cable para no superar 100 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladores-temperatura-humedad-cava-quesos",
+    "mejores-envasadoras-al-vacio-para-quesos",
+    "mejores-ceras-alimentarias-para-recubrir-quesos",
+    "inkbird-itc-308-wifi-termostato-cava-quesos",
+    "mejores-termometros-para-leche-y-queseria"
+  ]
+}

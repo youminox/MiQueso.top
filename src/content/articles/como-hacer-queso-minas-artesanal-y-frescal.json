@@ -1,0 +1,198 @@
+{
+  "id": 194,
+  "slug": "como-hacer-queso-minas-artesanal-y-frescal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensas-moldes-queso",
+  "title": "Cómo Hacer Queso Minas Artesanal y Frescal Brasileño",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso minas artesanal: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado ",
+  "primaryKeyword": "como hacer queso minas artesanal",
+  "secondaryKeywords": [
+    "como hacer queso minas artesanal",
+    "anelli lodi molde 1 kg",
+    "thermopro tp03h",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso minas artesanal\"",
+  "amazonBrandsModels": [
+    "Anelli Lodi Molde 1 kg",
+    "ThermoPro TP03H"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "15 % - 18 % Frescal / 11 % Artesanal",
+    "phTarget": "6.2 Frescal / 5.15 Artesanal",
+    "agingTemp": "4 °C Frescal / 12-14 °C Artesanal",
+    "milkType": "Vaca entera fresca",
+    "pressForce": "Gravedad (Frescal) / Manual (Artesanal)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-05",
+  "publishedAt": "2027-03-05",
+  "updatedAt": "2027-03-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso Minas Frescal brasileño, coagula leche entera pasteurizada a 35 °C con cloruro cálcico y cuajo durante 40 minutos, corta en cubos de 1,5 cm, sala ligeramente el grano o la superficie y deja drenar en molde perforado de 1 kg sin prensa durante 12 horas en nevera. Si buscas el Queijo Minas Artesanal madurado (estilo Canastra o Serro), añade fermento mesófilo, compacta manualmente con sal gruesa y madura de 14 a 22 días a 12 °C - 14 °C.",
+  "products": [
+    {
+      "name": "Anelli Lodi Molde 1 kg",
+      "badge": "Drenaje tradicional",
+      "bestFor": "Dar forma cilíndrica con drenaje uniforme al Minas Frescal y Minas Artesanal",
+      "priceRange": "12 € - 18 €",
+      "keySpecs": [
+        "Polipropileno alimentario perforado con patas de elevación en la base",
+        "Capacidad para piezas de 800 g a 1,1 kg",
+        "Paredes rígidas aptas para desuerado por gravedad y prensado manual"
+      ],
+      "pros": [
+        "Sus patas inferiores evitan que el queso repose sobre el suero drenado",
+        "Diseño liso que desmolda el Minas Frescal sin romper la pasta tierna",
+        "Muy fácil de lavar e higienizar"
+      ],
+      "cons": [
+        "No incluye tapa seguidora para prensado mecánico pesado",
+        "Requiere un plato o bandeja amplia debajo para recoger el suero"
+      ],
+      "analysis": "El Queijo Minas Frescal posee una textura tan tierna y húmeda que se desmorona si se queda sumergido en su propio lactosuero o si cuesta sacarlo del molde. El Anelli Lodi Molde 1 kg incorpora pequeños apoyos en la base que mantienen el fondo elevado sobre el plato colector, permitiendo un escurrido continuo y limpio mientras volteas la pieza cada pocas horas para igualar ambas caras.",
+      "queryES": "molde queso 1 kg perforado Anelli Lodi",
+      "queryUS": "Anelli Lodi 1 kg cheese mold"
+    },
+    {
+      "name": "ThermoPro TP03H",
+      "badge": "Lectura instantánea",
+      "bestFor": "Clavar los 35 °C de coagulación y controlar la temperatura de pasteurización casera",
+      "priceRange": "15 € - 22 €",
+      "keySpecs": [
+        "Sonda plegable de acero inoxidable con lectura en 3-4 segundos",
+        "Cuerpo resistente a salpicaduras IPX6 y parte trasera imantada",
+        "Rango de -50 °C a 300 °C con precisión ±0,5 °C"
+      ],
+      "pros": [
+        "Respuesta rapidísima para no pasarse de los 35 °C al calentar",
+        "Compacto y fácil de desinfectar con alcohol o Star San",
+        "Pantalla retroiluminada muy legible"
+      ],
+      "cons": [
+        "No se queda fijo en la olla durante toda la cocción",
+        "Hay que sujetarlo con la mano mientras se mide"
+      ],
+      "analysis": "Tanto en el Minas Frescal como en el Minas Artesanal, pasarse de temperatura al calentar la leche endurece en exceso el grano y hace perder la untuosidad característica de este queso brasileño. El ThermoPro TP03H permite comprobar la temperatura exacta en el centro de la olla en apenas tres segundos antes de añadir el cloruro cálcico y el cuajo.",
+      "queryES": "ThermoPro TP03H termometro cocina",
+      "queryUS": "ThermoPro TP03H instant read thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-minas-frescal-vs-artesanal",
+      "heading": "Minas Frescal vs. Queijo Minas Artesanal (Canastra / Serro)",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comparten origen en el estado brasileño de Minas Gerais, son dos quesos tecnológicamente distintos. El Minas Frescal es un queso blanco, muy húmedo, de sabor lácteo suave y textura esponjosa que se consume a las 24-48 horas en el desayuno o con guayabada.",
+        "Por el contrario, el Queijo Minas Artesanal (como el famoso Canastra) incorpora fermento láctico natural (pingo o cultivo mesófilo), se compacta a mano dentro del molde para expulsar más suero, se sala en seco por capas y madura entre 14 y 30 días desarrollando una corteza amarilla fina y sabor ligeramente ácido y complejo."
+      ]
+    },
+    {
+      "id": "receta-minas-frescal-paso-a-paso",
+      "heading": "Cómo hacer Queijo Minas Frescal paso a paso (5 litros de leche)",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener un bloque tierno de unos 800-850 g de Minas Frescal:"
+      ],
+      "bullets": [
+        "Calienta 5 litros de leche entera fresca pasteurizada a 35 °C. Añade 1,5 ml de cloruro cálcico diluido y mezcla bien.",
+        "Incorpora 1,5 ml de cuajo líquido diluido en 30 ml de agua sin cloro, remueve 20 segundos y deja reposar tapado 40 minutos.",
+        "Corta la cuajada en cubos de 1,5 a 2 cm, reposa 5 minutos y agita muy suavemente durante 10 minutos para no romper los granos.",
+        "Retira la mitad del suero, añade 15 g de sal fina sin yodo disueltos en un poco de suero tibio (o sala por fuera tras moldear), pasa al molde de 1 kg y voltea a los 30 min, 2 h y 6 h en nevera."
+      ]
+    },
+    {
+      "id": "como-hacer-minas-artesanal-madurado",
+      "heading": "Variante Queijo Minas Artesanal madurado (estilo Canastra)",
+      "level": 2,
+      "paragraphs": [
+        "Si prefieres la versión curada tradicional, añade 0,15 g de cultivo mesófilo (como MA 4001) a los 5 litros de leche a 33 °C y deja premadurar 40 minutos antes de echar el cuajo. Corta más fino (cubos de 0,8 - 1 cm) y agita 20 minutos para secar mejor el grano.",
+        "Al llenar el molde, presiona firmemente la cuajada con las manos limpias (prensado manual tradicional) para cerrar la superficie, frota 12 g de sal gruesa por la cara superior y voltea a las 6 horas salando la cara opuesta. Madura de 14 a 22 días sobre madera o rejilla a 12 °C - 14 °C y 80 % de humedad."
+      ],
+      "callout": {
+        "label": "Secado previo antes de cava",
+        "text": "En el Minas Artesanal, deja orear la pieza 24 horas a 16 °C - 18 °C tras el salado para que forme una piel firme antes de pasar a la cava húmeda."
+      }
+    },
+    {
+      "id": "tabla-comparativa-minas",
+      "heading": "Tabla técnica comparativa: Minas Frescal vs. Minas Artesanal",
+      "level": 2,
+      "paragraphs": [
+        "Resume las diferencias clave de proceso entre ambas elaboraciones:"
+      ],
+      "table": {
+        "caption": "Parámetros técnicos del Queso Minas Frescal y Minas Artesanal",
+        "headers": [
+          "Parámetro",
+          "Minas Frescal",
+          "Minas Artesanal (Canastra)"
+        ],
+        "rows": [
+          [
+            "Fermento láctico",
+            "No (coagulación dulce)",
+            "Sí (cultivo mesófilo / pingo)"
+          ],
+          [
+            "Tamaño de grano",
+            "1,5 - 2,0 cm",
+            "0,8 - 1,0 cm"
+          ],
+          [
+            "Compactación",
+            "Solo gravedad en molde",
+            "Compactado manual firme"
+          ],
+          [
+            "Maduración",
+            "Consumo en 1 - 7 días (4 °C)",
+            "14 - 30 días a 12 °C - 14 °C"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-comunes-y-conservacion",
+      "heading": "Errores frecuentes y conservación en frío",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual en el Minas Frescal es agitar demasiado fuerte o usar leche UHT: sin cloruro cálcico ni leche fresca, los granos se deshacen en polvo blanco y el rendimiento cae por debajo del 10 %. Otro fallo típico es dejar el queso en molde a temperatura ambiente toda la noche en verano, lo que provoca acidez y ojos por fermentación indeseada; pásalo a la nevera tras los dos primeros volteos.",
+        "Guarda el Minas Frescal en recipiente cerrado con rejilla en el fondo para que el poco suero que siga soltando no encharque la base, y consúmelo en un plazo de 5 a 7 días."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el Minas Frescal suelta mucho líquido en la nevera después de desmoldar?",
+      "answer": "Es completamente normal por su altísima humedad (55-60 %). Usar un molde con patas como el Anelli Lodi y dejarlo escurrir 12 horas en frío reduce ese exceso de suero en el plato."
+    },
+    {
+      "question": "¿Se puede usar limón o vinagre en lugar de cuajo para el Minas Frescal?",
+      "answer": "No sería un Minas Frescal auténtico. Con ácido obtendrás un queso tipo ricota granulosa, mientras que el Minas requiere cuajo enzimático para tener esa pasta lisa, elástica y húmeda."
+    },
+    {
+      "question": "¿Qué es el 'pingo' en el Queijo Minas Artesanal?",
+      "answer": "Es el suero fermentado natural que gotea de los quesos del día anterior sobre la mesa de trabajo y se recoge como fermento madre para inocular la leche del día siguiente."
+    },
+    {
+      "question": "¿Sirve el Minas Artesanal para hacer pão de queijo?",
+      "answer": "Sí, el Queijo Minas Artesanal curado (llamado Meia Cura cuando tiene 15-20 días) es el queso tradicional por excelencia para elaborar pão de queijo brasileño."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-prensas-para-queso-artesanal",
+    "mejores-moldes-para-hacer-queso",
+    "molde-queso-manchego-pleita-con-tapa",
+    "prensa-queso-acero-inoxidable-vevor-analisis",
+    "apera-instruments-ph60s-medidor-ph-queso"
+  ]
+}

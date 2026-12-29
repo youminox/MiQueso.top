@@ -1,0 +1,213 @@
+{
+  "id": 75,
+  "slug": "milwaukee-mw102-food-medidor-ph-lacteos",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termometros-medidores-ph",
+  "title": "Milwaukee MW102-FOOD PRO+: Análisis con Sonda MA920B/1",
+  "metaDescription": "Análisis real de Milwaukee MW102-FOOD para quesería artesanal: especificaciones técnicas, pros y contras y comparativa frente a Hanna HI98165 en Amazon.",
+  "primaryKeyword": "milwaukee mw102 food medidor ph",
+  "secondaryKeywords": [
+    "milwaukee mw102-food",
+    "hanna hi98165",
+    "apera ph60s",
+    "amazon espana",
+    "queseria artesanal"
+  ],
+  "searchIntentSummary": "Página transaccional (single-product) optimizada para \"milwaukee mw102 food medidor ph\" con modelos reales de Amazon",
+  "amazonBrandsModels": [
+    "Milwaukee MW102-FOOD",
+    "Hanna HI98165",
+    "Apera PH60S"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Milwaukee MW102-FOOD PRO+ es la opción más equilibrada en relación precio-prestaciones si buscas un pH-metro de cable con sonda alimentaria de penetración MA920B/1 y varilla térmica independiente. Ofrece precisión de ±0,02 pH, conector BNC estándar fácil de reemplazar y pantalla grande de sobremesa por menos de la mitad que un Hanna HI98165 profesional.",
+  "comparisonTable": {
+    "caption": "Milwaukee MW102-FOOD frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Formato y sonda",
+      "Precisión pH",
+      "Estanqueidad / Registro",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Milwaukee MW102-FOOD",
+        "Consola cable + sonda MA920B/1 PVDF",
+        "±0,02 pH (0,01 pH)",
+        "Sin IP67 / Sin memoria",
+        "145 € - 190 €"
+      ],
+      [
+        "Hanna HI98165",
+        "Consola cable + FC2423D inox",
+        "±0,002 pH (0,001 pH)",
+        "IP67 + 200 registros GLP",
+        "420 € - 520 €"
+      ],
+      [
+        "Apera PH60S",
+        "Lápiz bolsillo + lanza LabSen",
+        "±0,01 pH (0,01 pH)",
+        "IP67 sumergible / Sin USB",
+        "115 € - 145 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Milwaukee MW102-FOOD",
+      "badge": "Modelo analizado",
+      "bestFor": "Queseros avanzados y pequeños obradores que quieren sonda alimentaria con cable a precio contenido",
+      "priceRange": "145 € - 190 €",
+      "keySpecs": [
+        "Electrodo alimentario MA920B/1 con cuerpo de PVDF, punta cónica de vidrio, unión abierta y conector BNC de 1 m",
+        "Sonda de temperatura de acero inoxidable MA830R independiente para compensación automática (ATC)",
+        "Precisión de ±0,02 pH, resolución de 0,01 pH y calibración en 2 puntos"
+      ],
+      "pros": [
+        "Coste muy inferior al Hanna HI98165 manteniendo sonda con cable",
+        "Conector BNC universal compatible con sondas de repuesto económicas",
+        "La varilla térmica separada sirve también como termómetro digital fiable"
+      ],
+      "cons": [
+        "Carcasa de consola no estanca (evitar salpicaduras directas)",
+        "Tener dos cables (pH y temperatura) resulta menos ágil que una sonda única"
+      ],
+      "analysis": "El Milwaukee MW102-FOOD PRO+ ocupa un punto dulce muy interesante para quien elabora quesos de precisión en casa o en una microquesería sin presupuesto de laboratorio. Su punto fuerte es el electrodo MA920B/1: fabricado en PVDF apto para alimentos, con punta cónica y unión abierta con gel Viscolene, penetra sin atascarse en cuajada de mozzarella, Cheddar o quesos de cabra. Al llevar el conector BNC estándar en la consola principal, cuando el electrodo se agota al cabo de un par de años puedes sustituirlo fácilmente sin cambiar de aparato. Su precisión de ±0,02 pH y la lectura estable en su gran pantalla LCD permiten clavar el pH 5,20 de hilado con total seguridad.",
+      "queryES": "Milwaukee MW102-FOOD medidor pH",
+      "queryUS": "Milwaukee MW102-FOOD PRO+ pH Meter"
+    },
+    {
+      "name": "Hanna HI98165",
+      "badge": "Estándar industrial",
+      "bestFor": "Obradores con auditoría APPCC que necesitan estanqueidad IP67, sonda inox y exportación USB",
+      "priceRange": "420 € - 520 €",
+      "keySpecs": [
+        "Sonda única FC2423D con cuerpo de acero inoxidable y temperatura integrada",
+        "Protección IP67, sistema CAL Check y registro GLP de 200 muestras",
+        "Resolución de hasta 0,001 pH"
+      ],
+      "pros": [
+        "Un solo cable robusto con cuerpo metálico",
+        "Resistente a lavados y caídas en sala húmeda",
+        "Exportación de datos para registros sanitarios"
+      ],
+      "cons": [
+        "Cuesta casi el triple que el Milwaukee MW102-FOOD",
+        "Sonda propietaria de mayor coste"
+      ],
+      "analysis": "El Hanna HI98165 es el hermano mayor profesional del segmento. Supera al Milwaukee en comodidad de un único cable, cuerpo de sonda metálico más resistente a golpes, certificación estanca IP67 y memoria GLP para inspecciones. Sin embargo, para el quesero doméstico serio que trabaja en encimera seca y no necesita exportar archivos CSV, pagar casi 300 € extra rara vez se traduce en mejor queso.",
+      "queryES": "Hanna Instruments HI98165 medidor pH",
+      "queryUS": "Hanna Instruments HI98165 pH Meter"
+    },
+    {
+      "name": "Apera PH60S",
+      "badge": "Alternativa sin cables",
+      "bestFor": "Quienes prefieren formato lápiz estanco IP67 sin cables en la cocina",
+      "priceRange": "115 € - 145 €",
+      "keySpecs": [
+        "Diseño compacto sin cables con lanza de vidrio suiza reemplazable",
+        "Precisión de ±0,01 pH y resistencia IP67",
+        "Maletín completo con soluciones tampón y limpieza"
+      ],
+      "pros": [
+        "Cero cables colgando junto a la olla o los fuegos",
+        "Más económico y fácil de guardar",
+        "Sonda reemplazable a coste moderado"
+      ],
+      "cons": [
+        "Menor alcance en cubas profundas que una sonda con cable",
+        "Lanza de vidrio algo más delicada si se fuerza en pasta dura"
+      ],
+      "analysis": "Si tu prioridad es la ligereza y trabajar en una cocina pequeña sin apoyar consolas ni desenrollar cables, el Apera PH60S te da incluso mejor precisión nominal (±0,01 pH) y protección IP67 por unos 30 € menos. El Milwaukee MW102-FOOD gana cuando prefieres apoyar la pantalla fija en la mesa y meter la sonda cómodamente dentro de cubas altas o moldes.",
+      "queryES": "Apera PH60S medidor pH queso",
+      "queryUS": "Apera Instruments PH60S Spear pH Tester"
+    }
+  ],
+  "sections": [
+    {
+      "id": "sonda-ma920b1-y-conector-bnc",
+      "heading": "La sonda MA920B/1: el corazón lácteo del Milwaukee MW102-FOOD",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de este kit frente al MW102 estándar (que trae sonda plástica SE220 para agua) reside en el electrodo MA920B/1. Su punta cónica de vidrio penetra sin dificultad en cuajadas firmes y quesos semicurados, mientras que la unión abierta rellena de gel Viscolene evita que los glóbulos de grasa taponen el sensor.",
+        "Además, el conector BNC estándar es una ventaja enorme a largo plazo: no te ata a un conector propietario caro cuando toque renovar el electrodo tras 18-24 meses de trabajo."
+      ],
+      "callout": {
+        "label": "Verifica la referencia al comprar",
+        "text": "Asegúrate de elegir exactamente la versión MW102-FOOD (que incluye la sonda cónica MA920B/1) y no el MW102 estándar de hidroponía con sonda redonda SE220."
+      }
+    },
+    {
+      "id": "doble-sonda-ventajas-e-inconvenientes",
+      "heading": "Doble sonda (pH + temperatura): cómo trabajar cómodo en cuba",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los equipos más caros que integran el termistor dentro del propio electrodo de vidrio, el Milwaukee MW102-FOOD utiliza dos sondas conectadas a la consola: la MA920B/1 para pH y la varilla metálica MA830R para temperatura.",
+        "En la práctica diaria esto tiene una ventaja y un peaje:"
+      ],
+      "bullets": [
+        "Ventaja: la varilla térmica MA830R funciona de maravilla para vigilar continuamente la temperatura de la leche en la cuba sin exponer el electrodo de vidrio de pH al agitador.",
+        "Peaje: al pinchar un queso sólido para medir con compensación térmica real, necesitas introducir ambas puntas cerca una de otra (o asegurar que la sonda térmica está a la misma temperatura que el queso)."
+      ]
+    },
+    {
+      "id": "calibracion-manual-y-cuidado-consola",
+      "heading": "Calibración con potenciómetros y protección frente a humedad",
+      "level": 2,
+      "paragraphs": [
+        "El MW102-FOOD mantiene una interfaz clásica de dos botones/ajustes (offset y pendiente) con calibración automática asistida en pH 7,01 y pH 4,01. Su pantalla LCD es muy amplia y se lee a distancia sin esfuerzo mientras remueves la cuba.",
+        "Eso sí, recuerda que la consola naranja/negra no tiene certificación estanca IP67: colócala siempre en una zona seca de la mesa (o dentro de una bolsa protectora transparente en salas muy húmedas) y nunca la aclares bajo el grifo como harías con un Hanna HI98165 o un Apera PH60S."
+      ]
+    },
+    {
+      "id": "cuidados-electrodo-pvdf",
+      "heading": "Rutina de limpieza para no atascar la sonda con caseína",
+      "level": 2,
+      "paragraphs": [
+        "Tras medir cuajada o queso, aclara inmediatamente la punta MA920B/1 con agua tibia corriente, aplica una limpieza semanal de 15 minutos en solución enzimática para proteínas lácteas y guarda siempre el electrodo en su capuchón con solución de almacenamiento KCl (nunca en seco ni en agua destilada)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuándo elegir el Milwaukee MW102-FOOD",
+    "paragraphs": [
+      "El Milwaukee MW102-FOOD PRO+ es la puerta de entrada más lógica al mundo de los pH-metros con cable para quesería. Si te resulta incómodo acercar la mano y la cara al vapor de una olla de 30 litros con un medidor tipo lápiz, tener la consola segura en la mesa y sumergir solo la sonda con su cable de 1 metro cambia por completo la ergonomía.",
+      "Es la compra recomendada para queseros domésticos intensivos, escuelas de quesería o microproyectos que buscan precisión de ±0,02 pH y repuestos BNC asequibles sin llegar a los 450 € de un equipo industrial.",
+      "Si en cambio trabajas en una sala muy húmeda con manguera o necesitas registro USB de lotes para inspección sanitaria, ahorra para el Hanna HI98165; y si prefieres cero cables en cocina pequeña, el Apera PH60S es más compacto."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Milwaukee MW102-FOOD mide también la temperatura en pantalla?",
+      "answer": "Sí, gracias a la sonda de acero inoxidable MA830R conectada, compensa automáticamente la temperatura para el cálculo de pH y permite consultar la temperatura de la leche o el queso."
+    },
+    {
+      "question": "¿Viene calibrado y con líquidos incluidos en la caja?",
+      "answer": "El paquete estándar suele incluir sobres iniciales de calibración pH 4,01 y pH 7,01 y pila de 9V, aunque conviene añadir un bote de solución de almacenamiento KCl y limpiador de proteínas para mantener la sonda desde el primer día."
+    },
+    {
+      "question": "¿Se puede usar la sonda MA920B/1 en quesos curados duros?",
+      "answer": "En pastas blandas, cuajadas y semicurados penetra directamente. En quesos curados muy secos conviene perforar antes un pequeño orificio con un punzón limpio y añadir una gota de agua destilada para evitar romper la punta de vidrio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-ph-para-queso-alimentos",
+    "mejores-termometros-para-leche-y-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso",
+    "apera-ph60s-z-bluetooth-zentest-analisis",
+    "molde-queso-manchego-pleita-con-tapa"
+  ]
+}

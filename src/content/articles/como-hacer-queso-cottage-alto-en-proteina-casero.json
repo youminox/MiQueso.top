@@ -1,0 +1,194 @@
+{
+  "id": 108,
+  "slug": "como-hacer-queso-cottage-alto-en-proteina-casero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-hacer-queso",
+  "title": "Cómo Hacer Queso Cottage Alto en Proteína en Casa",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso cottage alto en proteina: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo rec",
+  "primaryKeyword": "como hacer queso cottage alto en proteina",
+  "secondaryKeywords": [
+    "como hacer queso cottage alto en proteina",
+    "thermopro tp03h",
+    "regency wraps grade 90",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso cottage alto en proteina\"",
+  "amazonBrandsModels": [
+    "ThermoPro TP03H",
+    "Regency Wraps Grade 90"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "15 % - 17 % (150-170 g/L)",
+    "phTarget": "4.6 - 4.8 (punto isoeléctrico)",
+    "agingTemp": "Consumo fresco (2 °C - 4 °C)",
+    "milkType": "Leche fresca desnatada o semidesnatada",
+    "pressForce": "Sin prensado (drenaje suave + lavado)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "5 min de lectura",
+  "wordCount": 957,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso cottage alto en proteína en casa, calienta 2 litros de leche fresca desnatada pasteurizada a 85 °C y coagula con 50 ml de vinagre blanco o limón. Reposa 15 minutos, filtra en gasa fina sin prensar, enjuaga con agua fría para retirar acidez y mezcla con 3 cucharadas de yogur griego 0 % y sal. Obtendrás unos 320 g con más de 14 g de proteína cada 100 g.",
+  "products": [
+    {
+      "name": "ThermoPro TP03H",
+      "badge": "Control térmico",
+      "bestFor": "Medir la rampa de calentamiento hasta 85 °C sin pasarse de punto",
+      "priceRange": "13 € - 18 €",
+      "keySpecs": [
+        "Lectura digital en 3-4 segundos con sonda inox",
+        "Rango de -50 °C a 300 °C (±0,5 °C)",
+        "Imán trasero y cuerpo resistente a salpicaduras"
+      ],
+      "pros": [
+        "Evita hervir la leche y endurecer la caseína",
+        "Mucho más rápido que termómetros de dial",
+        "Sirve también para yogur y cuajo"
+      ],
+      "cons": [
+        "Sin clip fijo para borde de olla",
+        "Funciona con pila AAA"
+      ],
+      "analysis": "Al preparar queso cottage alto en proteína a partir de leche desnatada, la ventana térmica es más delicada que con leche entera: si pasas de 90 °C sin darte cuenta, la ausencia de grasa hace que los grumos de caseína se vuelvan gomosos y secos. El ThermoPro TP03H resuelve ese problema con lecturas digitales en apenas tres segundos, permitiéndote retirar la olla del fuego justo al tocar los 85 °C antes de incorporar el ácido. Su sonda plegable de acero inoxidable resulta además muy práctica para controlar futuras elaboraciones de yogur natural, kéfir tibio o quesos enzimáticos con cuajo.",
+      "queryES": "ThermoPro TP03H termometro cocina",
+      "queryUS": "ThermoPro TP03H Digital Meat Thermometer"
+    },
+    {
+      "name": "Regency Wraps Grade 90",
+      "badge": "Gasa quesera",
+      "bestFor": "Filtrar y lavar grumos finos de cottage sin pérdidas en el suero",
+      "priceRange": "9 € - 15 €",
+      "keySpecs": [
+        "Algodón 100 % sin blanquear Grado 90 (44x36 hilos)",
+        "Reutilizable aclarando primero en agua fría",
+        "Corte amplio para coladores grandes"
+      ],
+      "pros": [
+        "Retiene incluso los finos de caseína desnatada",
+        "Libre de cloro y blanqueadores",
+        "Permite lavar el grano formando un saco"
+      ],
+      "cons": [
+        "El agua caliente inicial fija restos proteicos",
+        "Conviene recortarla al tamaño del colador"
+      ],
+      "analysis": "Las gasas de farmacia convencionales tienen una trama demasiado abierta para el queso cottage y dejan escapar buena parte de la proteína precipitada junto con el lactosuero. La tela Regency Wraps Grade 90 ofrece una densidad de hilos específica para quesería artesanal, reteniendo el 100 % de los grumos mientras deja drenar el suero con rapidez. Su resistencia húmeda permite además recoger las cuatro esquinas como un saco y sumergirlo en agua fría para lavar la acidez sin que se desgarre ni suelte pelusas sobre la cuajada fresca.",
+      "queryES": "Regency Wraps Grade 90 gasa queso",
+      "queryUS": "Regency Wraps Grade 90 Cheesecloth"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-del-cottage-proteico",
+      "heading": "Por qué el cottage casero concentra tanta proteína",
+      "level": 2,
+      "paragraphs": [
+        "Al acidificar leche fresca desnatada o semidesnatada tibia hasta acercarnos al punto isoeléctrico de la caseína (pH 4,6 - 4,8), estas proteínas pierden su carga repulsiva, forman grumos firmes y expulsan la lactosa disuelta en el lactosuero.",
+        "Ligado después con yogur griego 0 %, el cottage casero aporta entre 13 y 16 gramos de proteína de digestión lenta por cada 100 gramos con menos de 2 gramos de grasa, ideal para nutrición deportiva o desayunos saciantes."
+      ]
+    },
+    {
+      "id": "ingredientes-y-preparacion-paso-a-paso",
+      "heading": "Receta paso a paso para 320 g de cottage proteico",
+      "level": 2,
+      "paragraphs": [
+        "Necesitas 2 litros de leche fresca desnatada pasteurizada (nunca UHT), 50 ml de vinagre blanco o limón, 3 cucharadas de yogur griego 0 % y 4 g de sal fina:"
+      ],
+      "bullets": [
+        "Calienta la leche removiendo el fondo hasta exactamente 85 °C.",
+        "Retira del fuego, añade 50 ml de vinagre y remueve suave 15 segundos.",
+        "Tapa y reposa 15 minutos hasta ver grumos blancos sobre suero claro.",
+        "Filtra en gasa grado 90 durante 15 minutos sin apretar.",
+        "Sumerge la gasa en agua fría con hielo 2 minutos para lavar la acidez.",
+        "Escurre 10 minutos y mezcla con sal y yogur griego 0 % sin triturar el grano."
+      ]
+    },
+    {
+      "id": "valores-nutricionales-y-rendimiento",
+      "heading": "Tabla técnica de rendimiento y macros por tipo de leche",
+      "level": 2,
+      "paragraphs": [
+        "La base láctea elegida determina el rendimiento en gramos y el equilibrio entre proteína y cremosidad."
+      ],
+      "table": {
+        "caption": "Macros estimados por 100 g de cottage casero (2 L de leche)",
+        "headers": [
+          "Base láctea",
+          "Rendimiento",
+          "Proteína / 100 g",
+          "Grasa / 100 g"
+        ],
+        "rows": [
+          [
+            "Desnatada + yogur 0 %",
+            "290 - 320 g",
+            "14,5 - 16 g",
+            "0,5 - 1,0 g"
+          ],
+          [
+            "Semidesnatada + yogur 0 %",
+            "320 - 350 g",
+            "13,0 - 14,5 g",
+            "2,5 - 3,5 g"
+          ],
+          [
+            "Desnatada + 60 g leche polvo 0 %",
+            "360 - 390 g",
+            "16,5 - 18 g",
+            "0,8 - 1,2 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-del-lavado-y-ligado",
+      "heading": "El secreto del lavado frío y el ligado cremoso",
+      "level": 2,
+      "paragraphs": [
+        "Enjuagar los grumos en agua fría detiene la contracción térmica de la caseína y elimina el sabor residual del vinagre. Añadir después yogur griego 0 % devuelve cremosidad sin disparar calorías."
+      ],
+      "callout": {
+        "label": "Tip para más proteína",
+        "text": "Disuelve 30 g de leche desnatada en polvo por litro de leche fría antes de calentar para aumentar los sólidos totales."
+      }
+    },
+    {
+      "id": "conservacion-y-errores",
+      "heading": "Conservación en frío y errores comunes",
+      "level": 2,
+      "paragraphs": [
+        "Conserva tu queso cottage casero en un tarro de cristal hermético a 2 °C - 4 °C durante un máximo de 5 o 6 días. Si suelta algo de suero en la superficie, remueve suave antes de servir.",
+        "Evita dos errores clásicos: batir la leche con varillas tras añadir el vinagre (pulveriza los grumos y se pierden en el suero) y exprimir la gasa con fuerza excesiva, lo que deja el grano seco y harinoso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer cottage proteico con leche UHT?",
+      "answer": "La leche UHT produce un grano mucho más blando y menudo con menor rendimiento. Usa siempre leche fresca pasteurizada refrigerada."
+    },
+    {
+      "question": "¿Se puede usar cuajo en lugar de vinagre?",
+      "answer": "Sí, combinando cultivo mesófilo y una gota de cuajo a 32 °C durante horas, pero para casa la vía ácida con lavado frío es mucho más rápida y predecible."
+    },
+    {
+      "question": "¿Por qué quedaron los grumos duros o gomosos?",
+      "answer": "Suele ocurrir por superar los 90 °C con leche desnatada o por apretar demasiado la gasa al escurrir."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-queso-en-casa",
+    "mejores-kits-queso-fresco-mozzarella",
+    "lekue-cheese-maker-opiniones-analisis",
+    "kefirko-cheese-maker-analisis-opiniones",
+    "mejores-envasadoras-al-vacio-para-quesos"
+  ]
+}

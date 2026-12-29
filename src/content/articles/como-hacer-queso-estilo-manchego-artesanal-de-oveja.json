@@ -1,0 +1,199 @@
+{
+  "id": 35,
+  "slug": "como-hacer-queso-estilo-manchego-artesanal-de-oveja",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensas-moldes-queso",
+  "title": "Cómo Hacer Queso Estilo Manchego Artesanal de Oveja",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso manchego artesanal: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomenda",
+  "primaryKeyword": "como hacer queso manchego artesanal",
+  "secondaryKeywords": [
+    "como hacer queso manchego artesanal",
+    "molde queso manchego 2 kg pleita",
+    "vevor prensa inox",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso manchego artesanal\"",
+  "amazonBrandsModels": [
+    "Molde Queso Manchego 2 kg Pleita",
+    "VEVOR Prensa Inox"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "15 % - 18 % en leche de oveja",
+    "phTarget": "5.1 - 5.3 tras prensado",
+    "agingTemp": "11 °C - 13 °C / 80-85 % HR (2-9 meses)",
+    "milkType": "Oveja entera cruda o pasteurizada LTLT",
+    "pressForce": "Escalonada hasta 15-20 kg/kg de queso"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1045,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elaborar un queso de pasta prensada estilo Manchego con leche de oveja, inocula con fermento mesófilo-termófilo mixto a 30 °C, cuaja 35 minutos y corta la cuajada a tamaño grano de arroz (5 mm). Recalienta progresivamente hasta 37 °C - 38 °C agitando 25 minutos, prensa en molde de pleita con carga creciente hasta 20 kg por kilo de queso, sala en salmuera saturada y madura entre 11 °C y 13 °C.",
+  "products": [
+    {
+      "name": "Molde Queso Manchego 2 kg Pleita",
+      "badge": "Acabado auténtico",
+      "bestFor": "Grabar el relieve de espiga y flor en ruedas de 1,8 a 2,2 kg",
+      "priceRange": "24 € - 36 €",
+      "keySpecs": [
+        "Polipropileno alimentario microperforado de pared gruesa",
+        "Relieve interior de pleita en zigzag y tapas con dibujo de flor",
+        "Soporta cargas de prensado superiores a 40 kg sin deformarse"
+      ],
+      "pros": [
+        "Permite prensar directamente sin gasa gracias a las microperforaciones",
+        "Deja la corteza grabada tradicional lista para la cava",
+        "Desmolde limpio tras la fase final de prensado"
+      ],
+      "cons": [
+        "Requiere cepillado cuidadoso en las hendiduras de la pleita",
+        "Necesita lotes de 12 a 14 litros de leche de oveja para llenarse bien"
+      ],
+      "analysis": "Un queso estilo Manchego exige un molde rígido capaz de soportar presiones altas sin abombarse lateralmente. El molde de pleita de 2 kg con microperforaciones sustituye con total higiene a los antiguos aros de esparto: drena el lactosuero de forma uniforme por todo el perímetro y graba el dibujo trenzado en la corteza sin necesidad de envolver la cuajada en tela durante el último prensado. Eso sí, asegúrate de llenar el molde al menos al 85 % de su altura para que la tapa encaje por encima de la pestaña superior y transmita toda la fuerza de la prensa al bloque.",
+      "queryES": "Molde Queso Manchego 2 kg Pleita",
+      "queryUS": "Manchego Cheese Mold 2kg Basket"
+    },
+    {
+      "name": "VEVOR Prensa Inox",
+      "badge": "Fuerza controlada",
+      "bestFor": "Aplicar presión sostenida y vertical en pastas prensadas duras",
+      "priceRange": "75 € - 115 €",
+      "keySpecs": [
+        "Estructura completa en acero inoxidable 304 fácil de sanear",
+        "Bandeja recogesueros integrada con tubo o borde de drenaje",
+        "Husillo roscado de acero para regular carga progresiva"
+      ],
+      "pros": [
+        "Alineación vertical estable que evita quesos torcidos",
+        "Higiene muy superior a las prensas de madera sin barnizar",
+        "Apta para moldes de hasta 2-3 kg de diámetro estándar"
+      ],
+      "cons": [
+        "En prensas de husillo sin muelle hay que reapretar cada 30-45 minutos",
+        "No incluye manómetro de fuerza directo (requiere cálculo o báscula)"
+      ],
+      "analysis": "La leche de oveja rica en caseína y grasa forma una cuajada densa que necesita presión mecánica real para cerrar la pasta y expulsar el suero atrapado entre los granos de arroz. La prensa de acero inoxidable VEVOR ofrece una bancada sólida y totalmente lavable donde el molde de pleita asienta centrado bajo el plato compresor. Su bandeja inferior recoge el lactosuero limpio sin ensuciar la encimera, y su chasis rígido soporta sin flexar las presiones progresivas necesarias durante las 6 a 8 horas de prensado.",
+      "queryES": "VEVOR Prensa Queso Acero Inoxidable",
+      "queryUS": "VEVOR Stainless Steel Cheese Press"
+    }
+  ],
+  "sections": [
+    {
+      "id": "leche-oveja-y-cultivos-lácticos",
+      "heading": "Leche de oveja y selección de fermentos para estilo Manchego",
+      "level": 2,
+      "paragraphs": [
+        "La leche de oveja posee casi el doble de sólidos totales que la de vaca (en torno al 6,5 % - 7,5 % de grasa y 5,5 % de proteína), lo que eleva el rendimiento hasta 160-180 g de queso curado por litro. Si la pasteurizas en casa a 63 °C durante 30 minutos, añade 0,2 ml de cloruro cálcico por litro tras enfriar.",
+        "Para replicar el perfil aromático ligeramente mantecoso y limpio de un Manchego artesanal, combina un cultivo mesófilo (Lactococcus lactis subsp. lactis y cremoris) con una pequeña fracción termófila (Streptococcus thermophilus), inoculando a 30 °C durante 30 a 40 minutos antes de cuajar."
+      ]
+    },
+    {
+      "id": "corte-recalentamiento-y-trabajo-grano",
+      "heading": "Corte a grano de arroz y recalentamiento a 37 °C - 38 °C",
+      "level": 2,
+      "paragraphs": [
+        "Añade cuajo suficiente para lograr corte limpio en 35 minutos a 30 °C. Corta la cuajada con lira o cuchillo largo en cubos uniformes de unos 5 mm (tamaño grano de arroz o lenteja) y deja reposar 5 minutos para que el grano forme una película externa protectora.",
+        "Inicia una agitación suave y sube la temperatura muy despacio (1 °C cada 3 minutos) hasta alcanzar 37 °C - 38 °C en unos 20-25 minutos. Mantén esa temperatura removiendo otros 15 minutos hasta notar que los granos se redondean, adquieren elasticidad y se compactan al apretarlos en el puño pero se sueltan al frotar con el pulgar."
+      ]
+    },
+    {
+      "id": "prensado-escalonado-y-salmuera",
+      "heading": "Prensado escalonado, volteos y salado en salmuera",
+      "level": 2,
+      "paragraphs": [
+        "Nunca apliques el peso máximo desde el primer minuto o sellarás la corteza exterior dejando suero atrapado en el núcleo. Para un molde de pleita de 2 kg sigue esta progresión:"
+      ],
+      "bullets": [
+        "Fase 1 (30 minutos): presión ligera de 5 kg. Saca el queso, voltea dentro del molde y retira los bordes sobrantes (desbarbado).",
+        "Fase 2 (1,5 horas): sube a 15 kg. Voltea de nuevo para igualar ambas caras y marcar la flor.",
+        "Fase 3 (4 a 6 horas): aplica de 30 a 40 kg totales hasta que el pH descienda a 5,15 - 5,25 y deje de gotear suero.",
+        "Salmuera (18 % - 20 %): sumerge la rueda en salmuera fría (11 °C) durante unas 6 horas por cada kilo de peso, volteando a mitad de tiempo."
+      ],
+      "callout": {
+        "label": "Nota sobre la Denominación de Origen",
+        "text": "Solo los quesos elaborados en Castilla-La Mancha con leche de oveja de raza Manchega bajo reglamento DOP pueden comercializarse como Manchego; en casa elaboramos quesos estilo Manchego."
+      }
+    },
+    {
+      "id": "tabla-parametros-manchego",
+      "heading": "Tabla técnica de elaboración y maduración (2 a 9 meses)",
+      "level": 2,
+      "paragraphs": [
+        "Resumen de parámetros objetivo para una rueda de 2 kg en cava doméstica:"
+      ],
+      "table": {
+        "caption": "Hoja de ruta técnica para queso estilo Manchego de 2 kg",
+        "headers": [
+          "Etapa",
+          "Temperatura",
+          "Duración / pH",
+          "Observación clave"
+        ],
+        "rows": [
+          [
+            "Inoculación y cuajado",
+            "30 °C - 31 °C",
+            "35 min maduración + 35 min cuajo",
+            "Corte limpio antes de trocear"
+          ],
+          [
+            "Cocido del grano",
+            "Subida a 37,5 °C",
+            "25 - 35 min agitación",
+            "Grano tamaño arroz firme"
+          ],
+          [
+            "Prensado total",
+            "20 °C - 22 °C sala",
+            "6 - 8 horas / pH 5,2",
+            "Carga progresiva de 5 a 40 kg"
+          ],
+          [
+            "Oreado y cava",
+            "11 °C - 13 °C",
+            "60 a 270 días (80-85 % HR)",
+            "Volteo cada 2-3 días y cepillado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "maduracion-corteza-y-aceite",
+      "heading": "Cuidado de la corteza y aceitado en cava",
+      "level": 2,
+      "paragraphs": [
+        "Tras salir de la salmuera, deja orear la rueda 48 horas sobre rejilla a 14 °C hasta que la superficie esté seca al tacto. Durante el primer mes en cava a 12 °C y 82 % de humedad, cepilla suavemente cualquier moho superficial con un paño seco o ligeramente humedecido en salmuera.",
+        "A partir de la tercera o cuarta semana, cuando la corteza esté firme y cerrada, puedes untar una capa muy fina de aceite de oliva virgen extra para frenar la pérdida excesiva de humedad en curaciones largas de 4 a 9 meses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer queso estilo Manchego con leche de vaca si no consigo de oveja?",
+      "answer": "La técnica de pasta prensada semicocida funciona igual con leche de vaca, pero obtendrás un queso más cercano al Gouda o Edam en sabor y rendimiento (10-11 %) debido al menor extracto seco y distinta composición grasa."
+    },
+    {
+      "question": "¿Por qué aparecen grietas en la corteza durante la primera semana de cava?",
+      "answer": "Casi siempre ocurre por una humedad relativa inferior al 75 % en la nevera o cava, que seca el exterior demasiado rápido mientras el núcleo sigue húmedo."
+    },
+    {
+      "question": "¿Es obligatorio usar aceite de oliva en la corteza?",
+      "answer": "No es obligatorio; también puedes dejar corteza natural cepillada o aplicar un recubrimiento plástico alimentario transpirable si tu cava tiende a resecar los quesos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-prensas-para-queso-artesanal",
+    "mejores-moldes-para-hacer-queso",
+    "molde-queso-manchego-pleita-con-tapa",
+    "prensa-queso-acero-inoxidable-vevor-analisis",
+    "mejores-kits-hacer-queso-en-casa"
+  ]
+}

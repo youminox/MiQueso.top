@@ -1,0 +1,195 @@
+{
+  "id": 45,
+  "slug": "por-que-la-leche-no-cuaja-causas-soluciones",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuajos-fermentos-cultivos",
+  "title": "Por Qué la Leche No Cuaja o Forma Gel Débil: 9 Causas",
+  "metaDescription": "Guía práctica paso a paso sobre por que la leche no cuaja queso: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado e",
+  "primaryKeyword": "por que la leche no cuaja queso",
+  "secondaryKeywords": [
+    "por que la leche no cuaja queso",
+    "cloruro de calcio 33%",
+    "cuajo chr. hansen chy-max",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"por que la leche no cuaja queso\"",
+  "amazonBrandsModels": [
+    "Cloruro de Calcio 33%",
+    "Cuajo Chr. Hansen CHY-MAX"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Recupera el 15-20 % de cuajada perdida",
+    "phTarget": "pH 6.3 - 6.6 al añadir el cuajo",
+    "agingTemp": "Ventana térmica 30 °C - 36 °C",
+    "milkType": "Nunca UHT; siempre fresca pasteurizada o cruda",
+    "pressForce": "No cortar gel débil antes de tiempo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cuando la leche no cuaja o forma una cuajada blanda tipo yogur líquido, el 90 % de las veces se debe a usar leche UHT en brik, olvidar el cloruro cálcico en leche pasteurizada, diluir el cuajo en agua del grifo con cloro o trabajar por debajo de 29 °C. También influyen el cuajo caducado, la agitación tras añadirlo, trazas de detergente o antibióticos y leche con pH alcalino.",
+  "products": [
+    {
+      "name": "Cloruro de Calcio 33%",
+      "badge": "Solución n.º 1",
+      "bestFor": "Restituir el calcio iónico en leche fresca pasteurizada y fría",
+      "priceRange": "9 € - 15 €",
+      "keySpecs": [
+        "Solución líquida alimentaria al 33 % - 35 % lista para diluir",
+        "Dosis estándar de 0,2 a 0,3 ml por litro de leche",
+        "Apto para leche de vaca, cabra y oveja pasteurizada"
+      ],
+      "pros": [
+        "Transforma cuajadas frágiles en bloques de fractura limpia",
+        "Aumenta el rendimiento quesero reduciendo la pérdida de finos",
+        "No caduca fácilmente guardado en lugar fresco"
+      ],
+      "cons": [
+        "No resuelve los daños irreversibles de la leche UHT",
+        "Un exceso (>0,5 ml/L) puede dar sabor amargo o textura seca"
+      ],
+      "analysis": "La pasteurización comercial a 72 °C durante 15 segundos precipita parte del calcio soluble de la leche hacia fosfato cálcico coloidal insoluble, dejando menos iones Ca2+ libres para unir las micelas de caseína cortadas por el cuajo. Añadir 0,25 ml de cloruro de calcio al 33 % por litro antes del cuajo restaura al instante esa red de puentes cálcicos y resuelve el problema de la cuajada débil que se deshace al pasar la lira.",
+      "queryES": "Cloruro de Calcio 33% Quesería",
+      "queryUS": "Calcium Chloride 33% Liquid Cheesemaking"
+    },
+    {
+      "name": "Cuajo Chr. Hansen CHY-MAX",
+      "badge": "Cuajo fiable",
+      "bestFor": "Descartar fallos por enzimas degradadas o débiles",
+      "priceRange": "16 € - 25 €",
+      "keySpecs": [
+        "Quimosina pura de alta estabilidad y fuerza certificada",
+        "Coagulación predecible incluso en leches difíciles",
+        "Conservación prolongada en frigorífico"
+      ],
+      "pros": [
+        "Elimina la incertidumbre de pastillas mal almacenadas",
+        "Gel firme y elástico con menor pérdida de grasa",
+        "Excelente relación coste por litro procesado"
+      ],
+      "cons": [
+        "Exige respetar la cadena de frío tras abrir el envase",
+        "Debe diluirse en agua sin cloro justo antes de verter"
+      ],
+      "analysis": "Muchos fallos de coagulación provienen de frascos de cuajo que pasaron meses en un armario cálido de cocina o cerca de una ventana. Sustituir un cuajo envejecido por un bote fresco de Chr. Hansen CHY-MAX conservado a 4 °C devuelve al instante tiempos de floculación de 10-12 minutos y cuajadas firmes de corte limpio.",
+      "queryES": "Cuajo Chr. Hansen CHY-MAX",
+      "queryUS": "Chr. Hansen CHY-MAX Liquid Rennet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "nueve-causas-leche-no-cuaja",
+      "heading": "Las 9 causas reales por las que la leche no cuaja (de más a menos frecuente)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tirar una olla de leche, identifica cuál de estos nueve factores está bloqueando la acción de la quimosina:"
+      ],
+      "bullets": [
+        "1. Leche UHT o esterilizada: el calentamiento a 135 °C - 140 °C desnaturaliza la beta-lactoglobulina y la pega a la kappa-caseína, bloqueando físicamente el punto de corte del cuajo.",
+        "2. Falta de cloruro cálcico en leche pasteurizada: sin calcio iónico libre, la leche se corta en escamas sueltas pero no forma un gel continuo.",
+        "3. Cloro en el agua de dilución: diluir el cuajo en agua del grifo clorada destruye la enzima en menos de un minuto.",
+        "4. Temperatura fuera de rango: por debajo de 26 °C el cuajo actúa lentísimo; por encima de 48 °C - 50 °C la quimosina se desnaturaliza y muere.",
+        "5. Cuajo caducado o mal conservado: el calor o la luz solar inactivan la enzima aunque el frasco siga transparente.",
+        "6. Agitación excesiva tras echar el cuajo: si dejas la leche girando o mueves la olla durante los primeros 20 minutos, rompes las cadenas de gel incipiente.",
+        "7. Leche refrigerada muchos días o con mastitis/antibióticos: el pH sube por encima de 6,85 y las bacterias psicrótrofas degradan la caseína.",
+        "8. Restos de lejía o detergente alcalino en la cuba: elevan el pH y envenenan tanto al fermento como al cuajo.",
+        "9. Leche excesivamente homogeneizada a alta presión: los glóbulos grasos fragmentados interfieren en la red proteica generando coágulos frágiles."
+      ]
+    },
+    {
+      "id": "tabla-diagnostico-y-rescate",
+      "heading": "Tabla de diagnóstico rápido: síntomas y cómo rescatar la olla",
+      "level": 2,
+      "paragraphs": [
+        "Si llevas 45 minutos esperando y la leche sigue líquida o demasiado blanda, actúa según lo que observes:"
+      ],
+      "table": {
+        "caption": "Diagnóstico de fallos de coagulación y rescate inmediato",
+        "headers": [
+          "Lo que ves en la olla",
+          "Causa más probable",
+          "¿Se puede rescatar?"
+        ],
+        "rows": [
+          [
+            "Leche 100 % líquida tras 60 min",
+            "Leche UHT o agua con cloro al diluir",
+            "Sí: calienta a 90 °C y corta con limón/ácido cítrico para queso fresco"
+          ],
+          [
+            "Gel muy blando tipo natilla fina",
+            "Falta CaCl2 o temperatura baja (<29 °C)",
+            "Sí: espera 30 min más manteniendo 34 °C; corta grande y despacio"
+          ],
+          [
+            "Copos sueltos flotando en suero",
+            "Se movió la olla durante el cuajado",
+            "Sí: deja reposar, recoge en tela de muselina y haz queso untable"
+          ],
+          [
+            "Leche cortada antes de echar cuajo",
+            "Leche agria o exceso de ácido cítrico",
+            "Sí: escurre en gasa para hacer ricotta o queso ácido"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-hacer-prueba-previa-con-un-vaso",
+      "heading": "La prueba del vaso de 10 minutos para no arriesgar 20 litros de leche",
+      "level": 2,
+      "paragraphs": [
+        "Cuando compres una marca nueva de leche fresca en el supermercado o cambies de proveedor de leche cruda, no arriesgues una cuba entera. Toma 250 ml de esa leche, caliéntala en un vaso al baño María a 35 °C, añade 2 gotas de cloruro cálcico y 2 gotas de tu cuajo diluidas en agua mineral.",
+        "Si en 15 a 25 minutos el vaso forma un gel firme que se separa limpio de las paredes al inclinarlo, esa leche y ese cuajo están en perfectas condiciones. Si tras 30 minutos sigue líquida, sabrás de antemano que esa leche recibió un tratamiento térmico demasiado agresivo."
+      ],
+      "callout": {
+        "label": "Cuidado con las leches 'frescas' ESL",
+        "text": "Algunas botellas refrigeradas llevan el sello 'ESL' (Extended Shelf Life) o 'microfiltrada + alta pasteurización a 125 °C'. Aunque están en la zona de frío, cuajan muy mal; busca siempre pasteurización clásica (72 °C)."
+      }
+    },
+    {
+      "id": "buenas-practicas-para-evitar-fallos",
+      "heading": "Checklist preventivo antes de añadir el cuajo a la cuba",
+      "level": 2,
+      "paragraphs": [
+        "Incorporar una rutina de verificación de 60 segundos antes de inocular y cuajar elimina prácticamente todos los fallos de coagulación en casa:"
+      ],
+      "bullets": [
+        "Confirma en la etiqueta que la leche es fresca pasteurizada (72 °C) o cruda recién ordeñada, nunca UHT ni esterilizada.",
+        "Usa siempre agua mineral embotellada o hervida sin cloro tanto para el cloruro cálcico como para el cuajo.",
+        "Dosifica el cloruro cálcico 5-10 minutos antes que el cuajo y nunca en el mismo vaso.",
+        "Verifica la temperatura en el centro de la cuba entre 31 °C y 36 °C con termómetro digital calibrado y detén el giro de la leche tras mezclar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Si la leche no cuajó con cuajo, ¿puedo añadir más cuajo encima?",
+      "answer": "Si la leche sigue completamente líquida tras 45 minutos (por ejemplo, porque olvidaste el cloruro cálcico o usaste agua con cloro en la primera dosis), puedes añadir cloruro cálcico y una nueva dosis de cuajo diluido en agua mineral. Si ya hay grumos sueltos, añadir más cuajo no los unirá."
+    },
+    {
+      "question": "¿La leche sin lactosa sirve para hacer queso con cuajo?",
+      "answer": "Cuaja con normalidad frente al cuajo enzimático porque la enzima lactasa añadida solo rompe la lactosa en glucosa y galactosa sin tocar la caseína. Sin embargo, los fermentos lácticos pueden trabajar a distinto ritmo."
+    },
+    {
+      "question": "¿Por qué cuajó bien pero al cortar se deshizo en polvo blanco?",
+      "answer": "Es el síntoma clásico de leche pasteurizada sin cloruro cálcico o de haber cortado demasiado pronto antes de alcanzar el tiempo de floculación adecuado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuajos-para-hacer-queso",
+    "mejores-fermentos-lacticos-cultivos-queseria",
+    "cuajo-liquido-nievi-analisis-dosis",
+    "cuajo-chr-hansen-chy-max-queseria",
+    "mejores-termometros-para-leche-y-queseria"
+  ]
+}

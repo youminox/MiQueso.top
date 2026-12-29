@@ -1,0 +1,213 @@
+{
+  "id": 69,
+  "slug": "inkbird-ihc-200-controlador-humedad-maduracion",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "maduracion-cavas-conservacion",
+  "title": "Inkbird IHC-200: Controlador de Humedad 85–95% para Quesos",
+  "metaDescription": "Análisis real de Inkbird IHC-200 para quesería artesanal: especificaciones técnicas, pros y contras y comparativa frente a Inkbird IHC-200 WiFi en Amazon.",
+  "primaryKeyword": "inkbird ihc 200 humedad cava quesos",
+  "secondaryKeywords": [
+    "inkbird ihc-200",
+    "inkbird ihc-200 wifi",
+    "inkbird itc-608t",
+    "amazon espana",
+    "queseria artesanal"
+  ],
+  "searchIntentSummary": "Página transaccional (single-product) optimizada para \"inkbird ihc 200 humedad cava quesos\" con modelos reales de Amazon",
+  "amazonBrandsModels": [
+    "Inkbird IHC-200",
+    "Inkbird IHC-200 WiFi",
+    "Inkbird ITC-608T"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "7 min de lectura",
+  "wordCount": 1345,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Inkbird IHC-200 es el higrostato enchufable más fiable y económico para mantener la humedad relativa entre el 80 % y el 95 % en una cava casera de quesos. Cuenta con dos tomas independientes (una para humidificador y otra para deshumidificador o extractor), sonda calibrable con precisión de ±3 % HR y diferencial configurable para evitar condensación.",
+  "comparisonTable": {
+    "caption": "Inkbird IHC-200 frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Variables controladas",
+      "Conectividad",
+      "Calibración y alarma",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Inkbird IHC-200",
+        "Solo humedad (2 tomas)",
+        "Local (pantalla dual)",
+        "Calibración ± % + alarma alta/baja",
+        "35 € - 45 €"
+      ],
+      [
+        "Inkbird IHC-200 WiFi",
+        "Solo humedad (2 tomas)",
+        "App WiFi 2,4 GHz + alertas",
+        "Calibración + histórico en app",
+        "45 € - 58 €"
+      ],
+      [
+        "Inkbird ITC-608T",
+        "Temperatura + Humedad",
+        "Local (2 sondas)",
+        "Calibración °C/% + histéresis",
+        "55 € - 72 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Inkbird IHC-200",
+      "badge": "Modelo analizado",
+      "bestFor": "Queseros que ya tienen termostato (como ITC-308) y necesitan automatizar un humidificador ultrasónico en la cava",
+      "priceRange": "35 € - 45 €",
+      "keySpecs": [
+        "Rango de control de 5 % a 99 % HR con resolución de 0,1 % y precisión de ±3 % HR (a 25 °C)",
+        "Doble relé de salida (Work 1 Humidificar / Work 2 Deshumidificar) hasta 10 A (2200 W)",
+        "Sonda externa con cable de 2 metros, calibración manual y alarma sonora de desviación"
+      ],
+      "pros": [
+        "Plug-and-play sin cableado eléctrico: enchufar y fijar consigna",
+        "Diferencial (histéresis) ajustable para no encender el humidificador cada minuto",
+        "Doble pantalla LED que muestra humedad real y objetivo a la vez"
+      ],
+      "cons": [
+        "No controla temperatura (necesita termostato aparte)",
+        "La sonda de humedad es sensible a condensación directa o salpicaduras"
+      ],
+      "analysis": "Cuando conviertes una nevera vieja o vinoteca en cava de maduración, el primer problema no es la temperatura sino la sequedad: cada vez que el compresor enfría, condensa el agua del aire sobre la placa trasera y desploma la humedad al 45 %. El Inkbird IHC-200 soluciona esa caída conectando un pequeño humidificador ultrasónico de control mecánico en su toma 'Work 1'. Al fijar el objetivo en 85 % HR con un diferencial de 3 % HR, el equipo arranca la niebla fría solo cuando la humedad cae al 82 % y la corta al llegar al 85 %, logrando cortezas sanas sin grietas ni encharcamiento. Su función de calibración permite ajustarlo con la prueba de la sal húmeda para garantizar lecturas exactas.",
+      "queryES": "Inkbird IHC-200 controlador humedad",
+      "queryUS": "Inkbird IHC-200 Humidity Controller"
+    },
+    {
+      "name": "Inkbird IHC-200 WiFi",
+      "badge": "Versión conectada",
+      "bestFor": "Quienes tienen la cava en un trastero o garaje y quieren recibir alertas en el móvil si se vacía el depósito",
+      "priceRange": "45 € - 58 €",
+      "keySpecs": [
+        "Misma potencia de 2 tomas (humidificar/deshumidificar) con chip WiFi 2,4 GHz",
+        "Aplicación móvil Inkbird Smart con gráficas históricas de humedad",
+        "Notificaciones push si la humedad cae por debajo del umbral de seguridad"
+      ],
+      "pros": [
+        "Avisa al instante cuando el humidificador se queda sin agua",
+        "Permite consultar la estabilidad de la cava sin abrir la puerta",
+        "Diferencia de precio pequeña frente al modelo estándar"
+      ],
+      "cons": [
+        "Solo funciona con redes WiFi de 2,4 GHz (no 5 GHz)",
+        "Sonda igualmente fija, no intercambiable"
+      ],
+      "analysis": "Por apenas 10 o 12 euros más, el Inkbird IHC-200 WiFi añade exactamente lo que echas en falta cuando maduras quesos durante meses fuera de la cocina: tranquilidad remota. Si el depósito del humidificador se vacía un martes y la humedad baja al 60 %, recibes una alerta en el teléfono antes de que tus cortezas empiecen a agrietarse.",
+      "queryES": "Inkbird IHC-200 WiFi controlador humedad",
+      "queryUS": "Inkbird IHC-200 WiFi Humidity Controller"
+    },
+    {
+      "name": "Inkbird ITC-608T",
+      "badge": "Todo en uno",
+      "bestFor": "Montar una cava desde cero controlando nevera y humidificador en un único aparato",
+      "priceRange": "55 € - 72 €",
+      "keySpecs": [
+        "Controlador combinado: 1 salida de temperatura + 1 salida de humedad (hasta 1800 W)",
+        "Sonda de temperatura impermeable + sensor de humedad reemplazable",
+        "Calibración independiente y retardo de protección de compresor"
+      ],
+      "pros": [
+        "Sustituye al tándem ITC-308 + IHC-200 en una sola caja",
+        "Sonda de humedad reemplazable si se deteriora con el tiempo",
+        "Menos cables colgando dentro de la cava"
+      ],
+      "cons": [
+        "No tiene salida dedicada para deshumidificador al mismo tiempo",
+        "Sin conectividad WiFi"
+      ],
+      "analysis": "Si todavía no has comprado ningún controlador para tu nevera de afinado, el Inkbird ITC-608T suele ser una compra más limpia que comprar termostato e higrostato por separado. Sin embargo, si ya tienes un termostato ITC-308 funcionando o necesitas conectar tanto un humidificador como un pequeño extractor de aire húmedo en la segunda toma, el IHC-200 dedicado es la pieza exacta que te falta.",
+      "queryES": "Inkbird ITC-608T temperatura humedad",
+      "queryUS": "Inkbird ITC-608T Temperature Humidity Controller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-funciona-cava-quesos",
+      "heading": "Cómo configurar el Inkbird IHC-200 en una cava de 85 % - 95 % HR",
+      "level": 2,
+      "paragraphs": [
+        "Para que el sistema funcione sin crear charcos en el fondo de la cava, el secreto está en combinar el Inkbird IHC-200 con un humidificador ultrasónico analógico (de ruleta mecánica, nunca táctil electrónico que se apague al cortar la corriente). En cuanto el relé del IHC-200 da paso de corriente, el humidificador arranca automáticamente.",
+        "Coloca la sonda del IHC-200 en la balda central cerca de los quesos, nunca pegada a la boquilla del humidificador ni tocando la pared trasera fría del evaporador. Fija el valor objetivo (HS) según el estilo —por ejemplo 85 % para semiduros o 92 % para Camembert— y ajusta el diferencial de humidificación (HD) en 3 %."
+      ],
+      "callout": {
+        "label": "Calibración con prueba de sal",
+        "text": "Antes de fiarte del porcentaje en pantalla, mete la sonda en una bolsa hermética durante 6 horas junto a un tapón con sal húmeda (sin tocarla): a temperatura ambiente debe marcar 75 % HR. Si marca 79 %, ajusta la calibración (CA) a -4 % en el menú del IHC-200."
+      }
+    },
+    {
+      "id": "gestion-exceso-humedad-toma-2",
+      "heading": "Para qué sirve la segunda toma (Deshumidificar / Extractor)",
+      "level": 2,
+      "paragraphs": [
+        "A veces el problema en una cava llena de quesos jóvenes recién salados no es la sequedad, sino la saturación al 98 % HR por evaporación propia de las piezas. En la toma 'Work 2' del IHC-200 puedes conectar un pequeño ventilador extractor o un deshumidificador compacto:",
+        "Si fijas el diferencial de deshumidificación (DD) en 4 % sobre un objetivo de 86 %, el extractor se activará brevemente cuando la humedad alcance el 90 %, evacuando el aire viciado y evitando que aparezcan gotas sobre las cortezas."
+      ]
+    },
+    {
+      "id": "cuidados-sonda-humedad-cava",
+      "heading": "Cuidados de la sonda en ambientes con amoníaco y condensación",
+      "level": 2,
+      "paragraphs": [
+        "Los sensores capacitivos de humedad relativa sufren cuando trabajan semanas enteras por encima del 93 % HR o en presencia de vapores amoniacales de quesos de corteza florida y lavada. Para alargar su vida útil:"
+      ],
+      "bullets": [
+        "Coloca la sonda en posición horizontal o ligeramente inclinada hacia abajo para que ninguna gota resbale hacia el interior de la cápsula.",
+        "Ventila la cava 5 minutos al día para disipar el amoníaco acumulado.",
+        "Si vas a madurar Camembert al 93 % HR, usa cajas de plástico perforadas dentro de una cava general al 82 % HR: proteges la sonda general y consigues dos microclimas distintos."
+      ]
+    },
+    {
+      "id": "diferencias-ihc200-vs-wifi",
+      "heading": "Inkbird IHC-200 estándar vs. WiFi: cuál conviene comprar",
+      "level": 2,
+      "paragraphs": [
+        "En precisión y potencia eléctrica ambos equipos son idénticos. El modelo estándar de 35 € - 45 € es perfecto si la cava está en la propia cocina o despensa y ves la pantalla LED al pasar cada día. Si la nevera está en un sótano, garaje o segunda estancia, el sobreprecio de unos 10 € del IHC-200 WiFi se amortiza en cuanto te avisa al móvil de que el humidificador se ha quedado sin agua."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: checklist antes de montar tu control de humedad",
+    "paragraphs": [
+      "El Inkbird IHC-200 es la pieza más rentable para estabilizar la humedad de cualquier cava casera, pero recuerda que trabaja en equipo con dos elementos más: un termostato (como el Inkbird ITC-308) para mantener la nevera a 11 °C - 13 °C, y un humidificador ultrasónico de interruptor mecánico.",
+      "Evita comprar humidificadores USB de botón táctil porque no arrancan solos cuando el Inkbird vuelve a darles corriente. Busca un modelo sencillo de dial giratorio y depósito de 1,5 a 3 litros (con agua destilada o filtrada para no llenar los quesos de polvo blanco de cal).",
+      "Si todavía no tienes ni termostato ni higrostato, valora el Inkbird ITC-608T todo en uno; si ya tienes control térmico o quieres gestión independiente de extractor, el IHC-200 (o su versión WiFi) es la compra exacta."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Inkbird IHC-200 controla también la temperatura de la nevera?",
+      "answer": "No. El IHC-200 solo mide y controla humedad relativa (humidificar y deshumidificar). Para controlar la temperatura de la nevera necesitas un termostato como el Inkbird ITC-308 o el controlador dual ITC-608T."
+    },
+    {
+      "question": "¿Qué pasa si se va la luz en casa?",
+      "answer": "El Inkbird IHC-200 guarda en memoria interna todas tus consignas, diferenciales y calibraciones, retomando el control automáticamente en cuanto vuelve la electricidad."
+    },
+    {
+      "question": "¿Se puede usar agua del grifo en el humidificador conectado al IHC-200?",
+      "answer": "En zonas de agua dura es desaconsejable: los humidificadores ultrasónicos pulverizan los minerales del agua generando un fino polvo blanco de cal sobre los quesos y el sensor. Usa agua destilada o de ósmosis inversa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladores-temperatura-humedad-cava-quesos",
+    "mejores-envasadoras-al-vacio-para-quesos",
+    "mejores-ceras-alimentarias-para-recubrir-quesos",
+    "inkbird-itc-308-wifi-termostato-cava-quesos",
+    "mejores-kits-hacer-queso-en-casa"
+  ]
+}

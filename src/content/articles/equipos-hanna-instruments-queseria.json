@@ -1,0 +1,242 @@
+{
+  "id": 225,
+  "slug": "equipos-hanna-instruments-queseria",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "termometros-medidores-ph",
+  "title": "Hanna Instruments en Quesería: HI98165 vs HI99161 y HALO2",
+  "metaDescription": "Guía completa de Hanna Instruments en Quesería: comparamos sus modelos reales (Hanna HI98165 y Hanna HI99161) y qué gama elegir en Amazon España y USA/Lata",
+  "primaryKeyword": "hanna instruments medidores ph queso",
+  "secondaryKeywords": [
+    "hanna hi98165",
+    "hanna hi99161",
+    "hanna halo2 hi9810322",
+    "amazon espana",
+    "queseria artesanal"
+  ],
+  "searchIntentSummary": "Página transaccional (brand) optimizada para \"hanna instruments medidores ph queso\" con modelos reales de Amazon",
+  "amazonBrandsModels": [
+    "Hanna HI98165",
+    "Hanna HI99161",
+    "Hanna HALO2 HI9810322",
+    "Hanna HI70642"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-21",
+  "publishedAt": "2027-03-21",
+  "updatedAt": "2027-03-21",
+  "readTime": "9 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Hanna Instruments es la marca estándar en laboratorios lácteos y queserías profesionales gracias a sus electrodos con cuerpo de PVDF y unión abierta anti-atasco para grasas y caseína. Si gestionas un micro-obrador o buscas la máxima robustez con registro de lotes, el Hanna HI98165 es el equipo de referencia; el Hanna HI99161 ofrece idéntica sonda alimentaria en un formato portátil más sencillo y directo, mientras que el Hanna HALO2 HI9810322 destaca como opción compacta inalámbrica Bluetooth.",
+  "comparisonTable": {
+    "caption": "Comparativa de la gama profesional Hanna Instruments para leche, cuajada y queso",
+    "headers": [
+      "Modelo",
+      "Electrodo incluido",
+      "Registro / Conectividad",
+      "Perfil de usuario",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Hanna HI98165",
+        "FC2423 (cónica acero/PVDF)",
+        "Log 200 muestras + USB PC",
+        "Quesería artesanal / APPCC",
+        "420 € - 540 €"
+      ],
+      [
+        "Hanna HI99161",
+        "FC2023 (cónica PVDF/acero)",
+        "Lectura directa (sin log USB)",
+        "Control diario en cuba",
+        "320 € - 410 €"
+      ],
+      [
+        "Hanna HALO2 HI9810322",
+        "Cónica PVDF unión abierta",
+        "Bluetooth app Hanna Lab",
+        "Quesero avanzado / móvil",
+        "140 € - 185 €"
+      ],
+      [
+        "Hanna HI70642",
+        "Solución limpieza depósitos",
+        "Botella 500 ml mantenimiento",
+        "Imprescindible para todos",
+        "18 € - 28 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hanna HI98165",
+      "badge": "Estándar profesional",
+      "bestFor": "Queserías artesanales y micro-obradores con auditorías APPCC y registro de lotes",
+      "priceRange": "420 € - 540 €",
+      "keySpecs": [
+        "Sonda FC2423 de acero inoxidable con punta cónica y unión abierta de viscolene",
+        "Medidor estanco IP67 con memoria para 200 lecturas y puerto micro-USB",
+        "Calibración automática hasta 5 puntos con maletín rígido y soluciones incluidas"
+      ],
+      "pros": [
+        "Sonda específica para queso y cuajada prácticamente imposible de atascar",
+        "Exporta registros de pH y temperatura para cumplir controles sanitarios",
+        "Maletín completo con tampón y solución limpiadora HI70642 de serie"
+      ],
+      "cons": [
+        "Inversión elevada para uso puramente doméstico ocasional",
+        "Instrumento voluminoso de mano con cable externo"
+      ],
+      "analysis": "El Hanna HI98165 es el medidor que verás en las salas de elaboración de queserías profesionales de toda Europa. Su éxito se apoya en el electrodo FC2423: una punta cónica de vidrio de baja temperatura (LT) protegida por un cuerpo fino de acero inoxidable y una unión abierta con electrolito de viscolene libre de plata, diseñada expresamente para pinchar quesos desde frescos hasta curados sin que la grasa láctea tapone la referencia. Además, su unidad portátil IP67 soporta caídas accidentales y humedad de obrador, permite calibrar hasta en 5 puntos y almacena bajo demanda hasta 200 mediciones con sello de fecha y hora que luego puedes volcar al ordenador por USB para documentar tus fichas APPCC.",
+      "queryES": "Hanna Instruments HI98165 Medidor pH Queso",
+      "queryUS": "Hanna Instruments HI98165 Cheese pH Meter"
+    },
+    {
+      "name": "Hanna HI99161",
+      "badge": "Más directo en cuba",
+      "bestFor": "Control diario rápido en leche, cuajada y pastas sin necesidad de exportar datos USB",
+      "priceRange": "320 € - 410 €",
+      "keySpecs": [
+        "Electrodo cónico FC2023 en PVDF alimentario con unión abierta",
+        "Pantalla LCD amplia con lectura simultánea de pH y temperatura",
+        "Maletín de transporte resistente IP67 con tampones iniciales"
+      ],
+      "pros": [
+        "Misma calidad de medición láctea que el HI98165 a menor precio",
+        "Manejo simplificado con solo dos botones para evitar errores en sala",
+        "Cuerpo de PVDF en la sonda muy resistente a impactos y químicos"
+      ],
+      "cons": [
+        "Sin memoria interna ni exportación de datos al ordenador",
+        "Precio todavía profesional frente a medidores de bolsillo"
+      ],
+      "analysis": "Si quieres la fiabilidad de laboratorio de Hanna Instruments en sala de elaboración pero no necesitas memoria USB porque ya anotas tus valores en una hoja de lote impresa junto a la cuba, el Hanna HI99161 es la elección lógica. Incorpora el electrodo FC2023 con cuerpo de PVDF (fluoruro de polivinilideno), un plástico técnico de grado alimentario altamente resistente a detergentes alcalinos y ácidos, rematado con la misma punta cónica y unión abierta para alimentos semisólidos. Su interfaz minimalista de dos botones reduce la curva de aprendizaje para cualquier operario del obrador y ofrece compensación automática de temperatura en el acto.",
+      "queryES": "Hanna Instruments HI99161 pH Alimentos",
+      "queryUS": "Hanna Instruments HI99161 Food pH Meter"
+    },
+    {
+      "name": "Hanna HALO2 HI9810322",
+      "badge": "Inalámbrico Bluetooth",
+      "bestFor": "Queseros avanzados y micro-proyectos que prefieren un formato bolsillo conectado al móvil",
+      "priceRange": "140 € - 185 €",
+      "keySpecs": [
+        "Sonda inalámbrica todo-en-uno con punta cónica de vidrio LT y cuerpo PVDF",
+        "Conectividad Bluetooth 5.0 con la app gratuita Hanna Lab",
+        "Cuerpo estanco IP65 y pantalla integrada en el propio cabezal"
+      ],
+      "pros": [
+        "Precio mucho más accesible con tecnología genuina de electrodo Hanna para queso",
+        "Sin cables molestos alrededor de la olla o mesa de desuerado",
+        "Funciona de forma autónoma con su pantalla o registrando gráficas en el móvil"
+      ],
+      "cons": [
+        "No tiene sonda reemplazable: cuando muere el electrodo se sustituye la unidad",
+        "Menor autonomía y robustez mecánica que un equipo con cable FC2423"
+      ],
+      "analysis": "El Hanna HALO2 HI9810322 acerca la tecnología de electrodos lácteos de Hanna al presupuesto de un quesero doméstico exigente o un pequeño obrador experimental. En lugar de un equipo pesado con cable, integra en un solo cuerpo inalámbrico una punta cónica de baja temperatura y unión abierta específica para quesos, leche y cremas. Puedes leer el pH directamente en su pantalla integrada o emparejarlo por Bluetooth con la aplicación Hanna Lab en tu teléfono para guardar gráficos de acidificación y verificar la pendiente de calibración. Es el competidor directo de gamas como Apera PH60S-Z, con el respaldo de una marca líder en industria láctea.",
+      "queryES": "Hanna HALO2 HI9810322 Queso",
+      "queryUS": "Hanna HALO2 HI9810322 Wireless Cheese pH Tester"
+    },
+    {
+      "name": "Hanna HI70642",
+      "badge": "Mantenimiento obligado",
+      "bestFor": "Disolver depósitos de grasa y caseína que ralentizan cualquier electrodo quesero",
+      "priceRange": "18 € - 28 €",
+      "keySpecs": [
+        "Solución limpiadora específica para residuos de queso (depósitos lácteos)",
+        "Botella de 500 ml formulada para no dañar el vidrio sensor de pH",
+        "Compatible con todas las sondas Hanna (HI98165, HI99161, HALO2)"
+      ],
+      "pros": [
+        "Recupera la velocidad de respuesta de sondas lentas tras medir pastas grasas",
+        "Evita frotar el bulbo de vidrio con estropajos o papel",
+        "Prolonga notablemente la vida útil del electrodo"
+      ],
+      "cons": [
+        "Requiere un remojo de 15-20 minutos tras la limpieza para rehidratar en KCl",
+        "Coste recurrente en el mantenimiento anual del laboratorio"
+      ],
+      "analysis": "Incluso las mejores sondas de unión abierta de Hanna Instruments acaban acumulando una película microscópica de grasa y caseína si se miden decenas de quesos tibios a la semana. Cuando notas que el pHmetro tarda más de 30 segundos en estabilizarse o falla al calibrar en el tampón 4,01, nunca frotes el vidrio con un trapo: simplemente sumerge la punta durante 15 minutos en Hanna HI70642. Esta solución formulada específicamente para depósitos de queso disuelve la materia orgánica láctea sin atacar la membrana sensible, devolviendo la rapidez de lectura original antes de enjuagar y reposar la sonda en solución de almacenamiento KCl.",
+      "queryES": "Hanna HI70642 Solucion Limpieza Queso",
+      "queryUS": "Hanna HI70642 Cleaning Solution Cheese"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-hace-especial-a-hanna-en-lacteos",
+      "heading": "Por qué Hanna Instruments domina en laboratorios queseros",
+      "level": 2,
+      "paragraphs": [
+        "Medir el pH de un queso no tiene nada que ver con medir agua. La leche y la cuajada son emulsiones ricas en proteínas y grasas sólidas que ensucian los electrodos convencionales, y los quesos madurados se miden en cámara fría a 10 °C - 12 °C.",
+        "Hanna Instruments diseña sus sondas lácteas (FC2423, FC2023 y HALO2 Queso) con vidrio de baja temperatura (LT) para responder rápido en frío, cuerpo de PVDF o acero inoxidable fácil de desinfectar y unión abierta con gel de viscolene sin plata, evitando que las proteínas reaccionen y ennegrezcan la unión."
+      ]
+    },
+    {
+      "id": "diferencia-entre-hi98165-hi99161-y-halo2",
+      "heading": "HI98165 vs. HI99161 vs. HALO2: diferencias reales en obrador",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los tres ofrecen una precisión profesional de ±0,02 pH o superior, están pensados para flujos de trabajo distintos:"
+      ],
+      "bullets": [
+        "HI98165: el buque insignia con registro de 200 muestras, exportación USB para auditorías sanitarias y sonda FC2423 de cuerpo metálico.",
+        "HI99161: la versión simplificada para sala de cubas sin exportación USB, igual de precisa pero más económica y directa.",
+        "HALO2 HI9810322: el formato inalámbrico de bolsillo con Bluetooth, ideal para queseros artesanales en casa o micro-proyectos que no necesitan cambiar sondas por separado."
+      ],
+      "callout": {
+        "label": "No confundas los códigos HALO2",
+        "text": "Hanna vende varios modelos HALO2 para carne, pan o vino. Para quesería asegúrate de comprar exactamente el código HI9810322 (Cheese/Queso)."
+      }
+    },
+    {
+      "id": "protocolo-de-calibracion-y-almacenamiento",
+      "heading": "Cómo calibrar y cuidar tu equipo Hanna para que dure años",
+      "level": 2,
+      "paragraphs": [
+        "Calibra en dos puntos (pH 7,01 y pH 4,01) antes de jornadas críticas de pastas hiladas o fermentaciones largas. Al terminar de medir queso o cuajada, aclara la sonda con agua limpia, limpia semanalmente con Hanna HI70642 si trabajas pastas muy grasas y guarda siempre la punta húmeda dentro de su capuchón con solución de almacenamiento HI70300 (nunca en agua destilada)."
+      ]
+    },
+    {
+      "id": "cuando-compensar-inversion-frente-a-apera",
+      "heading": "Hanna Instruments vs. Apera PH60S: cuándo dar el salto",
+      "level": 2,
+      "paragraphs": [
+        "Para uso doméstico avanzado de fin de semana, un medidor de bolsillo con sonda reemplazable como el Apera PH60S (o el propio Hanna HALO2 HI9810322) cubre de sobra las necesidades. El salto al Hanna HI99161 o HI98165 compensa claramente cuando elaboras a diario en un micro-obrador comercial y necesitas una sonda con cable ergonómica, repuestos industriales inmediatos y trazabilidad formal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué equipo Hanna Instruments elegir",
+    "paragraphs": [
+      "Si estás equipando una quesería comercial pequeña o un obrador con requisitos formales de trazabilidad APPCC, el Hanna HI98165 es la inversión más segura: incluye maletín, sonda FC2423 específica para queso, soluciones de limpieza y memoria USB para respaldar cada lote ante inspecciones.",
+      "Si ya llevas tus registros en papel en la cuba y quieres ahorrar unos cien euros manteniendo la misma ergonomía de sonda con cable y cuerpo estanco IP67, quédate con el Hanna HI99161. Y si elaboras quesos artesanales en casa o en formato piloto y prefieres gastar menos de 200 euros sin renunciar a la tecnología de unión abierta para queso de Hanna, el Hanna HALO2 HI9810322 junto con una botella de Hanna HI70642 te dará lecturas fiables desde el primer día."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La sonda del HI98165 sirve para medir también leche líquida y salmuera?",
+      "answer": "Sí, aunque su punta cónica está optimizada para penetrar en cuajadas y quesos sólidos, mide con la misma exactitud líquidos como leche, lactosuero y salmueras."
+    },
+    {
+      "question": "¿Cuánto dura el electrodo FC2423 o FC2023 antes de necesitar recambio?",
+      "answer": "Con limpieza regular con HI70642 y almacenamiento constante en solución KCl, una sonda profesional Hanna suele rendir entre 18 y 36 meses de uso intensivo."
+    },
+    {
+      "question": "¿Puedo usar los tampones estándar de pH 4,00 y 7,00 en lugar de 4,01 y 7,01 de Hanna?",
+      "answer": "Sí, la diferencia de 0,01 pH es despreciable en quesería artesanal, aunque si calibras con tampones automáticos Hanna conviene usar sus botellas de 4,01 y 7,01 para que el reconocimiento automático sea exacto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-ph-para-queso-alimentos",
+    "mejores-termometros-para-leche-y-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso",
+    "apera-ph60s-z-bluetooth-zentest-analisis",
+    "kefirko-cheese-maker-analisis-opiniones"
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": 86,
+  "slug": "como-hacer-queso-tetilla-gallego-cremoso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensas-moldes-queso",
+  "title": "Cómo Hacer Queso Estilo Tetilla Gallego de Pasta Blanda",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso tetilla gallego: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado ",
+  "primaryKeyword": "como hacer queso tetilla gallego",
+  "secondaryKeywords": [
+    "como hacer queso tetilla gallego",
+    "anelli lodi molde caciotta",
+    "cultivo mesófilo ma 4001",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso tetilla gallego\"",
+  "amazonBrandsModels": [
+    "Anelli Lodi Molde Caciotta",
+    "Cultivo Mesófilo MA 4001"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "11 % - 13 % (110-130 g/L vaca)",
+    "phTarget": "5.2 - 5.4 tras salmuera",
+    "agingTemp": "10 °C - 12 °C (80 - 85 % HR)",
+    "milkType": "Vaca entera Rubia Gallega o Frisona",
+    "pressForce": "Ligero (2 - 4 kg máximo)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso estilo Tetilla gallego cremoso coagula leche entera de vaca a 30 °C - 32 °C con cultivo mesófilo y cuajo durante 35-45 minutos. Corta la cuajada en cubos medianos de 1 a 1,5 cm (tamaño avellana), remueve suave sin subir de 34 °C para conservar alta humedad, moldea con prensado ligero de 2-3 kg durante 3 horas, sala en salmuera suave y madura entre 10 y 30 días.",
+  "products": [
+    {
+      "name": "Anelli Lodi Molde Caciotta",
+      "badge": "Alternativa práctica",
+      "bestFor": "Dar forma redondeada y desuerar pastas blandas húmedas sin grietas",
+      "priceRange": "12 € - 19 €",
+      "keySpecs": [
+        "Polipropileno alimentario virgen de fondo curvo",
+        "Microperforación para drenaje sin marcas agresivas",
+        "Apto para volteos frecuentes y prensado ligero"
+      ],
+      "pros": [
+        "Fácil desmoldado sin romper la pasta blanda",
+        "Permite prensado suave o autoprensado limpio",
+        "Material higiénico reutilizable de por vida"
+      ],
+      "cons": [
+        "Forma de rueda redondeada (si buscas el cono exacto necesitas molde cónico específico)",
+        "Requiere unos 10 L de leche para llenarse al completo"
+      ],
+      "analysis": "Aunque la Denominación de Origen Queixo Tetilla emplea moldes cónicos específicos, en la quesería doméstica reproducir exactamente su pasta blanda, fundente y mantecosa depende mucho más del tamaño del grano y del prensado suave que de la punta cónica. El molde Anelli Lodi para Caciotta ofrece aristas redondeadas y un drenaje uniforme que evita el resecamiento de los bordes en maduraciones cortas de 15 a 25 días.",
+      "queryES": "Anelli Lodi molde caciotta",
+      "queryUS": "Anelli Lodi Caciotta Cheese Mold"
+    },
+    {
+      "name": "Cultivo Mesófilo MA 4001",
+      "badge": "Fermento ideal",
+      "bestFor": "Aportar notas de mantequilla fresca y acidificación controlada",
+      "priceRange": "11 € - 18 €",
+      "keySpecs": [
+        "Mezcla mesófila con Lactococcus lactis, cremoris y diacetylactis",
+        "Sobre liofilizado DVI de inoculación directa",
+        "Estable en temperaturas de 28 °C a 34 °C"
+      ],
+      "pros": [
+        "Genera diacetilo (aroma láctico a nata y mantequilla)",
+        "Acidificación progresiva que mantiene la pasta tierna",
+        "Un sobre rinde para decenas de elaboraciones"
+      ],
+      "cons": [
+        "Debe conservarse en congelador bien cerrado",
+        "Si se sobrepasa la dosis puede acidificar demasiado rápido"
+      ],
+      "analysis": "El perfil sensorial del queso estilo Tetilla es suave, láctico y ligeramente acidulado, sin el picante de los curados ni el amargor de proteólisis agresivas. El cultivo Danisco Choozit MA 4001 (que combina cepas mesófilas con Streptococcus thermophilus en baja proporción) proporciona una caída de pH gradual durante el escurrido y desarrolla ese aroma a mantequilla dulce que caracteriza a los quesos gallegos jóvenes.",
+      "queryES": "Danisco Choozit MA 4001 cultivo",
+      "queryUS": "Danisco Choozit MA 4001 Mesophilic Culture"
+    }
+  ],
+  "sections": [
+    {
+      "id": "claves-pasta-blanda-cremosa",
+      "heading": "El secreto de la cremosidad: corte grande y cocción mínima",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de un queso prensado duro donde cortamos a tamaño arroz y recocemos a 38 °C, en el estilo Tetilla queremos retener entre un 45 % y un 50 % de humedad en la pasta final. Eso exige trabajar con suavidad extrema para no expulsar demasiado lactosuero.",
+        "Calienta 10 litros de leche entera fresca de vaca a 31 °C, añade 0,2 g/L de cloruro cálcico si es pasteurizada e inocula el cultivo mesófilo dejando reposar 30 minutos. Añade el cuajo y espera 40 minutos hasta corte limpio. Corta en cubos de 1,5 cm (tamaño avellana), reposa 10 minutos para que el grano cure y agita muy despacio durante 15-20 minutos manteniendo 31 °C - 33 °C (si quieres aún más suavidad, sustituye 1 litro de suero retirado por 1 litro de agua tibia a 35 °C para lavar ligeramente la lactosa)."
+      ]
+    },
+    {
+      "id": "moldeado-y-prensado-suave",
+      "heading": "Moldeado, prensado suave y salmuera corta",
+      "level": 2,
+      "paragraphs": [
+        "Recoge la cuajada bajo el suero o pásala rápidamente al molde forrado con tela húmeda para que no pierda calor ni quede aire atrapado. El prensado debe ser breve y ligero: si aplicas 20 kg, obtendrás un queso seco parecido a un manchego joven en lugar de una pasta fundente."
+      ],
+      "bullets": [
+        "Prensa 30 minutos con solo 1,5 kg y voltea la pieza.",
+        "Prensa otras 2 a 3 horas con 3 kg máximo hasta que la superficie cierre lisa.",
+        "Deja reposar en el molde sin peso 2 horas más a 18 °C para que el pH baje a 5,3.",
+        "Sumerge en salmuera al 16 % - 18 % a 12 °C durante 3 horas por kilo."
+      ]
+    },
+    {
+      "id": "tabla-parametros-tetilla",
+      "heading": "Tabla técnica de elaboración del estilo Tetilla",
+      "level": 2,
+      "paragraphs": [
+        "Controlar la duración de la salmuera y la humedad de la cava evita cortezas duras o pasta reseca."
+      ],
+      "table": {
+        "caption": "Parámetros técnicos para queso estilo Tetilla (~1,1 kg)",
+        "headers": [
+          "Etapa",
+          "Temperatura",
+          "Tiempo / Dosis",
+          "Resultado esperado"
+        ],
+        "rows": [
+          [
+            "Inoculación",
+            "31 °C",
+            "30 min reposo",
+            "Activación mesófila suave"
+          ],
+          [
+            "Coagulación",
+            "31 °C - 32 °C",
+            "35 - 45 min",
+            "Gel elástico y húmedo"
+          ],
+          [
+            "Corte y agitación",
+            "31 °C - 33 °C",
+            "Cubo 1,5 cm / 20 min",
+            "Grano blando con alto contenido de agua"
+          ],
+          [
+            "Prensado",
+            "18 °C - 20 °C",
+            "2 - 4 kg / 3 horas",
+            "Corteza cerrada sin secar el corazón"
+          ],
+          [
+            "Maduración",
+            "10 °C - 12 °C",
+            "12 - 25 días (82 % HR)",
+            "Corteza amarilla elástica y pasta cremosa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "maduracion-corta-y-corteza",
+      "heading": "Maduración corta de 15 a 25 días y cuidado de la corteza",
+      "level": 2,
+      "paragraphs": [
+        "Tras la salmuera, orea el queso 24 horas a 14 °C y pásalo a la cava a 10 °C - 12 °C con 80-85 % HR. Voltea la pieza cada día durante la primera semana y cada dos días después. Si aparece algo de pelusa blanca superficial, frota suavemente con un paño humedecido en salmuera ligera al 5 %.",
+        "A partir del día 12-15 el queso ya está tierno y muy fundente; entre los 20 y 30 días alcanza el equilibrio ideal entre cremosidad, aroma a nata ácida y corte limpio al cuchillo."
+      ],
+      "callout": {
+        "label": "Lavado ligero opcional de cuajada",
+        "text": "Retirar un 15 % del suero tras el corte y añadir la misma cantidad de agua a 35 °C reduce ligeramente la acidez final y asegura una pasta aún más elástica y fundente para cocinar."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito obligatoriamente un molde cónico para que salga cremoso?",
+      "answer": "No. El molde cónico da la silueta tradicional gallega, pero la textura blanda y fundente depende del tamaño de corte (1,5 cm), de no superar los 33 °C al agitar y de prensar con muy poco peso."
+    },
+    {
+      "question": "¿Por qué me quedó ácido y quebradizo en el centro?",
+      "answer": "Ocurre cuando la temperatura de la cocina durante el escurrido supera los 24 °C o se deja muchas horas antes de salar, bajando el pH por debajo de 4,9."
+    },
+    {
+      "question": "¿Cuánto tiempo se conserva en nevera una vez abierto?",
+      "answer": "Envuelto en papel parafinado o papel de horno en el cajón de verduras (4 °C - 6 °C) aguanta perfectamente entre 10 y 15 días."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-prensas-para-queso-artesanal",
+    "mejores-moldes-para-hacer-queso",
+    "molde-queso-manchego-pleita-con-tapa",
+    "prensa-queso-acero-inoxidable-vevor-analisis",
+    "mejores-kits-hacer-queso-en-casa"
+  ]
+}

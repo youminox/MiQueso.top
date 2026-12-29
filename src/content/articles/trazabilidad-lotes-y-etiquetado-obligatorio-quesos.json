@@ -1,0 +1,199 @@
+{
+  "id": 222,
+  "slug": "trazabilidad-lotes-y-etiquetado-obligatorio-quesos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "higiene-limpieza-emprendimiento-quesero",
+  "title": "Trazabilidad de Lotes y Etiquetado Obligatorio en Quesos",
+  "metaDescription": "Guía práctica paso a paso sobre etiquetado trazabilidad lotes queso artesanal: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo",
+  "primaryKeyword": "etiquetado trazabilidad lotes queso artesanal",
+  "secondaryKeywords": [
+    "etiquetado trazabilidad lotes queso artesanal",
+    "phomemo m110 etiquetadora",
+    "foodsaver ffs017x",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"etiquetado trazabilidad lotes queso artesanal\"",
+  "amazonBrandsModels": [
+    "Phomemo M110 Etiquetadora",
+    "FoodSaver FFS017X"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Reglamento UE 1169/2011",
+    "phTarget": "Registro pH, lote y leche",
+    "agingTemp": "Conservación en etiqueta",
+    "milkType": "Especificar especie + cruda/past.",
+    "pressForce": "Envase sellado + código lote"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El etiquetado obligatorio de quesos en España y la UE (Reglamento 1169/2011) exige indicar denominación, lista de ingredientes destacando el alérgeno «leche», mención expresa de «elaborado con leche cruda» si procede, cantidad neta, fecha de duración mínima o caducidad, condiciones de conservación, razón social, marca sanitaria ovalada y código de lote trazable hacia atrás hasta la ganadería de origen y los insumos usados.",
+  "products": [
+    {
+      "name": "Phomemo M110 Etiquetadora",
+      "badge": "Etiquetado ágil",
+      "bestFor": "Imprimir códigos de lote, fechas de elaboración y etiquetas térmicas resistentes a humedad",
+      "priceRange": "42 € - 58 €",
+      "keySpecs": [
+        "Impresora térmica directa Bluetooth sin tinta ni tóner",
+        "Ancho de etiqueta regulable de 20 a 50 mm (rollos adhesivos impermeables)",
+        "App móvil para plantillas con código de barras, lote y fecha de caducidad"
+      ],
+      "pros": [
+        "Cero gasto en cartuchos de tinta: solo rollos térmicos económicos",
+        "Las etiquetas sintéticas resisten condensación en nevera y cava",
+        "Permite cambiar el número de lote y peso neto en segundos desde el móvil"
+      ],
+      "cons": [
+        "Impresión monocroma en negro (no imprime logos a todo color)",
+        "Ancho máximo de 50 mm: para etiquetas muy grandes requiere dos pegatinas"
+      ],
+      "analysis": "En un micro-obrador o para quien organiza lotes frecuentes de maduración y venta directa, escribir a mano fechas y lotes con rotulador acaba borrándose con la humedad del vacío o la condensación de la nevera. La Phomemo M110 Etiquetadora resuelve la trazabilidad diaria con plantillas guardadas en el móvil: seleccionas el queso, actualizas el código de lote (por ejemplo, L260319), la fecha de consumo preferente y el peso exacto, e imprimes al instante sobre etiquetas térmicas plastificadas resistentes al agua y al aceite. Es la forma más limpia y económica de mantener cada cuña envasada o cada caja de cava identificada sin errores.",
+      "queryES": "Phomemo M110 Impresora Etiquetas Termica",
+      "queryUS": "Phomemo M110 Thermal Label Maker"
+    },
+    {
+      "name": "FoodSaver FFS017X",
+      "badge": "Envase profesional",
+      "bestFor": "Sellar cuñas y piezas enteras con barrera higiénica lista para etiquetar",
+      "priceRange": "110 € - 140 €",
+      "keySpecs": [
+        "Sellado ancho estanco para bolsas y rollos gofrados alimentarios",
+        "Cúter y portarrollos integrado para ajustar la bolsa a cada cuña",
+        "Modo húmedo/seco para quesos tiernos o curados"
+      ],
+      "pros": [
+        "Presentación limpia y hermética apta para frío y transporte",
+        "Evita contaminación externa tras el porcionado",
+        "Superficie lisa de la bolsa ideal para adherir etiquetas térmicas"
+      ],
+      "cons": [
+        "Las bolsas gofradas tienen mayor coste unitario que bolsas lisas de campana",
+        "No recomendable para quesos de moho blanco vivo a largo plazo"
+      ],
+      "analysis": "La trazabilidad física exige un envase íntegro que proteja el queso hasta el consumidor final y permita fijar la etiqueta sin que se despegue por grasa o humedad. La FoodSaver FFS017X ofrece un sellado limpio y homogéneo en cuñas porcionadas de quesos semiduros y curados, dejando una cara plana y seca sobre la que las etiquetas adhesivas quedan perfectamente fijadas durante toda la vida comercial del producto en vitrina refrigerada.",
+      "queryES": "FoodSaver FFS017X Envasadora al Vacio",
+      "queryUS": "FoodSaver Vacuum Sealer Machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-la-trazabilidad-en-queseria",
+      "heading": "Qué es la trazabilidad quesera y cómo funciona hacia atrás y adelante",
+      "level": 2,
+      "paragraphs": [
+        "La trazabilidad es la capacidad de reconstruir en pocos minutos el historial completo de cualquier queso ante una incidencia sanitaria o de calidad. Se divide en tres tramos: trazabilidad hacia atrás (qué leche, de qué ganadería, qué lote de cuajo, sal y fermento entraron), trazabilidad de proceso (temperaturas de pasteurización, pH, horas en salmuera y cava) y trazabilidad hacia delante (a qué cliente o tienda se vendió cada lote).",
+        "Aunque elabores a pequeña escala o en fase de pruebas, acostumbrarte a asignar un código de lote único a cada cuba te permite detectar al instante por qué un queso salió más ácido o por qué un lote tuvo mejor rendimiento."
+      ]
+    },
+    {
+      "id": "menciones-obligatorias-etiqueta-queso",
+      "heading": "Elementos obligatorios en la etiqueta de un queso (UE / España)",
+      "level": 2,
+      "paragraphs": [
+        "De acuerdo con el Reglamento (UE) 1169/2011 y la norma de calidad de quesos, toda pieza envasada puesta a la venta debe incluir de forma legible:"
+      ],
+      "bullets": [
+        "Denominación del alimento (ej. «Queso curado de oveja», indicando especie animal y grado de maduración; y «elaborado con leche cruda» si no se pasteurizó).",
+        "Lista de ingredientes por orden decreciente de peso, destacando claramente el alérgeno «LECHE» (en mayúsculas o negrita), cuajo, fermentos lácticos y sal.",
+        "Cantidad neta (peso en gramos o kilogramos) y fecha de consumo preferente o caducidad (en quesos frescos muy perecederos).",
+        "Condiciones especiales de conservación (ej. «Conservar refrigerado entre 2 °C y 6 °C»).",
+        "Nombre o razón social, dirección del operador, marca de identificación sanitaria ovalada (RGSEAA) y código de lote."
+      ]
+    },
+    {
+      "id": "tabla-estructura-codigo-lote-queseria",
+      "heading": "Tabla modelo para diseñar tu código de lote y ficha de cuba",
+      "level": 2,
+      "paragraphs": [
+        "Un buen código de lote debe ser corto, inequívoco y fácil de leer en una etiqueta térmica de 40 x 30 mm."
+      ],
+      "table": {
+        "caption": "Ejemplo práctico de registro de trazabilidad por lote en micro-obrador",
+        "headers": [
+          "Campo del registro",
+          "Ejemplo real",
+          "Por qué es crítico"
+        ],
+        "rows": [
+          [
+            "Código de Lote",
+            "L260319-C1 (AñoMesDía-Cuba)",
+            "Identifica día exacto y cuba en etiqueta"
+          ],
+          [
+            "Materia prima",
+            "Leche cruda oveja Ganadería X (120 L)",
+            "Trazabilidad hacia atrás + temp. recepción"
+          ],
+          [
+            "Insumos y lotes",
+            "Cuajo Lote A42 / Fermento MA4001 Lote 88",
+            "Permite aislar fallos de fermentación o cuajo"
+          ],
+          [
+            "Control proceso",
+            "Pasteurización 63 °C 30' / pH desuerado 5,35",
+            "Evidencia APPCC de seguridad alimentaria"
+          ],
+          [
+            "Destino / Venta",
+            "18 piezas -> Tienda A (10), Mercado B (8)",
+            "Trazabilidad hacia delante para retirada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "leche-cruda-y-corteza-no-comestible",
+      "heading": "Avisos especiales: leche cruda, cortezas pintadas e información nutricional",
+      "level": 2,
+      "paragraphs": [
+        "Hay dos advertencias que generan sanciones frecuentes en inspecciones: omitir la frase «elaborado con leche cruda» cuando la leche no ha superado los 40 °C en ningún punto del proceso, y olvidar declarar «corteza no comestible» cuando se aplican ceras o recubrimientos plásticos con natamicina (E-235).",
+        "Respecto a la tabla nutricional obligatoria (energía, grasas, saturadas, hidratos, azúcares, proteínas y sal por 100 g), existen exenciones para microempresas artesanales que suministran pequeñas cantidades directamente al consumidor final o al comercio minorista local, pero conviene verificar el criterio autonómico vigente en tu comunidad."
+      ],
+      "callout": {
+        "label": "Nota sobre venta comercial",
+        "text": "Para vender legalmente queso en España y la UE es imprescindible contar con Registro Sanitario (RGSEAA) o autorización de venta directa en explotación aprobada por la autoridad competente."
+      }
+    },
+    {
+      "id": "buenas-practicas-de-etiquetado-en-frio",
+      "heading": "Cómo evitar que las etiquetas se despeguen en nevera o vacío",
+      "level": 2,
+      "paragraphs": [
+        "El papel normal con pegamento escolar se despega en 24 horas dentro de una vitrina húmeda. Limpia y seca el exterior de la bolsa de vacío antes de pegar la etiqueta, utiliza rollos térmicos sintéticos o con adhesivo para baja temperatura y guarda una muestra testigo o registro digital de cada lote producido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El cuajo y los fermentos tienen que aparecer en la lista de ingredientes?",
+      "answer": "En la normativa europea, los fermentos lácticos y el cuajo utilizados como coadyuvantes tecnológicos pueden declararse de forma voluntaria o incluirse como «fermentos lácticos, cuajo» para mayor transparencia, salvo que contengan aditivos activos que permanezcan en el producto final."
+    },
+    {
+      "question": "¿Qué fecha pongo en la etiqueta: consumo preferente o fecha de caducidad?",
+      "answer": "Los quesos frescos muy húmedos y de corta vida (Burgos, requesón, frescos artesanales) llevan fecha de caducidad («Fecha de caducidad»). Los quesos semicurados, curados y pastas maduradas estables llevan fecha de consumo preferente («Consumir preferentemente antes del»)."
+    },
+    {
+      "question": "¿Puedo usar un mismo código de lote para quesos hechos en días distintos?",
+      "answer": "No es recomendable. Cada jornada de elaboración (o cada cuba independiente si haces dos el mismo día) debe tener su propio código de lote para acotar cualquier incidencia sin tener que retirar toda la producción semanal."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria",
+    "desinfectante-star-san-five-star-queseria",
+    "limpiador-alcalino-pbw-five-star-piedra-leche",
+    "cuantos-litros-leche-para-hacer-un-kilo-de-queso",
+    "mejores-ollas-acero-inoxidable-para-hacer-queso"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": 66,
+  "slug": "como-hacer-queso-gruyere-y-emmental-pasta-cocida",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensas-moldes-queso",
+  "title": "Cómo Hacer Queso Gruyère y Emmental con Ojos Propiónicos",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso gruyere emmental: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado",
+  "primaryKeyword": "como hacer queso gruyere emmental",
+  "secondaryKeywords": [
+    "como hacer queso gruyere emmental",
+    "inkbird ibt-4xs",
+    "prensa holandesa madera",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso gruyere emmental\"",
+  "amazonBrandsModels": [
+    "Inkbird IBT-4XS",
+    "Prensa Holandesa Madera"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "8,5 % - 9,5 % (10,5-11,5 L/kg)",
+    "phTarget": "5.25 - 5.35 tras prensado",
+    "agingTemp": "12 °C + Fase cálida 21 °C (Emmental)",
+    "milkType": "Vaca entera fresca o cruda",
+    "pressForce": "Prensado alto (10-15 kg/kg queso)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso Gruyère y Emmental en casa, utiliza cultivos termófilos (S. thermophilus y L. helveticus) y, en el caso del Emmental, añade bacterias propiónicas (Propionibacterium freudenreichii). Corta la cuajada a tamaño grano de arroz (3-4 mm), cocina lentamente hasta 52 °C - 54 °C durante 40 minutos, prensa con fuerza alta y realiza una fase cálida a 20 °C - 23 °C para formar los ojos.",
+  "products": [
+    {
+      "name": "Inkbird IBT-4XS",
+      "badge": "Rampa térmica exacta",
+      "bestFor": "Controlar la subida lenta de 32 °C a 53 °C durante la cocción del grano sin sobrepasar el límite",
+      "priceRange": "42 € - 58 €",
+      "keySpecs": [
+        "Termómetro digital con 4 sondas de acero inoxidable y alarmas programables",
+        "Batería recargable magnética y conexión Bluetooth para vigilar la rampa",
+        "Lectura continua sin abrir o destapar la cuba"
+      ],
+      "pros": [
+        "Permite vigilar leche y baño María a la vez",
+        "Alarma exacta al alcanzar 52 °C para cortar el fuego a tiempo",
+        "Imán trasero para fijar en campana o mueble"
+      ],
+      "cons": [
+        "No es sumergible por completo (no mojar el conector de la sonda)",
+        "Requiere clip o sujeción para que la punta no toque el fondo"
+      ],
+      "analysis": "En los quesos alpinos de pasta cocida, subir de 32 °C a 53 °C demasiado deprisa sella el exterior del grano de cuajada dejando suero atrapado dentro, lo que arruina la textura elástica y provoca fermentaciones defectuosas. El Inkbird IBT-4XS permite controlar la temperatura del suero y del agua del baño María simultáneamente, avisándote con alarma acústica si la rampa supera 1 °C cada 2 minutos.",
+      "queryES": "Inkbird IBT-4XS termometro",
+      "queryUS": "Inkbird IBT-4XS Bluetooth Thermometer"
+    },
+    {
+      "name": "Prensa Holandesa Madera",
+      "badge": "Alta presión",
+      "bestFor": "Aplicar entre 15 y 35 kg reales sobre el molde para cerrar completamente la pasta cocida",
+      "priceRange": "85 € - 140 €",
+      "keySpecs": [
+        "Brazo de palanca multiplicador (ratio habitual 1:4 a 1:5)",
+        "Madera dura barnizada o tratada con bandeja recogesuero",
+        "Compatible con moldes de 1 a 3 kg de diámetro hasta 20 cm"
+      ],
+      "pros": [
+        "Multiplica pesos domésticos pequeños (3 kg equivalen a 12-15 kg)",
+        "Mantiene presión constante aunque el queso baje de altura",
+        "Imprescindible para cerrar granos cocidos a 53 °C"
+      ],
+      "cons": [
+        "Ocupa más espacio en encimera que una prensa vertical de tornillo",
+        "Requiere limpieza y secado cuidadoso de la madera"
+      ],
+      "analysis": "Una cuajada cocida a 53 °C y cortada en granos de 4 mm está seca y elástica: si intentas prensarla con un par de tetrabriks encima, los granos no se fusionarán y quedará un queso lleno de grietas mecánicas. La prensa holandesa de palanca multiplica el peso aplicado por cuatro o cinco veces de forma continua, soldando el grano en una pasta elástica y lisa capaz de retener el gas propiónico sin rajarse.",
+      "queryES": "Prensa holandesa madera queso",
+      "queryUS": "Dutch Style Wooden Cheese Press"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-gruyere-y-emmental",
+      "heading": "Gruyère vs. Emmental: qué cambia en la receta y en la cava",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos son quesos suizos de pasta cocida elaborados con leche de vaca, sus diferencias tecnológicas son claras. El Emmental busca ojos grandes y redondeados (del tamaño de una cereza o nuez) gracias a una dosis activa de Propionibacterium freudenreichii, un lavado/dilución suave de la cuajada y una fase de maduración cálida a 20 °C - 23 °C.",
+        "El Gruyère tradicional, en cambio, lleva muy poca o ninguna adición externa de bacterias propiónicas, no suele diluir el suero, tiene un grano algo más seco y madura siempre en cava fría húmeda (12 °C - 15 °C al 92 % HR) con frotado periódico de salmuera (morgue), logrando una pasta cerrada con muy pocos o ningún ojo y sabor más intenso y salino."
+      ]
+    },
+    {
+      "id": "etapas-criticas-pasta-cocida",
+      "heading": "Parámetros técnicos paso a paso (para 12-15 L de leche de vaca)",
+      "level": 2,
+      "paragraphs": [
+        "La clave del éxito en casa es trabajar con al menos 12 a 15 litros de leche entera fresca (los quesos muy pequeños de 400 g pierden el gas propiónico por la corteza antes de formar ojos)."
+      ],
+      "table": {
+        "caption": "Guía técnica comparativa: elaboración de Gruyère vs. Emmental",
+        "headers": [
+          "Fase del proceso",
+          "Gruyère",
+          "Emmental"
+        ],
+        "rows": [
+          [
+            "Fermentos",
+            "Termófilo (S. thermophilus + L. helveticus)",
+            "Termófilo + Propionibacterium freudenreichii"
+          ],
+          [
+            "Coagulación",
+            "32 °C durante 35 - 40 min",
+            "32 °C durante 35 - 40 min"
+          ],
+          [
+            "Corte del grano",
+            "3 - 4 mm (grano de arroz)",
+            "4 - 5 mm (grano de trigo)"
+          ],
+          [
+            "Cocción lenta",
+            "Subir de 32 °C a 52 °C - 54 °C en 40 min",
+            "Subir de 32 °C a 52 °C - 53 °C en 35 min"
+          ],
+          [
+            "Prensado progresivo",
+            "5 kg -> 10 kg -> 20 kg (16 h total)",
+            "5 kg -> 12 kg -> 22 kg (18 h total)"
+          ],
+          [
+            "Cava y fase cálida",
+            "13 °C - 15 °C (92 % HR) con lavado salmuera",
+            "2 sem. a 12 °C -> 4 sem. a 21 °C -> 10 °C"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ciencia-formacion-de-ojos",
+      "heading": "Cómo nacen los ojos en el Emmental y por qué a veces no salen",
+      "level": 2,
+      "paragraphs": [
+        "Las bacterias propiónicas consumen el ácido láctico generado previamente por los fermentos termófilos y producen ácido propiónico (que da el característico sabor dulce a nuez), ácido acético y dióxido de carbono (CO2). Cuando el queso pasa a la cámara cálida a 20 °C - 23 °C, la pasta se vuelve elástica y el CO2 se acumula en los puntos microscópicos de nucleación formando ojos redondos y brillantes.",
+        "Para que los ojos aparezcan de forma limpia en casa:"
+      ],
+      "bullets": [
+        "El tamaño de la pieza importa: un queso de menos de 1 kg deja escapar el CO2 por la superficie sin llegar a hinchar ojos; apunta a piezas de 1,5 kg o más.",
+        "Evita salar en exceso: concentraciones de sal superiores al 1,8 % inhiben la actividad de las bacterias propiónicas.",
+        "Mantén la humedad alta (85 % - 90 %) durante la fase cálida a 21 °C para que la corteza siga elástica y no se agriete al abombarse."
+      ],
+      "callout": {
+        "label": "Señal de ojo formado",
+        "text": "Durante la tercera semana en fase cálida a 21 °C notarás que las caras plana superior e inferior del Emmental se abomban ligeramente hacia afuera; en ese momento debes devolverlo a cava fría (8 °C - 10 °C) para fijar los ojos."
+      }
+    },
+    {
+      "id": "cuidado-de-corteza-morgue-gruyere",
+      "heading": "El cuidado de corteza (morgue) en el Gruyère tradicional",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del Emmental de corteza seca, el Gruyère desarrolla su sabor característico gracias al frotado periódico con salmuera ligera al 3 % - 5 % (a veces inoculada con Brevibacterium linens). Durante el primer mes se frota cada 2-3 días con un paño limpio humedecido en salmuera tibia, y después una vez por semana.",
+        "Esta fina película húmeda favorece una flora superficial pardo-rojiza que protege la pasta, aporta notas tostadas y de caldo de carne, y evita la aparición de grietas en curaciones de seis o más meses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer Gruyère o Emmental con leche pasteurizada de supermercado?",
+      "answer": "Sí, siempre que sea leche fresca entera refrigerada (nunca UHT) y añadas cloruro cálcico (0,2 g/L). En el caso del Gruyère, recuerda añadir el cultivo termófilo y, si quieres más complejidad, una pizca de Brevibacterium linens para el lavado de corteza."
+    },
+    {
+      "question": "¿Por qué mi Emmental tiene grietas alargadas en vez de ojos redondos?",
+      "answer": "Las grietas horizontales ('ojos rasgados') aparecen cuando la pasta quedó demasiado ácida y quebradiza (pH inferior a 5,05) o cuando se enfrió bruscamente antes de que la masa fuera elástica."
+    },
+    {
+      "question": "¿Cuánto tiempo necesita madurar un Gruyère casero?",
+      "answer": "Un Gruyère pequeño de 1,5 kg empieza a estar sabroso a partir de los 3 meses, aunque su perfil complejo de frutos secos y caldo tostado se redondea entre los 5 y 8 meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-prensas-para-queso-artesanal",
+    "mejores-moldes-para-hacer-queso",
+    "molde-queso-manchego-pleita-con-tapa",
+    "prensa-queso-acero-inoxidable-vevor-analisis",
+    "mejores-cuchillos-para-queso-profesionales"
+  ]
+}

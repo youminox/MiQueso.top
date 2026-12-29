@@ -1,0 +1,203 @@
+{
+  "id": 180,
+  "slug": "como-rejuvenecer-y-pasteurizar-salmuera-usada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ollas-telas-utensilios-cuajada",
+  "title": "Cómo Filtrar y Pasteurizar una Salmuera Usada para Meses",
+  "metaDescription": "Guía práctica paso a paso sobre como pasteurizar mantener salmuera vieja: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo reco",
+  "primaryKeyword": "como pasteurizar mantener salmuera vieja",
+  "secondaryKeywords": [
+    "como pasteurizar mantener salmuera vieja",
+    "regency wraps grade 90",
+    "pesasales baumé",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como pasteurizar mantener salmuera vieja\"",
+  "amazonBrandsModels": [
+    "Regency Wraps Grade 90",
+    "Pesasales Baumé"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Reutilizable 6 - 12 meses",
+    "phTarget": "5.10 - 5.30 (ajustado)",
+    "agingTemp": "10 °C - 12 °C almacenamiento",
+    "milkType": "Apta para vaca, cabra y oveja",
+    "pressForce": "Salinidad 18 - 22 °Bé"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-26",
+  "publishedAt": "2027-02-26",
+  "updatedAt": "2027-02-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para rejuvenecer y pasteurizar una salmuera usada, fíltrala primero a través de una tela de quesería grado 90 para retirar partículas de cuajada, hiérvela o mantenla a 80 °C - 85 °C durante 15 minutos y retira la espuma proteica de la superficie. Una vez fría a 12 °C, mide la concentración con un pesasales Baumé para reponer sal (objetivo 18-20 °Bé) y ajusta el pH a 5,20 con ácido láctico o cítrico.",
+  "products": [
+    {
+      "name": "Regency Wraps Grade 90",
+      "badge": "Filtrado ultrafino",
+      "bestFor": "Retener proteínas coaguladas y sedimentos tras pasteurizar la salmuera",
+      "priceRange": "12 € - 18 €",
+      "keySpecs": [
+        "Algodón 100 % sin blanquear ni pelusas",
+        "Trama tupida Grade 90 (44 x 36 hilos por pulgada)",
+        "Apta para uso alimentario repetido o corte a medida"
+      ],
+      "pros": [
+        "Atrapa flóculos finos que traspasan coladores metálicos",
+        "Resiste líquido caliente tras la pasteurización",
+        "Deja la salmuera cristalina en una sola pasada"
+      ],
+      "cons": [
+        "Debe hervirse o desinfectarse antes de filtrar salmuera limpia",
+        "Requiere varias capas dobladas para retener sedimento microscópico"
+      ],
+      "analysis": "Cuando pasteurizas una salmuera vieja a 85 °C, las proteínas séricas que salieron de los quesos anteriores coagulan en forma de pequeños copos blanquecinos. Un colador de cocina normal deja pasar casi toda esa turbidez. Doblar en cuatro capas una gasa Regency Wraps Grade 90 sobre un embudo o colador amplio permite retener por completo esos sedimentos y devolver al baño salino su transparencia original antes de enfriar y corregir la densidad.",
+      "queryES": "Regency Wraps Grade 90 cheesecloth",
+      "queryUS": "Regency Wraps Grade 90 cheesecloth"
+    },
+    {
+      "name": "Pesasales Baumé",
+      "badge": "Control de salinidad",
+      "bestFor": "Medir la concentración real de sal tras hervir y reponer agua evaporada",
+      "priceRange": "10 € - 16 €",
+      "keySpecs": [
+        "Escala graduada de 0 a 25 grados Baumé (°Bé)",
+        "Lectura directa por flotación en probeta o cubo profundo",
+        "Calibrado estándar a 15 °C - 20 °C"
+      ],
+      "pros": [
+        "Mide el porcentaje real de sal absorbida por los quesos",
+        "Evita salar de menos por dilución progresiva",
+        "Sin pilas ni calibraciones electrónicas"
+      ],
+      "cons": [
+        "Cuerpo de vidrio frágil si golpea el fondo de la olla",
+        "Necesita recipiente suficientemente alto para flotar libre"
+      ],
+      "analysis": "Cada queso que entra en el baño absorbe sal y libera suero acuoso hacia la salmuera, reduciendo su fuerza lote tras lote. Si además hierves la salmuera para higienizarla, parte del agua se evapora y altera de nuevo el equilibrio. Sumergir un Pesasales Baumé una vez frío el baño te dice al instante si estás en el rango ideal de 18 a 20 °Bé (equivalente aproximado a 18-20 % de saturación) o cuántos gramos de sal sin yodo necesitas añadir.",
+      "queryES": "pesasales baume densimetro salmuera queso",
+      "queryUS": "Baume hydrometer brine salometer cheese"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-envejece-una-salmuera",
+      "heading": "Por qué vale la pena conservar la salmuera y cuándo debe tratarse",
+      "level": 2,
+      "paragraphs": [
+        "Una salmuera recién preparada con agua y sal es químicamente agresiva para el queso joven: tiende a extraer demasiado calcio y proteínas de la corteza, dejándola blanda y resbaladiza. Por el contrario, una salmuera madura ya contiene una pequeña fracción de calcio y acidez equilibrada que sella la corteza mucho mejor.",
+        "Sin embargo, tras varios lotes acumula restos de cuajada, proteínas séricas y levaduras tolerantes a la sal (como Debaryomyces) o bacterias contaminantes si la temperatura sube de 14 °C. Filtrarla y pasteurizarla cada 4 a 6 semanas elimina patógenos y levaduras indeseadas manteniendo intacto su equilibrio mineral."
+      ]
+    },
+    {
+      "id": "paso-a-paso-pasteurizacion-salmuera",
+      "heading": "Protocolo paso a paso para filtrar y pasteurizar salmuera usada",
+      "level": 2,
+      "paragraphs": [
+        "Dedica 30 minutos a rejuvenecer tu baño salino siguiendo este orden:"
+      ],
+      "bullets": [
+        "Primer filtrado en frío: pasa la salmuera por un colador forrado con tela grado 90 para retirar trozos de corteza y posos del fondo.",
+        "Pasteurización térmica: calienta en olla de acero inoxidable (nunca aluminio) hasta 80 °C - 85 °C y mantén esa temperatura entre 15 y 20 minutos, o lleva a ebullición suave 5 minutos.",
+        "Espumado: con una espumadera limpia, retira la capa blanca de albúmina y proteínas coaguladas que subirá a la superficie.",
+        "Segundo filtrado y enfriamiento: vuelve a filtrar en caliente sobre un recipiente desinfectado y enfría rápidamente hasta 10 °C - 12 °C antes de volver a usar."
+      ]
+    },
+    {
+      "id": "ajuste-salinidad-calcio-y-ph",
+      "heading": "Cómo reequilibrar salinidad, pH y calcio tras el enfriamiento",
+      "level": 2,
+      "paragraphs": [
+        "Después de hervir y enfriar la salmuera a unos 12 °C - 15 °C, mide primero la densidad con el pesasales Baumé. Cada grado Baumé que falte respecto a tu objetivo (habitualmente 18-20 °Bé) equivale aproximadamente a añadir 10 a 12 g de sal marina sin yodo por cada litro de salmuera.",
+        "Verifica también el pH: el rango óptimo debe situarse entre 5,10 y 5,30 (similar al queso recién prensado). Si está por encima de 5,50, añade ácido láctico o ácido cítrico gota a gota hasta equilibrarlo; si por el contrario bajó de 4,80, conviene desechar la mitad del volumen y reponer con agua y sal nueva."
+      ],
+      "callout": {
+        "label": "Evita cortezas resbaladizas",
+        "text": "Si notas la corteza del queso babosa al sacarlo de una salmuera muy vieja o diluida, añade 1-2 ml de cloruro cálcico por litro de salmuera tras pasteurizar."
+      }
+    },
+    {
+      "id": "tabla-parametros-salmuera",
+      "heading": "Tabla de control: valores ideales vs. señales de descarte",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza esta tabla para decidir si tu salmuera solo necesita mantenimiento o debe sustituirse por completo:"
+      ],
+      "table": {
+        "caption": "Parámetros de mantenimiento de salmuera para quesería",
+        "headers": [
+          "Parámetro",
+          "Rango óptimo",
+          "Requiere ajuste",
+          "Descartar y hacer nueva"
+        ],
+        "rows": [
+          [
+            "Densidad (°Bé)",
+            "18 - 20 °Bé",
+            "< 17 °Bé (añadir sal)",
+            "Contaminada o turbia persistente"
+          ],
+          [
+            "pH del baño",
+            "5,10 - 5,30",
+            "5,40 - 5,80 (acidificar)",
+            "< 4,60 o > 6,20 con mal olor"
+          ],
+          [
+            "Temperatura",
+            "10 °C - 12 °C",
+            "13 °C - 15 °C (enfriar)",
+            "Almacenada > 18 °C semanas"
+          ],
+          [
+            "Aspecto y olor",
+            "Limpia, olor lácteo suave",
+            "Turbidez ligera (filtrar)",
+            "Velo viscoso, olor pútrido/fermentado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "envases-y-conservacion",
+      "heading": "Dónde almacenar la salmuera entre lotes",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza exclusivamente cubos de polipropileno o polietileno de alta densidad (PP o HDPE) de grado alimentario, o recipientes de vidrio y acero inoxidable 316. La sal concentrada corroe rápidamente el aluminio, el hierro e incluso el acero inoxidable 304 si permanece sumergido de forma continua.",
+        "Mantén el recipiente tapado en una nevera dedicada entre 8 °C y 12 °C para evitar evaporación, olores cruzados de otros alimentos y crecimiento de mohos superficiales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos meses puede durar una salmuera bien cuidada?",
+      "answer": "En quesería doméstica o artesanal puede reutilizarse entre 6 y 12 meses sin problemas siempre que se conserve por debajo de 12 °C, se filtre tras cada uso y se pasteurice cada mes o cada 4-5 lotes."
+    },
+    {
+      "question": "¿Puedo usar sal común de mesa yodada para reponer la salmuera?",
+      "answer": "No es recomendable. El yodo y los antiaglomerantes inhiben ligeramente la flora de maduración en la corteza y pueden dejar sabores metálicos. Usa sal marina fina o sal gorda pura sin aditivos."
+    },
+    {
+      "question": "¿Sirve la misma salmuera para quesos de cabra, oveja y vaca?",
+      "answer": "Sí, aunque si elaboras quesos con mohos azules (Roquefort, Cabrales) o cortezas lavadas (Brevibacterium), debes mantener una salmuera separada para no contaminar los quesos de pasta prensada limpia."
+    },
+    {
+      "question": "¿Qué hago si aparece una película blanca flotando?",
+      "answer": "Suele ser levadura de película (Mycoderma). Retírala con papel o espumadera, pasteuriza de inmediato a 85 °C durante 15 minutos, filtra con gasa doble y corrige la salinidad a 20 °Bé."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ollas-acero-inoxidable-para-hacer-queso",
+    "mejores-telas-de-queseria-gasas-muselina",
+    "olla-acero-inoxidable-lacor-15-litros-queseria",
+    "olla-electrica-termostato-weck-wat-24a-leche",
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria"
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "id": 206,
+  "slug": "como-detectar-leche-aguada-o-mastitis-antes-de-cuajar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "higiene-limpieza-emprendimiento-quesero",
+  "title": "Cómo Detectar Leche Aguada o con Antibióticos Antes de Cuajar",
+  "metaDescription": "Guía práctica paso a paso sobre detectar leche aguada lactodensimetro: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomen",
+  "primaryKeyword": "detectar leche aguada lactodensimetro",
+  "secondaryKeywords": [
+    "detectar leche aguada lactodensimetro",
+    "lactodensímetro quevenne",
+    "acidímetro dornic",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"detectar leche aguada lactodensimetro\"",
+  "amazonBrandsModels": [
+    "Lactodensímetro Quevenne",
+    "Acidímetro Dornic"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Densidad vaca 1,028 - 1,033",
+    "phTarget": "6.60 - 6.75 (acidez 14-18 °D)",
+    "agingTemp": "Medición a 15 °C - 20 °C",
+    "milkType": "Vaca, cabra u oveja cruda/fresca",
+    "pressForce": "Control previo a cuba"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para detectar leche aguada antes de cuajar mide su densidad a 15 °C (o corrígela por temperatura) con un lactodensímetro de Quevenne: la leche entera de vaca debe situarse entre 1,028 y 1,033 g/ml (lectura 28 a 33). Valores por debajo de 1,027 indican adición de agua. Para descartar mastitis subclínica o leche acidificada, comprueba el pH (6,60 - 6,75) o la acidez Dornic (14 - 18 °D) y realiza una prueba de alcohol al 68 %.",
+  "products": [
+    {
+      "name": "Lactodensímetro Quevenne",
+      "badge": "Control de aguado",
+      "bestFor": "Verificar la densidad real de leche cruda recibida en micro-obrador o casa",
+      "priceRange": "14 € - 25 €",
+      "keySpecs": [
+        "Escala graduada de 1,015 a 1,040 g/ml (15 a 40 grados Quevenne)",
+        "Incluye termómetro integrado en modelos termolactodensímetros",
+        "Fabricación en vidrio borosilicato con lastre calibrado"
+      ],
+      "pros": [
+        "Lectura en menos de 30 segundos sobre probeta de 250 ml",
+        "Detecta tanto aguado directo como desnatado previo combinado",
+        "Sin consumibles ni calibración electrónica"
+      ],
+      "cons": [
+        "Vidrio frágil si se golpea en el fregadero",
+        "Exige corregir +0,0002 por cada °C por encima de 15 °C"
+      ],
+      "analysis": "El Lactodensímetro Quevenne sigue siendo el estándar de recepción en queserías artesanales porque ofrece una lectura física inmediata e inapelable antes de verter la leche en la cuba. Al sumergirlo en una probeta alta con leche bien homogeneizada, el instrumento flota según el peso específico del líquido: la caseína, la lactosa y las sales minerales elevan la densidad por encima del agua (1,000), mientras que la grasa la reduce ligeramente. Si un proveedor añade agua para aumentar el volumen, la densidad cae por debajo de 1,027 g/ml y el rendimiento quesero se desploma. Combinado con un termómetro integrado, permite aplicar la corrección térmica al instante y decidir si el lote es apto para elaborar queso curado o fresco.",
+      "queryES": "Lactodensimetro Quevenne Leche",
+      "queryUS": "Milk Lactometer Quevenne Hydrometer"
+    },
+    {
+      "name": "Acidímetro Dornic",
+      "badge": "Acidez y frescura",
+      "bestFor": "Medir grados Dornic (°D) y detectar fermentación temprana o mastitis",
+      "priceRange": "28 € - 45 €",
+      "keySpecs": [
+        "Bureta graduada con sosa Dornic N/9 y fenolftaleína al 1 %",
+        "Resolución directa en décimas de ml (1 décima = 1 °D)",
+        "Válido para leche cruda y seguimiento de suero en cuba"
+      ],
+      "pros": [
+        "Detecta acidez desarrollada antes de que la leche se corte al calentar",
+        "Permite controlar la curva de acidificación durante todo el proceso",
+        "Mayor precisión en leche tampón que tiras de pH baratas"
+      ],
+      "cons": [
+        "Requiere reponer hidróxido de sodio N/9 cada cierto tiempo",
+        "Necesita algo de práctica inicial para ver el viraje rosa pálido"
+      ],
+      "analysis": "El Acidímetro Dornic complementa al lactodensímetro analizando el estado bioquímico de la leche. Una leche fresca sana de vaca suele marcar entre 14 °D y 18 °D (equivalente a 0,14 % - 0,18 % de ácido láctico). Si la carga bacteriana ha crecido por mala refrigeración, la acidez supera los 20 °D y la leche puede flocular al pasteurizarla a 63 °C o producir cuajadas ácidas y quebradizas. Por el contrario, una lectura anormalmente baja (por debajo de 13 °D junto con pH superior a 6,85) es una señal clásica de mastitis clínica o subclínica en el rebaño, donde la infección altera la permeabilidad de la ubre, eleva el sodio y reduce drásticamente la capacidad de coagulación del cuajo.",
+      "queryES": "Acidimetro Dornic Leche Queseria",
+      "queryUS": "Dornic Acidimeter Milk Titration Kit"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-detectar-leche-aguada-con-lactodensimetro",
+      "heading": "Cómo usar el lactodensímetro paso a paso y corregir por temperatura",
+      "level": 2,
+      "paragraphs": [
+        "Antes de medir, mezcla suavemente la cántara de leche para redistribuir la nata sin incorporar espuma. Llena una probeta de 250 ml inclinándola ligeramente y deja deslizar el lactodensímetro Quevenne hasta que flote libremente sin tocar las paredes.",
+        "Lee el menisco a la altura de los ojos y anota la temperatura de la leche. El estándar está calibrado a 15 °C: por cada grado centígrado por encima de 15 °C suma 0,2 grados Quevenne (0,0002 g/ml); por cada grado por debajo, resta 0,2. Si la leche está a 20 °C y marca 28, la densidad real corregida es 29 (1,029 g/ml), totalmente normal."
+      ]
+    },
+    {
+      "id": "senales-de-mastitis-y-prueba-de-alcohol",
+      "heading": "Detectar mastitis, calostro y leche inestable en 2 minutos",
+      "level": 2,
+      "paragraphs": [
+        "La leche con mastitis tiene más células somáticas, mayor pH (6,85 - 7,20) y menos caseína útil, lo que genera coágulos débiles que no desueran. Además del pHmetro o el acidímetro Dornic, puedes aplicar pruebas rápidas en recepción:"
+      ],
+      "bullets": [
+        "Prueba del alcohol al 68 %: mezcla partes iguales de leche y alcohol etílico al 68 % en un tubo; si aparecen grumos finos, la leche es inestable por acidez alta, calostro o desequilibrio salino.",
+        "Test de mastitis California (CMT): mezcla 2 ml de leche con reactivo detergente específico; la formación de gel viscoso delata exceso de células somáticas.",
+        "Prueba de coagulación rápida (inhibidores/antibióticos): inocula 100 ml de leche a 42 °C con yogur activo; si en 3 horas no acidifica ni espesa, contiene restos de antibióticos."
+      ]
+    },
+    {
+      "id": "tabla-valores-normales-leche-queseria",
+      "heading": "Tabla técnica de parámetros normales por especie lechera",
+      "level": 2,
+      "paragraphs": [
+        "Cada especie presenta una densidad y acidez natural distinta; nunca apliques los umbrales de vaca directamente a leche de oveja."
+      ],
+      "table": {
+        "caption": "Valores de referencia en leche cruda apta para quesería",
+        "headers": [
+          "Especie",
+          "Densidad a 15 °C",
+          "pH normal",
+          "Acidez Dornic (°D)"
+        ],
+        "rows": [
+          [
+            "Vaca",
+            "1,028 - 1,033 g/ml",
+            "6,60 - 6,75",
+            "14 - 18 °D"
+          ],
+          [
+            "Cabra",
+            "1,027 - 1,032 g/ml",
+            "6,50 - 6,70",
+            "13 - 17 °D"
+          ],
+          [
+            "Oveja",
+            "1,034 - 1,039 g/ml",
+            "6,55 - 6,75",
+            "18 - 24 °D"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-truco-del-desnatado-y-aguado-combinado",
+      "heading": "Cuidado con el doble fraude: desnatado más aguado",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle técnico importante: si alguien retira parte de la nata (que es menos densa que el agua, ~0,93 g/ml), la densidad de la leche sube hacia 1,035. Si después añade un poco de agua, la densidad vuelve a parecer normal (1,030).",
+        "Por eso, en micro-obrador conviene vigilar también el rendimiento quesero y la textura de la cuajada: una leche desnatada y aguada produce un coágulo pobre, azulado en el borde y con una pérdida drástica de kilos de queso por cada 100 litros."
+      ],
+      "callout": {
+        "label": "Impacto de antibióticos en cuba",
+        "text": "Una sola cántara con residuos de antibióticos puede inhibir por completo los fermentos lácticos de toda una cuba de 200 litros, dejando un queso sin acidez ni sabor."
+      }
+    },
+    {
+      "id": "protocolo-higienico-de-recepcion",
+      "heading": "Checklist rápido antes de pasteurizar o cuajar",
+      "level": 2,
+      "paragraphs": [
+        "Establecer una rutina de 3 minutos al recibir leche cruda evita perder lotes enteros y horas de trabajo. Comprueba primero olor y temperatura de llegada (ideal menor de 6 °C), pasa una muestra por filtro de algodón para descartar suciedad macroscópica y anota densidad Quevenne y pH o grados Dornic en tu hoja de lote antes de arrancar la marmita."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el lactodensímetro para detectar leche con antibióticos?",
+      "answer": "No. El lactodensímetro solo mide densidad (aguado o desnatado). Para detectar antibióticos necesitas un test rápido de inhibidores (como Delvotest o tiras beta-lactámicas) o una prueba de fermentación con cultivo."
+    },
+    {
+      "question": "¿Por qué cambia la densidad si mido la leche recién ordeñada y caliente?",
+      "answer": "El calor dilata el líquido y reduce su densidad aparente. Si mides leche a 35 °C sin aplicar la corrección térmica de +0,2 °Q por grado sobre 15 °C, parecerá aguada aunque sea pura."
+    },
+    {
+      "question": "¿Qué hago si la leche ya tiene 22 °D de acidez al recibirla?",
+      "answer": "No la pasteurices a alta temperatura ni la uses para quesos de larga maduración porque se cortará en la olla o dará pasta agria. Puedes destinarla a elaboración rápida de requesón ácido si el olor es limpio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria",
+    "desinfectante-star-san-five-star-queseria",
+    "limpiador-alcalino-pbw-five-star-piedra-leche",
+    "cuantos-litros-leche-para-hacer-un-kilo-de-queso",
+    "mejores-envasadoras-al-vacio-para-quesos"
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "id": 144,
+  "slug": "cuando-parar-acidificacion-y-entrar-a-salmuera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-ph",
+  "title": "Cuándo Detener la Acidificación y Pasar el Queso a Salmuera",
+  "metaDescription": "Guía práctica paso a paso sobre cuando pasar queso a salmuera ph: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado ",
+  "primaryKeyword": "cuando pasar queso a salmuera ph",
+  "secondaryKeywords": [
+    "cuando pasar queso a salmuera ph",
+    "testo 205",
+    "pesasales baumé",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"cuando pasar queso a salmuera ph\"",
+  "amazonBrandsModels": [
+    "Testo 205",
+    "Pesasales Baumé"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "1,6 % - 2,2 % sal absorbida",
+    "phTarget": "5.1 - 5.4 (prensados) / 4.4 (lácticos)",
+    "agingTemp": "Salmuera a 10 °C - 13 °C",
+    "milkType": "Vaca, cabra y oveja",
+    "pressForce": "Fin del prensado previo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-08",
+  "publishedAt": "2027-02-08",
+  "updatedAt": "2027-02-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El momento exacto de detener la acidificación y pasar el queso prensado a salmuera depende del pH interno de la pasta, no del reloj: en pastas semiduras y duras (Gouda, Manchego, Tomme) se entra a salmuera entre pH 5,15 y 5,35; si salas demasiado pronto (pH > 5,6) quedará pasta gomosa e insípida, y si entras tarde (pH < 4,9) el queso quedará quebradizo y ácido.",
+  "products": [
+    {
+      "name": "Testo 205",
+      "badge": "Precisión directa",
+      "bestFor": "Medir el pH en el centro del queso durante el prensado sin destruir la pieza",
+      "priceRange": "240 € - 310 €",
+      "keySpecs": [
+        "Punta de penetración robusta con diafragma de orificio libre de atascos",
+        "Medición simultánea de pH y temperatura integrada en la misma sonda",
+        "Cabezal intercambiable y capuchón con gel electrolítico KCl"
+      ],
+      "pros": [
+        "Lectura estable en 10 segundos al pinchar la pasta recién prensada",
+        "No requiere agua destilada ni preparar papillas para medir sólidos",
+        "Compensa automáticamente la caída térmica durante el prensado"
+      ],
+      "cons": [
+        "Precio elevado orientado a queseros avanzados o micro-obradores",
+        "Exige calibración periódica en tampones pH 4,01 y 7,00"
+      ],
+      "analysis": "El Testo 205 es uno de los medidores más respetados en obradores europeos porque integra sonda de temperatura y punta cónica de vidrio en un cuerpo ergonómico de una sola mano. Durante las últimas horas de prensado, pinchar el lateral de la rueda —por donde luego cerrará la salmuera— permite seguir la bajada desde pH 5,8 hasta el objetivo de 5,20 con exactitud de ±0,02. Así evitas el error clásico de seguir una receta por horas fijas cuando tu cocina está dos grados más fría o más cálida de lo habitual.",
+      "queryES": "Testo 205 medidor pH alimentos",
+      "queryUS": "Testo 205 pH Temperature Meter"
+    },
+    {
+      "name": "Pesasales Baumé",
+      "badge": "Control salmuera",
+      "bestFor": "Ajustar la concentración exacta de sal al 18-20 % en el baño de salmuera",
+      "priceRange": "10 € - 18 €",
+      "keySpecs": [
+        "Aerómetro de vidrio graduado en grados Baumé (0 - 30 °Bé)",
+        "Equivalencia directa: ~18 °Bé = 18 % sal; 20 °Bé = 20 % sal",
+        "Lectura rápida por flotación en probeta o cubo alto"
+      ],
+      "pros": [
+        "Evita salmueras diluidas donde la corteza se vuelve viscosa y babosa",
+        "Permite reajustar el baño entre lotes tras la pérdida osmótica de sal",
+        "Coste mínimo sin mantenimiento ni pilas"
+      ],
+      "cons": [
+        "Vidrio frágil si golpea el fondo del recipiente",
+        "Solo mide concentración de sal en salmueras limpias, no pH"
+      ],
+      "analysis": "Detener la acidificación en el pH perfecto sirve de poco si metes el queso en una salmuera mal concentrada. Un Pesasales Baumé te confirma en diez segundos si tu baño está realmente al 18 % - 20 % de saturación (18 - 20 °Bé). Cuando reutilizas la salmuera varios lotes, el queso absorbe sal y expulsa agua, diluyendo el baño por debajo del 14 %: a esa concentración la caseína superficial se hincha y forma una piel blanda pegajosa imposible de secar bien en cava.",
+      "queryES": "pesasales baume salmuera queso",
+      "queryUS": "Baume hydrometer brine salinometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-la-sal-detiene-la-acidificacion",
+      "heading": "Qué ocurre químicamente cuando el queso entra en salmuera",
+      "level": 2,
+      "paragraphs": [
+        "La sal (cloruro sódico) no solo da sabor: actúa como freno metabólico sobre las bacterias lácticas. Al difundirse desde la corteza hacia el centro, reduce la actividad de agua y ralentiza bruscamente la conversión de lactosa en ácido láctico.",
+        "Además, el intercambio iónico entre el sodio de la salmuera y el calcio ligado a la paracaseína endurece la superficie formando la corteza protectora. Por eso el pH que tenga la pasta justo al entrar en salmuera quedará prácticamente fijado para el resto de la maduración (solo bajará unas 0,05 - 0,10 unidades más mientras la sal llega al núcleo)."
+      ],
+      "callout": {
+        "label": "Regla térmica de la salmuera",
+        "text": "Enfría siempre la salmuera a 10 °C - 13 °C antes de sumergir el queso: si entras un queso tibio a 25 °C en salmuera caliente, el centro seguirá acidificando horas antes de que penetre la sal."
+      }
+    },
+    {
+      "id": "ph-objetivo-por-tipo-de-queso",
+      "heading": "Tabla técnica: pH exacto de entrada a salmuera según estilo",
+      "level": 2,
+      "paragraphs": [
+        "Cada familia quesera exige detener la acidificación en un umbral distinto para lograr su textura característica:"
+      ],
+      "table": {
+        "caption": "Umbrales de pH para detener acidificación y salar",
+        "headers": [
+          "Estilo de queso",
+          "pH objetivo al salar",
+          "Concentración salmuera",
+          "Efecto si te pasas de acidez"
+        ],
+        "rows": [
+          [
+            "Fresco / Burgos (sal en masa)",
+            "6,20 - 6,40",
+            "1 % seco o baño breve",
+            "Sabor agrio impropio"
+          ],
+          [
+            "Pasta semidura (Gouda / Edam)",
+            "5,25 - 5,40",
+            "18 % - 20 % (18-20 °Bé)",
+            "Pasta corta y quebradiza"
+          ],
+          [
+            "Prensado oveja (Manchego / Zamorano)",
+            "5,05 - 5,20",
+            "18 % - 20 % (18-20 °Bé)",
+            "Desmoronamiento y picor ácido"
+          ],
+          [
+            "Pasta hilada (Mozzarella / Provolone)",
+            "5,15 - 5,30",
+            "15 % - 18 % tras hilar",
+            "Pierde elasticidad y suelta grasa"
+          ],
+          [
+            "Pasta blanda enmohecida (Camembert)",
+            "4,65 - 4,80",
+            "18 % (baño muy corto)",
+            "Inhibe al Penicillium candidum"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-saber-el-punto-sin-phmetro",
+      "heading": "Indicadores prácticos si aún no tienes pH-metro de lanza",
+      "level": 2,
+      "paragraphs": [
+        "Aunque un medidor como el Testo 205 o el Apera PH60S elimina las conjeturas, puedes guiarte por señales físicas fiables si elaboras en casa:"
+      ],
+      "bullets": [
+        "Acidez del suero: cuando el suero que gotea al final del prensado pasa de sabor dulce a ligeramente ácido y el volumen de goteo casi se detiene, el pH ronda 5,2 - 5,4.",
+        "Prueba de la pasta en agua caliente (spin test): corta una lasca fina del borde de la cuajada y sumérgela 30 segundos en agua a 75 °C; si estira limpia como chicle sin romperse, estás exactamente entre pH 5,15 y 5,30.",
+        "Temperatura ambiente: si la sala está a 22 °C, la mayoría de pastas prensadas con cultivo mesófilo alcanzan pH 5,2 entre 5 y 7 horas después de añadir el fermento."
+      ]
+    },
+    {
+      "id": "ajustes-y-mantenimiento-de-la-salmuera",
+      "heading": "Cómo preparar y mantener una salmuera equilibrada (pH, calcio y sal)",
+      "level": 2,
+      "paragraphs": [
+        "Una salmuera nueva hecha solo con agua destilada y sal tiene poco calcio y pH neutro (~7,0), lo que tiende a disolver la superficie del primer queso volviéndola resbaladiza. Para evitarlo en tu primer baño, prepara una salmuera al 20 % (200 g de sal sin yodo por litro de agua hervida y enfriada), añade 1 g de cloruro cálcico por litro y ajusta el pH de la propia salmuera a ~5,2 con unas gotas de ácido cítrico o vinagre blanco.",
+        "Filtra la salmuera tras cada lote, guárdala tapada en frío y comprueba siempre la densidad con el Pesasales Baumé antes de meter el siguiente queso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué pasa si meto el queso a salmuera antes de tiempo (con pH 5,8)?",
+      "answer": "Al entrar demasiado calcio ligado todavía en la pasta y detenerse la acidificación pronto, el queso quedará excesivamente elástico, gomoso, con sabor dulce plano y riesgo de hinchazón precoz si había coliformes."
+    },
+    {
+      "question": "¿Qué ocurre si el pH bajó por debajo de 4,8 antes de salar un queso prensado?",
+      "answer": "El exceso de ácido disuelve el calcio estructural de la caseína: el queso saldrá blanco tiza, seco, quebradizo al corte, con grietas en cava y sabor agrio persistente que no mejora con los meses."
+    },
+    {
+      "question": "¿Cuánto tiempo se deja el queso en salmuera al 20 %?",
+      "answer": "Como regla general para pastas semiduras y duras, calcula entre 6 y 8 horas por kilogramo de queso (por ejemplo, una pieza de 1 kg necesita unas 7 horas, volteándola a la mitad para que la cara superior que flota reciba sal)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-ph-para-queso-alimentos",
+    "mejores-termometros-para-leche-y-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso",
+    "apera-ph60s-z-bluetooth-zentest-analisis",
+    "mejores-cuajos-para-hacer-queso"
+  ]
+}

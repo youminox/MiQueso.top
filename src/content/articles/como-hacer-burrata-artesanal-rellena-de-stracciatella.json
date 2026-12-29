@@ -1,0 +1,199 @@
+{
+  "id": 34,
+  "slug": "como-hacer-burrata-artesanal-rellena-de-stracciatella",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-hacer-queso",
+  "title": "Cómo Hacer Burrata Artesanal Rellena de Stracciatella en Casa",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer burrata artesanal: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado en A",
+  "primaryKeyword": "como hacer burrata artesanal",
+  "secondaryKeywords": [
+    "como hacer burrata artesanal",
+    "mad millie italian cheese kit",
+    "guantes térmicos nitrilo",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer burrata artesanal\"",
+  "amazonBrandsModels": [
+    "Mad Millie Italian Cheese Kit",
+    "Guantes Térmicos Nitrilo"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "12 % - 14 % + nata de relleno",
+    "phTarget": "5.15 - 5.25 en la masa de hilado",
+    "agingTemp": "Consumo en 24-48 h a 4 °C",
+    "milkType": "Leche fresca entera de vaca + nata 35 % MG",
+    "pressForce": "Sin prensa (moldeado manual en saco)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer burrata artesanal en casa necesitas elaborar primero una pasta hilada de mozzarella (pH 5,15 - 5,25). Reserva un tercio de la masa estirada en agua a 78 °C para deshilacharla en finas tiras frías y mezclarlas con nata líquida al 35 % MG ligeramente salada (stracciatella). Con el resto, forma discos delgados calientes, rellénalos y sella el saquito pinchando el cuello en agua caliente.",
+  "products": [
+    {
+      "name": "Mad Millie Italian Cheese Kit",
+      "badge": "Kit recomendado",
+      "bestFor": "Elaborar la pasta hilada base para burrata, bocconcini y ricotta",
+      "priceRange": "38 € - 52 €",
+      "keySpecs": [
+        "Cuajo microbiano, ácido cítrico, cloruro cálcico y sal sin yodo",
+        "Termómetro inoxidable de sonda con clip para controlar los 78 °C",
+        "Tela de muselina y manual específico de quesos italianos"
+      ],
+      "pros": [
+        "Incluye cloruro cálcico para conseguir una membrana elástica resistente",
+        "Termómetro fiable tanto para el cuajado a 32 °C como para el agua de hilado",
+        "Permite elaborar unas 6 a 8 burratas medianas por lote"
+      ],
+      "cons": [
+        "No incluye guantes térmicos ni cuerda alimentaria para atar el cuello",
+        "Exige comprar nata fresca líquida aparte para la stracciatella"
+      ],
+      "analysis": "La burrata es probablemente el queso fresco más exigente en elasticidad de membrana: la bolsa exterior debe estirarse hasta quedar fina sin rasgarse ni filtrar la crema interior. El Mad Millie Italian Cheese Kit aporta la ventaja crítica de incluir cloruro cálcico junto con ácido cítrico y cuajo estable, logrando que la pasta hilada tenga la cohesión justa para formar discos delgados y maleables. Además, su termómetro metálico de respuesta rápida permite vigilar que el baño de agua se mantenga entre 76 °C y 80 °C mientras modelas los sacos.",
+      "queryES": "Mad Millie Italian Cheese Kit",
+      "queryUS": "Mad Millie Italian Cheese Kit"
+    },
+    {
+      "name": "Guantes Térmicos Nitrilo",
+      "badge": "Seguridad y precisión",
+      "bestFor": "Manipular y estirar pasta hilada a 75 °C - 80 °C sin quemarse",
+      "priceRange": "12 € - 18 €",
+      "keySpecs": [
+        "Combinación de guante interior térmico de algodón + nitrilo alimentario",
+        "Superficie lisa higiénica que no se pega a la mozzarella caliente",
+        "Resistencia térmica confortable hasta 90 °C en inmersiones breves"
+      ],
+      "pros": [
+        "Permiten trabajar la masa a la temperatura exacta de hilado sin prisas",
+        "Evitan contaminación manual directa sobre un queso sin maduración",
+        "Reutilizables tras lavado y desinfección"
+      ],
+      "cons": [
+        "Restan algo de tacto fino frente a trabajar a mano desnuda",
+        "Conviene elegir talla ajustada para cerrar bien el nudo de la burrata"
+      ],
+      "analysis": "El mayor enemigo de la burrata casera es trabajar la masa tibia por miedo a quemarse los dedos. Si la pasta baja de 58 °C mientras intentas abrir el cuenco para rellenar, pierde maleabilidad y el sellado superior se abre en la nevera. Usar guantes de algodón aislante bajo guantes de nitrilo alimentario te permite sumergir las manos brevemente en agua a 78 °C, estirar láminas uniformes de 3 mm y pellizcar el cuello de la burrata con sellado hermético.",
+      "queryES": "Guantes Nitrilo Alimentario Térmicos",
+      "queryUS": "Heat Resistant Food Safe Nitrile Gloves"
+    }
+  ],
+  "sections": [
+    {
+      "id": "estructura-burrata-saco-y-stracciatella",
+      "heading": "Anatomía de la burrata: equilibrio entre membrana y stracciatella",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de una mozzarella rellena improvisada, la auténtica burrata de Apulia consta de dos texturas bien diferenciadas: una bolsa exterior (sacco) de pasta filata fina, tersa y elástica (de unos 3 a 4 mm de espesor) y un corazón cremoso llamado stracciatella, elaborado con hebras deshilachadas de mozzarella bañadas en nata fresca.",
+        "Para que al cortar la burrata en el plato fluya una crema densa con hilos suaves y no un líquido aguado, es fundamental escurrir muy bien las tiras deshilachadas antes de mezclarlas con la nata y enfriar el relleno por debajo de 10 °C antes de introducirlo en el saco caliente."
+      ]
+    },
+    {
+      "id": "preparacion-stracciatella-paso-a-paso",
+      "heading": "Cómo preparar el relleno de stracciatella perfecto",
+      "level": 2,
+      "paragraphs": [
+        "Parte de unos 450 a 500 g de cuajada lista para hilar (obtenida de 4 litros de leche fresca entera). Divide la cuajada en dos partes: 150 g para la stracciatella y 300 g para las bolsas exteriores."
+      ],
+      "bullets": [
+        "Hila primero los 150 g en agua a 78 °C formando una cinta larga y delgada.",
+        "Pasa la cinta a un bol con agua fría y, con los dedos, deshiláchala longitudinalmente en tiras finas siguiendo la veta de la fibra.",
+        "Escurre las hebras sobre un colador durante 10 minutos para que no agüen la crema.",
+        "Mezcla las tiras con 180 ml de nata fresca líquida para montar (mínimo 35 % MG) y 2 g de sal fina sin yodo. Refrigera mientras formas las bolsas."
+      ]
+    },
+    {
+      "id": "formado-relleno-y-sellado-burrata",
+      "heading": "Formado, rellenado y sellado hermético de los sacos",
+      "level": 2,
+      "paragraphs": [
+        "Con los 300 g restantes de cuajada, hila una masa lisa y divídela en 3 porciones de unos 100 g mientras se mantienen sumergidas en agua a 75 °C - 78 °C. Saca una porción con guantes térmicos y aplánala suavemente con los pulgares formando un disco fino de unos 14 cm de diámetro, ligeramente más grueso en el borde que en el centro.",
+        "Coloca el disco sobre la palma ahuecada (o dentro de un cucharón sopero pequeño), deposita dos cucharadas generosas de stracciatella fría en el centro, junta los bordes hacia arriba formando una bolsa y gira suavemente el cuello superior. Sumerge solo la punta del cuello 5 segundos en agua a 80 °C y pellizca con fuerza para fusionar la pasta; corta el sobrante y sumerge la burrata entera en agua con hielo durante 15 minutos."
+      ],
+      "callout": {
+        "label": "Sellado sin fugas",
+        "text": "Si el relleno toca el borde del disco de mozzarella antes de cerrar, la grasa de la nata impedirá que la pasta se suelde. Deja siempre un margen limpio de 2 cm en todo el perímetro."
+      }
+    },
+    {
+      "id": "tabla-parametros-burrata",
+      "heading": "Tabla técnica de temperaturas y proporciones de burrata",
+      "level": 2,
+      "paragraphs": [
+        "Controlar la temperatura en cada fase evita que la membrana se rompa o que la nata se corte al contacto con el saco:"
+      ],
+      "table": {
+        "caption": "Parámetros clave en la elaboración de burrata artesanal",
+        "headers": [
+          "Fase del proceso",
+          "Temperatura objetivo",
+          "Proporción / Tiempo",
+          "Objetivo técnico"
+        ],
+        "rows": [
+          [
+            "Coagulación base",
+            "32 °C - 34 °C",
+            "pH 5,15 - 5,25 al hilar",
+            "Solubilizar calcio para elasticidad"
+          ],
+          [
+            "Baño de hilado",
+            "76 °C - 80 °C",
+            "Agua con 1 % de sal",
+            "Alinear fibras sin fundir grasa"
+          ],
+          [
+            "Relleno stracciatella",
+            "4 °C - 8 °C",
+            "45 % hebras / 55 % nata",
+            "Evitar que la nata se licue al cerrar"
+          ],
+          [
+            "Sellado y choque frío",
+            "80 °C cuello / 4 °C baño",
+            "5 seg sellado / 15 min hielo",
+            "Soldadura estanca y tersura exterior"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "conservacion-y-servicio",
+      "heading": "Conservación y temperatura ideal de degustación",
+      "level": 2,
+      "paragraphs": [
+        "La burrata artesanal es un queso de consumo ultracorto: su sabor lácteo y la frescura de la nata brillan entre las primeras 6 y 48 horas tras su elaboración. Guárdala en nevera a 4 °C sumergida en agua fría con un 1 % de sal o en un envase hermético húmedo.",
+        "Sácala del frigorífico exactamente 30 minutos antes de servirla para que la membrana se ablande ligeramente y la stracciatella recupere su untuosidad sedosa a unos 15 °C - 16 °C."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo atar la burrata con hilo de cocina o cebollino en lugar de sellarla con agua caliente?",
+      "answer": "Sí, muchas queserías atan el cuello con cuerda alimentaria o una hoja fina de rafia, pero el pellizco térmico en agua a 80 °C sigue siendo necesario debajo del nudo para que la nata no se escape."
+    },
+    {
+      "question": "¿Qué hago si se me rompe el saco al intentar cerrarlo?",
+      "answer": "No lo tires: vacía el relleno en un bol, vuelve a sumergir la pasta rota en agua a 78 °C durante 20 segundos para refundirla en bola y vuelve a estirarla desde cero."
+    },
+    {
+      "question": "¿Puedo hacer burrata con nata de cocinar del 18 % MG?",
+      "answer": "No es recomendable; la nata ligera de cocina contiene espesantes y demasiada agua, dejando una stracciatella líquida. Usa nata fresca líquida de al menos 35 % de materia grasa sin estabilizantes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-queso-en-casa",
+    "mejores-kits-queso-fresco-mozzarella",
+    "lekue-cheese-maker-opiniones-analisis",
+    "kefirko-cheese-maker-analisis-opiniones",
+    "mejores-moldes-para-hacer-queso"
+  ]
+}

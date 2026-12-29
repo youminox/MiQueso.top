@@ -1,0 +1,200 @@
+{
+  "id": 220,
+  "slug": "como-hacer-queso-de-mano-y-guayanes-hilado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-hacer-queso",
+  "title": "Cómo Hacer Queso de Mano y Guayanés Cremoso en Casa",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso de mano guayanes: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado",
+  "primaryKeyword": "como hacer queso de mano guayanes",
+  "secondaryKeywords": [
+    "como hacer queso de mano guayanes",
+    "thermopro tp17",
+    "guantes térmicos alimentarios",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso de mano guayanes\"",
+  "amazonBrandsModels": [
+    "ThermoPro TP17",
+    "Guantes Térmicos Alimentarios"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "11 % - 13 % (110-130 g/L)",
+    "phTarget": "5.15 - 5.30 (punto de hilado)",
+    "agingTemp": "Consumo fresco (4 °C - 6 °C)",
+    "milkType": "Vaca entera fresca pasteurizada",
+    "pressForce": "Hilado manual en suero caliente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso de mano o queso guayanés en casa, debes acidificar la cuajada (con suero fermentado natural o cultivo termófilo/yogur) hasta alcanzar el punto exacto de hilado (pH 5,15 - 5,30), trocearla y estirarla en agua o suero caliente a 72 °C - 78 °C con sal hasta obtener una cinta brillante y elástica. El queso de mano se pliega en discos finos en plato hondo con suero tibio; el guayanés se amasa más húmedo y suave.",
+  "products": [
+    {
+      "name": "ThermoPro TP17",
+      "badge": "Control de hilado",
+      "bestFor": "Vigilar la fermentación tibia y mantener el agua de hilado entre 72 °C y 78 °C",
+      "priceRange": "22 € - 32 €",
+      "keySpecs": [
+        "Doble sonda inoxidable para controlar cuajada y baño de hilado simultáneamente",
+        "Alarma programable de temperatura máxima y mínima",
+        "Base magnética y lectura continua sin abrir la olla"
+      ],
+      "pros": [
+        "Evita quemar la pasta por encima de 82 °C durante el estirado",
+        "Permite sostener la incubación de la cuajada a 38 °C - 40 °C",
+        "Lectura simultánea muy práctica al calentar el suero de hilado"
+      ],
+      "cons": [
+        "No mide pH directamente; requiere prueba de hilado en agua caliente",
+        "Limpiar bien las sondas tras el contacto con grasa hilada"
+      ],
+      "analysis": "Tanto el queso de mano como el queso guayanés pertenecen a la familia de las pastas hiladas, igual que la mozzarella o el queso Oaxaca, pero con un carácter mucho más lácteo, tierno y cremoso. La temperatura del líquido donde amasas la cuajada acidificada es crítica: por debajo de 68 °C la masa no funde ni liga en capas finas; por encima de 82 °C suelta toda su grasa al agua y queda gomosa como caucho. El ThermoPro TP17 con doble sonda te permite mantener una sonda en el suero de hilado clavada en 75 °C y la otra vigilando la cuajada tibia, eliminando el ensayo y error que arruina el 80 % de los intentos caseros.",
+      "queryES": "ThermoPro TP17 Termometro Sonda",
+      "queryUS": "ThermoPro TP17 Dual Probe Thermometer"
+    },
+    {
+      "name": "Guantes Térmicos Alimentarios",
+      "badge": "Seguridad al hilar",
+      "bestFor": "Amasar y estirar la masa fundida a 75 °C sin quemarse las manos",
+      "priceRange": "12 € - 20 €",
+      "keySpecs": [
+        "Guantes de nitrilo o neopreno grueso de grado alimentario (o doble capa algodón + nitrilo)",
+        "Superficie texturizada antideslizante apta para contacto con grasas lácteas",
+        "Resistencia térmica confortable entre 70 °C y 90 °C en inmersiones breves"
+      ],
+      "pros": [
+        "Permiten estirar, doblar y bolear la pasta caliente con total control táctil",
+        "Evitan quemaduras al exprimir y plegar los discos de queso de mano",
+        "Reutilizables y fáciles de lavar con agua tibia y jabón"
+      ],
+      "cons": [
+        "Restan algo de sensibilidad frente a la mano desnuda",
+        "Si entra agua caliente por la muñeca pueden retener calor"
+      ],
+      "analysis": "La gran barrera física al preparar queso de mano o guayanés en casa es el calor real de la pasta fundida. Para que las proteínas formen esas láminas finas que se deshacen en capas al morder, la masa debe trabajarse entre 65 °C y 75 °C, una temperatura imposible de soportar a mano limpia durante varios minutos. Unos Guantes Térmicos Alimentarios (o el truco profesional de usar guantes finos de algodón debajo de guantes de nitrilo resistentes) te permiten sumergir las manos en el baño salino caliente, estirar la cinta hasta que brille y plegarla en discos suaves de queso de mano o en bolas tiernas de guayanés sin perder el punto térmico por miedo a quemarte.",
+      "queryES": "Guantes Termicos Alimentarios Cocina Queso",
+      "queryUS": "Heat Resistant Food Safe Gloves Cheesemaking"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-queso-de-mano-y-guayanes",
+      "heading": "Diferencia técnica entre queso de mano y queso guayanés",
+      "level": 2,
+      "paragraphs": [
+        "Ambos son joyas de la quesería venezolana de pasta hilada fresca, elaborados tradicionalmente a partir de leche cruda o pasteurizada acidificada, pero cambian en humedad, amasado y formado final.",
+        "El queso de mano se trabaja buscando una masa ligeramente más elástica que se estira en cintas finas, se pliega varias veces sobre sí misma y se moldea a mano en discos redondos (tradicionalmente reposados en platos hondos o moldes con algo de suero). El queso guayanés retiene más humedad durante el hilado, se amasa con extrema suavidad para no expulsar grasa y resulta mucho más cremoso, blando y untuoso."
+      ]
+    },
+    {
+      "id": "como-lograr-la-acidez-para-hilar",
+      "heading": "El secreto del éxito: alcanzar el punto de hilado (pH 5,15 - 5,30)",
+      "level": 2,
+      "paragraphs": [
+        "Si intentas hilar una cuajada recién hecha sin acidificar, se deshará en migas arenosas dentro del agua caliente. El calcio unido a la caseína debe solubilizarse parcialmente mediante ácido láctico para que la proteína pueda estirarse.",
+        "Con leche fresca pasteurizada en casa tienes dos caminos fiables: añadir un 1,5 % - 2 % de yogur natural vivo (o cultivo termófilo TA 61) al calentar la leche a 36 °C, cuajar y dejar reposar la cuajada cortada en su suero tibio a 38 °C - 40 °C entre 2,5 y 4 horas hasta que pase la prueba de hilado."
+      ],
+      "callout": {
+        "label": "Prueba de hilado antes de calentar todo",
+        "text": "Corta un trozo pequeño de cuajada (tamaño de una nuez), sumérgelo 30 segundos en agua a 75 °C y estíralo con dos tenedores: si estira 15-20 cm sin romperse y brilla, todo el lote está listo para hilar."
+      }
+    },
+    {
+      "id": "paso-a-paso-queso-de-mano-y-guayanes",
+      "heading": "Elaboración paso a paso: de la cuba al plato",
+      "level": 2,
+      "paragraphs": [
+        "Para 8 litros de leche entera fresca pasteurizada (obtendrás unos 950 g - 1,05 kg de queso):"
+      ],
+      "bullets": [
+        "Calienta la leche a 36 °C, añade 1,5 ml de cloruro cálcico al 33 % y 120 g de yogur natural sin azúcar (o cultivo termófilo). Remueve y reposa 45 minutos tapado.",
+        "Añade el cuajo diluido en agua sin cloro y deja cuajar 40 minutos hasta corte limpio.",
+        "Corta en cubos de 1,5 cm, agita suavemente 10 minutos, deja decantar y retira la mitad del suero.",
+        "Mantén la cuajada en el suero restante entre 38 °C y 40 °C hasta que al hacer la prueba en agua a 75 °C estire en cinta continua (normalmente 2 a 3,5 horas).",
+        "Escurre la cuajada, córtala en láminas finas de 1 cm y viértelas en suero o agua salada (2 % - 3 % de sal) a 74 °C - 76 °C.",
+        "Con guantes térmicos, junta y estira la masa suavemente 2 o 3 minutos hasta lograr brillo satinado; forma discos plegados en platos hondos (queso de mano) o bloques muy tiernos en molde corto (guayanés) y baña con un poco de suero tibio salado."
+      ]
+    },
+    {
+      "id": "tabla-tecnica-hilado-venezolano",
+      "heading": "Tabla técnica de parámetros para queso de mano y guayanés",
+      "level": 2,
+      "paragraphs": [
+        "Ajusta ligeramente la temperatura del baño y la manipulación según busques láminas firmes de queso de mano o cremosidad guayanesa."
+      ],
+      "table": {
+        "caption": "Comparativa de parámetros críticos en pastas hiladas frescas",
+        "headers": [
+          "Parámetro",
+          "Queso de Mano",
+          "Queso Guayanés"
+        ],
+        "rows": [
+          [
+            "pH objetivo de hilado",
+            "5,15 - 5,25",
+            "5,20 - 5,30"
+          ],
+          [
+            "Temperatura del baño de hilado",
+            "74 °C - 78 °C",
+            "70 °C - 74 °C"
+          ],
+          [
+            "Sal en agua/suero de hilado",
+            "2,5 % - 3 %",
+            "2 % - 2,5 %"
+          ],
+          [
+            "Manipulación final",
+            "Estirado y plegado en capas (discos)",
+            "Amasado mínimo muy suave (alta humedad)"
+          ],
+          [
+            "Conservación",
+            "En su propio suero salado frío (5-7 días)",
+            "En envase cerrado con suero ligero (4-6 días)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-comunes-al-hilar",
+      "heading": "Errores frecuentes que impiden que la pasta hile",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno es intentar hilar antes de tiempo, cuando el pH sigue por encima de 5,5: la cuajada se deshace en requesón granulado dentro del agua caliente. El segundo error es dejar que la cuajada se pase de acidez (pH por debajo de 4,9): la masa se vuelve pastosa, pierde elasticidad y se parte en tiras cortas sin brillo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar ácido cítrico en lugar de fermentar 3 horas para hacer queso de mano?",
+      "answer": "El ácido cítrico directo funciona para una mozzarella rápida de 30 minutos, pero el queso de mano y el guayanés auténticos deben su aroma dulce-láctico y su suavidad en capas a la fermentación bacteriana real."
+    },
+    {
+      "question": "¿Por qué mi queso de mano quedó duro y gomoso al enfriarse?",
+      "answer": "Ocurre por trabajar el baño de hilado por encima de 80 °C, amasar demasiado tiempo expulsando toda la humedad y la grasa, o no conservarlo húmedo tras el formado."
+    },
+    {
+      "question": "¿Qué hago si la prueba de hilado todavía se rompe tras 3 horas?",
+      "answer": "Mantén la cuajada tibia a 38 °C - 40 °C y repite la prueba cada 20 minutos; algunas leches pasteurizadas tardan hasta 4 horas en alcanzar el pH 5,25."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-queso-en-casa",
+    "mejores-kits-queso-fresco-mozzarella",
+    "lekue-cheese-maker-opiniones-analisis",
+    "kefirko-cheese-maker-analisis-opiniones",
+    "mejores-envasadoras-al-vacio-para-quesos"
+  ]
+}

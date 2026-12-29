@@ -1,0 +1,199 @@
+{
+  "id": 268,
+  "slug": "como-hacer-queso-mato-catalan-y-cuajada-tradicional",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-hacer-queso",
+  "title": "Cómo Hacer Mató Catalán y Cuajada Tradicional en Casa",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer mato catalan cuajada: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado e",
+  "primaryKeyword": "como hacer mato catalan cuajada",
+  "secondaryKeywords": [
+    "como hacer mato catalan cuajada",
+    "cuajo líquido nievi",
+    "cestas drenaje queso fresco",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer mato catalan cuajada\"",
+  "amazonBrandsModels": [
+    "Cuajo Líquido Nievi",
+    "Cestas Drenaje Queso Fresco"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "18 % - 24 % según método y leche",
+    "phTarget": "Mató ácido 4,9 | Cuajada 6,4",
+    "agingTemp": "Consumo fresco en 24-72 h (4 °C)",
+    "milkType": "Cabra, oveja o vaca fresca entera",
+    "pressForce": "Sin prensa (drenaje por gravedad)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque suelen confundirse, el mató catalán tradicional se elabora llevando leche entera fresca a 88 °C - 90 °C y coagulándola con zumo de limón (o flor de cardo en versiones mixtas) para luego desuerarla en cestas durante 2 horas, mientras que la cuajada tradicional (mamia) se cuaja a 38 °C - 40 °C con cuajo animal o vegetal y se consume directamente en el vaso sin desuerar.",
+  "products": [
+    {
+      "name": "Cuajo Líquido Nievi",
+      "badge": "Para cuajada clásica",
+      "bestFor": "Lograr esa cuajada tradicional firme, sedosa y sin acidez de limón en vasitos individuales",
+      "priceRange": "8 € - 14 €",
+      "keySpecs": [
+        "Cuajo líquido tradicional con gotero dosificador",
+        "Dosis orientativa de 6 a 8 gotas por litro de leche entera",
+        "Conservación en frío tras apertura"
+      ],
+      "pros": [
+        "Textura de flan firme limpia y sabor lácteo puro",
+        "Ideal para cuajada en vasos de barro sin desuerar",
+        "Dosificación muy sencilla para lotes de 1 a 3 litros"
+      ],
+      "cons": [
+        "No cuaja con leche UHT estándar sin añadir calcio",
+        "Exige controlar la temperatura exacta entre 37 °C y 40 °C"
+      ],
+      "analysis": "Si quieres preparar auténtica cuajada tradicional de oveja o vaca para tomar con miel y nueces, el Cuajo Líquido Nievi es el coagulante clásico de referencia en España. A diferencia de los sobres comerciales de cuajada en polvo (que llevan almidones y estabilizantes para espesar leche UHT), el cuajo líquido puro forma una red real de paracaseinato cálcico a 38 °C en apenas 25 minutos, manteniendo todo el sabor dulce natural de la leche fresca sin aportar notas ácidas.",
+      "queryES": "Cuajo Líquido Nievi gotero",
+      "queryUS": "Liquid animal rennet dropper cheesemaking"
+    },
+    {
+      "name": "Cestas Drenaje Queso Fresco",
+      "badge": "Acabado artesanal",
+      "bestFor": "Escurrir el mató catalán por gravedad sin aplastarlo, logrando su textura aireada característica",
+      "priceRange": "12 € - 22 €",
+      "keySpecs": [
+        "Juego de cestillos de polipropileno alimentario con ranuras laterales",
+        "Capacidad individual de 250 g a 500 g",
+        "Patas inferiores para elevar el queso sobre el suero drenado"
+      ],
+      "pros": [
+        "Evitan que el mató quede compacto como un queso prensado",
+        "No requieren gasas si se recoge la cuajada con espumadera",
+        "Aptas para lavavajillas y suero caliente"
+      ],
+      "cons": [
+        "No sirven para prensar quesos duros con peso",
+        "Requieren bandeja inferior para recoger el lactosuero"
+      ],
+      "analysis": "El secreto de un buen mató de Montserrat es su textura esponjosa, húmeda y ligera que se deshace en la boca con un hilo de miel: si lo escurres apretando fuerte dentro de un paño o lo metes bajo peso, obtendrás un queso fresco seco y gomoso. Usar Cestas Drenaje Queso Fresco ranuradas permite depositar los copos calientes recién coagulados con espumadera y dejarlos escurrir suavemente por su propio peso durante dos horas, conservando ese interior aireado y delicado.",
+      "queryES": "Cestas drenaje queso fresco moldes",
+      "queryUS": "Fresh cheese draining baskets molds"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-real-mato-vs-cuajada",
+      "heading": "Mató catalán vs cuajada tradicional: en qué se diferencian realmente",
+      "level": 2,
+      "paragraphs": [
+        "Ambos son postres lácteos ancestrales sin sal ni maduración pensados para servirse con miel, pero su tecnología quesera es opuesta. La cuajada (mamia o kallatua en el norte) es un gel enzimático completo que retiene el 100 % del suero dentro del recipiente donde se cuaja.",
+        "El mató catalán, en cambio, sí se desuera parcialmente: se precipitan las proteínas por calor y acidez (o cuajo suave a alta temperatura en ciertas variantes rurales), se separa el lactosuero verdoso y se moldea en cestillos sin prensar."
+      ]
+    },
+    {
+      "id": "receta-mato-catalan-paso-a-paso",
+      "heading": "Cómo hacer mató catalán casero paso a paso (2 litros)",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener unos 380-420 g de mató cremoso y dulce, utiliza leche fresca entera de cabra o de vaca (o mezcla de ambas, nunca UHT):"
+      ],
+      "bullets": [
+        "Calienta 2 litros de leche fresca a fuego medio removiendo el fondo hasta alcanzar 88 °C - 90 °C (justo antes de hervir).",
+        "Apaga el fuego y añade lentamente 45 ml de zumo de limón natural colado (o 1 cucharadita de ácido cítrico disuelto en 40 ml de agua).",
+        "Remueve suavemente en círculos durante 15 segundos y deja reposar tapado 15 minutos hasta que floten copos blancos sobre un suero claro.",
+        "Recoge los copos con espumadera y pásalos sin apretar a las cestas de drenaje; deja escurrir 1,5 - 2 horas a temperatura ambiente y refrigera a 4 °C."
+      ]
+    },
+    {
+      "id": "receta-cuajada-tradicional-en-vasos",
+      "heading": "Cómo hacer cuajada tradicional en tarros de barro",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas la cuajada clásica de oveja o vaca que tiembla en la cuchara sin soltar líquido:"
+      ],
+      "bullets": [
+        "Calienta 1 litro de leche fresca de oveja (o leche fresca entera de vaca enriquecida con 2 cucharadas de leche en polvo entera para darle más cuerpo) hasta 75 °C un minuto si es cruda, y deja enfriar hasta 38 °C - 40 °C.",
+        "Reparte 8 gotas de cuajo líquido en el fondo de cuatro tarros de barro o cristal (2 gotas por vasito de 250 ml).",
+        "Vierte la leche tibia a 38 °C desde cierta altura para que se mezcle bien con el cuajo sin necesidad de remover después.",
+        "Tapa con un paño y deja reposar completamente quieto durante 30 minutos; refrigera 3 horas antes de servir."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-mato-cuajada",
+      "heading": "Tabla comparativa técnica: mató catalán vs cuajada",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla resume los parámetros clave para no confundir ambos procesos en cocina:"
+      ],
+      "table": {
+        "caption": "Parámetros comparativos de elaboración",
+        "headers": [
+          "Parámetro",
+          "Mató catalán",
+          "Cuajada tradicional"
+        ],
+        "rows": [
+          [
+            "Leche ideal",
+            "Cabra o vaca fresca entera",
+            "Oveja fresca (o vaca + extracto)"
+          ],
+          [
+            "Temperatura de cuajado",
+            "88 °C - 90 °C",
+            "37 °C - 40 °C"
+          ],
+          [
+            "Agente coagulante",
+            "Zumo de limón / cardo / ácido",
+            "Cuajo líquido animal o vegetal"
+          ],
+          [
+            "Desuerado",
+            "Sí (1,5 - 2 h en cesta)",
+            "No (se consume con su suero)"
+          ],
+          [
+            "Rendimiento (1 L)",
+            "180 - 220 g",
+            "1.000 g (4 vasos)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Toque tradicional de oveja",
+        "text": "En el País Vasco y Navarra, la cuajada auténtica se calienta introduciendo una piedra de río candente (harri-beroa) en el kaiku de madera antes de cuajar, lo que aporta ese ligero aroma tostado inconfundible."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi cuajada ha quedado líquida y no ha cuajado?",
+      "answer": "El 95 % de las veces se debe a usar leche UHT de brik (cuyas proteínas están desnaturalizadas) o a echar el cuajo con la leche demasiado caliente por encima de 48 °C, inactivando la enzima."
+    },
+    {
+      "question": "¿Se puede hacer mató catalán con flor de cardo (herbacol) en lugar de limón?",
+      "answer": "Sí, es el método histórico rural. Se maceran los estigmas secos de Cynara cardunculus en agua tibia, se cuelan y se añaden a la leche a unos 35 °C - 40 °C, logrando un mató muy cremoso aunque más lento."
+    },
+    {
+      "question": "¿Cuántos días aguantan el mató y la cuajada en la nevera?",
+      "answer": "Al ser productos muy húmedos y sin sal, deben consumirse en un máximo de 3 a 4 días conservados en frigorífico entre 2 °C y 4 °C."
+    },
+    {
+      "question": "¿Por qué mi mató ha quedado arenoso y seco?",
+      "answer": "Por hervir la leche con fuerza o pasarse con la cantidad de limón. Mantén la leche por debajo de 90 °C y no exprimas la cuajada en la cesta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-queso-en-casa",
+    "mejores-kits-queso-fresco-mozzarella",
+    "lekue-cheese-maker-opiniones-analisis",
+    "kefirko-cheese-maker-analisis-opiniones",
+    "mejores-envasadoras-al-vacio-para-quesos"
+  ]
+}

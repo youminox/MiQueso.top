@@ -1,0 +1,193 @@
+{
+  "id": 124,
+  "slug": "como-hacer-queso-mascarpone-casero-con-nata",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-hacer-queso",
+  "title": "Cómo Hacer Queso Mascarpone Casero Cremoso con Nata",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer mascarpone casero: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado en A",
+  "primaryKeyword": "como hacer mascarpone casero",
+  "secondaryKeywords": [
+    "como hacer mascarpone casero",
+    "thermopro tp17",
+    "tela quesería grado 90",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer mascarpone casero\"",
+  "amazonBrandsModels": [
+    "ThermoPro TP17",
+    "Tela Quesería Grado 90"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "55 % - 65 % (550-650 g por litro nata)",
+    "phTarget": "5.2 - 5.4 tras acidificación",
+    "agingTemp": "Consumo fresco (2 °C - 4 °C)",
+    "milkType": "Nata líquida para montar (35 % - 38 % M.G.)",
+    "pressForce": "Sin prensa (drenaje en frío)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer mascarpone casero sin grumos necesitas nata líquida con al menos un 35 % de materia grasa (nunca nata ligera), calentarla suavemente al baño María hasta exactamente 85 °C, añadir 10-12 ml de zumo de limón colado (o 1,5 g de ácido tartárico/cítrico disuelto) por cada 500 ml de nata, remover 5 minutos a esa temperatura, enfriar y dejar drenar en nevera sobre tela de grado 90 entre 12 y 18 horas.",
+  "products": [
+    {
+      "name": "ThermoPro TP17",
+      "badge": "Precisión térmica",
+      "bestFor": "Clavar los 85 °C exactos sin que la nata hierva ni se corte en mantequilla",
+      "priceRange": "18 € - 25 €",
+      "keySpecs": [
+        "Sonda de acero inoxidable con clip y alarma programable",
+        "Lectura rápida continua durante el baño María",
+        "Rango amplio compatible con pasteurización y cremas"
+      ],
+      "pros": [
+        "Evita superar los 90 °C donde la grasa se separa",
+        "Permite controlar el enfriamiento posterior antes de filtrar",
+        "Alarma sonora para no descuidar el fuego"
+      ],
+      "cons": [
+        "No sumergir la unión del cable en la nata",
+        "Requiere un bol o cazo para sujetar la sonda"
+      ],
+      "analysis": "El mascarpone no lleva cuajo: su coagulación depende exclusivamente de desnaturalizar proteínas y unir glóbulos grasos mediante calor exacto y acidez suave. Si te quedas por debajo de 80 °C, la nata no espesa; si hierve por encima de 92 °C, la emulsión se rompe y suelta grasa líquida. Con el ThermoPro TP17 fijas la alarma en 85 °C y mantienes ese punto estable durante 5 minutos sin adivinar.",
+      "queryES": "ThermoPro TP17",
+      "queryUS": "ThermoPro TP17 Thermometer"
+    },
+    {
+      "name": "Tela Quesería Grado 90",
+      "badge": "Filtrado fino",
+      "bestFor": "Retener la crema espesa de mascarpone dejando salir solo el suero ligero",
+      "priceRange": "10 € - 16 €",
+      "keySpecs": [
+        "Algodón sin blanquear de trama cerrada (44 x 36 hilos/pulgada)",
+        "Libre de cloro y fragancias",
+        "Reutilizable tras enjuague en frío y hervido"
+      ],
+      "pros": [
+        "No deja escapar crema espesa por los poros como un colador metálico",
+        "Sin sabor a lejía ni blanqueantes en un queso tan delicado",
+        "Fácil de doblar en doble capa sobre cualquier bol"
+      ],
+      "cons": [
+        "El drenaje en frío es lento (12-18 horas)",
+        "Requiere limpieza cuidadosa por el alto contenido graso"
+      ],
+      "analysis": "A diferencia de la ricotta, el mascarpone es una crema densa muy rica en grasa que obstruye coladores de malla fina o se cuela por gasas abiertas de supermercado. Una Tela Quesería Grado 90 doblada en dos capas sobre un colador amplio permite que el escaso lactosuero transparente drene despacio durante la noche en nevera, dejando una pasta sedosa y untable perfecta para tiramisú.",
+      "queryES": "Tela Quesería Grado 90",
+      "queryUS": "Regency Wraps Grade 90 Cheesecloth"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-el-porcentaje-de-grasa-y-aditivos",
+      "heading": "Qué nata elegir: 35 % de grasa mínimo y sin espesantes",
+      "level": 2,
+      "paragraphs": [
+        "El mascarpone auténtico es prácticamente una crema ácida concentrada con un 65-75 % de grasa sobre extracto seco. Si intentas hacerlo con nata de cocinar del 18 % de grasa, obtendrás un requesón aguado y granuloso incapaz de montar.",
+        "Revisa siempre la etiqueta y elige nata fresca o nata para montar con 35 % a 38 % de materia grasa y los mínimos estabilizantes posibles (evita aquellas cargadas de goma xantana o carragenanos en exceso, pues alteran la textura sedosa)."
+      ]
+    },
+    {
+      "id": "receta-exacta-paso-a-paso",
+      "heading": "Proceso paso a paso para 500 ml de nata (rinde ~300 g)",
+      "level": 2,
+      "paragraphs": [
+        "Prepara un baño María colocando un bol de acero inoxidable o vidrio sobre una olla con dos dedos de agua hirviendo suavemente sin tocar el fondo del bol:"
+      ],
+      "bullets": [
+        "1. Calentamiento: vierte 500 ml de nata y calienta removiendo suavemente hasta alcanzar exactamente 85 °C.",
+        "2. Acidificación: añade 12 ml de zumo de limón recién exprimido y colado (o 1,5 g de ácido tartárico disuelto en 10 ml de agua) y remueve despacio durante 5 minutos manteniendo 82 °C - 85 °C hasta que espese como unas natillas ligeras.",
+        "3. Reposo térmico: retira del baño María, tapa y deja templar a temperatura ambiente unos 30-45 minutos sin mover.",
+        "4. Drenaje en frío: vuelca sobre un colador forrado con tela de grado 90 doble sobre un bol, tapa con film y refrigera de 12 a 18 horas."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-acidos-para-mascarpone",
+      "heading": "Tabla técnica: zumo de limón frente a ácido tartárico o cítrico",
+      "level": 2,
+      "paragraphs": [
+        "El tipo de ácido elegido influye directamente en la neutralidad láctea del resultado final:"
+      ],
+      "table": {
+        "caption": "Comparativa de agentes coagulantes para 500 ml de nata 35 % M.G.",
+        "headers": [
+          "Agente ácido",
+          "Dosis orientativa",
+          "Perfil de sabor",
+          "Textura obtenida"
+        ],
+        "rows": [
+          [
+            "Zumo de limón colado",
+            "10 - 12 ml",
+            "Ligera nota cítrica fresca",
+            "Muy cremosa y untable"
+          ],
+          [
+            "Ácido tartárico (tradicional)",
+            "1,2 - 1,5 g en 10 ml agua",
+            "100 % lácteo dulce neutro",
+            "Firmeza sedosa clásica"
+          ],
+          [
+            "Ácido cítrico en polvo",
+            "1,0 - 1,2 g en 10 ml agua",
+            "Neutro limpio",
+            "Algo más firme si se excede"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "control-del-punto-de-espesor-al-desuerar",
+      "heading": "Cómo controlar el punto exacto de cremosidad durante el filtrado",
+      "level": 2,
+      "paragraphs": [
+        "Cuando retires el mascarpone de la tela al día siguiente, recuerda que aún tomará algo más de cuerpo en frío. Si te gusta muy untuoso para tiramisú, con 10-12 horas de escurrido basta; si lo prefieres muy firme para rellenar tartas o usar con manga pastelera, déjalo 18 horas.",
+        "No tires el poco líquido blanquecino que cae al bol: es rico en grasa y proteínas lácteas, ideal para enriquecer bizcochos, purés o masas de pan."
+      ]
+    },
+    {
+      "id": "errores-comunes-grumos-y-nata-cortada",
+      "heading": "Por qué salen grumos o el mascarpone no espesa",
+      "level": 2,
+      "paragraphs": [
+        "Si el mascarpone queda líquido al día siguiente, casi siempre faltó temperatura (no llegó a 85 °C) o faltó acidez porque el limón era poco ácido. Puedes recalentar la mezcla a 85 °C con 4 ml extra de limón y volver a filtrar.",
+        "Si por el contrario queda arenoso o suelta grasa amarilla, se calentó demasiado rápido a fuego directo sin baño María o se superaron los 92 °C."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto tiempo dura el mascarpone casero en la nevera?",
+      "answer": "Bien tapado en recipiente hermético entre 2 °C y 4 °C se conserva en perfecto estado durante 5 a 7 días."
+    },
+    {
+      "question": "¿Se puede congelar el mascarpone casero?",
+      "answer": "No es recomendable congelarlo solo porque al descongelar se rompe la emulsión y suelta agua, aunque sí puedes congelar postres ya montados que lo lleven mezclado."
+    },
+    {
+      "question": "¿Lleva sal el mascarpone?",
+      "answer": "Tradicionalmente no lleva sal para poder usarlo tanto en repostería dulce como en salsas saladas de pasta o risottos."
+    },
+    {
+      "question": "¿Puedo usar nata UHT de supermercado para hacer mascarpone?",
+      "answer": "Sí. A diferencia de los quesos con cuajo enzimático, el mascarpone se elabora por coagulación ácido-térmica a 85 °C y funciona perfectamente con nata UHT del 35 % de grasa sin estabilizantes excesivos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-queso-en-casa",
+    "mejores-kits-queso-fresco-mozzarella",
+    "lekue-cheese-maker-opiniones-analisis",
+    "kefirko-cheese-maker-analisis-opiniones",
+    "mejores-envasadoras-al-vacio-para-quesos"
+  ]
+}

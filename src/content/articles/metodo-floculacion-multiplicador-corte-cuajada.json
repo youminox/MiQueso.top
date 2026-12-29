@@ -1,0 +1,197 @@
+{
+  "id": 43,
+  "slug": "metodo-floculacion-multiplicador-corte-cuajada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuajos-fermentos-cultivos",
+  "title": "El Método de Floculación: Cómo Saber el Minuto Exacto de Corte",
+  "metaDescription": "Guía práctica paso a paso sobre metodo floculacion corte cuajada: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado ",
+  "primaryKeyword": "metodo floculacion corte cuajada",
+  "secondaryKeywords": [
+    "metodo floculacion corte cuajada",
+    "cuajo chr. hansen chy-max",
+    "lira corta cuajada inox",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"metodo floculacion corte cuajada\"",
+  "amazonBrandsModels": [
+    "Cuajo Chr. Hansen CHY-MAX",
+    "Lira Corta Cuajada Inox"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Maximiza retención de grasa y caseína",
+    "phTarget": "Control preciso de humedad final",
+    "agingTemp": "Aplicable en cuba a 30 °C - 36 °C",
+    "milkType": "Vaca, cabra y oveja (cruda o pasteurizada)",
+    "pressForce": "Multiplicadores de 1.5x a 6.0x"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1010,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El método de floculación determina el minuto exacto para cortar la cuajada midiendo cuánto tarda en comenzar a gelificar (tiempo de floculación) y multiplicándolo por un factor propio de cada queso. Pon un cuenco plástico esterilizado flotando sobre la leche al echar el cuajo; cuando deje de girar libremente al darle un toque (por ejemplo a los 12 minutos), multiplica ese tiempo por el factor (3,0x en Gouda = 36 minutos totales).",
+  "products": [
+    {
+      "name": "Cuajo Chr. Hansen CHY-MAX",
+      "badge": "Coagulación constante",
+      "bestFor": "Lograr tiempos de floculación predecibles de 10 a 15 minutos",
+      "priceRange": "16 € - 25 €",
+      "keySpecs": [
+        "Quimosina pura producida por fermentación (100 % libre de pepsina)",
+        "Fuerza estandarizada y estable durante meses en refrigeración",
+        "Reduce la pérdida de finos de caseína y grasa en el lactosuero"
+      ],
+      "pros": [
+        "Floculación muy nítida y reproducible lote tras lote",
+        "No genera amargor en quesos de maduración larga",
+        "Apto para dietas vegetarianas"
+      ],
+      "cons": [
+        "Sensible al cloro del agua de dilución",
+        "Su alta concentración exige dosificar con jeringuilla o pipeta"
+      ],
+      "analysis": "El método de floculación funciona mucho mejor cuando la actividad enzimática del cuajo es estable y conocida. Chr. Hansen CHY-MAX aporta quimosina pura sin mezcla de pepsina bovina, lo que produce un punto de floculación muy definido (paso brusco de leche fluida a gel incipiente) y una firmeza de coágulo ideal para aplicar multiplicadores de 2,5x a 4,0x sin que el gel se rompa prematuramente al pasar la lira.",
+      "queryES": "Cuajo Chr. Hansen CHY-MAX",
+      "queryUS": "Chr. Hansen CHY-MAX Liquid Rennet"
+    },
+    {
+      "name": "Lira Corta Cuajada Inox",
+      "badge": "Corte limpio",
+      "bestFor": "Cortar en el minuto exacto sin aplastar el gel ni perder grasa",
+      "priceRange": "22 € - 38 €",
+      "keySpecs": [
+        "Marco de acero inoxidable alimentario con alambres tensados finos",
+        "Separación uniforme entre hilos (10 mm o 15 mm según modelo)",
+        "Deslizamiento limpio que evita desgarrar la cuajada"
+      ],
+      "pros": [
+        "Produce cubos homogéneos que desueran todos a la misma velocidad",
+        "Minimiza la pérdida de grasa blanca en el lactosuero",
+        "Muy fácil de desinfectar con Star San antes de entrar en la cuba"
+      ],
+      "cons": [
+        "Requiere olla de paredes rectas o ligeramente anchas para maniobrar",
+        "Los alambres pueden destensarse si se golpean contra el fondo"
+      ],
+      "analysis": "De poco sirve clavar el minuto exacto mediante floculación si luego destrozas el gel con un cucharón o un cuchillo grueso que aplasta las paredes de los cubos. Una lira de alambres finos de acero inoxidable corta la cuajada en el momento exacto del multiplicador separando limpiamente la red proteica, dejando que cada cubo forme su película protectora y retenga la máxima cantidad de grasa.",
+      "queryES": "Lira Corta Cuajada Acero Inoxidable",
+      "queryUS": "Stainless Steel Cheese Curd Cutter Harp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-falla-esperar-45-minutos-fijos",
+      "heading": "Por qué esperar '45 minutos fijos' arruina la consistencia entre lotes",
+      "level": 2,
+      "paragraphs": [
+        "La velocidad a la que actúa el cuajo cambia drásticamente de un día a otro según tres variables: el pH de la leche tras la maduración con fermentos (a menor pH, cuaja mucho más rápido), el contenido en calcio soluble y la temperatura real de la cuba. Si hoy la leche cuajó en 10 minutos y cortas a los 45 minutos fijos, la cuajada estará sobreendurecida y retendrá suero; si otro día tardó 22 minutos en flocular y cortas a los 45, la cortarás blanda y perderás rendimiento en suero lechoso.",
+        "El método de floculación corrige automáticamente todas esas variables midiendo la velocidad real de esa cuba en concreto y ajustando el tiempo de corte de forma proporcional."
+      ]
+    },
+    {
+      "id": "como-hacer-prueba-del-cuenco-paso-a-paso",
+      "heading": "Cómo hacer la prueba del cuenco flotante paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas ningún instrumento caro; solo un cuenco pequeño de plástico ligero o una tapa limpia desinfectada y un cronómetro:"
+      ],
+      "bullets": [
+        "Minuto 0: añade el cuajo diluido, mezcla suavemente 15-20 segundos, detén el remolino con la espumadera y pon en marcha el cronómetro.",
+        "Coloca el cuenco flotando: apoya un cuenco plástico ligero y estéril en el centro de la superficie de la leche y tapa la olla dejando una rendija o revisando cada minuto a partir del minuto 8.",
+        "Comprueba el giro: dale un toque muy suave al borde del cuenco para hacerlo girar. Mientras la leche siga líquida, el cuenco girará libremente.",
+        "Punto de floculación (Tf): en el instante en que notes que el cuenco ofrece resistencia elástica, se frena en seco y deja una huella en la leche al levantarlo, anota los minutos transcurridos (por ejemplo, Tf = 12 minutos).",
+        "Calcula el corte: multiplica Tf por el factor del queso que estás elaborando (ejemplo: 12 min × 3,0 = 36 min totales desde el minuto 0)."
+      ],
+      "callout": {
+        "label": "Ejemplo práctico de cálculo",
+        "text": "Si añadiste el cuajo a las 10:00 y el cuenco dejó de girar a las 10:12 (Tf = 12 min) para un queso Gouda (multiplicador 3,0x), cortarás la cuajada exactamente a las 10:36 (24 minutos después de la floculación)."
+      }
+    },
+    {
+      "id": "tabla-multiplicadores-por-queso",
+      "heading": "Tabla de multiplicadores de floculación por estilo de queso",
+      "level": 2,
+      "paragraphs": [
+        "Cuanto mayor es el multiplicador, más firme es el gel al cortar y más humedad retiene la pasta final (salvo que se compense con cocción alta o corte diminuto):"
+      ],
+      "table": {
+        "caption": "Multiplicadores estándar de floculación en quesería artesanal",
+        "headers": [
+          "Tipo de queso",
+          "Multiplicador",
+          "Tiempo Tf típico",
+          "Efecto en la cuajada"
+        ],
+        "rows": [
+          [
+            "Parmesano / Grana (pasta dura)",
+            "1,5x - 2,0x",
+            "12 - 15 min",
+            "Gel tierno que libera suero rápido al cocer"
+          ],
+          [
+            "Cheddar / Manchego prensado",
+            "2,5x - 3,0x",
+            "11 - 14 min",
+            "Equilibrio firmeza y desuerado uniforme"
+          ],
+          [
+            "Gouda / Edam / Tomme",
+            "3,0x - 3,5x",
+            "10 - 13 min",
+            "Retiene algo más de humedad elástica"
+          ],
+          [
+            "Queso fresco / Feta / Queso azul",
+            "3,5x - 4,0x",
+            "10 - 14 min",
+            "Coágulo firme para corte grande y húmedo"
+          ],
+          [
+            "Brie / Camembert / Lácticos mixtos",
+            "4,5x - 6,0x",
+            "12 - 18 min",
+            "Gel muy hidratado y frágil para moldeado directo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "ajuste-para-leche-pasteurizada",
+      "heading": "Ajustes en leche de cabra, oveja y leche pasteurizada",
+      "level": 2,
+      "paragraphs": [
+        "La leche pasteurizada comercial suele tener un tiempo de floculación ligeramente más largo que la leche cruda y forma un gel algo más débil incluso después de añadir cloruro cálcico. Si notas que al llegar al multiplicador 3,0x todavía no presenta fractura limpia al insertar un cuchillo inclinado, puedes subir el multiplicador en 0,5 puntos para esa marca concreta de leche.",
+        "En leche de oveja con alto contenido proteico, el punto de floculación aparece más rápido y el gel endurece con mucha velocidad: no te retrases más allá del multiplicador previsto si no quieres atrapar demasiado suero en el grano."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es el tiempo de floculación ideal al que debo apuntar?",
+      "answer": "Para la mayoría de quesos enzimáticos, un tiempo de floculación (Tf) entre 10 y 15 minutos indica que la dosis de cuajo, la temperatura y la acidez inicial están perfectamente equilibradas."
+    },
+    {
+      "question": "¿Qué hago si el cuenco ya se frenó a los 5 minutos?",
+      "answer": "Significa que pusiste demasiado cuajo o la leche estaba muy ácida. Aplica el multiplicador igual (corte a los 15 min si es 3x) y para el próximo lote reduce la dosis de cuajo un 30 %."
+    },
+    {
+      "question": "¿El método de floculación funciona en quesos lácticos de 24 horas?",
+      "answer": "No tiene sentido aplicarlo en coagulaciones ácidas lentas de 18-24 horas (donde se usa una gota mínima de cuajo y manda el pH 4,5). Es una herramienta específica para coagulaciones enzimáticas de 25 a 90 minutos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuajos-para-hacer-queso",
+    "mejores-fermentos-lacticos-cultivos-queseria",
+    "cuajo-liquido-nievi-analisis-dosis",
+    "cuajo-chr-hansen-chy-max-queseria",
+    "molde-queso-manchego-pleita-con-tapa"
+  ]
+}

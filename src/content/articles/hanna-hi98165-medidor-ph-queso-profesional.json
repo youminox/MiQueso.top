@@ -1,0 +1,213 @@
+{
+  "id": 61,
+  "slug": "hanna-hi98165-medidor-ph-queso-profesional",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termometros-medidores-ph",
+  "title": "Hanna HI98165 Foodcare: Análisis del pH-Metro Profesional",
+  "metaDescription": "Análisis real de Hanna Instruments HI98165 para quesería artesanal: especificaciones técnicas, pros y contras y comparativa frente a Milwaukee MW102-FOOD e",
+  "primaryKeyword": "hanna hi98165 medidor ph queso",
+  "secondaryKeywords": [
+    "hanna instruments hi98165",
+    "milwaukee mw102-food",
+    "testo 206-ph2",
+    "amazon espana",
+    "queseria artesanal"
+  ],
+  "searchIntentSummary": "Página transaccional (single-product) optimizada para \"hanna hi98165 medidor ph queso\" con modelos reales de Amazon",
+  "amazonBrandsModels": [
+    "Hanna Instruments HI98165",
+    "Milwaukee MW102-FOOD",
+    "Testo 206-pH2"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-29",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Hanna Instruments HI98165 Foodcare es uno de los medidores de pH profesionales más completos y precisos del mercado para quesería artesanal y microqueserías. Su sonda cónica FC2423 de acero inoxidable con unión abierta y electrolito Viscolene mide directamente dentro de cuajada, queso prensado y leche sin atascos por grasa, con registro de datos GLP, protección IP67 y calibración hasta 5 puntos.",
+  "comparisonTable": {
+    "caption": "Hanna Instruments HI98165 frente a sus rivales directos en Amazon",
+    "headers": [
+      "Modelo",
+      "Sonda de penetración",
+      "Precisión y resolución",
+      "Protección y registro",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Hanna Instruments HI98165",
+        "FC2423 inox + unión abierta",
+        "±0,002 pH (0,001 pH)",
+        "IP67 + 200 registros GLP + USB",
+        "420 € - 520 €"
+      ],
+      [
+        "Milwaukee MW102-FOOD",
+        "MA920B/1 cuerpo PVDF",
+        "±0,02 pH (0,01 pH)",
+        "Sobremesa/campo sin IP67",
+        "145 € - 190 €"
+      ],
+      [
+        "Testo 206-pH2",
+        "Punta gel + funda TopSafe",
+        "±0,02 pH (0,01 pH)",
+        "IP68 con funda, bolsillo",
+        "165 € - 215 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Hanna Instruments HI98165",
+      "badge": "Modelo analizado",
+      "bestFor": "Microqueserías, control APPCC y queseros avanzados que exigen máxima repetibilidad y registro GLP",
+      "priceRange": "420 € - 520 €",
+      "keySpecs": [
+        "Electrodo FC2423D con cuerpo de acero inoxidable AISI 316, punta cónica de vidrio y sensor de temperatura integrado",
+        "Unión de referencia abierta con electrolito sólido Viscolene libre de mantenimiento",
+        "Resolución seleccionable hasta 0,001 pH, calibración automática en hasta 5 puntos y memoria para 200 muestras con puerto micro-USB"
+      ],
+      "pros": [
+        "Penetra quesos semicurados y cuajadas sin que la grasa tapone la unión",
+        "Cuerpo estanco IP67 lavable bajo grifo tras trabajar con suero",
+        "Maletín rígido profesional con soluciones tampón y limpieza de proteínas"
+      ],
+      "cons": [
+        "Inversión elevada frente a medidores de bolsillo",
+        "La sonda de repuesto FC2423D también tiene un coste profesional"
+      ],
+      "analysis": "El Hanna Instruments HI98165 pertenece a la gama Foodcare diseñada específicamente para la industria láctea y cárnica. Su gran baza en quesería es la sonda FC2423D: combina una camisa exterior de acero inoxidable resistente a golpes con una punta cónica de vidrio de baja temperatura y una unión abierta rellena de gel Viscolene. En leche caliente a 35 °C, cuajada recién cortada o queso prensado a pH 5,15, la lectura estabiliza en pocos segundos sin sufrir la deriva típica de las uniones cerámicas convencionales cuando se ensucian de caseína y grasa. Además, el sistema CAL Check alerta en pantalla si el electrodo está sucio o los buffers están contaminados, y su registro de 200 lecturas con sello de fecha y hora facilita llevar un cuaderno APPCC impecable.",
+      "queryES": "Hanna Instruments HI98165 medidor pH queso",
+      "queryUS": "Hanna Instruments HI98165 Cheese pH Meter"
+    },
+    {
+      "name": "Milwaukee MW102-FOOD",
+      "badge": "Alternativa económica",
+      "bestFor": "Queseros domésticos avanzados y pequeños obradores que buscan sonda de penetración con cable a menor coste",
+      "priceRange": "145 € - 190 €",
+      "keySpecs": [
+        "Sonda alimentaria MA920B/1 de penetración con cable de 1 metro y sonda térmica separada",
+        "Precisión de ±0,02 pH con compensación automática de temperatura",
+        "Calibración manual en 2 puntos mediante botones frontales"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que el Hanna HI98165",
+        "Sonda reemplazable con conector BNC estándar",
+        "Pantalla LCD grande de lectura muy clara en mesa"
+      ],
+      "cons": [
+        "Sin carcasa estanca IP67 ni registro interno de lotes",
+        "Requiere conectar dos sondas (pH y temperatura) por separado"
+      ],
+      "analysis": "El Milwaukee MW102-FOOD es el escalón intermedio más popular antes de saltar al Hanna HI98165. Sustituye la carcasa estanca y la memoria GLP por un equipo robusto de sobremesa/campo con sonda de penetración MA920B/1 y compensación térmica mediante varilla independiente. Su precisión de ±0,02 pH es más que suficiente para controlar el punto de desuerado en Cheddar o el pH 5,20 de hilado en mozzarella, aunque resulta menos cómodo para moverse por la sala húmeda de prensado.",
+      "queryES": "Milwaukee MW102-FOOD medidor pH",
+      "queryUS": "Milwaukee MW102-FOOD pH Meter"
+    },
+    {
+      "name": "Testo 206-pH2",
+      "badge": "Formato bolsillo",
+      "bestFor": "Mediciones rápidas en una mano sin cables durante el volteo de quesos y control de cuajada",
+      "priceRange": "165 € - 215 €",
+      "keySpecs": [
+        "Diseño compacto todo-en-uno con punta de penetración integrada",
+        "Electrolito en gel libre de mantenimiento y funda protectora TopSafe IP68",
+        "Reconocimiento automático de valor final (Auto-Hold)"
+      ],
+      "pros": [
+        "Manejo inmediato con una sola mano sin cables colgando",
+        "Incluye gel de almacenamiento en el capuchón protector",
+        "Resistente a salpicaduras y lavados con la funda puesta"
+      ],
+      "cons": [
+        "Punta de penetración más corta para ruedas grandes",
+        "Precisión estándar de ±0,02 pH sin registro USB"
+      ],
+      "analysis": "Si valoras la agilidad por encima del registro de datos, el Testo 206-pH2 elimina por completo el cable de sonda. Cabe en el bolsillo de la bata, mide pH y temperatura al instante gracias a su función Auto-Hold y su funda TopSafe permite lavarlo tras pinchar piezas en salazón. Sin embargo, para medir en el fondo de una cuba o en el corazón de un queso alto, la sonda con cable del Hanna HI98165 ofrece un alcance muy superior.",
+      "queryES": "Testo 206-pH2 medidor pH",
+      "queryUS": "Testo 206-pH2 Food pH Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesitas-sonda-union-abierta",
+      "heading": "Por qué la sonda FC2423D marca la diferencia en lácteos",
+      "level": 2,
+      "paragraphs": [
+        "Medir el pH de un queso no tiene nada que ver con medir agua de acuario o soluciones hidropónicas. Los medidores económicos con unión cerámica porosa se obstruyen en cuestión de días porque la grasa láctea y la caseína coagulada sellan los microporos de cerámica, provocando lecturas erráticas, tiempos de respuesta eternos y errores de hasta 0,4 unidades de pH.",
+        "El Hanna HI98165 monta el electrodo FC2423D, diseñado expresamente para quesería: su unión abierta pone en contacto directo el electrolito de gel Viscolene con la muestra sin diafragma cerámico intermedio. Al pinchar una cuajada o un queso semicurado, la punta cónica de vidrio penetra limpiamente y el cuerpo de acero inoxidable protege el sensor frente a presiones laterales."
+      ],
+      "callout": {
+        "label": "Dato crítico en pasta hilada",
+        "text": "En mozzarella y provolone, la diferencia entre pH 5,20 (hilado sedoso) y pH 4,90 (masa quebradiza que pierde grasa) es de solo 0,30 unidades. Contar con una sonda limpia y estable evita arruinar cubas enteras."
+      }
+    },
+    {
+      "id": "especificaciones-y-funciones-glp",
+      "heading": "Funciones profesionales: CAL Check, IP67 y registro GLP",
+      "level": 2,
+      "paragraphs": [
+        "Más allá del electrodo, la electrónica del HI98165 está pensada para trabajar en entornos húmedos reales de obrador donde el suero y el agua de lavado salpican continuamente:"
+      ],
+      "bullets": [
+        "Estanqueidad IP67: soporta inmersión accidental y lavado directo sin que entre humedad en la placa.",
+        "Sistema CAL Check: evalúa el estado del electrodo en cada calibración (pendiente y offset) y avisa si hace falta limpiar proteínas de la membrana.",
+        "Registro bajo demanda de 200 lecturas con exportación vía cable micro-USB y software para auditorías sanitarias.",
+        "Compensación automática de temperatura (ATC) integrada en la misma punta de acero, fundamental al pasar de leche a 35 °C a queso frío en cava a 12 °C."
+      ]
+    },
+    {
+      "id": "mantenimiento-limpieza-proteinas",
+      "heading": "Mantenimiento obligado para que la sonda dure años",
+      "level": 2,
+      "paragraphs": [
+        "Incluso la mejor sonda de unión abierta perderá velocidad si se guarda seca o sin limpiar la película de grasa. Tras cada jornada quesera, aclara la punta con agua tibia, sumérgela durante 15 minutos en solución limpiadora específica para depósitos lácteos (proteínas y grasas, como Hanna HI70640/HI70641) una vez por semana y guárdala siempre con el capuchón lleno de solución de almacenamiento KCl (HI70300), nunca en agua destilada."
+      ]
+    },
+    {
+      "id": "cuando-compensa-hanna-hi98165",
+      "heading": "Cuándo compensa invertir en el Hanna HI98165 frente a sus rivales",
+      "level": 2,
+      "paragraphs": [
+        "Con un precio que ronda los 420 € - 520 €, el Hanna HI98165 no es un capricho para quien hace un queso fresco cada dos meses; para ese perfil un modelo de bolsillo o el Milwaukee MW102-FOOD cumple sobradamente. En cambio, si elaboras semanalmente pastas hiladas, quesos madurados de precisión, estás montando una microquesería o necesitas trazabilidad documental de cada cuba, la fiabilidad de la sonda FC2423D y su protección IP67 amortizan la inversión desde el primer año."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué valorar antes de elegir el Hanna HI98165",
+    "paragraphs": [
+      "Antes de decidirte por el Hanna HI98165, verifica tres aspectos prácticos de tu flujo de trabajo. Primero, el tipo de queso predominante: si haces mayoritariamente quesos blandos, pastas cocidas y semicurados donde necesitas pinchar tanto en cuba como en prensa, la longitud del cable de 1 metro y la robustez del cuerpo inoxidable de la sonda FC2423D te darán una comodidad que los medidores tipo lápiz no alcanzan.",
+      "Segundo, ten en cuenta el coste recurrente de los consumibles: necesitarás reponer mensualmente sobres de calibración pH 4,01 y pH 7,01, solución de almacenamiento y limpiador de proteínas lácteas. El maletín de serie incluye frascos iniciales completos para empezar desde el primer día sin compras extra.",
+      "Por último, compara si necesitas registro GLP y precisión de 0,001 pH. Si solo buscas un control doméstico fiable sin exportar datos a ordenador, el Milwaukee MW102-FOOD o el Testo 206-pH2 te ahorrarán más de 250 € manteniendo una lectura alimentaria sólida. Si buscas estándar de obrador profesional duradero, el HI98165 es la referencia."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Hanna HI98165 viene ya con la sonda y los líquidos de calibración?",
+      "answer": "Sí, el kit completo de Foodcare se entrega en maletín rígido con el electrodo FC2423D, soluciones tampón pH 4,01 y 7,01, sobres de limpieza específica para depósitos de queso, pilas y cable USB."
+    },
+    {
+      "question": "¿Se puede pinchar directamente en un queso curado muy duro?",
+      "answer": "En pastas semiduras y semicuradas penetra directamente sin problemas. En quesos muy curados y secos de más de 12 meses conviene hacer un pequeño orificio previo con un punzón limpio y añadir una gota de agua destilada si está extremadamente seco para asegurar buen contacto eléctrico."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que calibrar el HI98165?",
+      "answer": "En uso profesional diario conviene calibrar en 2 puntos (pH 7,01 y pH 4,01) al inicio de cada jornada de elaboración. En uso doméstico semanal, basta con calibrar antes de cada tanda importante."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-ph-para-queso-alimentos",
+    "mejores-termometros-para-leche-y-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso",
+    "apera-ph60s-z-bluetooth-zentest-analisis",
+    "mejores-ollas-acero-inoxidable-para-hacer-queso"
+  ]
+}

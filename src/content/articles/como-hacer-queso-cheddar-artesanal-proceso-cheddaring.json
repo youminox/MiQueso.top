@@ -1,0 +1,197 @@
+{
+  "id": 37,
+  "slug": "como-hacer-queso-cheddar-artesanal-proceso-cheddaring",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensas-moldes-queso",
+  "title": "Cómo Hacer Queso Cheddar Artesanal: Guía del Cheddaring",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso cheddar artesanal: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendad",
+  "primaryKeyword": "como hacer queso cheddar artesanal",
+  "secondaryKeywords": [
+    "como hacer queso cheddar artesanal",
+    "prensa holandesa de palanca",
+    "testo 205",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso cheddar artesanal\"",
+  "amazonBrandsModels": [
+    "Prensa Holandesa de Palanca",
+    "Testo 205"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "9.5 % - 10.5 % (95-105 g/L)",
+    "phTarget": "5.35 - 5.45 antes del salado en masa",
+    "agingTemp": "10 °C - 12 °C / 80-85 % HR (3-18 meses)",
+    "milkType": "Vaca entera fresca pasteurizada o cruda",
+    "pressForce": "Muy alta (25 - 35 kg por kg de queso)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El queso Cheddar artesanal se define por el proceso de cheddaring: tras cocer la cuajada a 38 °C - 39 °C y evacuar el suero, los bloques de cuajada se apilan, giran y mantienen a 36 °C durante 90 a 120 minutos hasta alcanzar un pH de 5,35 - 5,45 y textura fibrosa de pechuga de pollo. Después se trocean en nueces, se salan en seco al 2 % y se prensan con fuerza muy alta.",
+  "products": [
+    {
+      "name": "Prensa Holandesa de Palanca",
+      "badge": "Alta presión",
+      "bestFor": "Aplicar 30 a 50 kg reales sobre cuajada ya salada y fría",
+      "priceRange": "110 € - 175 €",
+      "keySpecs": [
+        "Brazo de palanca multiplicador de fuerza (relación 1:4 o 1:5)",
+        "Acepta moldes cilíndricos de 1 a 3 kg con plato centrador",
+        "Permite prensado nocturno de 12-18 horas sin perder tensión"
+      ],
+      "pros": [
+        "Genera la presión elevada imprescindible para fusionar granos salados de Cheddar",
+        "Presión constante por gravedad gracias al contrapeso colgado",
+        "No requiere reaprietes continuos como los husillos simples"
+      ],
+      "cons": [
+        "Ocupa más espacio en la encimera por el brazo de palanca",
+        "Precio más alto que las prensas básicas de muelles"
+      ],
+      "analysis": "A diferencia del Gouda o el Manchego, en el Cheddar la sal se mezcla directamente con los trozos de cuajada ya acidificados y ligeramente enfriados antes de entrar en el molde. Esa película salina seca dificulta la cohesión entre granos y exige mucha más fuerza mecánica para lograr una rueda compacta sin grietas ni bolsas de aire. Una prensa holandesa de palanca multiplica por cuatro o cinco un peso doméstico sencillo de 8 o 10 kg, aplicando la presión constante durante toda la noche sin fatigarse.",
+      "queryES": "Prensa Queso Holandesa Palanca",
+      "queryUS": "Dutch Style Lever Cheese Press"
+    },
+    {
+      "name": "Testo 205",
+      "badge": "Control de pH",
+      "bestFor": "Clavar el pH 5,35 exacto al final del cheddaring en pasta sólida",
+      "priceRange": "280 € - 360 €",
+      "keySpecs": [
+        "Punta de penetración cónica robusta para pinchar bloques de cuajada",
+        "Electrolito en gel libre de mantenimiento con diafragma abierto",
+        "Compensación automática de temperatura integrada en la sonda"
+      ],
+      "pros": [
+        "Lectura estable y rápida dentro de bloques calientes a 36 °C",
+        "No se obstruye con grasa láctea como los electrodos de agua",
+        "Mide pH y temperatura simultáneamente en un solo gesto"
+      ],
+      "cons": [
+        "Inversión elevada pensada para queseros frecuentes o microobradores",
+        "Requiere calibración periódica con tampones pH 4,01 y 7,00"
+      ],
+      "analysis": "El cheddaring a ciegas por reloj suele fallar porque la velocidad de acidificación cambia según la temperatura de la cocina y la vitalidad del fermento. Con un medidor de penetración profesional como el Testo 205 puedes pinchar directamente el bloque de cuajada apilado y saber con precisión cuándo cruza el umbral de pH 5,40 para trocear y salar. Evitas así tanto el Cheddar gomoso por falta de acidez como el Cheddar quebradizo y amargo por exceso de fermentación.",
+      "queryES": "Testo 205 Medidor pH Alimentos",
+      "queryUS": "Testo 205 Food pH Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-cheddaring-y-por-que-importa",
+      "heading": "Qué es exactamente el cheddaring y cómo transforma la pasta",
+      "level": 2,
+      "paragraphs": [
+        "El cheddaring es un proceso de acidificación en seco bajo su propio peso. Una vez cocida la cuajada y drenado el suero, la masa fusionada se corta en bloques rectangulares que se apilan unos sobre otros dentro de la olla caliente cada 15 minutos. A medida que los fermentos mesófilos convierten la lactosa en ácido láctico, el pH cae desde 6,2 hasta 5,35 - 5,45.",
+        "Ese descenso ácido combinado con el peso de los bloques estirados alinea las fibras de proteína en láminas paralelas (estructura similar a la pechuga de pollo cocida), expulsando el suero residual y creando la textura densa, ligeramente escamosa y fundente característica del Cheddar inglés."
+      ]
+    },
+    {
+      "id": "paso-a-paso-cheddar-artesanal",
+      "heading": "Elaboración paso a paso para 12 litros de leche entera",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza un fermento mesófilo homofermentativo (tipo O: Lactococcus lactis subsp. lactis y cremoris sin productores de gas para evitar ojos):"
+      ],
+      "bullets": [
+        "Inoculación y cuajado (31 °C): madura la leche con el fermento 45 minutos, añade cloruro cálcico (si es pasteurizada) y cuajo para corte limpio en 40 minutos.",
+        "Corte y cocido (38,5 °C): corta en cubos de 1 cm, reposa 5 minutos y sube la temperatura muy despacio hasta 38 °C - 39 °C en 35 minutos removiendo suavemente. Mantén 30 minutos más hasta que el grano esté firme.",
+        "Drenaje y fusión: pasa la cuajada a un colador forrado con tela o deja que asiente en el fondo 15 minutos mientras escurres todo el suero.",
+        "Cheddaring (90-120 min a 36 °C): corta la torta en 4 bloques, apílalos de dos en dos dentro de la olla tapada al baño María tibia (36 °C - 37 °C) y gíralos cada 15 minutos hasta llegar a pH 5,35 - 5,45.",
+        "Molienda y salado en masa: desgarra o corta los bloques en dados de 2 cm, mezcla con 22-24 g de sal sin yodo (en 2 o 3 tandas cada 5 minutos) y lleva al molde con gasa."
+      ]
+    },
+    {
+      "id": "tabla-curva-ph-cheddar",
+      "heading": "Tabla técnica: evolución del pH y presión en el Cheddar",
+      "level": 2,
+      "paragraphs": [
+        "Controlar la caída de pH en cada fase es la clave para que un Cheddar madure 12 meses sin defectos:"
+      ],
+      "table": {
+        "caption": "Objetivos de pH, temperatura y tiempo en queso Cheddar artesanal",
+        "headers": [
+          "Etapa",
+          "Temperatura",
+          "pH objetivo",
+          "Acción clave"
+        ],
+        "rows": [
+          [
+            "Adición del cuajo",
+            "31 °C",
+            "6,50 - 6,55",
+            "Coagulación firme 40 min"
+          ],
+          [
+            "Fin del cocido / drenaje",
+            "38,5 °C",
+            "6,15 - 6,25",
+            "Evacuar todo el suero libre"
+          ],
+          [
+            "Mitad del cheddaring",
+            "36 °C",
+            "5,70 - 5,85",
+            "Apilar bloques de 2 en 2 o 3 en 3"
+          ],
+          [
+            "Fin del cheddaring (salado)",
+            "34 °C - 35 °C",
+            "5,35 - 5,45",
+            "Textura fibrosa + 2 % de sal"
+          ],
+          [
+            "Tras prensado final",
+            "18 °C - 20 °C",
+            "5,10 - 5,25",
+            "Oreo 3 días + venda/cera/vacío"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prensado-extremo-y-maduracion",
+      "heading": "Prensado de alta presión y opciones de maduración (venda, cera o vacío)",
+      "level": 2,
+      "paragraphs": [
+        "Con el molde forrado en muselina fina, empieza con 10 kg durante 30 minutos para asentar la masa, voltea y sube a 25 kg durante 2 horas. Para el prensado final de 12 a 16 horas aplica entre 35 y 45 kg sobre una pieza de 1,2 kg; el uso de agua tibia en la sala al principio ayuda a que los bordes se suelden sin grietas.",
+        "Al salir de la prensa, deja secar la rueda 2 o 3 días a 13 °C. Si buscas una maduración limpia sin merma en nevera doméstica, el envasado al vacío o el encerado funcionan de maravilla entre 10 °C y 12 °C. Si prefieres el método tradicional inglés (clothbound), unta la rueda con manteca de cerdo o mantequilla clarificada y envuélvela en tela de algodón para curar a 85 % de humedad."
+      ],
+      "callout": {
+        "label": "Por qué no usar salmuera en el Cheddar",
+        "text": "El salado directo en la cuajada antes de prensar detiene la acidificación en el momento exacto (pH 5,4) en toda la masa a la vez, mientras que una salmuera tardaría días en llegar al centro de la rueda."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi Cheddar quedó con grietas entre los trozos y no cerró bien?",
+      "answer": "Suele ocurrir por tres motivos: los dados de cuajada se enfriaron por debajo de 26 °C antes de prensar, se aplicó poca presión en la prensa o la sal se añadió de golpe formando una costra dura en la superficie de cada trozo."
+    },
+    {
+      "question": "¿De dónde sale el color naranja del Cheddar comercial?",
+      "answer": "El auténtico Cheddar artesanal es de color marfil o amarillo pálido natural según el pasto de las vacas. El tono naranja se consigue añadiendo unas gotas de extracto natural de annatto (achiote) a la leche antes del cuajo."
+    },
+    {
+      "question": "¿Cuánto tiempo necesita madurar un Cheddar casero?",
+      "answer": "A partir de los 3 meses ya tiene un sabor suave y agradable (Mild), entre 6 y 9 meses desarrolla notas intensas de avellana y caldo (Sharp), y a partir de los 12 meses aparecen cristales de lactato cálcico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-prensas-para-queso-artesanal",
+    "mejores-moldes-para-hacer-queso",
+    "molde-queso-manchego-pleita-con-tapa",
+    "prensa-queso-acero-inoxidable-vevor-analisis",
+    "lekue-cheese-maker-opiniones-analisis"
+  ]
+}

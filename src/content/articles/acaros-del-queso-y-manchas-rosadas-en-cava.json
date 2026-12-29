@@ -1,0 +1,198 @@
+{
+  "id": 170,
+  "slug": "acaros-del-queso-y-manchas-rosadas-en-cava",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maduracion-cavas-conservacion",
+  "title": "Ácaros del Queso y Manchas Rosadas/Negras en la Cava: Control",
+  "metaDescription": "Guía práctica paso a paso sobre acaros del queso manchas rosadas cava: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomen",
+  "primaryKeyword": "acaros del queso manchas rosadas cava",
+  "secondaryKeywords": [
+    "acaros del queso manchas rosadas cava",
+    "govee h5075",
+    "star san five star",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"acaros del queso manchas rosadas cava\"",
+  "amazonBrandsModels": [
+    "Govee H5075",
+    "Star San Five Star"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Control sanitario en maduración",
+    "phTarget": "Corteza: sube de 5.2 a >6.5 al afinar",
+    "agingTemp": "10 °C - 13 °C / HR 78 % - 85 %",
+    "milkType": "Vaca, cabra y oveja (corteza natural)",
+    "pressForce": "Pastas prensadas y cortezas secas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los ácaros del queso (Tyrophagus casei o Acarus siro) aparecen en cavas con humedad excesiva (>85 %) o temperaturas por encima de 14 °C, dejando un polvo fino grisáceo que 'se mueve' y excava la corteza. Las manchas rosadas viscosas suelen deberse a Serratia marcescens o levaduras rojas en ambientes encharcados, mientras que las negras corresponden a Cladosporium o Aspergillus; todos se controlan bajando humedad, cepillando con salmuera y desinfectando.",
+  "products": [
+    {
+      "name": "Govee H5075",
+      "badge": "Vigilancia 24/7",
+      "bestFor": "Registrar temperatura y humedad relativa en cava para detectar picos >85 % HR que disparan ácaros",
+      "priceRange": "12 € - 18 €",
+      "keySpecs": [
+        "Sensor suizo Sensirion de alta precisión (±0,3 °C / ±3 % HR)",
+        "Registro histórico Bluetooth en app móvil con gráficas diarias",
+        "Pantalla LCD clara con icono de estado y alertas"
+      ],
+      "pros": [
+        "Detecta condensaciones nocturnas invisibles al abrir la cava",
+        "Permite ajustar la humedad exacta entre 78 % y 84 %",
+        "Tamaño diminuto que cabe dentro de cualquier caja o vinoteca"
+      ],
+      "cons": [
+        "Conectividad Bluetooth local (no Wi-Fi remoto sin pasarela)",
+        "La pila dura varios meses pero requiere revisión periódica"
+      ],
+      "analysis": "Tanto los ácaros del queso como las manchas viscosas rosadas prosperan cuando la humedad relativa de la cava sube sin control por encima del 88 % - 90 % o cuando la temperatura oscila sobre los 15 °C. El termohigrómetro Govee H5075 permite ver en tu móvil la curva real de las últimas 24 horas y detectar si el compresor de tu vinoteca provoca picos de condensación nocturnos donde germinan contaminantes.",
+      "queryES": "Govee H5075 Termómetro Higrómetro Bluetooth",
+      "queryUS": "Govee H5075 Bluetooth Hygrometer Thermometer"
+    },
+    {
+      "name": "Star San Five Star",
+      "badge": "Desinfección de cava",
+      "bestFor": "Desinfectar baldas, rejillas, cajas y paredes de la cava tras detectar ácaros o manchas",
+      "priceRange": "16 € - 25 €",
+      "keySpecs": [
+        "Solución ácida sin aclarado a base de ácido fosfórico",
+        "Actúa en 60 segundos sobre plástico, vidrio y acero inox 304",
+        "No deja olores químicos que absorba la grasa del queso"
+      ],
+      "pros": [
+        "Elimina levaduras y bacterias contaminantes en estanterías",
+        "Seguro para superficies en contacto directo con la corteza",
+        "Muy rendidor en pulverizador para mantenimiento semanal"
+      ],
+      "cons": [
+        "No mata huevos de ácaros por sí solo si no se limpia antes con calor",
+        "Evitar contacto con maderas porosas sin tratar"
+      ],
+      "analysis": "Cuando aparece una mancha rosada o un brote de moho negro en una balda de la vinoteca, pasar simplemente un trapo húmedo reparte las esporas por toda la cava. Pulverizar Star San Five Star tras limpiar a fondo las bandejas y rejillas reduce la carga microbiana superficial sin dejar aromas residuales de lejía que arruinarían el perfil láctico de tus quesos en maduración.",
+      "queryES": "Star San Five Star Desinfectante",
+      "queryUS": "Five Star Star San Sanitizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-detectar-acaros-del-queso-a-tiempo",
+      "heading": "Cómo saber si ese polvo en la corteza son ácaros del queso",
+      "level": 2,
+      "paragraphs": [
+        "El primer indicio de ácaros en una cava casera suele confundirse con harina o lactato cálcico: un polvillo fino beige-grisáceo acumulado en las grietas de la corteza y sobre la tabla o rejilla justo debajo del queso.",
+        "Para comprobarlo, acerca una linterna lateralmente y observa el polvo sobre una cartulina oscura durante 30 segundos: si ves partículas minúsculas desplazándose lentamente, o si el polvillo regresa a los dos días de cepillarlo acompañado de pequeños hoyos en la corteza, son ácaros."
+      ]
+    },
+    {
+      "id": "tabla-diagnostico-plagas-y-manchas-cava",
+      "heading": "Diagnóstico rápido: ácaros, manchas rosadas y manchas negras",
+      "level": 2,
+      "paragraphs": [
+        "Cada problema en la cava responde a un fallo concreto de humedad, temperatura o higiene previa:"
+      ],
+      "table": {
+        "caption": "Identificación y control de contaminantes frecuentes en cava de quesos",
+        "headers": [
+          "Problema en corteza",
+          "Agente habitual",
+          "Causa principal",
+          "Acción inmediata"
+        ],
+        "rows": [
+          [
+            "Polvo gris móvil + hoyos",
+            "Ácaros (Tyrophagus / Acarus)",
+            "HR >85 % y temp. >14 °C",
+            "Cepillar, aspirar cava, lavar con salmuera y bajar HR a 78 %"
+          ],
+          [
+            "Manchas rosadas viscosas",
+            "Serratia marcescens / levaduras",
+            "Corteza encharcada o agua estancada",
+            "Secar corteza, frotar con salmuera 20 %, limpiar rejillas"
+          ],
+          [
+            "Manchas negras profundas",
+            "Aspergillus niger / Cladosporium",
+            "Humedad condensada + esporas",
+            "Cepillar con salmuera + vinagre, olear corteza y ventilar"
+          ],
+          [
+            "Manchas amarillo-naranja",
+            "Brevibacterium / flora ambiental",
+            "Exceso humedad y pH superficial alto",
+            "Frotar y bajar humedad si no es corteza lavada deseada"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-erradicacion-acaros",
+      "heading": "Protocolo en 4 pasos para eliminar ácaros de una cava doméstica",
+      "level": 2,
+      "paragraphs": [
+        "Los ácaros ponen huevos muy resistentes a los desinfectantes suaves, por lo que hay que combinar limpieza mecánica, choque térmico en utensilios y control ambiental:"
+      ],
+      "bullets": [
+        "Saca todos los quesos de la cava y cepíllalos fuera de la cocina sobre papel desechable para no dispersar ácaros.",
+        "Frota la corteza de los quesos afectados con un paño humedecido en salmuera al 20 % o aceite de oliva virgen (el aceite asfixia a los ácaros restantes en cortezas secas) y déjalos orear.",
+        "Aspira el interior de la cava o vinoteca, lava rejillas y cajas con agua muy caliente (>65 °C) y desinfecta con Star San.",
+        "Reduce la humedad relativa al 75 % - 80 % y la temperatura a 10 °C - 12 °C durante dos semanas para cortar el ciclo reproductivo."
+      ]
+    },
+    {
+      "id": "manchas-rosadas-y-negras-prevencion",
+      "heading": "Por qué salen manchas rosadas o negras y cómo prevenirlas",
+      "level": 2,
+      "paragraphs": [
+        "Las manchas rosadas brillantes suelen aparecer cuando la base del queso queda apoyada sobre agua de condensación en cajas cerradas sin rejilla elevadora, o por contacto con agua corriente contaminada.",
+        "Las colonias negras de Cladosporium llegan habitualmente por el aire de la cocina o por usar esterillas de bambú mal secadas. Elevar siempre los quesos sobre rejilla inox 304 + esterilla de polipropileno y voltear cada 24-48 horas evita que cualquier zona permanezca húmeda."
+      ],
+      "callout": {
+        "label": "Cuándo no arriesgarse",
+        "text": "En quesos tradicionales como el Mimolette, una población controlada de ácaros (cirones) forma parte de su afinado; sin embargo, en casa, si los ácaros han perforado profundo en un queso tierno o hay podredumbre rosa-negra que penetra en la pasta, desecha la pieza."
+      }
+    },
+    {
+      "id": "encerado-o-vacio-como-barrera",
+      "heading": "Sellado al vacío o con cera tras sanear un lote",
+      "level": 2,
+      "paragraphs": [
+        "Si tras cepillar y orear una rueda de queso semiduro notas que tu cava tiende a tener brotes recurrentes de ácaros o moho ambiental, puedes envasar el queso al vacío o aplicar dos capas de cera microcristalina alimentaria una vez la corteza esté completamente seca. Así terminará su maduración protegido de plagas externas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los ácaros del queso pican o son peligrosos si se tocan?",
+      "answer": "No pican como garrapatas, aunque en personas muy sensibles pueden provocar dermatitis leve o alergia respiratoria al manipular grandes cantidades de polvo de cava."
+    },
+    {
+      "question": "¿Puedo congelar el queso un par de horas para matar los ácaros?",
+      "answer": "No es recomendable congelar quesos en maduración porque los cristales de hielo rompen la textura de la pasta; es mucho mejor el cepillado, lavado con salmuera y ajuste de humedad."
+    },
+    {
+      "question": "¿Sirve el vinagre blanco para limpiar manchas negras en la corteza?",
+      "answer": "Sí, frotar puntualmente con un paño humedecido en vinagre blanco o salmuera concentrada ayuda a retirar el moho superficial sin dañar la corteza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladores-temperatura-humedad-cava-quesos",
+    "mejores-envasadoras-al-vacio-para-quesos",
+    "mejores-ceras-alimentarias-para-recubrir-quesos",
+    "inkbird-itc-308-wifi-termostato-cava-quesos",
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria"
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "id": 259,
+  "slug": "fermentos-danisco-choozit-queseria",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "cuajos-fermentos-cultivos",
+  "title": "Fermentos Danisco Choozit: Guía Completa de Cepas",
+  "metaDescription": "Guía completa de Fermentos Danisco Choozit: comparamos sus modelos reales (Danisco Choozit MA 4001 y Danisco Choozit TA 61) y qué gama elegir en Amazon Esp",
+  "primaryKeyword": "fermentos danisco choozit queso",
+  "secondaryKeywords": [
+    "danisco choozit ma 4001",
+    "danisco choozit ta 61",
+    "danisco choozit pc",
+    "amazon espana",
+    "queseria artesanal"
+  ],
+  "searchIntentSummary": "Página transaccional (brand) optimizada para \"fermentos danisco choozit queso\" con modelos reales de Amazon",
+  "amazonBrandsModels": [
+    "Danisco Choozit MA 4001",
+    "Danisco Choozit TA 61",
+    "Danisco Choozit PC",
+    "Danisco Choozit PR"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "9 min de lectura",
+  "wordCount": 1460,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La gama Danisco Choozit (IFF) es el estándar profesional de fermentos lácticos liofilizados de inoculación directa (DVI). El Choozit MA 4001 cubre quesos semicurados, cheddar y pastas prensadas mesófilas; el TA 61 es el termófilo clásico para mozzarella, provolone y quesos alpinos cocidos; el Choozit PC desarrolla la corteza enmohecida de Brie y Camembert, y el PR aporta el veteado azul en Roquefort o Stilton.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de las cepas clave Danisco Choozit",
+    "headers": [
+      "Cepa Danisco Choozit",
+      "Rango térmico",
+      "Microorganismos principales",
+      "Estilos de queso",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Danisco Choozit MA 4001",
+        "Mesófilo + apoyo termófilo (30-38 °C)",
+        "L. lactis, L. cremoris, S. thermophilus",
+        "Cheddar, Gouda, Manchego, Jack",
+        "12 € - 22 €"
+      ],
+      [
+        "Danisco Choozit TA 61",
+        "Termófilo puro (36-48 °C)",
+        "Streptococcus thermophilus",
+        "Mozzarella, Provolone, Parmesano, Emmental",
+        "12 € - 22 €"
+      ],
+      [
+        "Danisco Choozit PC",
+        "Afinado superficial (10-14 °C)",
+        "Penicillium candidum",
+        "Camembert, Brie, Coulommiers, cabra",
+        "14 € - 25 €"
+      ],
+      [
+        "Danisco Choozit PR",
+        "Afinado interno (8-12 °C)",
+        "Penicillium roqueforti",
+        "Roquefort, Cabrales, Gorgonzola, Stilton",
+        "14 € - 25 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Danisco Choozit MA 4001",
+      "badge": "Todo terreno",
+      "bestFor": "Quesos semicurados y curados prensados, cheddar, colby y pastas semiblandas",
+      "priceRange": "12 € - 22 €",
+      "keySpecs": [
+        "Formato DVI liofilizado en sobre de 5 DCU (para 50-100 L)",
+        "Cultivo mixto mesófilo (Lactococcus) con soporte termófilo",
+        "Sin producción excesiva de gas (pasta cerrada)"
+      ],
+      "pros": [
+        "Curva de acidificación muy predecible y resistente a fagos",
+        "Soporta cocciones de cuajada hasta 38 °C - 40 °C sin morir",
+        "Aporta sabor mantecoso y limpio sin amargor"
+      ],
+      "cons": [
+        "No produce ojos grandes tipo Emmental o Gouda holandés",
+        "Requiere balanza de 0,01 g para lotes de 10 litros"
+      ],
+      "analysis": "El Danisco Choozit MA 4001 es probablemente el sobre más versátil que puedes tener en el congelador si elaboras quesos prensados. Su formulación combina cepas homofermentativas de Lactococcus lactis subsp. lactis y cremoris junto con Lactococcus lactis biovar. diacetylactis y una pequeña fracción de Streptococcus thermophilus. Esa combinación tiene un motivo técnico muy claro: en quesos donde se lava o calienta la cuajada hasta 38 °C - 40 °C (como cheddar, manchego o tomme semiduro), las bacterias mesófilas puras se ralentizan, pero el apoyo termófilo toma el relevo para completar la bajada de pH hasta 5,20 durante el prensado. El resultado son quesos de textura elástica, pasta cerrada sin ojos indeseados y una maduración aromática equilibrada.",
+      "queryES": "Danisco Choozit MA 4001 fermento queso",
+      "queryUS": "Danisco Choozit MA 4001 mesophilic culture"
+    },
+    {
+      "name": "Danisco Choozit TA 61",
+      "badge": "Pastas hiladas y cocidas",
+      "bestFor": "Mozzarella tradicional, provolone, scamorza, parmesano y quesos de alta cocción",
+      "priceRange": "12 € - 22 €",
+      "keySpecs": [
+        "Cultivo termófilo puro de Streptococcus thermophilus",
+        "Óptimo entre 38 °C y 46 °C (resiste escaldados a 52 °C)",
+        "Sobre de 25 DCU o 50 DCU para múltiples lotes"
+      ],
+      "pros": [
+        "Acidificación rápida y limpia ideal para pasta filata",
+        "Soporta temperaturas de cocción imposibles para mesófilos",
+        "Aporta dulzor láctico y elasticidad en hilado"
+      ],
+      "cons": [
+        "Muy lento por debajo de 32 °C",
+        "Para quesos alpinos largos conviene combinarlo con Lactobacillus"
+      ],
+      "analysis": "Cuando elaboras mozzarella fermentada tradicional (sin ácido cítrico), provolone o quesos de pasta cocida donde el grano se lleva hasta 48 °C - 53 °C, un cultivo mesófilo muere por choque térmico. El Danisco Choozit TA 61 está compuesto exclusivamente por cepas seleccionadas de Streptococcus thermophilus capaces de multiplicarse con vigor entre 38 °C y 45 °C y sobrevivir a escaldados exigentes. En pasta hilada, su principal ventaja es la velocidad y regularidad con la que lleva la cuajada desde pH 6,5 hasta la ventana de hilado (pH 5,15 - 5,25) en unas 3 a 4 horas a temperatura tibia, generando una pasta fibrosa, brillante y con aroma lácteo auténtico imposible de imitar con acidificación química.",
+      "queryES": "Danisco Choozit TA 61 fermento termófilo",
+      "queryUS": "Danisco Choozit TA 61 thermophilic culture"
+    },
+    {
+      "name": "Danisco Choozit PC",
+      "badge": "Corteza enmohecida",
+      "bestFor": "Desarrollar el velo blanco aterciopelado de Camembert, Brie y rulos de cabra",
+      "priceRange": "14 € - 25 €",
+      "keySpecs": [
+        "Cultivo secundario puro de Penicillium candidum",
+        "Dosis mínima directa en leche o pulverizado en corteza",
+        "Actividad proteolítica y lipolítica equilibrada"
+      ],
+      "pros": [
+        "Cobertura blanca densa y uniforme en 7-10 días en cámara",
+        "Reduce el riesgo de sabores amoniacales prematuros",
+        "Un solo sobre rinde para cientos de litros"
+      ],
+      "cons": [
+        "No acidifica la leche por sí solo: exige cultivo láctico base",
+        "Sensible a exceso de sal o humedad estancada"
+      ],
+      "analysis": "El Danisco Choozit PC es un cultivo secundario (no acidificante) formado por esporas seleccionadas de Penicillium candidum. Su función en quesos tipo Brie, Camembert o Sainte-Maure consiste en colonizar la superficie del queso una vez salado y oreando en cámara a 11 °C - 13 °C con 90 % de humedad relativa. Conforme crece el micelio blanco aterciopelado, consume ácido láctico de la corteza elevando el pH superficial, lo que desencadena la proteólisis que vuelve el interior cremoso y fundente desde fuera hacia dentro. Se utiliza siempre acompañado de un fermento primario mesófilo (como MA 11 o MA 4001) y, opcionalmente, una pizca de Geotrichum candidum para evitar que la piel del queso se despegue.",
+      "queryES": "Danisco Choozit PC Penicillium candidum",
+      "queryUS": "Danisco Choozit PC Penicillium candidum"
+    },
+    {
+      "name": "Danisco Choozit PR",
+      "badge": "Quesos azules",
+      "bestFor": "Quesos veteados internos tipo Roquefort, Gorgonzola, Cabrales o Stilton",
+      "priceRange": "14 € - 25 €",
+      "keySpecs": [
+        "Esporas seleccionadas de Penicillium roqueforti",
+        "Disponible en cepas de crecimiento rápido o aromático suave",
+        "Sobres sellados en aluminio de larga estabilidad en frío"
+      ],
+      "pros": [
+        "Veteado azul-verdoso intenso tras el pinchado de la pasta",
+        "Tolera concentraciones de sal superiores al 3,5 %",
+        "Aporta notas características de metilcetonas sin picor excesivo"
+      ],
+      "cons": [
+        "Sus esporas contaminan fácilmente otros quesos del obrador",
+        "Exige aguja de pinchado para oxigenar el interior"
+      ],
+      "analysis": "El Danisco Choozit PR contiene esporas puras de Penicillium roqueforti destinadas a inocularse directamente en la cuba junto al fermento primario antes de añadir el cuajo. A diferencia de otros mohos, P. roqueforti tolera ambientes con muy poco oxígeno y concentraciones elevadas de sal, pero necesita que pinches el queso con agujas inoxidables tras unos días de salado para que entre aire por los canales y germine el característico veteado azul verdoso. Su actividad lipolítica desdobla las grasas lácteas en ácidos grasos libres y metilcetonas responsables del aroma inconfundible de los quesos azules. Eso sí: manipúlalo con extremo cuidado y madura estos quesos en una caja o cámara separada para no sembrar esporas azules en tus pastas prensadas.",
+      "queryES": "Danisco Choozit PR Penicillium roqueforti",
+      "queryUS": "Danisco Choozit PR Penicillium roqueforti"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significan-siglas-danisco-choozit",
+      "heading": "Cómo descifrar las siglas y números de Danisco Choozit (MA, TA, PC, PR)",
+      "level": 2,
+      "paragraphs": [
+        "La nomenclatura de Danisco Choozit sigue una lógica clara que te permite saber qué bacterias contiene cada sobre antes de abrirlo. Las siglas MA identifican mezclas mesófilas aromáticas o ácidas (entre 22 °C y 36 °C); TA designa cultivos termófilos de Streptococcus thermophilus (de 38 °C a 48 °C); y TM combina mesófilos con termófilos.",
+        "Por su parte, los cultivos de afinado llevan dos letras descriptivas: PC para Penicillium candidum (moho blanco de superficie), PR para Penicillium roqueforti (moho azul interno) y GEO para Geotrichum candidum."
+      ]
+    },
+    {
+      "id": "como-leer-unidades-dcu-dosificacion",
+      "heading": "Qué son las unidades DCU y cómo dosificar en lotes pequeños",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los fermentos caseros genéricos que dicen 'un sobre para 5 litros', los sobres Danisco Choozit se venden por unidades de actividad estandarizadas llamadas DCU (Danisco Culture Units). Un sobre pequeño de 5 DCU equivale normalmente a inocular entre 50 y 100 litros de leche en quesos de pasta prensada.",
+        "Para trabajar con 10 litros en casa sin desperdiciar el resto del sobre, pesa el contenido total en una balanza de 0,01 g o 0,001 g, calcula la fracción proporcional y congela de inmediato el remanente bien sellado."
+      ]
+    },
+    {
+      "id": "hidratacion-y-siembra-directa-cuba",
+      "heading": "Buenas prácticas al sembrar cultivos DVI en la cuba",
+      "level": 2,
+      "paragraphs": [
+        "Los fermentos Choozit son DVI (Direct Vat Inoculation), lo que significa que no requieren preparar un fermento madre el día anterior. Para obtener la máxima viabilidad bacteriana:"
+      ],
+      "bullets": [
+        "Espolvorea el polvo directamente sobre la leche ya atemperada a la temperatura de maduración (nunca sobre leche helada a 4 °C).",
+        "Deja reposar el polvo flotando 2 o 3 minutos sobre la superficie para que las células liofilizadas se rehidraten suavemente antes de remover.",
+        "Agita de arriba abajo durante 60 segundos con movimientos suaves para distribuir sin incorporar espuma excesiva.",
+        "Respeta el tiempo de pre-maduración (30 a 45 minutos) antes de añadir el cuajo para que las bacterias despierten de la latencia."
+      ]
+    },
+    {
+      "id": "conservacion-cadena-frio-choozit",
+      "heading": "Conservación en congelador y vida útil real",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los sobres vienen liofilizados para resistir unos días a temperatura ambiente durante el transporte postal, su almacenamiento definitivo debe hacerse en congelador a -18 °C.",
+        "Evita guardarlos en la puerta del congelador donde sufren oscilaciones térmicas cada vez que abres; colócalos dentro de un táper hermético con un sobrecito desecante de gel de sílice en el cajón más frío."
+      ],
+      "callout": {
+        "label": "Error habitual con PC y PR",
+        "text": "Nunca sustituyas un fermento láctico primario (MA o TA) por Penicillium candidum (PC) o roqueforti (PR). Los mohos no acidifican la leche y sin acidez láctica previa la cuajada se echará a perder."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo combinar tu pedido de fermentos Danisco Choozit",
+    "paragraphs": [
+      "Si estás montando tu despensa quesera por primera vez, la combinación más rentable es adquirir un sobre de Danisco Choozit MA 4001 y otro de TA 61. Con esas dos referencias cubres el 80 % de los quesos del mundo: desde queso fresco láctico, feta, cheddar, gouda y manchego con el MA 4001, hasta mozzarella tradicional, provolone y pastas cocidas con el TA 61.",
+      "Solo da el salto a los cultivos secundarios Danisco Choozit PC o PR cuando ya controles la higiene básica del obrador y dispongas de cajas o minicámaras separadas a 10 °C - 13 °C con higrómetro, ya que los mohos requieren gestión estricta de humedad y ventilación para madurar sin defectos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuánto dura un sobre de Danisco Choozit si llega sin hielo en el envío?",
+      "answer": "Los cultivos liofilizados de Danisco están diseñados para tolerar hasta 10-14 días a temperatura ambiente moderada durante el transporte sin pérdida apreciable de viabilidad; basta meterlos al congelador en cuanto lleguen."
+    },
+    {
+      "question": "¿Puedo usar MA 4001 para hacer queso fresco tipo Burgos o queso de cabra?",
+      "answer": "Para queso fresco con cuajo apenas aporta acidez si desmoldas rápido, pero en quesos de cabra lácticos o semiblandos funciona muy bien aportando notas suaves a mantequilla."
+    },
+    {
+      "question": "¿Se puede mezclar Choozit TA 61 con MA 4001 en la misma cuba?",
+      "answer": "Sí, de hecho algunos quesos de pasta semicocida (como ciertos tomme o quesos de mezcla) utilizan ambos para tener arranque mesófilo temprano y continuidad termófila durante el calentamiento."
+    },
+    {
+      "question": "¿Los fermentos Choozit son aptos para dietas vegetarianas?",
+      "answer": "Son cultivos bacterianos y fúngicos puros; verifica en el lote concreto que el medio de cultivo crioprotector no contenga trazas animales si sigues certificación vegana estricta, aunque habitualmente son aptos para vegetarianos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuajos-para-hacer-queso",
+    "mejores-fermentos-lacticos-cultivos-queseria",
+    "cuajo-liquido-nievi-analisis-dosis",
+    "cuajo-chr-hansen-chy-max-queseria",
+    "molde-queso-manchego-pleita-con-tapa"
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": 48,
+  "slug": "tecnica-lavado-cuajada-agua-caliente-gouda-edam",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ollas-telas-utensilios-cuajada",
+  "title": "Lavado de Cuajada con Agua Caliente: Técnica Gouda y Colby",
+  "metaDescription": "Guía práctica paso a paso sobre lavado de cuajada agua caliente gouda: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomen",
+  "primaryKeyword": "lavado de cuajada agua caliente gouda",
+  "secondaryKeywords": [
+    "lavado de cuajada agua caliente gouda",
+    "olla acero inoxidable lacor 15l",
+    "thermopro tp17",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"lavado de cuajada agua caliente gouda\"",
+  "amazonBrandsModels": [
+    "Olla Acero Inoxidable Lacor 15L",
+    "ThermoPro TP17"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "10 % - 11.5 % (pasta dulce y elástica)",
+    "phTarget": "Frena caída en pH 5.30 - 5.50",
+    "agingTemp": "Agua de lavado a 55 °C - 65 °C sin cloro",
+    "milkType": "Vaca entera o semidesnatada",
+    "pressForce": "Prensado suave-medio tras el lavado"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El lavado de cuajada consiste en retirar entre un 25 % y un 40 % del lactosuero tras cortar el coágulo y sustituirlo lentamente por agua caliente sin cloro (55 °C - 65 °C) hasta subir la cuba a 37 °C - 38 °C. Esta técnica reduce la lactosa disponible por ósmosis, evita que el pH caiga por debajo de 5,3 y logra quesos dulces, flexibles y fundentes como Gouda, Edam, Havarti o Colby.",
+  "products": [
+    {
+      "name": "Olla Acero Inoxidable Lacor 15L",
+      "badge": "Cuba ideal",
+      "bestFor": "Lotes de 10-12 L con margen superior para añadir agua caliente de lavado",
+      "priceRange": "55 € - 78 €",
+      "keySpecs": [
+        "Acero inoxidable 18/10 con fondo termodifusor sándwich apto inducción",
+        "Capacidad útil de 15 litros con asas remachadas robustas",
+        "Marcado interior o dimensiones amplias para retirar suero con cazo"
+      ],
+      "pros": [
+        "Mantiene la temperatura estable durante los 30 minutos de lavado",
+        "Fondo grueso que evita quemar granos si se da un golpe de calor",
+        "Fácil higienización frente a piedra de leche"
+      ],
+      "cons": [
+        "No lleva grifo de vaciado (se retira el suero con cazo y colador)",
+        "Para lotes de 20 L se queda justa al incorporar agua"
+      ],
+      "analysis": "En el lavado de cuajada, la cuba debe tener suficiente espacio libre y buena estabilidad térmica. Una olla Lacor de 15 litros trabajando con 10 litros de leche permite retirar 3 litros de lactosuero con un cazo apoyado sobre un colador fino y verter el agua a 60 °C de forma gradual sin riesgo de desbordamiento. Su fondo difusor evita diferencias bruscas de temperatura mientras los granos se hidratan y se contraen suavemente.",
+      "queryES": "Olla Acero Inoxidable Lacor 15L",
+      "queryUS": "Stainless Steel Stockpot 16 Quart Heavy Bottom"
+    },
+    {
+      "name": "ThermoPro TP17",
+      "badge": "Doble sonda",
+      "bestFor": "Vigilar a la vez la temperatura de la cuba y la del agua caliente de lavado",
+      "priceRange": "22 € - 30 €",
+      "keySpecs": [
+        "Dos sondas inoxidables independientes con lectura simultánea en pantalla",
+        "Alarma programable al alcanzar 38 °C en la cuba o 60 °C en el hervidor",
+        "Cable trenzado resistente al vapor y soporte magnético"
+      ],
+      "pros": [
+        "Controlas la olla de leche y el cazo de agua caliente en un solo vistazo",
+        "Evita quemar las bacterias mesófilas por verter agua demasiado caliente",
+        "Temporizador integrado para controlar los 20 min de agitación"
+      ],
+      "cons": [
+        "No es sumergible la carcasa principal (solo las sondas metálicas)",
+        "Conviene secar bien los cables tras cada uso"
+      ],
+      "analysis": "Durante un lavado de cuajada tienes dos recipientes críticos a distintas temperaturas: la cuba con granos que debe subir despacio de 31 °C a 38 °C, y la olla auxiliar con agua sin cloro a 58 °C - 62 °C. El ThermoPro TP17 con doble sonda permite dejar una punta en cada recipiente y detener el vertido en el grado exacto sin ir lavando y cambiando un solo termómetro de mano.",
+      "queryES": "ThermoPro TP17 Termómetro Doble Sonda",
+      "queryUS": "ThermoPro TP17 Dual Probe Thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanismo-bioquimico-del-lavado",
+      "heading": "Qué ocurre dentro del grano al lavar la cuajada con agua caliente",
+      "level": 2,
+      "paragraphs": [
+        "Cuando cortas la cuajada, cada grano contiene lactosuero rico en lactosa en su interior. Si no lavas la cuajada, los fermentos mesófilos seguirán consumiendo esa lactosa dentro de la prensa durante horas, bajando el pH hacia 5,0 - 5,1 y disolviendo demasiado calcio de la caseína (como ocurre en el Cheddar o el Feta).",
+        "Al retirar una parte del suero y añadir agua pura caliente, creas un gradiente osmótico: la lactosa sale desde el interior del grano hacia el agua externa diluida. Al mismo tiempo, el calor suave (37 °C - 38 °C) contrae moderadamente el grano para expulsar humedad libre sin destruir las bacterias lácticas, deteniendo la caída de pH en la ventana dulce de 5,30 a 5,50."
+      ]
+    },
+    {
+      "id": "reglas-oro-temperatura-y-velocidad",
+      "heading": "Reglas de oro: temperatura del agua, ritmo de vertido y ausencia de cloro",
+      "level": 2,
+      "paragraphs": [
+        "El lavado de cuajada es una técnica sencilla, pero falla si se cometen errores de temperatura o calidad del agua:"
+      ],
+      "bullets": [
+        "Usa siempre agua sin cloro: el cloro del grifo mata el fermento mesófilo al instante. Emplea agua mineral embotellada o agua hervida previamente.",
+        "Temperatura del agua entre 55 °C y 65 °C: si usas agua hirviendo (>80 °C) sobre los granos, sellarás una película dura alrededor de cada cubo y matarás las bacterias que dan aroma.",
+        "Vertido lento en 10 a 15 minutos: añade el agua en hilo fino por el borde mientras remueves suavemente, subiendo la cuba a razón de 1 °C cada 2 o 3 minutos.",
+        "Colador para retirar el suero: hunde un colador de malla fina en el suero y saca el líquido desde dentro con un cazo para no arrastrar granos de cuajada."
+      ],
+      "callout": {
+        "label": "Diferencia entre Gouda y Colby",
+        "text": "En el Gouda se lava con agua caliente a 60 °C para subir la temperatura hasta 37 °C - 38 °C. En el Colby americano se suele retirar suero y lavar con agua más fría (18 °C - 24 °C) para bajar a 26 °C y lograr una pasta aún más húmeda y abierta."
+      }
+    },
+    {
+      "id": "tabla-porcentajes-lavado-por-queso",
+      "heading": "Tabla técnica: porcentaje de suero retirado y agua añadida según variedad",
+      "level": 2,
+      "paragraphs": [
+        "Ajustando el porcentaje de lavado controlas con precisión el dulzor, la elasticidad y la humedad final de la pasta:"
+      ],
+      "table": {
+        "caption": "Parámetros de lavado de cuajada para 10 litros de leche",
+        "headers": [
+          "Estilo de queso",
+          "Suero retirado",
+          "Agua añadida (temp.)",
+          "Temp. final / pH objetivo"
+        ],
+        "rows": [
+          [
+            "Gouda joven / clásico",
+            "30 % - 35 % (3 - 3,5 L)",
+            "2,5 - 3 L a 60 °C",
+            "37 °C - 38 °C / pH 5,35"
+          ],
+          [
+            "Edam (semidesnatada)",
+            "30 % (3 L)",
+            "2,5 L a 58 °C",
+            "36 °C - 37 °C / pH 5,35"
+          ],
+          [
+            "Havarti / Tilsit suave",
+            "25 % (2,5 L)",
+            "2,0 L a 55 °C",
+            "35 °C - 36 °C / pH 5,40"
+          ],
+          [
+            "Colby (lavado frío)",
+            "35 % (3,5 L)",
+            "3,0 L a 20 °C",
+            "26 °C - 28 °C / pH 5,45"
+          ],
+          [
+            "Maasdam / Leerdammer",
+            "40 % (4 L)",
+            "3,0 L a 60 °C",
+            "37 °C / pH 5,45 (ojos)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-saber-cuando-parar-agitacion",
+      "heading": "Cómo saber cuándo terminar la agitación tras el lavado",
+      "level": 2,
+      "paragraphs": [
+        "Tras alcanzar los 37 °C - 38 °C con la adición de agua caliente, sigue removiendo con suavidad otros 15 a 25 minutos para que el grano termine de equilibrar su humedad interna. Para comprobar el punto exacto, toma un puñado de granos bajo el suero y apriétalos suavemente en la palma.",
+        "Deben unirse formando una bola elástica cohesiva que mantiene su forma al abrir la mano, pero que al frotarla con el pulgar vuelve a separarse en granos individuales sin quedar pastosa. En ese momento deja asentar la cuajada 10 minutos en el fondo antes de moldear."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer ricotta o requesón con el suero que retiré antes de lavar?",
+      "answer": "Sí, ese primer suero retirado antes de añadir agua está puro, concentrado y sin diluir. Es excelente para calentarlo a 90 °C y sacar ricotta o requesón."
+    },
+    {
+      "question": "¿Qué pasa si lavo la cuajada con demasiada agua (>50 %)?",
+      "answer": "Eliminarás casi toda la lactosa y el queso no alcanzará suficiente acidez (pH > 5,65), quedando insípido, excesivamente blando y con riesgo de crecimiento de bacterias indeseadas durante la maduración."
+    },
+    {
+      "question": "¿Por qué se hace el lavado en dos tandas en algunas recetas de Gouda?",
+      "answer": "Dividir el lavado en dos pasos (por ejemplo 2 L + 1,5 L) permite controlar mejor la subida gradual de temperatura y dar tiempo a que la lactosa salga por difusión sin sellar el exterior del grano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ollas-acero-inoxidable-para-hacer-queso",
+    "mejores-telas-de-queseria-gasas-muselina",
+    "olla-acero-inoxidable-lacor-15-litros-queseria",
+    "olla-electrica-termostato-weck-wat-24a-leche",
+    "mejores-fermentos-lacticos-cultivos-queseria"
+  ]
+}

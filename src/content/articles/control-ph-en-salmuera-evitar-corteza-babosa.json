@@ -1,0 +1,193 @@
+{
+  "id": 224,
+  "slug": "control-ph-en-salmuera-evitar-corteza-babosa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-ph",
+  "title": "Control de pH y Calcio en la Salmuera para Evitar Corteza Babosa",
+  "metaDescription": "Guía práctica paso a paso sobre ph salmuera queso corteza babosa: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado ",
+  "primaryKeyword": "ph salmuera queso corteza babosa",
+  "secondaryKeywords": [
+    "ph salmuera queso corteza babosa",
+    "apera ph60s",
+    "cloruro de calcio 33%",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"ph salmuera queso corteza babosa\"",
+  "amazonBrandsModels": [
+    "Apera PH60S",
+    "Cloruro de Calcio 33%"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Salmuera 18 % - 22 % NaCl",
+    "phTarget": "5.1 - 5.4 (igualar al queso)",
+    "agingTemp": "Baño frío 10 °C - 13 °C",
+    "milkType": "Vaca, oveja o cabra",
+    "pressForce": "Calcio 0,1 % - 0,2 % CaCl2"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar la corteza babosa o resbaladiza al salar en salmuera, debes igualar el pH y el calcio del baño con los del queso antes de sumergirlo: ajusta el pH de la salmuera fresca entre 5,1 y 5,4 (con ácido láctico, cítrico o vinagre blanco) usando un medidor fiable como el Apera PH60S, añade entre 1 y 2 ml de cloruro de calcio al 33 % por litro de agua y mantén el baño frío entre 10 °C y 13 °C.",
+  "products": [
+    {
+      "name": "Apera PH60S",
+      "badge": "Control exacto",
+      "bestFor": "Medir el pH tanto del queso antes de salar como del baño de salmuera",
+      "priceRange": "135 € - 165 €",
+      "keySpecs": [
+        "Sonda de lanza LabSen 753 apta para pasta de queso y líquidos salinos",
+        "Compensación Automática de Temperatura (ATC) y precisión ±0,01 pH",
+        "Cuerpo estanco IP67 resistente a salpicaduras de salmuera"
+      ],
+      "pros": [
+        "Mide el pH interno del queso al salir de prensa para igualar la salmuera",
+        "Resiste soluciones salinas sin taponarse con restos de suero",
+        "Lectura estable en segundos incluso a 10 °C"
+      ],
+      "cons": [
+        "Hay que aclarar bien la sonda con agua dulce tras medir salmuera",
+        "Requiere almacenamiento en solución KCl 3M"
+      ],
+      "analysis": "La única forma de saber con certeza si tu salmuera fresca está en equilibrio químico con el queso es medir ambos. El Apera PH60S te permite pinchar primero la pieza recién salida de la prensa (que normalmente habrá bajado a pH 5,15 - 5,35) y después medir la salmuera recién preparada con agua mineral o del grifo (que suele tener pH neutro entre 7,0 y 7,8). Viendo la diferencia exacta en pantalla, puedes ir añadiendo gotas de ácido láctico o vinagre hasta clavar la salmuera en el mismo rango de 5,20, evitando el choque osmótico que disuelve la caseína superficial y vuelve la piel babosa.",
+      "queryES": "Apera Instruments PH60S",
+      "queryUS": "Apera Instruments PH60S Spear pH Tester"
+    },
+    {
+      "name": "Cloruro de Calcio 33%",
+      "badge": "Firmeza de corteza",
+      "bestFor": "Restituir el calcio de la salmuera nueva para que no solubilice la proteína",
+      "priceRange": "9 € - 15 €",
+      "keySpecs": [
+        "Solución alimentaria al 33 % de pureza lista para dosificar en gotas",
+        "Dosis en salmuera nueva: 1,5 - 2,5 ml por cada litro de agua",
+        "Válido también para reforzar leche pasteurizada en cuba"
+      ],
+      "pros": [
+        "Evita que el sodio de la salmuera desplace al calcio de la corteza",
+        "Mantiene la piel del queso firme, seca y elástica tras el baño",
+        "Frasco económico que dura decenas de salmueras y lotes"
+      ],
+      "cons": [
+        "Excederse en la dosis puede aportar un ligero amargor superficial",
+        "No corrige por sí solo una salmuera con pH alcalino (7,5+)"
+      ],
+      "analysis": "Cuando preparas una salmuera nueva solo con agua y sal marina (NaCl), el baño está cargado de iones sodio pero tiene cero calcio disuelto. Al sumergir el queso, se produce un intercambio iónico inmediato: los iones sodio entran en la corteza y expulsan los iones calcio que mantienen unida la red de paracaseinato cálcico. Sin ese calcio estructural, la proteína exterior se hidrata en exceso y forma una capa gelatinosa y resbaladiza. Añadir Cloruro de Calcio 33 % a razón de 1,5 a 2,5 ml por litro de salmuera nueva equilibra la presión de calcio desde el primer lote.",
+      "queryES": "Cloruro de Calcio Alimentario 33% Queso",
+      "queryUS": "Calcium Chloride 33% Cheesemaking"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bioquimica-de-la-corteza-babosa",
+      "heading": "Por qué aparece la corteza babosa en salmueras nuevas",
+      "level": 2,
+      "paragraphs": [
+        "Es una escena clásica al empezar a hacer quesos curados o Feta en casa: sacas un bloque firme de la prensa, lo metes en tu salmuera recién hecha y a las pocas horas notas que la superficie está resbaladiza, blanda y suelta una película lechosa al tocarla.",
+        "La causa es puramente físico-química. Una salmuera recién preparada con agua neutra o ligeramente alcalina (pH 7,2 - 7,8) y sin calcio disuelto ataca la superficie del queso (que está a pH 5,2 y rica en calcio). El pH alto y el exceso de sodio rompen los puentes de calcio de la caseína exterior, solubilizando la corteza en una baba proteica."
+      ]
+    },
+    {
+      "id": "como-ajustar-salmuera-nueva-paso-a-paso",
+      "heading": "Protocolo paso a paso para equilibrar una salmuera nueva",
+      "level": 2,
+      "paragraphs": [
+        "Antes de sumergir tu primer queso en una salmuera recién hecha (especialmente en Feta, Gouda, Mozzarella o Manchego), prepara el baño con estos cuatro ajustes:"
+      ],
+      "bullets": [
+        "Disuelve entre 180 g y 220 g de sal marina sin yodo por cada litro de agua sin cloro (para lograr 18 % - 20 % en peso, o 10 % - 12 % si es salmuera de conservación de Feta).",
+        "Añade entre 1,5 ml y 2,5 ml de Cloruro de Calcio al 33 % por cada litro de salmuera y mezcla bien.",
+        "Mide el pH con tu pHmetro y ve añadiendo gotas de vinagre blanco de alcohol, ácido cítrico disuelto o ácido láctico alimentario hasta situarlo entre pH 5,1 y 5,4.",
+        "Enfría la salmuera entre 10 °C y 13 °C antes de introducir el queso; una salmuera tibia (> 18 °C) acelera el ablandamiento de la piel."
+      ]
+    },
+    {
+      "id": "tabla-tecnica-equilibrio-salmuera",
+      "heading": "Tabla técnica de diagnóstico de problemas en salmuera",
+      "level": 2,
+      "paragraphs": [
+        "Identifica rápidamente qué parámetro falló según el síntoma que presenta la corteza."
+      ],
+      "table": {
+        "caption": "Diagnóstico y solución de defectos en salado por salmuera",
+        "headers": [
+          "Síntoma en el queso",
+          "Causa química probable",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "Corteza babosa y blanca",
+            "pH salmuera > 6,0 y falta de calcio",
+            "Ajustar a pH 5,2 + añadir CaCl2 33 %"
+          ],
+          [
+            "Piel hinchada y blanda",
+            "Salinidad baja (< 12 %) o baño tibio",
+            "Subir sal al 18-20 % y enfriar a 11 °C"
+          ],
+          [
+            "Corteza demasiado dura/seca",
+            "pH del baño muy bajo (< 4,6)",
+            "Diluir ligeramente o renovar salmuera"
+          ],
+          [
+            "Olor agrio o película en baño",
+            "Contaminación por suero en baño viejo",
+            "Hervir, filtrar, enfriar y reajustar pH"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mantenimiento-de-salmuera-reutilizable",
+      "heading": "Cómo mantener viva una salmuera durante meses sin que se estropee",
+      "level": 2,
+      "paragraphs": [
+        "Una vez equilibrada en calcio y pH, una salmuera al 20 % mejora con los primeros usos porque el propio queso le cede minerales y ácido láctico natural. Sin embargo, con los meses acumula proteínas y levaduras tolerantes a la sal.",
+        "Guárdala siempre tapada en nevera o cava fría (4 °C - 12 °C). Si empieza a enturbiarse o formar nata superficial, fíltrala por una gasa fina, llévala a ebullición 10 minutos para esterilizarla, retira la espuma proteica coagulada, deja enfriar por completo y vuelve a comprobar salinidad (pesasales Baumé) y pH."
+      ],
+      "callout": {
+        "label": "Por qué salar en salmuera fría",
+        "text": "Si metes un queso aún caliente (30 °C) en una salmuera a 22 °C, las bacterias siguen produciendo ácido y la grasa superficial funde. Deja templar el queso 1 hora y usa salmuera a 10 °C - 13 °C."
+      }
+    },
+    {
+      "id": "excepcion-de-quesos-de-corteza-lavada",
+      "heading": "Diferencia con la corteza babosa buscada en pastas lavadas",
+      "level": 2,
+      "paragraphs": [
+        "No confundas este defecto en salmuera con el desarrollo controlado de morge en quesos de corteza lavada (Taleggio, Époisses), donde se frota la piel en cava con una salmuera ligera al 3 % - 5 % inoculada con Brevibacterium linens días después del salado principal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar el suero de la propia elaboración para hacer la salmuera?",
+      "answer": "Sí, es un truco excelente en quesería artesanal: el lactosuero ya contiene calcio soluble y un pH ácido cercano al del queso. Solo asegúrate de calentarlo a 85 °C para eliminar bacterias no deseadas, filtrarlo si precipita algo de requesón, enfriarlo y añadir la sal."
+    },
+    {
+      "question": "¿Qué ácido es mejor para bajar el pH de la salmuera: vinagre o ácido láctico?",
+      "answer": "El ácido láctico alimentario es el más neutro porque es el mismo ácido natural del queso. En casa, el vinagre blanco destilado funciona muy bien y no deja sabor perceptible al enjuagar u orear la pieza."
+    },
+    {
+      "question": "¿Cuántas veces se puede reutilizar una salmuera al 20 %?",
+      "answer": "Con mantenimiento en frío, reposición de sal tras cada uso y filtrado/hervido ocasional, una salmuera al 20 % puede reutilizarse perfectamente durante 6 a 12 meses."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-ph-para-queso-alimentos",
+    "mejores-termometros-para-leche-y-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso",
+    "apera-ph60s-z-bluetooth-zentest-analisis",
+    "lekue-cheese-maker-opiniones-analisis"
+  ]
+}

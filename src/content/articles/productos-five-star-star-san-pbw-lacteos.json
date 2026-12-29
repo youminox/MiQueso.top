@@ -1,0 +1,218 @@
+{
+  "id": 267,
+  "slug": "productos-five-star-star-san-pbw-lacteos",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "higiene-limpieza-emprendimiento-quesero",
+  "title": "Five Star Chemicals en Quesería: Star San vs PBW",
+  "metaDescription": "Guía completa de Five Star Chemicals en Quesería: comparamos sus modelos reales (Star San Five Star y PBW Five Star) y qué gama elegir en Amazon España y U",
+  "primaryKeyword": "five star chemicals star san pbw queseria",
+  "secondaryKeywords": [
+    "star san five star",
+    "pbw five star",
+    "saniclean five star",
+    "amazon espana",
+    "queseria artesanal"
+  ],
+  "searchIntentSummary": "Página transaccional (brand) optimizada para \"five star chemicals star san pbw queseria\" con modelos reales de Amazon",
+  "amazonBrandsModels": [
+    "Star San Five Star",
+    "PBW Five Star",
+    "Saniclean Five Star"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-11",
+  "publishedAt": "2027-04-11",
+  "updatedAt": "2027-04-11",
+  "readTime": "8 min de lectura",
+  "wordCount": 1410,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En quesería artesanal, PBW y Star San de Five Star Chemicals no compiten entre sí, sino que forman un protocolo secuencial de dos pasos: PBW (Powdered Brewery Wash) es el detergente alcalino oxigenado que disuelve grasa láctea y proteína adherida, mientras que Star San es el desinfectante ácido sin aclarado que elimina bacterias en 60 segundos y previene la piedra de leche. Saniclean sustituye a Star San en bombas y circuitos CIP sin espuma.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de productos Five Star Chemicals para obrador lácteo",
+    "headers": [
+      "Producto Five Star",
+      "Naturaleza química",
+      "Función principal en quesería",
+      "Requiere aclarado",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Star San Five Star",
+        "Ácido fosfórico + DDBSA (espumante)",
+        "Desinfección rápida previa al uso",
+        "No (en dilución correcta)",
+        "18 € - 32 €"
+      ],
+      [
+        "PBW Five Star",
+        "Detergente alcalino oxigenado",
+        "Limpieza profunda de grasa y caseína",
+        "Sí (aclarado obligatorio)",
+        "16 € - 28 €"
+      ],
+      [
+        "Saniclean Five Star",
+        "Ácido fosfórico + sulfónico (baja espuma)",
+        "Desinfección CIP, bombas y tuberías",
+        "No (en dilución correcta)",
+        "20 € - 35 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Star San Five Star",
+      "badge": "Desinfectante sin aclarado",
+      "bestFor": "Desinfectar cubas, termómetros, liras, moldes y manos/superficies justo antes de cuajar",
+      "priceRange": "18 € - 32 €",
+      "keySpecs": [
+        "Base de ácido fosfórico y ácido dodecilbencenosulfónico (DDBSA)",
+        "Dosis estándar de 1,5 ml a 2 ml por litro de agua (1 oz / 5 gal)",
+        "Tiempo de contacto eficaz de solo 60 segundos con pH < 3,0"
+      ],
+      "pros": [
+        "No necesita aclarado final evitando recontaminar con agua del grifo",
+        "Su pH ácido disuelve incipientemente restos minerales de calcio",
+        "Un bote de 473 ml prepara más de 250 litros de solución"
+      ],
+      "cons": [
+        "No limpia grasa ni restos sólidos: exige lavado previo",
+        "Genera bastante espuma si se agita con bomba"
+      ],
+      "analysis": "Importado del mundo cervecero y adoptado masivamente por queserías artesanales de Estados Unidos y Europa, Star San Five Star es el desinfectante más práctico para el momento previo a recibir la leche. Al actuar por acidez extrema (pH inferior a 3,0) mediante ácido fosfórico y un tensioactivo aniónico, destruye bacterias y levaduras en 60 segundos sin dejar olores ni residuos de cloro que inhibirían a tus fermentos lácticos. Además, su espuma actúa como aliada en quesería doméstica: al pulverizarlo sobre el interior de la olla, la lira, las espumaderas o los moldes limpios, la espuma recubre cada rincón durante el minuto de contacto y luego escurre sin necesidad de aclarar. Como regla de oro, nunca sustituyas la limpieza previa por Star San: sobre restos de grasa láctea no desinfecta.",
+      "queryES": "Star San Five Star desinfectante alimentario",
+      "queryUS": "Five Star Star San sanitizer"
+    },
+    {
+      "name": "PBW Five Star",
+      "badge": "Limpiador enzimático-alcalino",
+      "bestFor": "Eliminar película de grasa láctea, caseína quemada y suciedad orgánica tras el desmoldeo",
+      "priceRange": "16 € - 28 €",
+      "keySpecs": [
+        "Detergente alcalino en polvo con oxígeno activo (percarbonato)",
+        "Seguro sobre acero inoxidable 18/10, vidrio y polipropileno",
+        "Dosis habitual de 7 a 15 g por litro en agua tibia (50 °C - 60 °C)"
+      ],
+      "pros": [
+        "Desincrusta restos proteicos de ollas y telas sin frotar con estropajo",
+        "No contiene sosa cáustica libre ni cloro corrosivo",
+        "Ideal para remojar moldes microperforados Anelli Lodi"
+      ],
+      "cons": [
+        "Exige aclarado abundante con agua limpia tras su uso",
+        "Prohibido usarlo sobre aluminio, cobre o teflón gastado"
+      ],
+      "analysis": "El mayor error de higiene en quesería casera es lavar las ollas y moldes con lavavajillas de cocina perfumado, que deja tensioactivos aromáticos y no termina de despegar la proteína incrustada en las microperforaciones. PBW Five Star (Powdered Brewery Wash) fue formulado originalmente para industria alimentaria exigente: combina metasilicato, quelantes de dureza del agua y oxígeno activo que penetran bajo la película de grasa y caseína para despegarla por simple remojo en agua a 55 °C. Sumergir tus moldes ranurados, telas de algodón o sondas metálicas 20 minutos en PBW y aclarar con agua caliente deja el material quirúrgicamente limpio sin rayar el plástico ni atacar el acero inoxidable.",
+      "queryES": "PBW Five Star limpiador alcalino",
+      "queryUS": "Five Star PBW Powdered Brewery Wash"
+    },
+    {
+      "name": "Saniclean Five Star",
+      "badge": "Uso CIP / sin espuma",
+      "bestFor": "Microqueserías que limpian circuitos cerrados, bombas, enfriadores de placas o lavavajillas",
+      "priceRange": "20 € - 35 €",
+      "keySpecs": [
+        "Desinfectante ácido de baja espuma (ácido fosfórico + sulfónico)",
+        "Dosis de 2 ml a 3 ml por litro de agua con pH < 3,0",
+        "Compatible con bombas centrífugas y boquillas de lavado CIP"
+      ],
+      "pros": [
+        "No cavita bombas ni desborda depósitos por exceso de espuma",
+        "Eficacia desincrustante superior frente a piedra de leche leve",
+        "Sin aclarado en condiciones normales de uso"
+      ],
+      "cons": [
+        "Requiere algo más de dosis que Star San (2-3 min de contacto)",
+        "Menos visual en pulverizador manual al no hacer espuma"
+      ],
+      "analysis": "Si alguna vez has intentado hacer recircular Star San con una bomba de trasiego o dentro de una cuba con agitación mecánica, habrás comprobado que la espuma se desborda en cuestión de segundos y hace cavitar el impulsor. Saniclean Five Star ofrece exactamente la misma filosofía ácida sin aclarado y amigable con el acero inoxidable, pero formulada con tensioactivos de espuma ultrabaja. Es la elección correcta en microobradores que utilizan circuitos CIP (Cleaning-In-Place), enfriadores de placas para leche recién ordeñada o lavado por inmersión con bomba de recirculación, además de aportar un ligero efecto ácido desincrustante contra depósitos minerales cálcicos.",
+      "queryES": "Saniclean Five Star desinfectante sin espuma",
+      "queryUS": "Five Star Saniclean low foam sanitizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-limpiar-vs-desinfectar-lacteos",
+      "heading": "Limpiar vs desinfectar en quesería: por qué necesitas ambos pasos",
+      "level": 2,
+      "paragraphs": [
+        "En tecnología láctea existe una máxima innegociable: no se puede desinfectar una superficie sucia. La leche aporta simultáneamente materia orgánica (grasa y caseína) e inorgánica (fosfatos de calcio que forman la temida 'piedra de leche').",
+        "Un detergente alcalino como PBW Five Star rompe las grasas y proteínas adheridas, pero no sustituye a una desinfección microbiológica previa al contacto con leche fresca. Por su parte, Star San o Saniclean eliminan bacterias patógenas y fagos en segundos, pero solo actúan si la superficie ya está libre de suciedad visible."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-pbw-y-star-san",
+      "heading": "Protocolo completo de lavado tras el desmoldeo y antes de cuajar",
+      "level": 2,
+      "paragraphs": [
+        "Sigue este orden lógico para evitar fijar proteínas con calor o neutralizar tus productos:"
+      ],
+      "bullets": [
+        "1. Preaclarado inmediato con agua tibia (35 °C - 40 °C): retira los restos frescos de cuajada y suero sin cocer la proteína con agua hirviendo.",
+        "2. Lavado alcalino con PBW (50 °C - 60 °C): remoja moldes, telas, liras y cuba durante 15-20 minutos con 10 g/L de PBW y cepilla suavemente.",
+        "3. Aclarado abundante con agua potable: elimina todo resto alcalino antes de guardar el material completamente seco.",
+        "4. Desinfección previa al uso con Star San: 5 minutos antes de verter la leche, pulveriza o baña los útiles con Star San (1,5 ml/L) durante 60 segundos y deja escurrir sin aclarar."
+      ]
+    },
+    {
+      "id": "piedra-de-leche-y-control-ph-star-san",
+      "heading": "Cómo controlar la eficacia de Star San y prevenir la piedra de leche",
+      "level": 2,
+      "paragraphs": [
+        "La capacidad bactericida de Star San depende de su pH: mientras la solución preparada se mantenga transparente y con un pH igual o inferior a 3,0, sigue activa. Si usas agua muy dura con alto contenido en calcio y magnesio, la solución se vuelve turbia y sube de pH en pocos días; en ese caso, prepara el pulverizador con agua destilada o de ósmosis inversa y te durará semanas.",
+        "Además, alternar el lavado alcalino diario de PBW con la acción ácida de Star San o Saniclean impide que se acumule ese velo blanco áspero (piedra de leche) en el fondo de las ollas y moldes."
+      ]
+    },
+    {
+      "id": "compatibilidad-materiales-obrador",
+      "heading": "Materiales compatibles y precauciones de seguridad",
+      "level": 2,
+      "paragraphs": [
+        "Tanto PBW como Star San son seguros para acero inoxidable 18/10, vidrio borosilicato, silicona platino y polipropileno (como los moldes Anelli Lodi o cepillos Vikan).",
+        "Sin embargo, evita sumergir aluminio en PBW porque lo oscurece y corroe, y no dejes piezas de latón o cobre en remojo prolongado con Star San ácido."
+      ],
+      "callout": {
+        "label": "Seguridad básica",
+        "text": "Nunca mezcles PBW (alcalino) con Star San (ácido) en el mismo cubo: se neutralizan entre sí perdiendo toda eficacia y pueden generar calor o salpicaduras."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Qué productos Five Star comprar para empezar",
+    "paragraphs": [
+      "Para cualquier quesero doméstico o microobrador manual, el dúo imbatible es PBW Five Star + Star San Five Star en sus formatos de 450 g y 473 ml respectivamente. Con esa pareja cubres tanto la limpieza profunda sin estropajos agresivos tras cada elaboración como la desinfección rápida sin aclarado justo antes de recibir la leche.",
+      "Reserva Saniclean Five Star únicamente si trabajas con bombas de trasiego, circuitos cerrados CIP o lavavajillas industriales donde la espuma abundante de Star San supondría un problema mecánico."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La espuma de Star San que queda en la olla mata a mis fermentos lácticos?",
+      "answer": "No. Al añadir la leche (rica en proteínas y fosfatos tampón), los trazos mínimos de espuma de ácido fosfórico se neutralizan al instante y se convierten en fosfatos inofensivos, sin afectar a los cultivos ni al cuajo."
+    },
+    {
+      "question": "¿Puedo usar PBW para lavar las telas queseras de algodón?",
+      "answer": "Sí, remojar las telas en PBW tibio elimina la grasa atrapada en las fibras mucho mejor que el jabón normal, aunque debes aclararlas con abundante agua limpia después."
+    },
+    {
+      "question": "¿Cuánto dura una garrafa de Star San preparada en pulverizador?",
+      "answer": "Si la preparas con agua destilada o mineral blanda y la guardas cerrada lejos del sol, se mantiene por debajo de pH 3,0 y totalmente eficaz durante 2 a 3 meses."
+    },
+    {
+      "question": "¿Sirve Star San para desinfectar tablas de madera de maduración?",
+      "answer": "No es lo ideal para madera, ya que la madera porosa absorbe el ácido y puede alterar la flora noble de la corteza. Para tablas de madera se usa cepillado con agua caliente, sal y secado al sol o en horno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria",
+    "desinfectante-star-san-five-star-queseria",
+    "limpiador-alcalino-pbw-five-star-piedra-leche",
+    "cuantos-litros-leche-para-hacer-un-kilo-de-queso",
+    "mejores-kits-hacer-queso-en-casa"
+  ]
+}

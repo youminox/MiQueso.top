@@ -1,0 +1,197 @@
+{
+  "id": 279,
+  "slug": "inkbird-itc-308-mas-ihc-200-vs-inkbird-itc-608t",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "maduracion-cavas-conservacion",
+  "title": "Inkbird ITC-308 + IHC-200 vs ITC-608T para Cava de Quesos",
+  "metaDescription": "Comparativa directa Inkbird ITC-308 + IHC-200 vs Inkbird ITC-608T: analizamos materiales, precisión en quesería, precio y cuál conviene comprar en Amazon.",
+  "primaryKeyword": "inkbird itc 308 ihc 200 vs itc 608t",
+  "secondaryKeywords": [
+    "inkbird itc-308 + ihc-200",
+    "inkbird itc-608t",
+    "amazon espana",
+    "queseria artesanal"
+  ],
+  "searchIntentSummary": "Página transaccional (vs-comparison) optimizada para \"inkbird itc 308 ihc 200 vs itc 608t\" con modelos reales de Amazon",
+  "amazonBrandsModels": [
+    "Inkbird ITC-308 + IHC-200",
+    "Inkbird ITC-608T"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-17",
+  "publishedAt": "2027-04-17",
+  "updatedAt": "2027-04-17",
+  "readTime": "7 min de lectura",
+  "wordCount": 1390,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El combo Inkbird ITC-308 + IHC-200 gana por versatilidad para una cava de maduración completa porque ofrece cuatro tomas de corriente independientes: refrigeración, calefacción, humidificación y deshumidificación simultáneas. El Inkbird ITC-608T integra temperatura y humedad en un solo chasis robusto y más limpio de cablear, pero solo dispone de dos enchufes en total, obligándote a elegir entre controlar frío + humedad o calor + deshumidificación.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Inkbird ITC-308 + IHC-200 vs Inkbird ITC-608T",
+    "headers": [
+      "Especificación",
+      "Inkbird ITC-308 + IHC-200",
+      "Inkbird ITC-608T"
+    ],
+    "rows": [
+      [
+        "Número de tomas / relés",
+        "4 enchufes (2 temp + 2 humedad)",
+        "2 enchufes (1 temp + 1 humedad)"
+      ],
+      [
+        "Control simultáneo frío + humedad",
+        "Sí (más calor y deshumidificador)",
+        "Sí (solo 1 etapa de cada)"
+      ],
+      [
+        "Carga máxima",
+        "10 A / 2200 W por unidad",
+        "15 A / 1800 W (120V) - 2200 W (220V)"
+      ],
+      [
+        "Sondas incluidas",
+        "2 sondas independientes (NTC + HR)",
+        "2 sondas (o 1 dual según versión)"
+      ],
+      [
+        "Conectividad Wi-Fi",
+        "Disponible en versiones Wi-Fi",
+        "No (solo pantalla local)"
+      ],
+      [
+        "Precio conjunto orientativo",
+        "70 € - 90 € (ambos)",
+        "65 € - 80 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Inkbird ITC-308 + IHC-200",
+      "badge": "Control total 4 vías",
+      "bestFor": "Cavas de quesos en garajes o sótanos con cambios térmicos estacionales",
+      "priceRange": "70 € - 90 €",
+      "keySpecs": [
+        "ITC-308 controla frío y calor (-50 °C a 99 °C, histéresis ajustable)",
+        "IHC-200 controla humidificador y deshumidificador (5 % a 99 % HR)",
+        "Protección de retardo de compresor configurable (0-10 min)"
+      ],
+      "pros": [
+        "Cuatro salidas independientes para automatización completa todo el año",
+        "Permite conectar deshumidificador en cavas saturadas de humedad",
+        "Posibilidad de elegir versiones Wi-Fi con registro de gráficas"
+      ],
+      "cons": [
+        "Más cables y dos regletas/cajas ocupando espacio",
+        "Precio ligeramente superior al comprar los dos equipos"
+      ],
+      "analysis": "La pareja formada por el termostato Inkbird ITC-308 y el higrostato IHC-200 es la configuración más extendida entre afinadores domésticos que transforman una nevera o vinoteca en cava de maduración. Su ventaja decisiva está en los cuatro relés independientes. En invierno, si tu cava está en un trastero frío a 6 °C, puedes enchufar una pequeña manta térmica al relé de calor del ITC-308 y la nevera al de frío; en verano, cuando la humedad interior se dispara al 95 % por la evaporación de quesos frescos recién salados, el IHC-200 activa un mini deshumidificador en su segunda toma y un humidificador ultrasónico en la primera cuando baja del 80 %. Además, la protección de retardo del compresor evita arranques en corto que queman el motor del frigorífico.",
+      "queryES": "Inkbird ITC-308 IHC-200",
+      "queryUS": "Inkbird ITC-308 IHC-200 combo"
+    },
+    {
+      "name": "Inkbird ITC-608T",
+      "badge": "Todo en uno robusto",
+      "bestFor": "Neveras dentro de vivienda climatizada que solo necesitan frío y humidificador",
+      "priceRange": "65 € - 80 €",
+      "keySpecs": [
+        "Controlador dual de temperatura y humedad en una sola unidad",
+        "2 tomas de salida configurables (Work1 temperatura, Work2 humedad)",
+        "Temporizador de hasta 12 ciclos térmicos programables"
+      ],
+      "pros": [
+        "Instalación limpia con una sola caja y un solo cable de red",
+        "Pantalla grande simultánea muy fácil de leer a distancia",
+        "Chasis robusto con mayor capacidad de amperaje"
+      ],
+      "cons": [
+        "Solo 2 enchufes: no puedes conectar frío y calor a la vez",
+        "Sin opción Wi-Fi ni historial en la nube"
+      ],
+      "analysis": "El Inkbird ITC-608T atrae por su limpieza de montaje: un único aparato con dos sondas y dos enchufes frontales. Para una nevera ubicada dentro de un piso donde la temperatura ambiente siempre ronda los 20 °C - 24 °C, el ITC-608T resuelve el 90 % del trabajo conectando el frigorífico a la salida de temperatura (modo refrigeración a 12 °C) y un pequeño humidificador ultrasónico a la salida de humedad (modo humidificación al 85 % HR). También incorpora programación por tramos horarios, útil si quieres simular ciclos térmicos suaves de bodega. Su limitación aparece cuando necesitas actuar en ambos sentidos: no podrás tener enchufado un deshumidificador y un humidificador simultáneamente, ni alternar calefacción y refrigeración sin cambiar clavijas a mano.",
+      "queryES": "Inkbird ITC-608T controlador temperatura humedad",
+      "queryUS": "Inkbird ITC-608T temperature humidity controller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-practica-numero-de-salidas",
+      "heading": "Por qué cuatro salidas superan a dos en una cava real",
+      "level": 2,
+      "paragraphs": [
+        "Una cava de quesos no es un entorno estático. Al introducir cuatro quesos semicurados recién salados, estos liberan humedad rápidamente y disparan el ambiente por encima del 92 % HR, favoreciendo mohos mucor indeseados (pelo de gato) y cortezas húmedas pegajosas. Al mes siguiente, cuando la nevera arranca el compresor con frecuencia en agosto, el serpentín frío condensa el agua del aire y desploma la humedad al 60 %, agrietando las cortezas.",
+        "Con el ITC-308 + IHC-200 automatizas ambas direcciones sin tocar nada. Con el ITC-608T, solo automatizas una dirección de temperatura y una de humedad a la vez, dependiendo de la estabilidad de la habitación exterior."
+      ],
+      "callout": {
+        "label": "Calibración obligatoria del sensor HR",
+        "text": "Los sensores capacitivos de humedad sufren deriva al estar meses sobre el 85 % HR. Calíbralos cada 6 meses con la prueba de la sal húmeda (75 % HR exactos en tarro cerrado)."
+      }
+    },
+    {
+      "id": "proteccion-compresor-y-histesis",
+      "heading": "Histéresis y protección del compresor frigorífico",
+      "level": 2,
+      "paragraphs": [
+        "Ambos sistemas permiten ajustar el diferencial térmico (histéresis) y el tiempo de retardo del compresor (PT). Para una nevera doméstica convertida en cava a 12 °C, configura el diferencial en 1,0 °C (arranca a 13 °C, para a 12 °C) y fija el retardo del compresor en al menos 5 a 7 minutos. Así evitas ciclos cortos que sobrecalientan el motor y reducen las fluctuaciones bruscas de humedad relativa."
+      ]
+    },
+    {
+      "id": "ubicacion-sondas-y-condensacion",
+      "heading": "Dónde colocar las sondas para evitar lecturas falsas",
+      "level": 2,
+      "paragraphs": [
+        "Nunca pegues la sonda de temperatura ni la de humedad a la pared trasera fría del frigorífico ni las metas dentro de la corriente directa del humidificador. Sigue estas pautas de montaje:"
+      ],
+      "bullets": [
+        "Coloca la sonda NTC térmica dentro de un pequeño frasco con agua o gel alimentario si quieres medir la inercia real del queso y no el aire fugaz al abrir la puerta.",
+        "Sitúa el sensor de humedad en el estante central, protegido de salpicaduras directas de niebla ultrasónica.",
+        "Añade un pequeño ventilador de ordenador de 5 V encendido de forma continua para homogeneizar aire y humedad en todos los estantes."
+      ]
+    },
+    {
+      "id": "consumo-electrico-y-versiones-wifi",
+      "heading": "Ventajas del registro Wi-Fi en el combo modular",
+      "level": 2,
+      "paragraphs": [
+        "Mientras el Inkbird ITC-608T solo muestra el valor instantáneo en su pantalla LED, las versiones Wi-Fi del ITC-308 e IHC-200 envían alertas al móvil si la cava supera los 16 °C por un corte eléctrico o si la humedad cae por debajo del 70 % porque se vació el depósito del humidificador. Si maduras quesos de varios meses de valor alto, esa alerta temprana evita perder lotes enteros."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué controlador Inkbird elegir para tu cava",
+    "paragraphs": [
+      "Elige el combo Inkbird ITC-308 + IHC-200 si vas a instalar tu cava de maduración en un garaje, trastero o sótano sin calefacción, o si planeas madurar quesos de corteza enmohecida y lavada que exigen un control bidireccional estricto entre el 80 % y el 90 % HR. La diferencia de precio frente al 608T es mínima y ganas dos relés extra además de la posibilidad de optar por modelos con registro Wi-Fi.",
+      "Por el contrario, compra el Inkbird ITC-608T si buscas la máxima simplicidad de cableado en una nevera pequeña colocada dentro de casa a temperatura constante (20 °C - 24 °C), donde únicamente necesitas enfriar hasta 12 °C y aportar humedad con un humidificador ultrasónico conectado en la segunda toma. En ambos casos, recuerda usar agua destilada en el humidificador para no ensuciar los sensores con cal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar un humidificador ultrasónico con el IHC-200 o el ITC-608T?",
+      "answer": "Sí, pero debe ser un humidificador analógico con interruptor mecánico físico. Los modelos digitales con botón táctil se quedan apagados cuando el Inkbird vuelve a darles corriente."
+    },
+    {
+      "question": "¿Cuánto duran las sondas de humedad en una cava al 85 % HR?",
+      "answer": "Entre 1 y 2 años antes de perder precisión o saturarse por condensación y esporas. En el IHC-200 y en las versiones recientes del 608T existen sondas de repuesto intercambiables."
+    },
+    {
+      "question": "¿Qué pasa si el ITC-608T está en modo refrigeración y hace 5 °C en el garaje?",
+      "answer": "El queso se enfriará a 5 °C porque el 608T no puede activar un calefactor a la vez que tiene conectada la nevera. En ese escenario necesitas obligatoriamente el ITC-308 + IHC-200."
+    },
+    {
+      "question": "¿Sirve el mismo equipo para controlar una olla de cuajado?",
+      "answer": "El ITC-308 puede controlar una resistencia o manta térmica en baños maría lentos, pero su sonda estándar no es adecuada para inmersión prolongada en leche hirviendo sin vaina de acero inoxidable."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladores-temperatura-humedad-cava-quesos",
+    "mejores-envasadoras-al-vacio-para-quesos",
+    "mejores-ceras-alimentarias-para-recubrir-quesos",
+    "inkbird-itc-308-wifi-termostato-cava-quesos",
+    "molde-queso-manchego-pleita-con-tapa"
+  ]
+}

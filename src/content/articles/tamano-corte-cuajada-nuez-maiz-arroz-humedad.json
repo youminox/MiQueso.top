@@ -1,0 +1,197 @@
+{
+  "id": 47,
+  "slug": "tamano-corte-cuajada-nuez-maiz-arroz-humedad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ollas-telas-utensilios-cuajada",
+  "title": "Tamaño del Corte de Cuajada (Nuez, Maíz, Arroz) y Humedad Final",
+  "metaDescription": "Guía práctica paso a paso sobre tamano corte cuajada humedad queso: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendad",
+  "primaryKeyword": "tamano corte cuajada humedad queso",
+  "secondaryKeywords": [
+    "tamano corte cuajada humedad queso",
+    "lira corta cuajada inox",
+    "victorinox hoja lisa 30 cm",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"tamano corte cuajada humedad queso\"",
+  "amazonBrandsModels": [
+    "Lira Corta Cuajada Inox",
+    "Victorinox Hoja Lisa 30 cm"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Control directo de humedad (32 % a 65 %)",
+    "phTarget": "Granos uniformes = acidificación pareja",
+    "agingTemp": "Corte a 30 °C - 35 °C tras floculación",
+    "milkType": "Vaca, cabra y oveja",
+    "pressForce": "A menor grano, menos humedad y más vida útil"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tamaño del corte de la cuajada determina cuánta humedad retendrá el queso final: cuanto más pequeño es el grano, mayor es la superficie de salida del suero y más seco y longevo será el queso. Un corte de nuez (2,5 cm) produce pastas blandas húmedas como Brie o Burgos; el tamaño maíz o avellana (1 cm) sirve para Gouda y Cheddar; y el grano de arroz (3-5 mm) es clave para Manchego curado y Parmesano.",
+  "products": [
+    {
+      "name": "Lira Corta Cuajada Inox",
+      "badge": "Corte homogéneo",
+      "bestFor": "Obtener granos del mismo tamaño sin aplastar la red de caseína",
+      "priceRange": "22 € - 38 €",
+      "keySpecs": [
+        "Alambres finos de acero inoxidable de grado alimentario",
+        "Paso estándar de 10 mm o 15 mm entre hilos",
+        "Permite cortes verticales y horizontales en una sola pasada"
+      ],
+      "pros": [
+        "Evita mezclar granos de 2 cm con polvo de cuajada en la misma olla",
+        "Reduce drásticamente la pérdida de grasa blanca en el suero",
+        "Acelera el corte en ollas de 15 a 30 litros"
+      ],
+      "cons": [
+        "Exige medir el diámetro de la olla para que gire cómoda",
+        "Los cortes muy finos (<5 mm) requieren repasar en ángulo"
+      ],
+      "analysis": "La uniformidad del grano es casi tan importante como su tamaño medio. Si cortas con un cuchillo corto o una espumadera, acabas con trozos grandes de 3 cm junto a migas diminutas de 2 mm: los trozos grandes retendrán suero ácido y las migas quedarán secas o se escaparán por el colador. Una lira de acero inoxidable de alambres tensados corta toda la cuba con separación idéntica, logrando que todos los granos liberen humedad al mismo ritmo.",
+      "queryES": "Lira Corta Cuajada Acero Inoxidable",
+      "queryUS": "Stainless Steel Cheese Curd Cutter"
+    },
+    {
+      "name": "Victorinox Hoja Lisa 30 cm",
+      "badge": "Alternativa versátil",
+      "bestFor": "Cortar en cuadrícula vertical y en diagonal dentro de ollas domésticas",
+      "priceRange": "32 € - 45 €",
+      "keySpecs": [
+        "Hoja larga rígida de 30 cm en acero inoxidable suizo",
+        "Mango ergonómico antideslizante Fibrox higiénico",
+        "Llega al fondo de ollas altas de 15-20 L sin hundir la mano"
+      ],
+      "pros": [
+        "Sirve tanto para cortar cuajada como para porcionar ruedas curadas",
+        "Corte limpio sin sierra que evita desgarrar el gel",
+        "Apto para desinfección y lavado intensivo"
+      ],
+      "cons": [
+        "Requiere un batidor de varillas adicional para afinar a grano de arroz",
+        "El corte horizontal en cubas profundas exige inclinar la hoja con pulso"
+      ],
+      "analysis": "Si todavía no quieres comprar una lira específica para tu olla, un cuchillo largo de hoja lisa de 30 cm como el Victorinox Fibrox es la mejor herramienta polivalente. Su longitud permite llegar al fondo de una cuba de 15 litros sin meter los dedos en la cuajada y trazar columnas rectas de 1 o 2 cm antes de realizar cortes oblicuos de 45 grados para dividir los prismas en cubos.",
+      "queryES": "Cuchillo Victorinox Hoja Lisa 30 cm",
+      "queryUS": "Victorinox 12 Inch Granton Slicing Knife"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fisica-superficie-volumen-sineresis",
+      "heading": "La física del corte: relación superficie/volumen y sinéresis",
+      "level": 2,
+      "paragraphs": [
+        "En cuanto la hoja corta el coágulo continuo, el lactosuero comienza a exudar por todas las caras nuevas del cubo (sinéresis). Un cubo grande de 3 cm tiene poca superficie exterior respecto a su volumen interno: el suero del centro tarda mucho en viajar hasta la salida y la piel externa acaba frenando el drenaje, atrapando humedad.",
+        "Por el contrario, dividir ese mismo cubo en granos de arroz de 4 mm multiplica por más de siete la superficie de drenaje disponible. El suero sale rápido, el grano se encoge y el queso resultante tendrá baja humedad, mayor firmeza y capacidad para madurar meses sin estropearse."
+      ]
+    },
+    {
+      "id": "tabla-tamanos-corte-cuajada",
+      "heading": "Tabla guía: tamaño de grano, humedad final y estilos de queso",
+      "level": 2,
+      "paragraphs": [
+        "Asocia cada referencia visual clásica (nuez, avellana, maíz, arroz) con la dimensión exacta en milímetros y los quesos que la emplean:"
+      ],
+      "table": {
+        "caption": "Relación entre tamaño de corte, humedad del queso y variedad",
+        "headers": [
+          "Referencia visual",
+          "Tamaño aproximado",
+          "Humedad final típica",
+          "Estilos de queso"
+        ],
+        "rows": [
+          [
+            "Sin corte (moldeo directo)",
+            "Cucharadas de 4-5 cm",
+            "55 % - 65 %",
+            "Camembert, Brie, Crottin láctico"
+          ],
+          [
+            "Nuez / Ciruela",
+            "2,0 - 3,0 cm",
+            "50 % - 60 %",
+            "Queso fresco Burgos, Feta, Azul"
+          ],
+          [
+            "Avellana",
+            "1,0 - 1,5 cm",
+            "42 % - 48 %",
+            "Mozzarella, Tomme, Havarti"
+          ],
+          [
+            "Maíz / Guisante",
+            "0,6 - 1,0 cm",
+            "37 % - 42 %",
+            "Gouda, Edam, Cheddar, Raclette"
+          ],
+          [
+            "Arroz / Sémola gruesa",
+            "0,3 - 0,5 cm",
+            "30 % - 35 %",
+            "Manchego curado, Parmesano, Gruyère"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-correcta-de-corte-y-reposo",
+      "heading": "Técnica correcta: el reposo de 5 minutos para curar el grano",
+      "level": 2,
+      "paragraphs": [
+        "El momento más delicado de toda la elaboración ocurre justo después de terminar el corte. En ese instante, los cubos recién cortados son frágiles y están rodeados de grasa suelta en los bordes. Si metes la espumadera y empiezas a remover de inmediato, triturarás los cubos en polvo blanco (finos) que se irá por el desagüe.",
+        "Sigue esta secuencia limpia:"
+      ],
+      "bullets": [
+        "Traza primero líneas paralelas verticales separadas por el tamaño objetivo; gira la olla 90 grados y repite para formar columnas.",
+        "Realiza el corte horizontal con la lira o con pasadas inclinadas del cuchillo de 30 cm a 45 grados.",
+        "Reposo de curado (5 a 8 minutos): deja la olla completamente quieta. Los cubos exudan una fina capa de suero y contraen su superficie formando una piel elástica.",
+        "Si necesitas grano de arroz, afina suavemente con un batidor de varillas durante 1 o 2 minutos tras ese primer reposo, girando despacio."
+      ],
+      "callout": {
+        "label": "Cómo saber si cortaste demasiado rápido",
+        "text": "Un lactosuero sano debe ser translúcido y de color amarillo verdoso. Si el suero se ve blanco opaco como leche descremada, cortaste con el gel demasiado blando o removiste con demasiada violencia."
+      }
+    },
+    {
+      "id": "agitacion-y-cocido-tras-el-corte",
+      "heading": "Cómo combinar el tamaño de corte con la agitación y la temperatura",
+      "level": 2,
+      "paragraphs": [
+        "El tamaño del corte no actúa solo: trabaja en conjunto con la temperatura de recalentamiento y el tiempo de agitación posterior. Un grano tamaño maíz (8-10 mm) mantenido a 32 °C con lavado de agua tibia conserva la elasticidad tierna de un Gouda joven; ese mismo tamaño de grano cocido a 39 °C durante 45 minutos se deshidrata mucho más y da lugar a un Cheddar firme.",
+        "Como norma práctica en casa, empieza siempre cortando al tamaño exacto de tu receta y ajusta la firmeza final alargando o acortando los últimos 10 minutos de agitación suave antes de desuerar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo corregir una cuajada que quedó demasiado húmeda después de cortar grande?",
+      "answer": "Sí: si ves que los cubos siguen muy blandos y grandes, puedes repasarlos suavemente con el cuchillo o prolongar la agitación subiendo 1 °C - 2 °C la temperatura para acelerar la sinéresis."
+    },
+    {
+      "question": "¿El tamaño de corte afecta al tiempo de prensado?",
+      "answer": "Sí. Un grano pequeño (arroz) ya ha perdido mucha agua en la cuba y suelda con facilidad si está caliente, mientras que un grano grande (nuez) retiene más suero y no debe prensarse con fuerza excesiva para no atrapar humedad."
+    },
+    {
+      "question": "¿Por qué en el Camembert casi no se corta la cuajada?",
+      "answer": "Porque las pastas blandas de corteza enmohecida necesitan retener mucha humedad y lactosa en el molde para desuerar por gravedad lentamente durante 24 horas y permitir el crecimiento de los mohos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ollas-acero-inoxidable-para-hacer-queso",
+    "mejores-telas-de-queseria-gasas-muselina",
+    "olla-acero-inoxidable-lacor-15-litros-queseria",
+    "olla-electrica-termostato-weck-wat-24a-leche",
+    "mejores-cuajos-para-hacer-queso"
+  ]
+}

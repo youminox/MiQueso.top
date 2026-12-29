@@ -1,0 +1,184 @@
+{
+  "id": 288,
+  "slug": "como-conservar-sonda-ph-vida-util-maxima",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-ph",
+  "title": "Cómo Alargar la Vida Útil de tu Electrodo de pH Hasta 3 Años",
+  "metaDescription": "Guía práctica paso a paso sobre vida util electrodo ph mantenimiento: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomend",
+  "primaryKeyword": "vida util electrodo ph mantenimiento",
+  "secondaryKeywords": [
+    "vida util electrodo ph mantenimiento",
+    "solución almacenamiento kcl",
+    "hanna hi70642",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"vida util electrodo ph mantenimiento\"",
+  "amazonBrandsModels": [
+    "Solución Almacenamiento KCl",
+    "Hanna HI70642"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Vida útil 18 - 36 meses con KCl",
+    "phTarget": "Almacenamiento en KCl 3M / 3,5M",
+    "agingTemp": "Conservación a 15 °C - 25 °C",
+    "milkType": "Sondas de lanza para leche y cuajada",
+    "pressForce": "Limpieza enzimática semanal"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-21",
+  "publishedAt": "2027-04-21",
+  "updatedAt": "2027-04-21",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un electrodo de pH quesero dura entre 6 meses si se descuida y hasta 3 años con mantenimiento correcto. Las tres reglas de oro son: mantener el bulbo de vidrio y la unión siempre húmedos en solución de almacenamiento KCl 3M (nunca en agua destilada ni seco), limpiar las incrustaciones de caseína y grasa láctea con solución enzimática específica (como Hanna HI70642) tras cada tanda, y no frotar jamás el bulbo con papel ni sumergirlo en líquidos por encima de 50 °C.",
+  "products": [
+    {
+      "name": "Solución Almacenamiento KCl",
+      "badge": "Mantenimiento diario",
+      "bestFor": "Mantener hidratado el bulbo de vidrio y equilibrado el electrolito interno de cualquier pH-metro",
+      "priceRange": "10 € - 16 €",
+      "keySpecs": [
+        "Cloruro de potasio (KCl) 3M o 3,5M de grado laboratorio",
+        "Compatible con Apera PH60S, Hanna HI981032 y Milwaukee",
+        "Evita la cristalización y el agotamiento del puente salino"
+      ],
+      "pros": [
+        "Triplica la vida útil de la sonda frente al almacenamiento en seco",
+        "Mantiene lecturas rápidas y estables en menos de 10 segundos",
+        "Un frasco de 250 ml dura más de dos años rellenando el capuchón"
+      ],
+      "cons": [
+        "Forma pequeños cristales blancos en el tapón si se evapora (inocuos)",
+        "Debe renovarse en el capuchón cada 2-4 semanas"
+      ],
+      "analysis": "La causa número uno de muerte prematura en sondas de pH caras es guardarlas secas o sumergidas en agua destilada. El bulbo de vidrio sensible al pH necesita una fina capa de gel hidratado para intercambiar iones H+, mientras que la unión de referencia pierde electrolito por ósmosis si la sumerges en agua pura. Rellenar la esponja o el capuchón protector con solución de almacenamiento KCl mantiene el equilibrio iónico perfecto, preservando la velocidad de respuesta durante años.",
+      "queryES": "solucion almacenamiento electrodo ph KCl 3M",
+      "queryUS": "pH electrode storage solution KCl 3M"
+    },
+    {
+      "name": "Hanna HI70642",
+      "badge": "Limpieza proteica",
+      "bestFor": "Disolver depósitos de caseína y grasa láctea incrustados en la unión de referencia",
+      "priceRange": "18 € - 26 €",
+      "keySpecs": [
+        "Solución ácida con pepsina enzimática diseñada específicamente para queso y lácteos",
+        "Elimina biopelículas de proteína sin dañar el vidrio ni la unión PTFE/cerámica",
+        "Frasco de 500 ml para decenas de ciclos de remojo"
+      ],
+      "pros": [
+        "Recupera electrodos lentos o con deriva por obstrucción de cuajada",
+        "Mucho más eficaz y segura que usar alcohol o detergentes agresivos",
+        "Alarga drásticamente el tiempo entre reemplazos de sonda"
+      ],
+      "cons": [
+        "Requiere 15-20 minutos de inmersión tras la jornada",
+        "Debe enjuagarse y rehidratarse en KCl después de limpiar"
+      ],
+      "analysis": "Al pinchar cuajadas calientes de mozzarella, cheddar o camembert, la grasa láctea y la caseína obstruyen microscópicamente el diafragma o unión de referencia de la sonda. Cuando eso pasa, el medidor tarda minutos en estabilizar o da lecturas erráticas. El limpiador Hanna HI70642 contiene agentes específicos para digerir depósitos lácteos en 15 minutos sin rayar ni corroer la membrana, devolviendo al electrodo su precisión original de fábrica.",
+      "queryES": "Hanna HI70642 solucion limpieza queso",
+      "queryUS": "Hanna HI70642 cheese deposit cleaning solution"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-muere-un-electrodo-en-queseria",
+      "heading": "Por qué se estropean antes las sondas en quesería",
+      "level": 2,
+      "paragraphs": [
+        "Medir agua o cerveza limpia es amable con un electrodo de vidrio; pinchar leche tibia, suero ácido y pastas grasas sólidas es el escenario más exigente posible. La grasa forma una película hidrofóbica sobre el bulbo y la caseína tapona el poro de la unión de referencia.",
+        "Cuando la unión se obstruye, el circuito eléctrico interno aumenta su resistencia y la lectura empieza a bailar sin estabilizarse. Además, muchos usuarios intentan limpiar el queso pegado frotando el vidrio con papel de cocina o estropajo, generando carga estática y micro-rayaduras irreversibles."
+      ]
+    },
+    {
+      "id": "rutina-de-limpieza-y-almacenamiento",
+      "heading": "Protocolo paso a paso tras cada elaboración",
+      "level": 2,
+      "paragraphs": [
+        "Dedicar tres minutos al terminar de cuajar marca la diferencia entre cambiar de sonda cada año o cada tres años:"
+      ],
+      "bullets": [
+        "Aclara inmediatamente bajo un chorro suave de agua tibia (35 °C - 40 °C) o agua destilada sin frotar el bulbo de vidrio.",
+        "Si mediste cuajada sólida o pasta blanda, sumerge la punta 15 minutos en solución limpiadora para lácteos (Hanna HI70642) o agua tibia con una gota de detergente neutro.",
+        "Aclara de nuevo con agua destilada y seca solo el cuerpo plástico dando toques suaves, jamás frotando la punta de vidrio.",
+        "Guarda el electrodo en posición vertical con el capuchón lleno de solución de almacenamiento KCl (si la esponja está seca, añade unas gotas hasta empaparla)."
+      ]
+    },
+    {
+      "id": "errores-que-destruyen-el-electrodo",
+      "heading": "Tabla de errores fatales y cómo recuperar una sonda lenta",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla resume qué prácticas arruinan la membrana y qué soluciones permiten rescatar un electrodo que ha perdido velocidad:"
+      ],
+      "table": {
+        "caption": "Diagnóstico y solución de problemas frecuentes en sondas de pH",
+        "headers": [
+          "Síntoma / Error",
+          "Causa técnica",
+          "Solución / Prevención"
+        ],
+        "rows": [
+          [
+            "Lectura errática o muy lenta (> 45 s)",
+            "Unión taponada por grasa/caseína",
+            "Remojo 20 min en Hanna HI70642 + 2 h en KCl"
+          ],
+          [
+            "Error al calibrar en pH 4,00 o 7,00",
+            "Bulbo seco o tampones caducados",
+            "Rehidratar 12 h en KCl y usar tampones frescos"
+          ],
+          [
+            "Almacenamiento en agua destilada",
+            "Lixiviación del electrolito KCl interno",
+            "Cambiar inmediatamente a solución KCl 3M"
+          ],
+          [
+            "Medición directa en agua de hilado a 82 °C",
+            "Choque térmico y degradación del gel",
+            "Enfriar la muestra de suero/cuajada a < 45 °C antes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "calibracion-y-cuando-reemplazar-la-sonda",
+      "heading": "Calibración inteligente y señales de fin de vida",
+      "level": 2,
+      "paragraphs": [
+        "Calibra en dos puntos (pH 7,00 y pH 4,00) antes de cada sesión quesera importante, ya que todo el rango crítico del queso (de 6,65 en leche a 4,60 en cuajada ácida) cae exactamente dentro de esa ventana. Nunca metas la sonda directamente dentro de la botella de tampón de calibración: vierte 15 ml en un vasito limpio y deséchalo al acabar."
+      ],
+      "callout": {
+        "label": "Cuándo jubilar el electrodo",
+        "text": "Si tras limpiar con solución enzimática y rehidratar 24 horas en KCl la pendiente (slope) cae por debajo del 85 % o tarda más de un minuto en estabilizar en tampón 4,00, ha llegado el momento de cambiar el cabezal."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo guardar el pH-metro en solución tampón pH 4,00 o 7,00 si me quedé sin KCl?",
+      "answer": "Como emergencia temporal de unos días sirve mejor el tampón pH 4,00 que el agua destilada o dejarlo seco, pero a medio plazo debes volver a la solución KCl específica para no alterar la unión de referencia."
+    },
+    {
+      "question": "¿Es normal ver costra blanca seca alrededor del capuchón?",
+      "answer": "Sí, es cloruro de potasio cristalizado por evaporación natural. Acláralo con agua tibia, seca el borde y rellena el capuchón con KCl fresco."
+    },
+    {
+      "question": "¿Cada cuánto tiempo caducan los líquidos de calibración pH 4 y pH 7?",
+      "answer": "Una vez abierta la botella grande, suelen mantenerse estables de 6 a 12 meses si se cierran bien y no se contaminan; el tampón pH 10 es mucho más inestable por absorción de CO2, aunque en quesería apenas se usa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-ph-para-queso-alimentos",
+    "mejores-termometros-para-leche-y-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso",
+    "apera-ph60s-z-bluetooth-zentest-analisis",
+    "mejores-cortadores-de-alambre-y-liras-para-queso"
+  ]
+}

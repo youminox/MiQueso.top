@@ -1,0 +1,197 @@
+{
+  "id": 128,
+  "slug": "como-medir-acidez-dornic-leche-sin-phmetro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-ph",
+  "title": "Cómo Medir Grados Dornic (°D) y Relacionarlos con el pH",
+  "metaDescription": "Guía práctica paso a paso sobre como medir acidez dornic leche: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado en",
+  "primaryKeyword": "como medir acidez dornic leche",
+  "secondaryKeywords": [
+    "como medir acidez dornic leche",
+    "acidímetro dornic 10 ml",
+    "apera ph60s",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como medir acidez dornic leche\"",
+  "amazonBrandsModels": [
+    "Acidímetro Dornic 10 ml",
+    "Apera PH60S"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "1 °D = 0,1 g ácido láctico/L",
+    "phTarget": "15-18 °D (leche fresca)",
+    "agingTemp": "Medición a 20 °C",
+    "milkType": "Vaca, cabra, oveja y lactosuero",
+    "pressForce": "N/A (control analítico)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-31",
+  "publishedAt": "2027-01-31",
+  "updatedAt": "2027-01-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para medir la acidez Dornic (°D) de la leche sin pH-metro se titulan 10 ml de muestra con 3 gotas de fenolftaleína al 1 % añadiendo gota a gota sosa cáustica (NaOH N/9) desde una bureta graduada hasta que aparezca un color rosa pálido persistente 30 segundos. Cada décima de mililitro (0,1 ml) consumida equivale exactamente a 1 °D: la leche fresca de vaca marca entre 15 °D y 18 °D.",
+  "products": [
+    {
+      "name": "Acidímetro Dornic 10 ml",
+      "badge": "Método clásico",
+      "bestFor": "Controlar la acidez titulable de la leche entrante y el lactosuero en cuba",
+      "priceRange": "28 € - 45 €",
+      "keySpecs": [
+        "Bureta graduada en 0,1 ml (escala directa en grados Dornic)",
+        "Pipeta aforada de 10 ml y frasco para solución NaOH N/9",
+        "Válvula de dosificación precisa gota a gota"
+      ],
+      "pros": [
+        "No requiere calibración electrónica ni soluciones tampón",
+        "Detecta la capacidad tampón real de la leche y el suero",
+        "Coste de mantenimiento mínimo por análisis"
+      ],
+      "cons": [
+        "Solo mide líquidos (leche o suero), no pasta sólida",
+        "Requiere reponer NaOH N/9 fresca cada pocos meses"
+      ],
+      "analysis": "El Acidímetro Dornic 10 ml sigue presente en queserías tradicionales francesas y españolas porque mide la acidez titulable total —incluyendo fosfatos, citratos y caseínas—, algo que un pH-metro básico no refleja igual cuando la leche cambia de composición estacional. Al emplear una bureta calibrada en décimas de mililitro con sosa N/9 (0,111 N), la lectura es inmediata sin cálculos matemáticos: si gastas 1,6 ml, la leche tiene 16 °D. Resulta especialmente útil para seguir el avance del suero durante el desuerado y decidir el momento exacto de moldear o detener la agitación sin depender de electrodos frágiles.",
+      "queryES": "acidimetro dornic leche 10 ml",
+      "queryUS": "Dornic acidimeter dairy titration kit"
+    },
+    {
+      "name": "Apera PH60S",
+      "badge": "Complemento sólido",
+      "bestFor": "Medir el pH directo dentro de la cuajada prensada y el queso terminado",
+      "priceRange": "135 € - 165 €",
+      "keySpecs": [
+        "Sonda de lanza de vidrio endurecido para sólidos y semisólidos",
+        "Precisión de ±0,01 pH con compensación automática de temperatura",
+        "Cabezal reemplazable resistente al agua IP67"
+      ],
+      "pros": [
+        "Mide directamente dentro del queso prensado, donde Dornic no llega",
+        "Lectura en segundos sin reactivos químicos",
+        "Calibración automática en 1 a 3 puntos"
+      ],
+      "cons": [
+        "Mayor inversión inicial que un kit de titulación",
+        "Exige conservar la sonda húmeda en solución KCl"
+      ],
+      "analysis": "Aunque el método Dornic es insustituible para recepcionar leche y vigilar el suero en cuba, deja de ser práctico en cuanto el queso entra en prensa o en salmuera porque ya no dispones de suero libre suficiente para pipetear 10 ml. El Apera PH60S cubre justo esa segunda mitad del proceso gracias a su electrodo de lanza: basta con introducir la punta en el centro de la pieza para comprobar si ha bajado a pH 5,2 antes de salar. Combinar titulación Dornic al inicio y pH-metro de lanza al final proporciona control total del lote.",
+      "queryES": "Apera Instruments PH60S medidor pH",
+      "queryUS": "Apera Instruments PH60S Spear pH Tester"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fundamento-quimico-grados-dornic",
+      "heading": "Qué miden exactamente los grados Dornic (°D)",
+      "level": 2,
+      "paragraphs": [
+        "Un grado Dornic equivale a 0,1 gramos de ácido láctico por litro de leche o suero. A diferencia del pH —que mide únicamente la concentración de iones hidrógeno libres en escala logarítmica—, la acidez Dornic cuantifica tanto la acidez natural (proteínas, fosfatos, citratos) como el ácido láctico generado por las bacterias.",
+        "Por eso dos leches con idéntico pH 6,65 pueden mostrar distinta acidez Dornic: una leche de oveja rica en proteínas marca de forma natural entre 22 °D y 26 °D sin estar ácida, mientras que una leche de vaca en ese rango ya habría comenzado a fermentar."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-titulacion",
+      "heading": "Protocolo paso a paso para medir acidez Dornic en casa",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener una lectura fiable con un acidímetro Dornic de 10 ml, mantén la muestra a unos 20 °C y sigue este orden exacto:"
+      ],
+      "bullets": [
+        "Homogeneiza la leche suavemente sin hacer espuma y pipetea exactamente 10 ml en un vaso de precipitados blanco o sobre fondo blanco.",
+        "Añade 3 gotas de indicador fenolftaleína al 1 % (en solución alcohólica) y agita en círculos.",
+        "Llena la bureta con hidróxido sódico (NaOH) N/9 enrasando a cero y abre la llave dejando caer gotas lentas mientras agitas el vaso.",
+        "Detén la llave en cuanto aparezca un tono rosa tenue que permanezca estable durante al menos 30 segundos.",
+        "Lee el volumen gastado en ml y multiplícalo por 10 (ejemplo: 1,7 ml = 17 °D)."
+      ]
+    },
+    {
+      "id": "relacion-dornic-y-ph-en-queseria",
+      "heading": "Equivalencia orientativa entre grados Dornic (°D) y pH en leche de vaca",
+      "level": 2,
+      "paragraphs": [
+        "La relación entre grados Dornic y pH no es lineal debido al efecto tampón de las proteínas lácteas, pero esta tabla sirve de referencia operativa en elaboraciones con leche de vaca:"
+      ],
+      "table": {
+        "caption": "Correspondencia orientativa °D vs. pH en leche de vaca y suero",
+        "headers": [
+          "Fase del proceso",
+          "Acidez (°D)",
+          "pH aproximado",
+          "Interpretación quesera"
+        ],
+        "rows": [
+          [
+            "Leche fresca recién ordeñada",
+            "15 - 17 °D",
+            "6,60 - 6,75",
+            "Apta para cualquier estilo quesero"
+          ],
+          [
+            "Leche madurada antes de cuajar",
+            "19 - 21 °D",
+            "6,45 - 6,55",
+            "Punto óptimo para pastas prensadas"
+          ],
+          [
+            "Suero al corte (cuajada firme)",
+            "12 - 14 °D",
+            "6,25 - 6,40",
+            "Normal (el suero es menos tampón que la leche)"
+          ],
+          [
+            "Suero al desmoldeo pasta semidura",
+            "35 - 45 °D",
+            "5,20 - 5,40",
+            "Listo para entrar en salmuera"
+          ],
+          [
+            "Coagulación láctica completa",
+            "65 - 75 °D",
+            "4,35 - 4,50",
+            "Cuajada ácida lista para moldear"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-que-falsean-la-titulacion",
+      "heading": "Errores comunes que falsean el resultado",
+      "level": 2,
+      "paragraphs": [
+        "El error más frecuente es dejar el frasco de sosa N/9 mal cerrado: el hidróxido sódico absorbe dióxido de carbono del aire formando carbonato, pierde fuerza y hace que gastes más ml de lo real, dando falsos positivos de acidez alta.",
+        "También conviene vigilar la leche mastítica o muy aguada, que arroja lecturas anormalmente bajas (12-13 °D), y evitar pasarse al punto rosa fucsia intenso: el viraje correcto es un rosa pálido apenas perceptible."
+      ],
+      "callout": {
+        "label": "Seguridad con reactivos",
+        "text": "La sosa N/9 es alcalina y la fenolftaleína contiene etanol: usa gafas de protección básicas, etiqueta los frascos lejos de alimentos y descarta siempre la muestra analizada; nunca la devuelvas a la cuba."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el suero recién cortado tiene menos grados Dornic que la leche original?",
+      "answer": "Porque la mayor parte de las proteínas (caseínas) y fosfatos cálcicos responsables de la acidez natural quedan retenidos en la cuajada. Por eso una leche de 17 °D produce un suero inicial de unos 11 a 13 °D al corte."
+    },
+    {
+      "question": "¿Cuánto dura preparada la solución de sosa Dornic N/9?",
+      "answer": "Bien cerrada en botella opaca de polietileno y protegida de la luz, mantiene su normalidad estable entre 4 y 6 meses. Si notas posos blancos o lecturas erráticas en leche fresca conocida, toca reponerla."
+    },
+    {
+      "question": "¿Sirve el acidímetro Dornic para leche de cabra y oveja?",
+      "answer": "Sí, exactamente con el mismo protocolo de 10 ml, pero ten en cuenta su línea base natural: la leche fresca de cabra suele situarse en 14-18 °D y la de oveja en 20-26 °D por su mayor extracto seco proteico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-ph-para-queso-alimentos",
+    "mejores-termometros-para-leche-y-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso",
+    "apera-ph60s-z-bluetooth-zentest-analisis",
+    "mejores-fermentos-lacticos-cultivos-queseria"
+  ]
+}

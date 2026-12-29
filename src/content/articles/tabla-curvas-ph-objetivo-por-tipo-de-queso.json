@@ -1,0 +1,212 @@
+{
+  "id": 39,
+  "slug": "tabla-curvas-ph-objetivo-por-tipo-de-queso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-ph",
+  "title": "Tabla de Curvas de pH Objetivo por Cada Variedad de Queso",
+  "metaDescription": "Guía práctica paso a paso sobre curvas ph objetivo tipos de queso: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado",
+  "primaryKeyword": "curvas ph objetivo tipos de queso",
+  "secondaryKeywords": [
+    "curvas ph objetivo tipos de queso",
+    "apera instruments ph60s",
+    "hanna hi98165",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"curvas ph objetivo tipos de queso\"",
+  "amazonBrandsModels": [
+    "Apera Instruments PH60S",
+    "Hanna HI98165"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Variable según desuerado y pH",
+    "phTarget": "4.45 (láctico) a 6.45 (fresco enzimático)",
+    "agingTemp": "Medición en cuba, prensa y cava",
+    "milkType": "Vaca, cabra y oveja (pH inicial ~6.65)",
+    "pressForce": "El pH dicta cuándo parar la prensa"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El pH determina la textura, el desuerado, el hilado y la seguridad alimentaria de cada queso mucho mejor que el reloj. La leche fresca parte de pH 6,60 - 6,70; un queso fresco enzimático termina en 6,35, los semiduros lavados como Gouda en 5,35, los prensados como Cheddar y Manchego entre 5,15 y 5,25, la mozzarella para hilar en 5,20 y los quesos lácticos de cabra o Camembert en 4,50 - 4,70.",
+  "products": [
+    {
+      "name": "Apera Instruments PH60S",
+      "badge": "Mejor calidad-precio",
+      "bestFor": "Medir curvas de pH en leche, suero y cuajada sólida en casa",
+      "priceRange": "135 € - 165 €",
+      "keySpecs": [
+        "Electrodo tipo lanza Swiss LabSen con unión abierta para sólidos",
+        "Precisión de ±0,01 pH con compensación automática de temperatura",
+        "Kit completo con tampones 4.00/7.00 y solución de almacenamiento KCl"
+      ],
+      "pros": [
+        "Pincha directamente la masa del queso sin atascarse con grasa",
+        "Cabezal reemplazable para alargar la vida útil del equipo",
+        "Pantalla retroiluminada con indicador de estabilidad de lectura"
+      ],
+      "cons": [
+        "Exige limpieza enzimática periódica tras medir quesos grasos",
+        "No guarda registro automático en el modelo sin Bluetooth"
+      ],
+      "analysis": "Seguir una curva de pH objetivo es imposible con tiras reactivas de papel (cuya resolución de 0,5 unidades no distingue entre una mozzarella que hila a 5,20 y una que se rompe a 5,55) o con medidores baratos de hidroponía. El Apera PH60S incorpora una punta cónica de vidrio reforzado y referencia en gel polímero que permite alternar mediciones en la cuba de leche líquida y pinchazos directos en la rueda prensada.",
+      "queryES": "Apera Instruments PH60S",
+      "queryUS": "Apera Instruments PH60S Spear pH Tester"
+    },
+    {
+      "name": "Hanna HI98165",
+      "badge": "Estándar profesional",
+      "bestFor": "Microqueserías que registran lotes y trazabilidad APPCC",
+      "priceRange": "480 € - 620 €",
+      "keySpecs": [
+        "Sonda dedicada FC2423 de acero inox alimentaria de alta velocidad",
+        "Registro interno (Log-on-Demand) para hasta 200 muestras con fecha y hora",
+        "Carcasa estanca IP67 para salas húmedas de producción"
+      ],
+      "pros": [
+        "Estabilización ultrarrápida incluso en pastas frías a 10 °C",
+        "Gestión de calibración GLP y avisos de limpieza de electrodo",
+        "Robustez industrial para uso diario intensivo"
+      ],
+      "cons": [
+        "Precio profesional fuera del alcance de aficionados ocasionales",
+        "Requiere solución de limpieza específica para proteínas lácteas"
+      ],
+      "analysis": "En queserías artesanales con registro sanitario, el Hanna HI98165 es el instrumento de referencia para documentar que el pH ha descendido por debajo de 5,3 en el tiempo previsto, garantizando la barrera frente a patógenos como Staphylococcus aureus o Listeria. Su sonda con cuerpo de acero inoxidable y diafragma abierto soporta cientos de pinchazos en pastas duras sin fracturarse.",
+      "queryES": "Hanna HI98165 Medidor pH Queso",
+      "queryUS": "Hanna Instruments HI98165 Cheese pH Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-ph-manda-mas-que-el-reloj",
+      "heading": "Por qué el pH gobierna el desuerado, el calcio y la textura",
+      "level": 2,
+      "paragraphs": [
+        "Todas las recetas indican tiempos orientativos ('reposa 40 minutos', 'prensa 6 horas'), pero la velocidad a la que tus bacterias lácticas producen ácido cambia radicalmente según la estación del año, la temperatura de la cocina, la frescura de la leche y la dosis de fermento. Medir por reloj lleva a quesos secos e indomables en verano y quesos pastosos en invierno.",
+        "El pH indica exactamente cuánto fosfato cálcico coloidal se ha disuelto de las micelas de caseína. Si desmoldeas y salas un queso demasiado pronto (pH alto), retendrá demasiada lactosa y seguirá acidificando en la cava hasta volverse ácido y quebradizo; si lo salas demasiado tarde (pH muy bajo), perderá elasticidad y capacidad de fundir."
+      ]
+    },
+    {
+      "id": "tabla-maestra-curvas-ph",
+      "heading": "Tabla maestra de curvas de pH objetivo por variedad de queso",
+      "level": 2,
+      "paragraphs": [
+        "Utiliza esta tabla de referencia para ajustar el momento exacto de corte, desuerado, hilado o entrada en salmuera en tus elaboraciones:"
+      ],
+      "table": {
+        "caption": "Puntos críticos de pH en cada etapa según el estilo de queso",
+        "headers": [
+          "Variedad / Familia",
+          "pH al cuajar",
+          "pH al desuerar / molde",
+          "pH al salar / fin prensa"
+        ],
+        "rows": [
+          [
+            "Queso fresco tipo Burgos",
+            "6,55 - 6,65",
+            "6,45 - 6,55",
+            "6,30 - 6,45"
+          ],
+          [
+            "Mozzarella / Pasta hilada",
+            "6,45 - 6,55",
+            "6,05 - 6,15",
+            "5,15 - 5,25 (al hilar)"
+          ],
+          [
+            "Gouda / Edam (lavada)",
+            "6,50 - 6,60",
+            "6,25 - 6,35",
+            "5,30 - 5,45"
+          ],
+          [
+            "Manchego / Pasta prensada",
+            "6,50 - 6,55",
+            "6,15 - 6,25",
+            "5,15 - 5,25"
+          ],
+          [
+            "Cheddar artesanal",
+            "6,45 - 6,55",
+            "6,15 - 6,20",
+            "5,35 - 5,45 (al salar masa)"
+          ],
+          [
+            "Parmesano / Pasta cocida",
+            "6,45 - 6,55",
+            "6,25 - 6,35",
+            "5,20 - 5,35 (a las 24 h)"
+          ],
+          [
+            "Camembert / Brie",
+            "6,35 - 6,45",
+            "5,80 - 6,00",
+            "4,65 - 4,80 (al desmoldar)"
+          ],
+          [
+            "Cabra láctico / Crottin",
+            "6,25 - 6,40",
+            "4,45 - 4,60 (tras 18-24 h)",
+            "4,40 - 4,55"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-y-donde-medir-el-ph",
+      "heading": "Cómo y dónde medir el pH: leche, suero vs. corazón de la cuajada",
+      "level": 2,
+      "paragraphs": [
+        "En la primera mitad de la elaboración (hasta el corte), puedes sumergir la sonda directamente en la leche o en el lactosuero que rodea los granos. Sin embargo, una vez que la cuajada entra en el molde o pasa al proceso de cheddaring, el pH del suero que gotea por fuera suele ir entre 0,15 y 0,30 unidades por debajo o por encima del pH real en el centro de la masa.",
+        "Por eso es imprescindible pinchar directamente el queso con un electrodo de lanza cónico a unos 2 cm de profundidad, esperar a que la lectura se estabilice (15 a 30 segundos) y limpiar la sonda con agua tibia antes de guardarla."
+      ],
+      "callout": {
+        "label": "Seguridad alimentaria y pH",
+        "text": "En quesos madurados de pasta prensada, alcanzar un pH igual o inferior a 5,30 dentro de las primeras 24 horas combinando fermento y salado crea una barrera eficaz frente a patógenos indeseables."
+      }
+    },
+    {
+      "id": "que-hacer-si-la-curva-se-desvia",
+      "heading": "Cómo corregir desviaciones de pH en tiempo real",
+      "level": 2,
+      "paragraphs": [
+        "Medir el pH te permite reaccionar a tiempo antes de perder un lote:"
+      ],
+      "bullets": [
+        "Si el pH baja demasiado lento: mantén la cuba o los moldes en un ambiente más cálido (26 °C - 28 °C para mesófilos, 38 °C para termófilos) y retrasa la entrada en salmuera hasta alcanzar el pH objetivo, ya que la sal fría frena en seco las bacterias.",
+        "Si el pH baja demasiado rápido: adelanta el corte, realiza un lavado parcial con agua sin cloro a 38 °C para diluir lactosa o lleva el queso antes a salmuera fría (10 °C) para detener la fermentación."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué sube el pH en la corteza de un Camembert durante la maduración?",
+      "answer": "Al principio cae a ~4,7 por las bacterias lácticas, pero después los mohos Penicillium candidum y Geotrichum consumen el ácido láctico y producen amoníaco en superficie, subiendo el pH exterior hacia 6,5 - 7,0 y ablandando la pasta hacia el centro."
+    },
+    {
+      "question": "¿A qué temperatura debo medir el pH del queso?",
+      "answer": "Los medidores con compensación automática de temperatura (ATC) como el Apera PH60S corrigen el efecto térmico, pero procura que tanto los tampones de calibración como la muestra no tengan diferencias extremas de temperatura."
+    },
+    {
+      "question": "¿Qué ocurre si meto un Gouda en salmuera a pH 5,8 en lugar de 5,35?",
+      "answer": "La sal fría detendrá la acidificación demasiado pronto; el queso quedará dulce pero gomoso, con exceso de lactosa residual propensa a fermentaciones tardías."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-ph-para-queso-alimentos",
+    "mejores-termometros-para-leche-y-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso",
+    "apera-ph60s-z-bluetooth-zentest-analisis",
+    "mejores-prensas-para-queso-artesanal"
+  ]
+}

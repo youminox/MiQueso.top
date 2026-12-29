@@ -1,0 +1,201 @@
+{
+  "id": 76,
+  "slug": "como-hacer-queso-idiazabal-ahumado-artesanal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensas-moldes-queso",
+  "title": "Cómo Hacer Queso Estilo Idiazábal Ahumado en Madera de Haya",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso idiazabal ahumado: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendad",
+  "primaryKeyword": "como hacer queso idiazabal ahumado",
+  "secondaryKeywords": [
+    "como hacer queso idiazabal ahumado",
+    "molde cilíndrico 1 kg con seguidor",
+    "vevor prensa inox",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso idiazabal ahumado\"",
+  "amazonBrandsModels": [
+    "Molde Cilíndrico 1 kg con Seguidor",
+    "VEVOR Prensa Inox"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "15 % - 17 % (150-170 g/L oveja)",
+    "phTarget": "5.1 - 5.3 tras prensado",
+    "agingTemp": "8 °C - 10 °C (80 - 85 % HR)",
+    "milkType": "Oveja Latxa o Carranzana cruda/pasteurizada",
+    "pressForce": "15 - 25 kg progresivo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-05",
+  "publishedAt": "2027-01-05",
+  "updatedAt": "2027-01-05",
+  "readTime": "6 min de lectura",
+  "wordCount": 1065,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso estilo Idiazábal ahumado necesitas leche de oveja entera coagulada a 30 °C - 32 °C con cuajo en pasta de cordero (o extracto equivalente), cortar el grano a tamaño de arroz (3-5 mm) y recocer a 36 °C - 38 °C removiendo 20 minutos. Tras prensar en molde cilíndrico y salar en salmuera al 20 %, se madura al menos 60 días y se ahúma en frío (< 25 °C) con madera de haya o espino blanco.",
+  "products": [
+    {
+      "name": "Molde Cilíndrico 1 kg con Seguidor",
+      "badge": "Formato tradicional",
+      "bestFor": "Dar forma cilíndrica de caras planas y bordes rectos al estilo Idiazábal",
+      "priceRange": "18 € - 28 €",
+      "keySpecs": [
+        "Polipropileno alimentario de pared gruesa perforada",
+        "Tapa seguidora incluida para prensado uniforme",
+        "Diámetro estándar de 14-15 cm para piezas de 1 kg"
+      ],
+      "pros": [
+        "Drenaje homogéneo sin necesidad de tela en prensado medio",
+        "Soporta cargas de hasta 25 kg sin deformarse",
+        "Fácil desinfección en agua caliente tras cada lote"
+      ],
+      "cons": [
+        "Requiere prensa externa o pesas calibradas encima",
+        "Un solo molde exige tandas de 6 a 7 litros de leche de oveja"
+      ],
+      "analysis": "El queso estilo Idiazábal exige una corteza lisa, cerrada y completamente cilíndrica para que el humo en frío se deposite de forma uniforme sin acumular hollín en pliegues. Un molde cilíndrico de 1 kg con seguidor rígido permite aplicar presión vertical constante sobre el grano recocido a 37 °C, expulsando el suero residual sin atrapar bolsas de aire en el interior. Sus microperforaciones laterales evitan que la pasta se extruya por los huecos cuando se incrementa la carga en la segunda fase de prensado.",
+      "queryES": "Molde Cilíndrico 1 kg con Seguidor queso",
+      "queryUS": "1 kg Cylindrical Cheese Mold with Follower"
+    },
+    {
+      "name": "VEVOR Prensa Inox",
+      "badge": "Prensado estable",
+      "bestFor": "Mantener presión progresiva de 15 a 25 kg sin apilar pesas inestables",
+      "priceRange": "75 € - 110 €",
+      "keySpecs": [
+        "Estructura de acero inoxidable 304 con husillo roscado",
+        "Bandeja recolectora de suero integrada",
+        "Compatible con moldes de hasta 2 kg"
+      ],
+      "pros": [
+        "Presión centrada que evita quesos torcidos",
+        "Recoge todo el lactosuero sin manchar la encimera",
+        "Material higiénico inmune a la corrosión ácida del suero"
+      ],
+      "cons": [
+        "Sin dinamómetro integrado; requiere estimar giros de rosca",
+        "Ocupa espacio fijo en cocina o taller"
+      ],
+      "analysis": "Al trabajar con pastas semiduras prensadas como el estilo Idiazábal, las pesas caseras sobre el seguidor suelen inclinarse en cuanto la cuajada cede altura durante la primera hora. La prensa de acero inoxidable VEVOR mantiene el eje vertical bloqueado gracias a sus guías laterales, garantizando una altura idéntica en todo el perímetro del queso. Además, su bandeja inferior canaliza el suero ácido expulsado durante las 12 horas de prensado y facilita los volteos intermedios a las 2 y 6 horas.",
+      "queryES": "VEVOR Prensa Queso Acero Inoxidable",
+      "queryUS": "VEVOR Stainless Steel Cheese Press"
+    }
+  ],
+  "sections": [
+    {
+      "id": "leche-cuajo-y-cultivos",
+      "heading": "Leche de oveja, cuajo en pasta y perfil lipolítico",
+      "level": 2,
+      "paragraphs": [
+        "La identidad sensorial del Idiazábal nace de la leche de oveja entera, rica en sólidos totales (entre un 6,5 % y un 7,5 % de grasa y un 5,5 % de proteína), lo que eleva el rendimiento quesero hasta 150-170 gramos por litro. Si utilizas leche pasteurizada a 63 °C durante 30 minutos, añade 0,2 g de cloruro cálcico por litro para compensar el calcio coloidal insolubilizado.",
+        "Para replicar el matiz ligeramente picante y caprino de la receta vasco-navarra, conviene emplear cuajo en pasta de cordero con lipasas naturales o combinar cuajo estándar con un cultivo mesófilo heterofermentativo (Lactococcus lactis subsp. lactis y cremoris) a razón de 15 minutos de maduración previa a 31 °C."
+      ]
+    },
+    {
+      "id": "corte-recocido-y-prensado",
+      "heading": "Corte a tamaño de arroz, recocido a 37 °C y prensado",
+      "level": 2,
+      "paragraphs": [
+        "Tras 35-45 minutos de coagulación a 30 °C - 32 °C, comprueba el corte limpio y corta la cuajada con lira en cubos pequeños de 3 a 5 mm (tamaño grano de arroz). Deja reposar 5 minutos para que el grano forme película y no pierda grasa al agitar.",
+        "Inicia la agitación suave mientras subes la temperatura a razón de 1 °C cada 3 minutos hasta alcanzar 36 °C - 38 °C. Mantén esa temperatura removiendo otros 15-20 minutos hasta que el grano esté elástico y chirríe ligeramente al morderlo. Pasa la cuajada al molde cilíndrico y aplica prensado progresivo:"
+      ],
+      "bullets": [
+        "Fase 1 (1 hora): 8 kg de presión inicial para cerrar la corteza sin atrapar suero.",
+        "Primer volteo: saca el queso, recorta rebabas si las hay, gira 180° y vuelve a prensar.",
+        "Fase 2 (3 horas): sube la carga a 15 kg; realiza un segundo volteo.",
+        "Fase 3 (8 horas nocturnas): mantén 20-25 kg hasta alcanzar pH 5,1 - 5,3."
+      ]
+    },
+    {
+      "id": "tabla-parametros-idiazabal",
+      "heading": "Tabla técnica de elaboración del estilo Idiazábal",
+      "level": 2,
+      "paragraphs": [
+        "Respeta estos intervalos térmicos y de acidez para evitar pasta quebradiza o hinchazón temprana en cava."
+      ],
+      "table": {
+        "caption": "Parámetros críticos por fase para queso estilo Idiazábal (1 kg)",
+        "headers": [
+          "Fase",
+          "Temperatura",
+          "Tiempo / Parámetro",
+          "Objetivo técnico"
+        ],
+        "rows": [
+          [
+            "Premaduración láctica",
+            "30 °C - 31 °C",
+            "15 - 20 min",
+            "Activar cultivo mesófilo sin acidificar en exceso"
+          ],
+          [
+            "Coagulación",
+            "30 °C - 32 °C",
+            "35 - 45 min",
+            "Gel firme con cuajo de cordero o microbiano"
+          ],
+          [
+            "Corte y recocido",
+            "36 °C - 38 °C",
+            "Grano 3-5 mm / 25 min",
+            "Sinéresis controlada para pasta semidura"
+          ],
+          [
+            "Salmuera saturada",
+            "10 °C - 12 °C",
+            "18 - 20 % NaCl / 10-12 h",
+            "Formar corteza protectora y regular pH 5,2"
+          ],
+          [
+            "Ahumado en frío",
+            "< 25 °C (ideal 18-22 °C)",
+            "6 - 12 horas en 2-3 tandas",
+            "Aroma limpio a haya sin fundir la grasa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "salmuera-maduracion-y-ahumado-haya",
+      "heading": "Salmuera, maduración de 60 días y ahumado en frío con haya",
+      "level": 2,
+      "paragraphs": [
+        "Al salir de la prensa, sumerge la pieza en salmuera al 18-20 % de sal sin yodo a 10 °C - 12 °C durante 10 a 12 horas por kilo, espolvoreando un poco de sal seca sobre la cara que flota. Después deja orear 48 horas sobre rejilla a 14 °C hasta que la superficie quede seca al tacto.",
+        "Madura el queso entre 8 °C y 10 °C con 80-85 % de humedad relativa durante un mínimo de 60 días, volteándolo dos veces por semana. El ahumado se realiza siempre al final de la maduración (nunca en fresco) usando un generador de humo frío con serrín o viruta de haya seca, espino blanco o cerezo. Mantén la cámara por debajo de 25 °C; si supera los 28 °C, la grasa de oveja exuda y la corteza queda aceitosa y amarga."
+      ],
+      "callout": {
+        "label": "Regla del ahumado limpio",
+        "text": "Evita maderas resinosas como pino o eucalipto: depositan alquitranes amargos. Usa exclusivamente haya, espino blanco o roble bien curado y deja reposar el queso 48 horas tras ahumar antes de cortarlo."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer queso estilo Idiazábal con leche de vaca o mezcla?",
+      "answer": "Técnicamente puedes seguir el mismo protocolo de corte a 3-5 mm y recocido a 37 °C, pero la leche de vaca aporta menos sólidos y carece del perfil graso de la oveja, dando una pasta más elástica y suave. Si buscas cercanía sin oveja pura, usa mezcla de 70 % oveja y 30 % cabra."
+    },
+    {
+      "question": "¿Por qué se ahúma al final de la maduración y no antes?",
+      "answer": "Ahumar un queso recién salado sella prematuramente la corteza y dificulta la salida de humedad y gases durante los dos meses de cava. Además, la corteza madura y seca absorbe el humo de haya de manera más uniforme y equilibrada."
+    },
+    {
+      "question": "¿Cuántas horas de humo necesita una pieza de 1 kg?",
+      "answer": "En un ahumador doméstico en frío por debajo de 22 °C suelen bastar entre 6 y 10 horas repartidas en dos sesiones, dejando airear el queso entre medias para que el aroma penetre sin saturar la corteza."
+    },
+    {
+      "question": "¿Qué hago si aparece moho gris durante los 60 días de cava?",
+      "answer": "Cepíllalo en seco con un cepillo de cerdas suaves y limpia suavemente con un paño humedecido en salmuera al 10 % y vinagre blanco, dejando secar antes de devolverlo a la cava."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-prensas-para-queso-artesanal",
+    "mejores-moldes-para-hacer-queso",
+    "molde-queso-manchego-pleita-con-tapa",
+    "prensa-queso-acero-inoxidable-vevor-analisis",
+    "mejores-cuajos-para-hacer-queso"
+  ]
+}

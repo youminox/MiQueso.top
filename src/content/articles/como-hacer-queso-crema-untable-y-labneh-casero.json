@@ -1,0 +1,184 @@
+{
+  "id": 96,
+  "slug": "como-hacer-queso-crema-untable-y-labneh-casero",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-hacer-queso",
+  "title": "Cómo Hacer Queso Crema Untable Tipo Philadelphia y Labneh",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso crema untable labneh: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomen",
+  "primaryKeyword": "como hacer queso crema untable labneh",
+  "secondaryKeywords": [
+    "como hacer queso crema untable labneh",
+    "kefirko cheese maker",
+    "bolsas algodón orgánico",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso crema untable labneh\"",
+  "amazonBrandsModels": [
+    "Kefirko Cheese Maker",
+    "Bolsas Algodón Orgánico"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "25 % - 33 % según horas de drenaje",
+    "phTarget": "4.4 - 4.6 punto isoeléctrico",
+    "agingTemp": "Consumo fresco (2 °C - 4 °C)",
+    "milkType": "Leche entera + nata / Yogur entero o kéfir",
+    "pressForce": "Gravedad o 0,5 kg ligero"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso crema tipo Philadelphia en casa, fermenta leche entera mezclada con un 20 % de nata a 23 °C - 25 °C durante 14-18 horas con cultivo mesófilo (y solo 1 gota de cuajo) hasta pH 4,5, y escurre 12 horas en tela fina. Para hacer labneh rápido, parte directamente de yogur griego o kéfir entero sin espesantes, mézclalo con 0,8 % de sal y déjalo colar de 12 a 48 horas en nevera.",
+  "products": [
+    {
+      "name": "Kefirko Cheese Maker",
+      "badge": "Drenaje limpio",
+      "bestFor": "Preparar labneh, queso crema y quark en nevera sin colgar bolsas sobre boles",
+      "priceRange": "22 € - 32 €",
+      "keySpecs": [
+        "Malla cónica de acero inoxidable extrafino (no requiere gasas)",
+        "Recipiente recolector de vidrio/plástico BPA-free con tapa hermética",
+        "Muelle prensador incluido para dar textura densa tipo bolitas de labneh"
+      ],
+      "pros": [
+        "Aísla el queso de olores de la nevera mientras escurre 24-48 horas",
+        "La malla inox retiene crema espesa sin pérdidas ni telas desechables",
+        "Incluye muelle para compactar si quieres formar bolitas en aceite"
+      ],
+      "cons": [
+        "Capacidad limitada a unos 600-800 ml de yogur o cuajada por tanda",
+        "El prensado con muelle debe aplicarse solo al final para no obstruir la malla"
+      ],
+      "analysis": "El mayor inconveniente doméstico al hacer queso crema o labneh es el desuerado lento de 12 a 36 horas dentro del frigorífico: improvisar un colador con gasa sobre un bol ocupa medio estante y deja la masa expuesta a olores de otros alimentos. El Kefirko Cheese Maker integra una cesta de malla fina suspendida dentro de un tarro alto con tapa cerrada, logrando un drenaje higiénico y compacto.",
+      "queryES": "Kefirko Cheese Maker queso",
+      "queryUS": "Kefirko Cheese Maker"
+    },
+    {
+      "name": "Bolsas Algodón Orgánico",
+      "badge": "Para lotes grandes",
+      "bestFor": "Escurrir 2 o 3 litros de queso crema o yogur colgado por gravedad",
+      "priceRange": "10 € - 16 €",
+      "keySpecs": [
+        "Algodón orgánico sin blanquear de trama tupida reutilizable",
+        "Cordón superior para colgar de grifo, cuchara o gancho",
+        "Costuras reforzadas para soportar hasta 3 kg de masa húmeda"
+      ],
+      "pros": [
+        "Permite procesar lotes grandes de una sola vez",
+        "Extracción uniforme del suero ácido por toda la superficie",
+        "Fácil lavado a mano y hervido de esterilización"
+      ],
+      "cons": [
+        "Requiere un soporte alto o bol grande donde colgarla dentro de la nevera",
+        "Con el tiempo retiene algo de aroma láctico si no se hierve bien"
+      ],
+      "analysis": "Cuando preparas queso crema para repostería (tarta de queso tipo New York o frosting) a partir de 3 litros de leche y nata, un recipiente pequeño se queda corto. Las bolsas cónicas de algodón orgánico de trama cerrada retienen hasta los microgrumos de proteína coagulada mientras dejan escapar el suero ácido de forma continua.",
+      "queryES": "Bolsas algodon organico hacer queso yogur",
+      "queryUS": "Organic Cotton Nut Milk Cheese Straining Bags"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-queso-crema-y-labneh",
+      "heading": "Queso crema vs. labneh: materia prima y textura final",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos son untables frescos de coagulación ácida (pH 4,4 - 4,6), su base y perfil sensorial son distintos. El labneh tradicional de Oriente Medio parte de yogur fermentado termófilo (Streptococcus thermophilus y Lactobacillus bulgaricus) o kéfir desuerado en frío hasta alcanzar la densidad deseada: resulta más ácido, ligero y refrescante.",
+        "El queso crema estilo Philadelphia parte de leche entera enriquecida con nata líquida (35 % MG) para alcanzar un 10-12 % de grasa en la mezcla inicial, fermentada a 23 °C con cultivo mesófilo aromático (diacetilo) y apenas una gota de cuajo. Eso le da una sedosidad mantecosa y untuosa imposible de conseguir solo con yogur desnatado."
+      ]
+    },
+    {
+      "id": "receta-queso-crema-tipo-philadelphia",
+      "heading": "Cómo hacer queso crema untable casero paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener unos 650 g de queso crema sedoso a partir de 1,5 L de leche entera fresca y 500 ml de nata líquida fresca para montar (35 % MG):"
+      ],
+      "bullets": [
+        "Mezcla leche y nata, calienta a 72 °C durante 2 minutos (opcional para higienizar y mejorar retención de agua) y enfría a 24 °C.",
+        "Espolvorea 1/16 cucharadita de cultivo mesófilo (como MA 4001 o Flora Danica), espera 5 minutos y remueve.",
+        "Añade 1 sola gota de cuajo líquido diluida en 15 ml de agua sin cloro y mezcla suavemente.",
+        "Tapa la olla y deja fermentar a 22 °C - 24 °C durante 14 a 18 horas hasta que cuaje firme y aparezca suero claro arriba.",
+        "Cuela en Kefirko o bolsa de algodón en la nevera entre 10 y 14 horas, añade 0,8 % de sal fina sin yodo y bate 10 segundos con tenedor para alisar."
+      ]
+    },
+    {
+      "id": "tabla-tiempos-drenaje-labneh",
+      "heading": "Tabla técnica: textura del labneh según horas de desuerado",
+      "level": 2,
+      "paragraphs": [
+        "Controlando el tiempo de escurrido en frío pasas de un yogur griego espeso a bolitas firmes conservadas en aceite de oliva."
+      ],
+      "table": {
+        "caption": "Evolución de consistencia del labneh en nevera (4 °C) con 0,8 % de sal",
+        "headers": [
+          "Tiempo de drenaje",
+          "Pérdida de suero",
+          "Textura resultante",
+          "Uso culinario"
+        ],
+        "rows": [
+          [
+            "4 - 6 horas",
+            "~30 %",
+            "Yogur griego muy cremoso",
+            "Desayunos, salsas tzatziki"
+          ],
+          [
+            "12 - 18 horas",
+            "~45 %",
+            "Crema untable firme (dip)",
+            "Tostadas con za'atar y aceite"
+          ],
+          [
+            "36 - 48 horas",
+            "~55 - 60 %",
+            "Pasta moldeable seca",
+            "Bolitas de labneh en aceite y especias"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "conservacion-bolitas-en-aceite",
+      "heading": "Conservación en nevera y labneh en aceite de oliva",
+      "level": 2,
+      "paragraphs": [
+        "El queso crema fresco y el labneh untable duran de 7 a 10 días en tarro hermético a 3 °C - 4 °C. Si dejas escurrir el labneh 48 horas hasta poder formar bolitas del tamaño de una nuez con las manos limpias, rebózalas en hierbas secas (orégano, tomillo, pimienta rosa o za'atar) y sumérgelas completamente en un tarro con aceite de oliva virgen extra en nevera: se conservarán entre 3 y 4 semanas."
+      ],
+      "callout": {
+        "label": "Evita yogures con espesantes para labneh",
+        "text": "Lee la etiqueta del yogur antes de colarlo: si contiene leche en polvo añadida, almidones o gomas estabilizantes (como pectina o goma guar), el suero no drenará bien y quedará pastoso."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer queso crema con leche desnatada?",
+      "answer": "Saldrá un queso tipo quark o queso batido 0 %, muy proteico y fresco, pero no tendrá la cremosidad fundente ni el cuerpo del queso crema tipo Philadelphia."
+    },
+    {
+      "question": "¿Por qué mi queso crema quedó granuloso en lugar de liso?",
+      "answer": "Suele ocurrir si se fermentó a más de 28 °C o se dejó pasar demasiadas horas (pH por debajo de 4,2). Batirlo suavemente con una cucharada de nata o suero al final ayuda a recuperar la textura lisa."
+    },
+    {
+      "question": "¿Se puede usar kéfir de leche en lugar de yogur para hacer labneh?",
+      "answer": "Sí. El queso crema de kéfir (colado 18-24 horas con sal al 0,8 %) tiene un punto efervescente y probiótico excelente y drena incluso más rápido que el yogur."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-queso-en-casa",
+    "mejores-kits-queso-fresco-mozzarella",
+    "lekue-cheese-maker-opiniones-analisis",
+    "kefirko-cheese-maker-analisis-opiniones",
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria"
+  ]
+}

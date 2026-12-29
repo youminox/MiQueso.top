@@ -1,0 +1,205 @@
+{
+  "id": 118,
+  "slug": "como-hacer-queso-majorero-cabra-con-pimenton",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuajos-fermentos-cultivos",
+  "title": "Cómo Hacer Queso de Cabra Estilo Majorero Untado en Pimentón",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso majorero pimenton: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendad",
+  "primaryKeyword": "como hacer queso majorero pimenton",
+  "secondaryKeywords": [
+    "como hacer queso majorero pimenton",
+    "molde cilíndrico 1 kg",
+    "lipasa en polvo",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso majorero pimenton\"",
+  "amazonBrandsModels": [
+    "Molde Cilíndrico 1 kg",
+    "Lipasa en Polvo"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "12 % - 15 % (120-150 g/L)",
+    "phTarget": "5.2 - 5.4 tras prensado",
+    "agingTemp": "10 °C - 13 °C con 80 % - 85 % HR",
+    "milkType": "Leche entera de cabra (cruda o pasteurizada)",
+    "pressForce": "6 a 12 kg progresivos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso de cabra estilo Majorero con pimentón en casa, utiliza leche entera de cabra a 31 °C - 32 °C con fermento mesófilo y una pizca de lipasa, cuaja en 45 minutos, corta en grano de 1 cm, prensa suavemente en molde cilíndrico durante 6-8 horas y sala en seco o salmuera. Tras orear 48 horas, úntalo con aceite de oliva y pimentón dulce o picante antes de madurar entre 20 y 60 días.",
+  "products": [
+    {
+      "name": "Molde Cilíndrico 1 kg",
+      "badge": "Formato tradicional",
+      "bestFor": "Prensar ruedas bajas de 1 kg con corteza uniforme lista para untar",
+      "priceRange": "12 € - 20 €",
+      "keySpecs": [
+        "Polipropileno alimentario microperforado con tapa",
+        "Diámetro amplio (15-16 cm) y altura contenida",
+        "Superficie interior lisa o con leve grabado"
+      ],
+      "pros": [
+        "Proporción diámetro-altura ideal para madurar rápido sin secarse",
+        "Desmolde limpio para aplicar la capa de pimentón y aceite",
+        "Apto para prensado moderado sin deformarse"
+      ],
+      "cons": [
+        "Requiere tela fina en las primeras 2 horas si la cuajada es blanda",
+        "Para lotes de más de 8 litros necesitarás dos moldes"
+      ],
+      "analysis": "El queso estilo Majorero se caracteriza por ruedas cilíndricas anchas y relativamente bajas (unos 6 a 8 cm de altura), lo que favorece un reparto equilibrado de la sal y del aroma del pimentón hacia la pasta. Un Molde Cilíndrico 1 kg perforado con seguidor te permite prensar 7 a 8 litros de leche de cabra obteniendo una pieza compacta de bordes bien definidos.",
+      "queryES": "Molde Cilíndrico 1 kg",
+      "queryUS": "1 kg Cylindrical Cheese Mold with Follower"
+    },
+    {
+      "name": "Lipasa en Polvo",
+      "badge": "Sabor caprino auténtico",
+      "bestFor": "Devolver notas picantes y lácticas intensas a leche de cabra pasteurizada",
+      "priceRange": "10 € - 16 €",
+      "keySpecs": [
+        "Enzima lipolítica de grado quesero (cabrito suave o picante)",
+        "Dosificación mínima: 0,1 g por cada 5 litros de leche",
+        "Conservación prolongada en congelador"
+      ],
+      "pros": [
+        "Compensa la pérdida de lipasa natural tras la pasteurización",
+        "Aporta complejidad aromática desde los 30 días de cava",
+        "Un bote pequeño rinde para cientos de litros"
+      ],
+      "cons": [
+        "Sobredosificar genera sabor jabonoso o rancio",
+        "Debe disolverse en agua fría sin cloro antes de añadir"
+      ],
+      "analysis": "Cuando elaboras queso de cabra estilo Majorero con leche fresca pasteurizada comercial, el tratamiento térmico destruye la lipasa endógena de la leche, dejando un queso rico pero algo plano en boca. Añadir una pizca medida de Lipasa en Polvo de cabrito antes del cuajo libera ácidos grasos de cadena corta durante la maduración, recuperando ese retrogusto caprino vivo y ligeramente picante que armoniza con el pimentón.",
+      "queryES": "Lipasa en Polvo",
+      "queryUS": "Kid Goat Lipase Powder Cheesemaking"
+    }
+  ],
+  "sections": [
+    {
+      "id": "caracteristicas-leche-cabra-y-fermento",
+      "heading": "Particularidades de la leche de cabra y elección del cultivo",
+      "level": 2,
+      "paragraphs": [
+        "La leche de cabra tiene glóbulos grasos más pequeños y micelas de caseína con menor proporción de alfa-s1-caseína que la leche de vaca, lo que produce una cuajada naturalmente más frágil y delicada al corte.",
+        "Trabaja siempre con leche entera fresca pasteurizada (nunca UHT) añadiendo 0,2 g de cloruro cálcico por litro. Inocula un cultivo mesófilo aromático (Lactococcus lactis + Leuconostoc) a 31 °C - 32 °C y, si buscas perfil tradicional curado, añade una pizca mínima de lipasa suave de cabrito."
+      ]
+    },
+    {
+      "id": "elaboracion-y-prensado-suave",
+      "heading": "Coagulación, corte delicado y prensado progresivo",
+      "level": 2,
+      "paragraphs": [
+        "Para 8 litros de leche de cabra, deja madurar el fermento 35 minutos a 32 °C y añade cuajo para lograr fractura limpia en 45 minutos. Realiza el corte despacio en cubos de 1 a 1,5 cm para no pulverizar la cuajada caprina.",
+        "Tras reposar 10 minutos, remueve suavemente durante 20 minutos manteniendo 32 °C (sin escaldado fuerte, para conservar la cremosidad característica). Desuera parcialmente, pasa al molde cilíndrico forrado y prensa de forma progresiva: 3 kg durante 1 hora, volteo, y 8-10 kg durante 5-6 horas."
+      ],
+      "bullets": [
+        "No excedas los 12 kg de prensa en moldes de 1 kg para no dejar la pasta seca.",
+        "Sala en salmuera al 18 % durante 5-6 horas o en seco con 2 % de sal gruesa.",
+        "Orea sobre rejilla a 12 °C - 14 °C durante 48 horas antes de aplicar el pimentón."
+      ]
+    },
+    {
+      "id": "tabla-tecnica-queso-estilo-majorero",
+      "heading": "Tabla técnica de parámetros del queso de cabra con pimentón",
+      "level": 2,
+      "paragraphs": [
+        "El equilibrio entre temperatura baja de cuba y prensado moderado define la textura mantecosa."
+      ],
+      "table": {
+        "caption": "Parámetros técnicos para 8 litros de leche entera de cabra",
+        "headers": [
+          "Fase",
+          "Temperatura",
+          "Tiempo",
+          "Detalle crítico"
+        ],
+        "rows": [
+          [
+            "Inoculación y lipasa",
+            "31 °C - 32 °C",
+            "35 minutos",
+            "Cloruro cálcico obligatorio en pasteurizada"
+          ],
+          [
+            "Coagulación",
+            "31 °C - 32 °C",
+            "45 - 50 minutos",
+            "Coágulo delicado, corte lento"
+          ],
+          [
+            "Trabajo del grano",
+            "32 °C",
+            "20 minutos",
+            "Sin cocción alta para mantener cremosidad"
+          ],
+          [
+            "Prensado total",
+            "20 °C - 22 °C",
+            "6 - 8 horas",
+            "3 kg inicial → 10 kg final"
+          ],
+          [
+            "Maduración con pimentón",
+            "11 °C - 13 °C",
+            "20 - 60 días (82 % HR)",
+            "Untado al día 3-5 tras oreo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-y-como-aplicar-el-pimenton",
+      "heading": "Cuándo y cómo untar la corteza con aceite y pimentón sin moho",
+      "level": 2,
+      "paragraphs": [
+        "El error habitual al hacer queso con pimentón en casa es espolvorear el pimentón directamente sobre el queso recién salido de salmuera. Con la corteza todavía húmeda, el pimentón absorbe agua, fermenta y se cubre de moho blanco o verde en cuatro días.",
+        "Espera 48 a 72 horas de oreo hasta que la piel esté seca al tacto. Mezcla 2 cucharadas de pimentón de calidad (dulce o mezcla con picante) con 2 cucharadas de aceite de oliva virgen suave hasta formar una pasta fluida y úntala por todas las caras. El aceite impermeabiliza ligeramente y fija el pimentón sin asfixiar del todo la corteza."
+      ]
+    },
+    {
+      "id": "maduracion-y-volteo-en-cava",
+      "heading": "Evolución en cava: tierno, semicurado y curado",
+      "level": 2,
+      "paragraphs": [
+        "Voltea el queso cada dos días sobre rejilla limpia. A los 15-20 días tendrás un semicurado tierno de pasta blanca marfil muy cremosa y aroma láctico limpio; a los 45-60 días la pasta se vuelve más firme, quebradiza al corte y con notas intensas a frutos secos y especias.",
+        "Si aparece algún punto leve de moho sobre el pimentón durante la maduración, cepíllalo suavemente en seco y vuelve a dar una pincelada finísima de aceite."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El pimentón debe ser ahumado o sin ahumar?",
+      "answer": "El estilo tradicional canario emplea pimentón dulce no ahumado para no tapar los matices de la leche de cabra, aunque usar pimentón de la Vera dulce aporta un toque ahumado muy apreciado."
+    },
+    {
+      "question": "¿Puedo mezclar leche de cabra con algo de oveja?",
+      "answer": "Sí, aunque el Majorero auténtico es de cabra, añadir un 15-20 % de oveja aumenta el rendimiento y da una pasta aún más untuosa."
+    },
+    {
+      "question": "¿Por qué se desmigaja mi cuajada de cabra al pasarla al molde?",
+      "answer": "Ocurre si faltó cloruro cálcico en leche pasteurizada o si cortaste demasiado pronto antes de la fractura limpia."
+    },
+    {
+      "question": "¿Se come la corteza untada en pimentón?",
+      "answer": "Sí, es completamente comestible y aporta un contraste especiado delicioso con la pasta blanca interior."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuajos-para-hacer-queso",
+    "mejores-fermentos-lacticos-cultivos-queseria",
+    "cuajo-liquido-nievi-analisis-dosis",
+    "cuajo-chr-hansen-chy-max-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso"
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "id": 172,
+  "slug": "como-hacer-queso-panela-artesanal-en-canasta",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-hacer-queso",
+  "title": "Cómo Hacer Queso Panela Artesanal en Canasta Paso a Paso",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso panela artesanal: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado",
+  "primaryKeyword": "como hacer queso panela artesanal",
+  "secondaryKeywords": [
+    "como hacer queso panela artesanal",
+    "anelli lodi cesta 1 kg",
+    "cuajo líquido nievi",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso panela artesanal\"",
+  "amazonBrandsModels": [
+    "Anelli Lodi Cesta 1 kg",
+    "Cuajo Líquido Nievi"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "15 % - 18 % (150-180 g/L)",
+    "phTarget": "6.3 - 6.5 (dulce, sin acidificar)",
+    "agingTemp": "Consumo fresco (2 °C - 4 °C)",
+    "milkType": "Vaca entera fresca pasteurizada",
+    "pressForce": "Autoprensado en canasta (o 0,5 kg)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso panela artesanal en casa, calienta leche entera fresca con cloruro cálcico a 35 °C y coagula solo con cuajo enzimático (sin cultivos ácidos) durante 40 minutos para mantener un pH dulce de 6,3 - 6,5. Corta en cubos de 1,5 cm, agita suavemente, sala la cuajada directamente al 1 % - 1,2 % y moldea en canasta perforada dejando drenar en frío con volteos frecuentes.",
+  "products": [
+    {
+      "name": "Anelli Lodi Cesta 1 kg",
+      "badge": "Molde tradicional",
+      "bestFor": "Dar al queso panela su clásico dibujo de canasta trenzada con drenaje limpio por gravedad",
+      "priceRange": "8 € - 15 €",
+      "keySpecs": [
+        "Polipropileno alimentario rígido imitando trama de mimbre",
+        "Capacidad para piezas de 700 g a 1 kg (5-6 litros de leche)",
+        "Ranuras amplias que evacuan rápido el suero dulce"
+      ],
+      "pros": [
+        "Estética auténtica de queso panela mexicano sin usar fibras vegetales",
+        "Fácil de desinfectar y apilar en la nevera durante el desuerado",
+        "Resiste uso diario sin deformarse"
+      ],
+      "cons": [
+        "Sin tapa seguidora para prensado pesado (el panela solo necesita gravedad)",
+        "Requiere volteos suaves al principio para que no se marquen en exceso los bordes"
+      ],
+      "analysis": "El queso panela debe su nombre y su textura esponjosa característica a las canastas de palma donde se escurría tradicionalmente sin prensa pesada. La cesta Anelli Lodi Cesta 1 kg reproduce exactamente esa geometría de paredes caladas en un polímero alimentario higiénico que no retiene humedad ni bacterias, permitiendo que la cuajada dulce drene de forma pareja durante 6 a 8 horas en refrigeración.",
+      "queryES": "Anelli Lodi Cesta Molde Queso 1 kg",
+      "queryUS": "Basket Cheese Mold 1 kg Ricotta Panela"
+    },
+    {
+      "name": "Cuajo Líquido Nievi",
+      "badge": "Coagulación dulce",
+      "bestFor": "Coagular leche fresca a 35 °C conservando el sabor lácteo suave y la capacidad de no fundirse a la plancha",
+      "priceRange": "8 € - 14 €",
+      "keySpecs": [
+        "Cuajo líquido con gotero dosificador",
+        "Acción enzimática limpia sin acidificación añadida",
+        "Fácil conservación en frigorífico"
+      ],
+      "pros": [
+        "Mantiene el pH alto (6,3-6,5) que impide que el panela se derrita al asar",
+        "Textura húmeda, tierna y elástica que no se desgrana",
+        "Rinde para muchos lotes semanales"
+      ],
+      "cons": [
+        "No funciona con leche UHT de brik",
+        "Necesita agua sin cloro para diluirse"
+      ],
+      "analysis": "Si intentas hacer queso panela con limón o vinagre obtendrás un queso fresco ácido quebradizo que no reproduce la mordida elástica y ligeramente gomosa del panela auténtico. El Cuajo Líquido Nievi coagula la caseína por vía estrictamente enzimática a 35 °C, preservando los puentes de calcio coloidal responsables de que el queso panela pueda asarse en la sartén o comal manteniendo su forma.",
+      "queryES": "Cuajo Líquido Nievi",
+      "queryUS": "Liquid Rennet Cheesemaking"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-el-panela-no-se-derrite",
+      "heading": "Por qué el queso panela mantiene su forma a la plancha sin fundirse",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del queso Oaxaca o la mozzarella, el queso panela es un queso fresco no acidificado: no lleva fermentos lácticos ni ácido cítrico, por lo que su pH permanece cerca del valor neutro de la leche fresca (6,3 - 6,5).",
+        "Al no perder el calcio unido a las micelas de caseína, la red proteica permanece estable incluso cuando se dora en una sartén caliente. Esa misma química explica su sabor lácteo dulce y su textura suave y húmeda."
+      ]
+    },
+    {
+      "id": "ingredientes-para-6-litros-de-leche",
+      "heading": "Ingredientes exactos para un queso panela de ~950 g",
+      "level": 2,
+      "paragraphs": [
+        "Con 6 litros de leche entera fresca pasteurizada obtendrás una pieza generosa para la cesta de 1 kg:"
+      ],
+      "bullets": [
+        "6 litros de leche entera fresca pasteurizada (nunca UHT).",
+        "1,5 ml de cloruro cálcico al 33 % diluido en 30 ml de agua sin cloro.",
+        "35-40 gotas de cuajo líquido (o según fuerza del fabricante) diluido en 40 ml de agua mineral.",
+        "10 - 12 g de sal fina sin yodo (aprox. 1,1 % del peso estimado de cuajada)."
+      ]
+    },
+    {
+      "id": "paso-a-paso-y-tabla-tecnica-panela",
+      "heading": "Elaboración paso a paso y tabla de temperaturas y tiempos",
+      "level": 2,
+      "paragraphs": [
+        "Calienta la leche a 35 °C, añade el cloruro cálcico diluido y mezcla bien. Incorpora el cuajo, remueve en espiral vertical 15 segundos, detén la corriente con la espumadera y tapa la olla durante 40 minutos hasta obtener corte limpio.",
+        "Corta la cuajada en cubos de 1,5 cm, deja reposar 5 minutos para que cicatricen los bordes y agita muy suavemente durante 10 minutos manteniendo 35 °C. Deja asentar 5 minutos, retira dos tercios del suero, mezcla la sal fina directamente sobre los granos húmedos y pasa a la canasta."
+      ],
+      "table": {
+        "caption": "Parámetros técnicos del queso panela artesanal (lote 6 L)",
+        "headers": [
+          "Fase",
+          "Temperatura",
+          "Tiempo",
+          "Detalle técnico"
+        ],
+        "rows": [
+          [
+            "Coagulación enzimática",
+            "35 °C",
+            "35 - 45 min",
+            "Sin fermentos (pH ~6,4)"
+          ],
+          [
+            "Corte del coágulo",
+            "35 °C",
+            "5 min reposo",
+            "Cubos medianos de 1,5 cm"
+          ],
+          [
+            "Agitación suave",
+            "35 °C",
+            "10 - 12 min",
+            "Sin romper el grano en polvo"
+          ],
+          [
+            "Salado en masa",
+            "33 °C - 34 °C",
+            "3 min mezcla",
+            "1 % - 1,2 % sal sin yodo"
+          ],
+          [
+            "Desuerado en canasta",
+            "15 °C -> 4 °C",
+            "6 - 8 horas",
+            "Volteos a los 30 min, 2 h y 4 h"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "moldeado-en-canasta-y-volteos",
+      "heading": "Cómo llenar la canasta y voltear sin romper la pieza",
+      "level": 2,
+      "paragraphs": [
+        "Coloca la canasta sobre una rejilla y un bol colector. Llénala en capas sin apretar con fuerza; la propia gravedad irá compactando la cuajada conforme sale el suero dulce. A los 30 minutos el volumen habrá bajado casi un tercio: ese es el momento del primer volteo suave para que la cara superior tome también el dibujo de la cesta.",
+        "Tras dos horas a temperatura fresca, pasa la canasta a la nevera (4 °C) durante 4 a 6 horas más antes de desmoldar."
+      ],
+      "callout": {
+        "label": "Si quieres un panela más firme para asar",
+        "text": "Coloca un platito pequeño con un peso ligero de apenas 300-500 g sobre la cuajada durante las primeras 2 horas de drenaje; obtendrás un corte más compacto sin perder jugosidad."
+      }
+    },
+    {
+      "id": "conservacion-y-aprovechamiento-del-suero",
+      "heading": "Conservación en frío y requesón con el suero dulce",
+      "level": 2,
+      "paragraphs": [
+        "Guarda el queso panela en un recipiente hermético entre 2 °C y 4 °C y consúmelo en un plazo de 5 a 7 días. Al no tener acidez protectora, la higiene previa de la canasta es fundamental. El suero dulce que escurre es perfecto para calentarlo a 90 °C con un chorrito de limón o ácido cítrico y sacar unos 200 g de requesón fresco."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi queso panela quedó muy seco y duro?",
+      "answer": "Suele pasar por cortar cubos demasiado pequeños (<0,5 cm), subir la temperatura por encima de 39 °C al agitar o poner demasiado peso sobre la canasta."
+    },
+    {
+      "question": "¿Se puede hacer queso panela con leche semidesnatada o desnatada?",
+      "answer": "Sí, de hecho el panela admite leche parcialmente descremada (2 % grasa) quedando algo más firme y ligero, aunque con leche entera fresca el sabor y la cremosidad son superiores."
+    },
+    {
+      "question": "¿Qué hago si suelta mucho líquido en el plato al día siguiente?",
+      "answer": "Es sinéresis normal de los quesos frescos enzimáticos; coloca un trozo de papel absorbente limpio bajo el recipiente o deja drenar un par de horas extra en la cesta antes de guardar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-queso-en-casa",
+    "mejores-kits-queso-fresco-mozzarella",
+    "lekue-cheese-maker-opiniones-analisis",
+    "kefirko-cheese-maker-analisis-opiniones",
+    "mejores-envasadoras-al-vacio-para-quesos"
+  ]
+}

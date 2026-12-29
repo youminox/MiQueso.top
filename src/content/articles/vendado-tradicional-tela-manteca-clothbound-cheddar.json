@@ -1,0 +1,191 @@
+{
+  "id": 82,
+  "slug": "vendado-tradicional-tela-manteca-clothbound-cheddar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maduracion-cavas-conservacion",
+  "title": "Técnica Clothbound: Cómo Vendar un Queso con Tela y Manteca",
+  "metaDescription": "Guía práctica paso a paso sobre queso vendado tela manteca clothbound: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomen",
+  "primaryKeyword": "queso vendado tela manteca clothbound",
+  "secondaryKeywords": [
+    "queso vendado tela manteca clothbound",
+    "regency wraps grade 90",
+    "prensa holandesa madera",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"queso vendado tela manteca clothbound\"",
+  "amazonBrandsModels": [
+    "Regency Wraps Grade 90",
+    "Prensa Holandesa Madera"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "10 % - 11 % (100-110 g/L vaca)",
+    "phTarget": "5.2 - 5.3 antes de salar",
+    "agingTemp": "11 °C - 13 °C (80 - 85 % HR)",
+    "milkType": "Vaca entera cruda o pasteurizada",
+    "pressForce": "25 - 40 kg en 24 h"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El vendado tradicional clothbound consiste en envolver un queso prensado y oreado (como Cheddar o Cheshire) en tela de algodón grado 90 impregnada con manteca de cerdo o mantequilla clarificada (ghee) templada a 45 °C - 50 °C. A diferencia de la cera plástica hermética, la tela con grasa permite que el queso respire lentamente, evapore humedad y desarrolle una corteza natural con notas profundas a bodega, nuez y caldo.",
+  "products": [
+    {
+      "name": "Regency Wraps Grade 90",
+      "badge": "Tela recomendada",
+      "bestFor": "Adherir manteca sin deshilacharse y permitir transpiración uniforme",
+      "priceRange": "10 € - 16 €",
+      "keySpecs": [
+        "Algodón 100 % sin blanquear ni cloro (grado 90 de trama cerrada)",
+        "44 x 36 hilos por pulgada cuadrada",
+        "Apto para hervido previo de esterilización"
+      ],
+      "pros": [
+        "Trama tupida que sella poros sin despegarse durante meses",
+        "Sin tintes ni blanqueadores químicos en contacto con la pasta",
+        "Se corta fácilmente en tiras y círculos a medida del molde"
+      ],
+      "cons": [
+        "Solo sirve para un único ciclo de vendado largo",
+        "Debe hervirse o plancharse antes de aplicar sobre el queso"
+      ],
+      "analysis": "Las gasas de farmacia o mallas abiertas (grado 50 o inferior) fracasan en el vendado clothbound porque dejan huecos por donde el moho penetra directo en la pasta y se desgarran al retirarlas tras seis meses. La tela Regency Wraps Grade 90 ofrece la densidad exacta de algodón sin blanquear para empaparse en manteca tibia, amoldarse a las aristas del queso bajo la prensa y formar un escudo transpirable que protege la corteza sin ahogarla.",
+      "queryES": "Regency Wraps Grade 90 tela queseria",
+      "queryUS": "Regency Wraps Grade 90 Cheesecloth"
+    },
+    {
+      "name": "Prensa Holandesa Madera",
+      "badge": "Prensado tradicional",
+      "bestFor": "Alcanzar 30-40 kg de presión multiplicada por palanca en cheddar",
+      "priceRange": "65 € - 110 €",
+      "keySpecs": [
+        "Brazo de palanca multiplicador (ratio habitual 3:1 o 4:1)",
+        "Estructura de madera dura tratada y bandeja de drenaje",
+        "Admite moldes cilíndricos de 1 a 3 kg"
+      ],
+      "pros": [
+        "Consigue presiones altas usando pesas pequeñas de 5-10 kg",
+        "Mantiene presión constante aunque el queso baje de altura",
+        "Ideal para cerrar la corteza antes y después del vendado"
+      ],
+      "cons": [
+        "Ocupa más longitud sobre la mesa que una prensa de husillo",
+        "Requiere limpiar y secar la madera tras contacto con suero"
+      ],
+      "analysis": "Para que la tela clothbound se adhiera como una segunda piel sin bolsas de aire donde proliferen ácaros o mohos indeseados, conviene prensar la pieza vendada unas horas bajo carga firme. Una prensa holandesa de palanca multiplica por tres o cuatro el peso colocado en el extremo del brazo, logrando cerrar la superficie del cheddar con precisión constante incluso cuando la masa cede.",
+      "queryES": "Prensa holandesa queso madera",
+      "queryUS": "Dutch Style Wooden Cheese Press"
+    }
+  ],
+  "sections": [
+    {
+      "id": "clothbound-vs-cera-y-vacio",
+      "heading": "Por qué vendar con tela y manteca en lugar de encerar o envasar",
+      "level": 2,
+      "paragraphs": [
+        "Cuando maduras un cheddar envasado al vacío o cubierto de cera parafínica, la humedad queda 100 % atrapada dentro: obtienes un queso más elástico, limpio y láctico, pero plano en aromas secundarios.",
+        "La técnica clothbound recrea el método inglés de granja: la capa de algodón impregnada en grasa animal (manteca de cerdo neutra o ghee) frena la deshidratación rápida que agrietaría la corteza, pero permite un intercambio controlado de oxígeno y vapor de agua. Tras 4 a 12 meses en cava, la pasta pierde un 10-15 % de agua, concentra sus cristales de lactato cálcico y desarrolla matices terrosos y avellanados inconfundibles."
+      ]
+    },
+    {
+      "id": "preparacion-del-queso-y-la-manteca",
+      "heading": "Paso a paso para vendar un queso correctamente",
+      "level": 2,
+      "paragraphs": [
+        "Nunca vendes un queso recién salido de la prensa todavía húmedo. Déjalo orear sobre rejilla entre 2 y 3 días a 13 °C - 15 °C hasta que la corteza esté seca al tacto y sin exudación de suero."
+      ],
+      "bullets": [
+        "Corta dos discos de tela grado 90 (2 cm mayores que el diámetro del queso) y una banda lateral con 3 cm de solape.",
+        "Derrite 120-150 g de manteca de cerdo pura (sin especias) o mantequilla clarificada (ghee) a 50 °C.",
+        "Sumerge las telas en la manteca tibia o píntalas generosamente con brocha limpia sobre el queso.",
+        "Coloca primero los discos superior e inferior doblando las pestañas sobre el borde, y envuelve después con la tira lateral bien tensa para que no queden pliegues.",
+        "Opcional pero muy eficaz: vuelve a meter el queso vendado en el molde y prénsalo 2 horas con 10 kg para planchar la tela."
+      ]
+    },
+    {
+      "id": "tabla-cuidados-cava-clothbound",
+      "heading": "Tabla técnica de maduración en cava para quesos vendados",
+      "level": 2,
+      "paragraphs": [
+        "Durante las primeras semanas aparecerá moho natural sobre la tela; es parte normal del ecosistema de la corteza."
+      ],
+      "table": {
+        "caption": "Parámetros de cava y mantenimiento para Cheddar clothbound (1-2 kg)",
+        "headers": [
+          "Periodo",
+          "Temp. / Humedad",
+          "Volteo y cepillado",
+          "Estado de la corteza"
+        ],
+        "rows": [
+          [
+            "Oreo previo (días 1-3)",
+            "14 °C / 70 - 75 % HR",
+            "Cada 12 horas",
+            "Seca al tacto antes de aplicar manteca"
+          ],
+          [
+            "Mes 1 en cava",
+            "11 °C - 13 °C / 82 - 85 % HR",
+            "Cada 3 días; palmear moho",
+            "Pelusa blanca/gris superficial sobre tela"
+          ],
+          [
+            "Meses 2 - 4",
+            "11 °C - 12 °C / 80 - 84 % HR",
+            "Semanal; cepillado suave en seco",
+            "Corteza parda seca y firme"
+          ],
+          [
+            "Meses 6 - 12",
+            "10 °C - 11 °C / 80 % HR",
+            "Cada 15 días",
+            "Aroma complejo; retirar tela solo al cortar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "control-de-mohos-y-apertura",
+      "heading": "Control de mohos sobre la tela y cómo desvendado",
+      "level": 2,
+      "paragraphs": [
+        "La manteca actúa como barrera física y nutricional: los mohos ambientales colonizan el exterior de la tela sin atravesar hacia la pasta siempre que hayas prensado bien los granos al principio (sin grietas abiertas en la corteza). Cuando el moho se vuelva polvoriento, cepíllalo suavemente en seco fuera de la cava.",
+        "Al cumplir los 4 a 9 meses de curación, tira de una esquina de la banda lateral para pelar el vendaje completo como si fuera una cáscara. Verás una corteza limpia, marmolada y seca lista para degustar."
+      ],
+      "callout": {
+        "label": "Manteca de cerdo vs. ghee",
+        "text": "La manteca de cerdo ibérica o neutra es la opción histórica inglesa porque solidifica firme a 12 °C y apenas enrancia. Si prefieres opción vegetariana, usa ghee (mantequilla clarificada sin agua ni sólidos lácteos) o aceite de coco refinado."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar mantequilla normal sin clarificar para vendar?",
+      "answer": "No es recomendable. La mantequilla normal contiene un 16 % de agua y proteínas lácteas que fermentan en la superficie y favorecen mohos húmedos y sabores rancios."
+    },
+    {
+      "question": "¿Qué hago si veo moho verde o negro debajo de la tela?",
+      "answer": "Si la tela quedó floja en un rincón y entró moho directo a una grieta, levanta solo esa esquina, raspa la mancha con un cuchillo limpio mojado en salmuera y vuelve a sellar con tela limpia y manteca caliente."
+    },
+    {
+      "question": "¿Merece la pena vendar quesos pequeños de menos de 1 kg?",
+      "answer": "En piezas muy pequeñas (de 500 g o menos) la relación superficie-volumen es tan alta que el queso puede secarse en exceso tras 3 meses. El vendado clothbound funciona mejor en piezas a partir de 1,2 a 2 kg."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladores-temperatura-humedad-cava-quesos",
+    "mejores-envasadoras-al-vacio-para-quesos",
+    "mejores-ceras-alimentarias-para-recubrir-quesos",
+    "inkbird-itc-308-wifi-termostato-cava-quesos",
+    "mejores-telas-de-queseria-gasas-muselina"
+  ]
+}

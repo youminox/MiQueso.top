@@ -1,0 +1,201 @@
+{
+  "id": 244,
+  "slug": "agua-clorada-en-queseria-como-declorar-diluir-cuajo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ollas-telas-utensilios-cuajada",
+  "title": "Por Qué el Cloro del Grifo Destruye el Cuajo y Cómo Evitarlo",
+  "metaDescription": "Guía práctica paso a paso sobre agua sin cloro diluir cuajo queso: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado",
+  "primaryKeyword": "agua sin cloro diluir cuajo queso",
+  "secondaryKeywords": [
+    "agua sin cloro diluir cuajo queso",
+    "cuajo líquido nievi",
+    "cloruro de calcio 33%",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"agua sin cloro diluir cuajo queso\"",
+  "amazonBrandsModels": [
+    "Cuajo Líquido Nievi",
+    "Cloruro de Calcio 33%"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Evita pérdidas del 100 % por fallo de cuajado",
+    "phTarget": "Agua neutra pH 6.5 - 7.2 sin cloro libre",
+    "agingTemp": "Dilución a temperatura ambiente (18 °C - 22 °C)",
+    "milkType": "Vaca, cabra u oveja",
+    "pressForce": "N/A (preparación de coagulante)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-30",
+  "publishedAt": "2027-03-30",
+  "updatedAt": "2027-03-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "El cloro libre y las cloraminas del agua del grifo oxidan rápidamente los aminoácidos activos de la quimosina (cuajo) y destruyen su capacidad para cortar la caseína en cuestión de segundos. Por eso, si diluyes cuajo líquido o pastillas en agua corriente del grifo, la leche no cuajará o formará un gel débil. Utiliza siempre agua mineral embotellada sin gas, agua destilada o agua hervida y enfriada (o tratada con filtro de carbón activo).",
+  "products": [
+    {
+      "name": "Cuajo Líquido Nievi",
+      "badge": "Sensible al cloro",
+      "bestFor": "Queso fresco y pastas blandas dosificadas con gotero sobre leche fresca a 35 °C",
+      "priceRange": "8 € - 14 €",
+      "keySpecs": [
+        "Solución enzimática líquida lista para diluir en agua pura",
+        "Gotero integrado para dosis exactas en lotes de 1 a 10 litros",
+        "Conservación refrigerada entre 2 °C y 8 °C"
+      ],
+      "pros": [
+        "Coagulación rápida y limpia cuando se diluye en agua sin cloro",
+        "Muy fácil de medir para pequeñas tandas domésticas",
+        "Excelente rendimiento en queso fresco tipo Burgos"
+      ],
+      "cons": [
+        "Pierde su potencia en segundos si entra en contacto con agua clorada",
+        "No funciona con leche UHT tratada a ultra alta temperatura"
+      ],
+      "analysis": "Muchos usuarios culpan erróneamente al Cuajo Líquido Nievi cuando la leche permanece líquida tras 45 minutos de reposo, cuando en realidad el problema estuvo en el vasito de agua del grifo usado para diluir esas 10 gotas. Al tratarse de una dosis pequeña de enzima concentrada en apenas 30 ml de agua, incluso una concentración municipal normal de 0,5-1 ppm de cloro basta para inactivar una fracción crítica de la quimosina antes de llegar a la olla. Diluido en agua mineral embotellada a 20 °C, el Cuajo Líquido Nievi desarrolla toda su fuerza coagulante de manera predecible.",
+      "queryES": "Cuajo Liquido Nievi Queso",
+      "queryUS": "Liquid Animal Rennet Cheesemaking"
+    },
+    {
+      "name": "Cloruro de Calcio 33%",
+      "badge": "Aliado de dilución",
+      "bestFor": "Restituir calcio soluble en leche pasteurizada diluyéndolo en agua declorada aparte del cuajo",
+      "priceRange": "9 € - 14 €",
+      "keySpecs": [
+        "Solución alimentaria al 33 % de pureza",
+        "Dosis de 0,2 ml por litro de leche fresca pasteurizada",
+        "Se añade 10-15 minutos antes del cuajo en vaso separado"
+      ],
+      "pros": [
+        "Refuerza el coágulo en leches refrigeradas de supermercado",
+        "No se inactiva con el agua pura ni altera el sabor del queso",
+        "Aumenta la retención de sólidos en la cuajada"
+      ],
+      "cons": [
+        "Nunca debe mezclarse en el mismo vaso concentrado junto con el cuajo",
+        "Requiere jeringa o cuentagotas para no pasarse de dosis"
+      ],
+      "analysis": "Al preparar la leche fresca pasteurizada con Cloruro de Calcio 33%, también conviene diluirlo en un poco de agua sin cloro, pero siempre en un recipiente independiente del cuajo. Si mezclas el cloruro cálcico concentrado directamente con el cuajo en el mismo vasito de 30 ml antes de echarlo a la leche, la alta fuerza iónica puede desestabilizar la enzima. Añade primero el cloruro diluido, remueve la leche y espera 10 minutos antes de incorporar el cuajo diluido en su propio vaso de agua pura.",
+      "queryES": "Cloruro de Calcio 33 Alimentario Queso",
+      "queryUS": "Calcium Chloride 33 Percent Cheese Making"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanismo-quimico-del-cloro",
+      "heading": "Qué hace exactamente el cloro con las enzimas del cuajo",
+      "level": 2,
+      "paragraphs": [
+        "El cuajo (quimosina animal, FPC o proteasa microbiana) es una proteína enzimática extremadamente delicada. Su función biológica depende de la forma tridimensional de su centro activo. El cloro libre (ácido hipocloroso e ion hipoclorito) presente en el agua potable para desinfección es un oxidante potente que rompe los enlaces sulfhidrilo y oxida aminoácidos clave de la enzima en segundos.",
+        "El problema se agrava porque en quesería doméstica diluimos una cantidad diminuta de cuajo (por ejemplo 0,5 ml) en 30 o 50 ml de agua: la proporción de cloro frente a enzima es tan alta que puede neutralizar entre el 50 % y el 100 % del cuajo antes siquiera de tocar la olla de leche."
+      ],
+      "callout": {
+        "label": "No solo afecta al cuajo",
+        "text": "El agua clorada también mata parte de las bacterias lácticas de los cultivos mesófilos/termófilos si los rehidratas en ella, y puede dejar rastros de clorofenoles desagradables en salmueras reutilizables."
+      }
+    },
+    {
+      "id": "metodos-para-declorar-agua",
+      "heading": "Comparativa de métodos para conseguir agua segura para cuajar",
+      "level": 2,
+      "paragraphs": [
+        "No todas las aguas domésticas se decloran igual, porque muchas ciudades modernas utilizan cloraminas en lugar de cloro gaseoso simple."
+      ],
+      "table": {
+        "caption": "Eficacia de distintos métodos de decloración para quesería",
+        "headers": [
+          "Tipo de agua / Método",
+          "Elimina cloro libre",
+          "Elimina cloraminas",
+          "Tiempo / Coste",
+          "Veredicto quesero"
+        ],
+        "rows": [
+          [
+            "Agua mineral embotellada (mineralización débil)",
+            "Sí (100 %)",
+            "Sí (100 %)",
+            "Inmediato / 0,20 €",
+            "Óptimo y más cómodo"
+          ],
+          [
+            "Agua destilada alimentaria",
+            "Sí (100 %)",
+            "Sí (100 %)",
+            "Inmediato / bajo",
+            "Óptimo para diluir cuajo"
+          ],
+          [
+            "Hervir agua del grifo 15 min y enfriar",
+            "Sí (evapora)",
+            "Parcial (muy lenta)",
+            "45 min total",
+            "Válido si tu ciudad usa solo cloro"
+          ],
+          [
+            "Dejar reposar jarra abierta 24 h",
+            "Sí",
+            "No",
+            "24 horas",
+            "Insuficiente si hay cloraminas"
+          ],
+          [
+            "Filtro de carbón activo catalítico",
+            "Sí (99 %)",
+            "Sí (si es catalítico)",
+            "Inmediato",
+            "Ideal para salmueras grandes"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reglas-para-diluir-y-anadir-cuajo",
+      "heading": "Protocolo correcto para diluir cuajo líquido y en pastillas",
+      "level": 2,
+      "paragraphs": [
+        "Para garantizar que el 100 % de la enzima llegue activa a la leche, sigue estos pasos:"
+      ],
+      "bullets": [
+        "Usa entre 25 y 50 ml de agua mineral embotellada a temperatura ambiente (18 °C - 24 °C), nunca caliente por encima de 35 °C.",
+        "Si usas pastillas de cuajo, tritúralas primero en el agua pura y remueve hasta disolución total sin dejar posos.",
+        "Prepara la dilución justo 2 o 3 minutos antes de verterla en la leche; si dejas el cuajo diluido en agua durante horas, pierde potencia.",
+        "Añade la mezcla a la leche a 32 °C - 36 °C y remueve con movimientos verticales suaves durante 30-45 segundos."
+      ]
+    },
+    {
+      "id": "cuidado-con-restos-de-desinfectantes",
+      "heading": "Otro enemigo oculto: residuos de lejía o desinfectante en el vaso",
+      "level": 2,
+      "paragraphs": [
+        "Incluso usando agua mineral, el cuajo puede fallar si el vaso o la cuchara medidora conservan restos de lejía doméstica o detergente alcalino mal aclarado. Usa siempre recipientes de vidrio o acero inoxidable perfectamente aclarados con agua limpia y secos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo diluir el cuajo líquido directamente en un poco de leche fría en vez de agua?",
+      "answer": "Se puede hacer en un apuro, pero la dispersión en la cuba suele ser ligeramente menos uniforme que con agua pura porque las proteínas de la leche empiezan a reaccionar localmente dentro del vaso antes de mezclarse con el total."
+    },
+    {
+      "question": "¿El agua filtrada de jarra tipo Brita sirve para diluir el cuajo?",
+      "answer": "Si el cartucho de carbón activo está en buen estado (cambiado a tiempo) elimina el cloro libre eficazmente y suele funcionar bien, aunque el agua mineral embotellada sigue ofreciendo la máxima seguridad."
+    },
+    {
+      "question": "¿También necesito agua sin cloro para preparar la salmuera?",
+      "answer": "Sí, es muy recomendable usar agua filtrada, hervida-enfriada o mineral para la salmuera, ya que el cloro puede frenar la flora de superficie (como B. linens o Geotrichum) y generar sabores químicos en la corteza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ollas-acero-inoxidable-para-hacer-queso",
+    "mejores-telas-de-queseria-gasas-muselina",
+    "olla-acero-inoxidable-lacor-15-litros-queseria",
+    "olla-electrica-termostato-weck-wat-24a-leche",
+    "apera-instruments-ph60s-medidor-ph-queso"
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "id": 88,
+  "slug": "leche-cruda-vs-pasteurizada-vs-uht-para-hacer-queso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-ph",
+  "title": "Leche Cruda vs Pasteurizada vs UHT: Por Qué la UHT No Cuaja",
+  "metaDescription": "Guía práctica paso a paso sobre leche cruda vs pasteurizada vs uht queso: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo reco",
+  "primaryKeyword": "leche cruda vs pasteurizada vs uht queso",
+  "secondaryKeywords": [
+    "leche cruda vs pasteurizada vs uht queso",
+    "cloruro de calcio 33%",
+    "thermopro tp03h",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"leche cruda vs pasteurizada vs uht queso\"",
+  "amazonBrandsModels": [
+    "Cloruro de Calcio 33%",
+    "ThermoPro TP03H"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "10 % - 20 % según humedad y grasa",
+    "phTarget": "6.6 - 6.7 leche fresca inicial",
+    "agingTemp": "Leche cruda: >60 días maduración",
+    "milkType": "Cruda, fresca pasteurizada o microfiltrada",
+    "pressForce": "N/A (materia prima)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-11",
+  "publishedAt": "2027-01-11",
+  "updatedAt": "2027-01-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La leche UHT (tratada a 135 °C - 150 °C) no cuaja con cuajo enzimático porque el calor extremo desnaturaliza la beta-lactoglobulina y la une a la kappa-caseína, bloqueando la acción de la quimosina y formando una papilla incapaz de expulsar suero. Para hacer queso en casa usa leche cruda (higienizada o madurada > 60 días) o leche fresca pasteurizada refrigerada (72 °C / 15 s) suplementada con cloruro cálcico al 33 %.",
+  "products": [
+    {
+      "name": "Cloruro de Calcio 33%",
+      "badge": "Imprescindible en pasteurizada",
+      "bestFor": "Devolver firmeza de corte limpio a la leche fresca pasteurizada de supermercado",
+      "priceRange": "8 € - 14 €",
+      "keySpecs": [
+        "Solución acuosa alimentaria de CaCl2 al 33 % con gotero",
+        "Dosis estándar: 0,2 - 0,3 ml por litro de leche",
+        "No altera el sabor ni el aroma del queso terminado"
+      ],
+      "pros": [
+        "Evita cuajadas blandas que se deshacen en polvo al cortar",
+        "Aumenta ligeramente el rendimiento al retener mejor la grasa",
+        "Un frasco de 100 ml dura para más de 300 litros de leche"
+      ],
+      "cons": [
+        "No rescata leche UHT ni leches esterilizadas",
+        "Un exceso (> 0,5 ml/L) puede aportar ligero amargor"
+      ],
+      "analysis": "Cuando la leche se pasteuriza a 72 °C, parte del calcio soluble pasa a estado coloidal insoluble y no participa en los puentes de unión entre micelas de caseína tras la acción del cuajo. Añadir 4-6 gotas de cloruro de calcio al 33 % por cada litro de leche fresca refrigerada (diluido en un poco de agua antes de echar el cuajo) restaura ese equilibrio iónico y devuelve la fractura limpia al coágulo.",
+      "queryES": "Cloruro de calcio 33% alimentario queso",
+      "queryUS": "Calcium Chloride 33% Cheesemaking"
+    },
+    {
+      "name": "ThermoPro TP03H",
+      "badge": "Control de pasteurización",
+      "bestFor": "Comprobar que la leche cruda alcanza 63 °C sin pasarse de temperatura",
+      "priceRange": "14 € - 19 €",
+      "keySpecs": [
+        "Lectura digital rápida en 3-4 segundos (±0,5 °C)",
+        "Cuerpo IPX6 lavable bajo el grifo",
+        "Sonda plegable de acero inoxidable alimentario"
+      ],
+      "pros": [
+        "Permite vigilar el límite crítico de 65 °C al pasteurizar en casa",
+        "Muy rápido para comprobar temperatura exacta de cuajado (32 °C - 35 °C)",
+        "Fácil higienización tras tocar leche cruda"
+      ],
+      "cons": [
+        "No tiene alarma sonora continua",
+        "Requiere medición manual periódica"
+      ],
+      "analysis": "Si tienes acceso a leche cruda de ganadería y decides pasteurizarla suavemente en casa para hacer queso fresco, el margen térmico es estrecho: por debajo de 63 °C no garantizas seguridad sanitaria y por encima de 68 °C empiezas a dañar la capacidad de coagulación. El ThermoPro TP03H ofrece lectura instantánea y protección IPX6 para lavarlo con seguridad tras cada inmersión.",
+      "queryES": "ThermoPro TP03H termometro digital",
+      "queryUS": "ThermoPro TP03H Digital Thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bioquimica-del-calor-en-la-caseina",
+      "heading": "Qué ocurre dentro de la leche a 63 °C, 72 °C y 140 °C",
+      "level": 2,
+      "paragraphs": [
+        "La coagulación enzimática depende de que la enzima quimosina del cuajo corte el «pelo» protector de la kappa-caseína que rodea las micelas de proteína. Una vez cortado, las micelas cargadas negativamente se unen entre sí formando una red tridimensional gracias a los iones de calcio libre.",
+        "Cuando la leche recibe tratamiento UHT (Ultra High Temperature, 135 °C - 150 °C durante 2-4 segundos), las proteínas del suero —especialmente la beta-lactoglobulina— se desnaturalizan y se sueldan químicamente sobre la kappa-caseína. Ese escudo impide que el cuajo acceda al punto de corte, dando como resultado un líquido espeso o grumos sueltos imposibles de desuerar."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-tipos-de-leche",
+      "heading": "Tabla técnica: cruda vs. fresca pasteurizada vs. UHT",
+      "level": 2,
+      "paragraphs": [
+        "Compara cómo responde cada tipo de leche ante el cuajo y qué aditivo o precaución requiere."
+      ],
+      "table": {
+        "caption": "Comportamiento quesero según tratamiento térmico de la leche",
+        "headers": [
+          "Tipo de leche",
+          "Tratamiento térmico",
+          "¿Cuaja con cuajo?",
+          "Acción requerida en casa"
+        ],
+        "rows": [
+          [
+            "Leche cruda",
+            "Sin calor (< 38 °C)",
+            "Sí (excelente)",
+            "Solo quesos > 60 días o pasteurizar a 63 °C / 30 min"
+          ],
+          [
+            "Leche fresca pasteurizada",
+            "72 °C - 75 °C / 15 s",
+            "Sí (buena)",
+            "Añadir cloruro cálcico 33 % (0,2 ml/L)"
+          ],
+          [
+            "Leche microfiltrada",
+            "Filtrado + 72 °C parcial",
+            "Sí (muy buena)",
+            "Añadir cloruro cálcico si viene homogeneizada"
+          ],
+          [
+            "Leche UHT (brik)",
+            "135 °C - 150 °C / 2-4 s",
+            "NO (falla con cuajo)",
+            "Solo apta para queso fresco ácido (limón/vinagre) o yogur"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "homogeneizacion-y-leche-fresca-supermercado",
+      "heading": "El impacto de la homogeneización en la leche fresca de nevera",
+      "level": 2,
+      "paragraphs": [
+        "Casi toda la leche fresca pasteurizada del supermercado está además homogeneizada: se hace pasar la grasa a alta presión para romper los glóbulos grasos y evitar que la nata suba arriba. En quesería, eso vuelve la cuajada algo más frágil que la leche sin homogeneizar.",
+        "No impide hacer excelentes quesos frescos, mozzarella, feta o semiduros, pero exige tres cuidados: añadir siempre cloruro cálcico, no agitar tras echar el cuajo y cortar la cuajada con cuchillo afilado de forma suave para no enturbiar el suero con grasa."
+      ]
+    },
+    {
+      "id": "seguridad-alimentaria-leche-cruda",
+      "heading": "Seguridad alimentaria si consigues leche cruda de granja",
+      "level": 2,
+      "paragraphs": [
+        "La leche cruda conserva intactas sus enzimas naturales (lipasas y proteasas) y flora láctica autóctona, aportando una complejidad aromática superior en quesos curados. Sin embargo, para elaboraciones frescas o de maduración inferior a 60 días, la normativa y la seguridad alimentaria recomiendan pasteurizarla en casa al baño maría a 63 °C durante 30 minutos exactos y enfriar rápidamente antes de inocular."
+      ],
+      "callout": {
+        "label": "Cómo reconocer la leche buena en el súper",
+        "text": "Busca siempre botellas o briks en la zona refrigerada (2 °C - 4 °C) etiquetados como «Leche Fresca Pasteurizada Entera». Descarta los estantes a temperatura ambiente."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede arreglar una leche UHT añadiendo mucho cloruro cálcico?",
+      "answer": "No. El cloruro cálcico repone calcio soluble en leche pasteurizada, pero no puede deshacer la unión covalente que el calor UHT creó entre la beta-lactoglobulina y la caseína."
+    },
+    {
+      "question": "¿Sirve la leche UHT al menos para queso fresco sin cuajo (con limón)?",
+      "answer": "Sí, en coagulación ácido-térmica a 90 °C con limón o vinagre la leche UHT precipita por punto isoeléctrico, aunque con algo menos de rendimiento y textura más granulosa que la leche fresca."
+    },
+    {
+      "question": "¿Es mejor usar leche entera o semidesnatada?",
+      "answer": "Usa siempre leche entera (3,5 % - 3,8 % grasa en vaca). La grasa aporta cremosidad, sabor y evita que los quesos madurados queden duros como goma."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-ph-para-queso-alimentos",
+    "mejores-termometros-para-leche-y-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso",
+    "apera-ph60s-z-bluetooth-zentest-analisis",
+    "lekue-cheese-maker-opiniones-analisis"
+  ]
+}

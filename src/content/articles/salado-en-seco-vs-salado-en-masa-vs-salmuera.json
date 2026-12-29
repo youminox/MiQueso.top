@@ -1,0 +1,194 @@
+{
+  "id": 80,
+  "slug": "salado-en-seco-vs-salado-en-masa-vs-salmuera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ollas-telas-utensilios-cuajada",
+  "title": "Salado en Seco vs en Masa vs Baño de Salmuera: Tiempos por Kg",
+  "metaDescription": "Guía práctica paso a paso sobre salado en seco vs salmuera queso: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado ",
+  "primaryKeyword": "salado en seco vs salmuera queso",
+  "secondaryKeywords": [
+    "salado en seco vs salmuera queso",
+    "sal sin yodo quesería",
+    "pesasales baumé",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"salado en seco vs salmuera queso\"",
+  "amazonBrandsModels": [
+    "Sal Sin Yodo Quesería",
+    "Pesasales Baumé"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "1,5 % - 2,5 % NaCl final en pasta",
+    "phTarget": "5.1 - 5.3 antes de salmuera",
+    "agingTemp": "Salmuera a 10 °C - 13 °C",
+    "milkType": "Vaca, cabra u oveja",
+    "pressForce": "Según estilo de pasta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El salado en masa mezcla 1,8 % - 2,2 % de sal directamente con el grano antes de moldear (ideal en cheddar o fresco); el salado en seco frota 2 % - 3 % de sal sobre la corteza durante varios días (típico en azules y cabra); y el baño de salmuera sumerge el queso en solución al 18 % - 20 % NaCl a 10 °C - 12 °C unas 6 a 12 horas por kilo para formar corteza uniforme.",
+  "products": [
+    {
+      "name": "Sal Sin Yodo Quesería",
+      "badge": "Pureza alimentaria",
+      "bestFor": "Evitar sabores metálicos, manchas y bloqueo de cultivos lácticos",
+      "priceRange": "7 € - 14 €",
+      "keySpecs": [
+        "Cloruro sódico puro sin yodo ni antiaglomerantes (E-535/E-536)",
+        "Granulometría fina o media de disolución rápida",
+        "Apta para salado en masa, seco y preparación de salmueras"
+      ],
+      "pros": [
+        "No inhibe bacterias lácticas ni mohos nobles",
+        "Produce salmueras cristalinas sin posos turbios",
+        "Dosificación limpia sin regusto químico"
+      ],
+      "cons": [
+        "Puede apelmazarse ligeramente si se guarda en lugar húmedo",
+        "Algo más cara que la sal de mesa convencional"
+      ],
+      "analysis": "La sal común de supermercado suele incorporar yodo y ferrocianuro sódico como antiaglomerante. Aunque en un queso fresco rápido apenas se percibe, en maduraciones largas o en salmueras reutilizables estos aditivos enturbian el baño y frenan el desarrollo de cultivos mesófilos y mohos superficiales. Utilizar sal pura sin yodo garantiza una difusión osmótica limpia hacia el interior de la pasta y una corteza sin decoloraciones.",
+      "queryES": "Sal sin yodo para hacer queso",
+      "queryUS": "Non-Iodized Cheese Salt"
+    },
+    {
+      "name": "Pesasales Baumé",
+      "badge": "Control de salmuera",
+      "bestFor": "Medir la concentración exacta de sal entre 18 °Bé y 22 °Bé",
+      "priceRange": "10 € - 18 €",
+      "keySpecs": [
+        "Densímetro de vidrio calibrado en grados Baumé (0-30 °Bé)",
+        "Lectura directa de saturación salina sin cálculos complejos",
+        "Estuche protector rígido para almacenamiento"
+      ],
+      "pros": [
+        "Permite reutilizar la salmuera reajustando la sal perdida",
+        "Evita cortezas blandas por salmuera floja o quemadas por exceso",
+        "No requiere pilas ni calibración electrónica"
+      ],
+      "cons": [
+        "Vidrio frágil si golpea el fondo de la probeta",
+        "Requiere medir a temperatura estándar (15 °C - 20 °C)"
+      ],
+      "analysis": "Cuando reutilizas una salmuera en quesería artesanal, cada tanda de queso absorbe sal y cede suero, diluyendo la concentración inicial. Sin un pesasales Baumé es imposible saber si tu baño sigue al 20 % (aproximadamente 19-20 °Bé) o ha bajado al 14 %, punto en el que la corteza del queso se vuelve viscosa e hinchada. Con una simple probeta y este densímetro corriges la densidad en segundos.",
+      "queryES": "Densimetro pesasales Baume salmuera",
+      "queryUS": "Salometer Baume Hydrometer Brine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "funcion-tecnologica-de-la-sal",
+      "heading": "Qué hace realmente la sal en la maduración del queso",
+      "level": 2,
+      "paragraphs": [
+        "La sal cumple cuatro funciones tecnológicas críticas más allá del sabor: detiene parcialmente la acidificación de las bacterias lácticas para estabilizar el pH, expulsa humedad por ósmosis (sinéresis tardía), endurece la corteza externa y selecciona la microbiota beneficiosa frente a patógenos como Listeria o coliformes.",
+        "Elegir el método incorrecto altera la textura final: un cheddar salado en salmuera pierde su estructura hojaldrada, mientras que un gouda salado en masa no cierra bien sus granos durante el prensado."
+      ]
+    },
+    {
+      "id": "tres-metodos-de-salado",
+      "heading": "Salado en masa vs. salado en seco vs. baño de salmuera",
+      "level": 2,
+      "paragraphs": [
+        "Cada técnica responde a un comportamiento distinto de la cuajada:"
+      ],
+      "bullets": [
+        "Salado en masa (milled curd): se añade un 1,8 % - 2,2 % de sal sobre el grano escurrido justo antes de enmoldar. Frena el suero al instante y da distribución homogénea desde el día 1 (Cheddar, Cantal, queso fresco rápido).",
+        "Salado en seco superficial: se frota la pieza ya desuerada con 2 % - 3 % de su peso en sal repartido en 2-3 días. Ideal para pastas blandas frágiles o azules donde la salmuera las desharía.",
+        "Baño de salmuera: inmersión en agua con 18 % - 22 % de sal sin yodo a 10 °C - 13 °C. Crea una corteza firme, lisa y uniforme (Manchego, Idiazábal, Gouda, Mozzarella, Feta)."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-tiempos-salmuera",
+      "heading": "Tabla técnica: tiempos de salmuera por peso y estilo",
+      "level": 2,
+      "paragraphs": [
+        "Para preparar 1 litro de salmuera al 20 % (saturación estándar de quesería), disuelve 250 g de sal sin yodo en 1 litro de agua declorada, añade 3 g de cloruro cálcico (para que no disuelva el calcio de la corteza) y unas gotas de vinagre blanco hasta ajustar pH ~5,2."
+      ],
+      "table": {
+        "caption": "Guía de inmersión en salmuera al 20 % NaCl (10 °C - 12 °C)",
+        "headers": [
+          "Tipo de queso",
+          "Peso de pieza",
+          "Tiempo en salmuera",
+          "Notas técnicas"
+        ],
+        "rows": [
+          [
+            "Mozzarella / Pasta hilada",
+            "250 - 350 g",
+            "30 - 60 min",
+            "Salmuera fría (4-8 °C) para frenar elasticidad"
+          ],
+          [
+            "Fresco prensado / Panela",
+            "500 g",
+            "2 - 3 horas",
+            "Voltear a mitad de tiempo"
+          ],
+          [
+            "Semiduro (Gouda / Caciotta)",
+            "1 kg",
+            "6 - 8 horas",
+            "Espolvorear sal en la cara que flota"
+          ],
+          [
+            "Duro prensado (Manchego / Idiazábal)",
+            "1 kg",
+            "10 - 12 horas",
+            "Orear 48 h antes de pasar a cava"
+          ],
+          [
+            "Rueda grande (Comté / Emmental)",
+            "2 - 3 kg",
+            "20 - 30 horas",
+            "Difusión lenta al centro tarda semanas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-en-salado",
+      "heading": "Errores críticos al salar quesos en casa",
+      "level": 2,
+      "paragraphs": [
+        "Nunca metas un queso caliente (a más de 20 °C) en una salmuera fría, ni uses una salmuera sin calcio añadido: el desequilibrio osmótico ablanda la superficie y deja una corteza babosa imposible de madurar. Asimismo, si el queso entra en salmuera con un pH demasiado alto (> 5,6), seguirá acidificándose por dentro mientras la corteza se endurece."
+      ],
+      "callout": {
+        "label": "Regla del cloruro cálcico en salmuera",
+        "text": "Añade siempre 2-3 gramos de cloruro cálcico por litro de salmuera nueva. Sin calcio en el baño, la salmuera extrae calcio de la superficie del queso y vuelve la corteza blanda y resbaladiza."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo reutilizar la salmuera de un queso para otro lote?",
+      "answer": "Sí. Cuélala por una gasa limpia tras cada uso, ajusta la concentración con el pesasales Baumé añadiendo sal sin yodo y guárdala tapada en frío (4 °C - 8 °C). Si se enturbia o huele ácido en exceso, hiérvela 10 minutos, enfría y vuelve a ajustar."
+    },
+    {
+      "question": "¿Por qué flota el queso en la salmuera y cómo lo evito?",
+      "answer": "Flota porque la salmuera al 20 % es más densa que el queso. Espolvorea una pizca de sal seca sobre la parte emergida y voltéalo a mitad del tiempo para que ambos lados absorban igual."
+    },
+    {
+      "question": "¿Qué pasa si salo en masa demasiado pronto?",
+      "answer": "Si añades sal antes de que el grano haya expulsado suero suficiente o antes de alcanzar el pH adecuado, las bacterias lácticas se detienen y el queso quedará dulce, húmedo y con riesgo de defectos en cava."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ollas-acero-inoxidable-para-hacer-queso",
+    "mejores-telas-de-queseria-gasas-muselina",
+    "olla-acero-inoxidable-lacor-15-litros-queseria",
+    "olla-electrica-termostato-weck-wat-24a-leche",
+    "mejores-medidores-ph-para-queso-alimentos"
+  ]
+}

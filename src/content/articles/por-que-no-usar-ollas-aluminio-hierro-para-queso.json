@@ -1,0 +1,200 @@
+{
+  "id": 116,
+  "slug": "por-que-no-usar-ollas-aluminio-hierro-para-queso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ollas-telas-utensilios-cuajada",
+  "title": "Por Qué No Debes Usar Ollas de Aluminio ni Cobre Sin Estañar",
+  "metaDescription": "Guía práctica paso a paso sobre ollas aluminio para hacer queso: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado e",
+  "primaryKeyword": "ollas aluminio para hacer queso",
+  "secondaryKeywords": [
+    "ollas aluminio para hacer queso",
+    "olla acero inoxidable lacor 15l",
+    "pujadas inox pro",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"ollas aluminio para hacer queso\"",
+  "amazonBrandsModels": [
+    "Olla Acero Inoxidable Lacor 15L",
+    "Pujadas Inox Pro"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Protege fermentos y sabor lácteo",
+    "phTarget": "Resiste pH 4.5 - 6.7 sin migrar iones",
+    "agingTemp": "Compatible de 4 °C a 100 °C",
+    "milkType": "Vaca, cabra, oveja y lactosuero ácido",
+    "pressForce": "No aplica (material de cuba)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-25",
+  "publishedAt": "2027-01-25",
+  "updatedAt": "2027-01-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 1000,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "No debes usar ollas de aluminio, hierro sin tratar ni cobre sin estañar para hacer queso porque la acidez creciente de la leche y el lactosuero (pH 4,5 a 6,5) reacciona químicamente con esos metales, liberando iones metálicos que aportan sabor astringente, oscurecen la cuajada e inhiben parcialmente los fermentos lácticos. El estándar seguro y duradero es el acero inoxidable 18/10 (AISI 304) con fondo termodifusor.",
+  "products": [
+    {
+      "name": "Olla Acero Inoxidable Lacor 15L",
+      "badge": "Estándar doméstico",
+      "bestFor": "Elaborar lotes de 8 a 12 litros de leche sin reacciones químicas ni quemados",
+      "priceRange": "55 € - 80 €",
+      "keySpecs": [
+        "Acero inoxidable 18/10 totalmente inerte frente a suero ácido",
+        "Fondo sándwich termodifusor apto para inducción, gas y vitro",
+        "Capacidad de 15 litros ideal para queso prensado casero"
+      ],
+      "pros": [
+        "Cero migración metálica incluso en elaboraciones lácticas de 24 h",
+        "Distribuye el calor sin puntos calientes que quemen el fondo",
+        "Apta para limpieza con oxígeno activo y ácidos desincrustantes"
+      ],
+      "cons": [
+        "Sin grifo de vaciado inferior en la versión estándar",
+        "Ocupa espacio en armarios de cocina pequeña"
+      ],
+      "analysis": "Dar el salto desde una olla doméstica de aluminio o teflón gastado a una Olla Acero Inoxidable Lacor 15L elimina de raíz los problemas de sabores metálicos y adherencias en el fondo. El acero 18/10 no reacciona con el ácido láctico ni con el ácido cítrico usado en mozzarella o ricotta, y su fondo difusor multicapa suaviza la entrega de calor en placas de inducción o gas para mantener la leche estable a 32 °C sin quemar la proteína.",
+      "queryES": "Olla Acero Inoxidable Lacor 15L",
+      "queryUS": "Lacor Stainless Steel Stockpot 15L"
+    },
+    {
+      "name": "Pujadas Inox Pro",
+      "badge": "Gama hostelería",
+      "bestFor": "Queseros frecuentes que buscan paredes gruesas y máxima robustez",
+      "priceRange": "65 € - 110 €",
+      "keySpecs": [
+        "Acero inoxidable profesional de calibre reforzado",
+        "Asas ergonómicas atérmicas soldadas con alta resistencia",
+        "Borde vertedor limpio y tapa ajustada"
+      ],
+      "pros": [
+        "Retiene muy bien los 32 °C durante los 45 minutos de cuajado",
+        "Soporta uso intensivo de liras metálicas sin rayarse fácil",
+        "Compatible con baño de hielo y fuego directo"
+      ],
+      "cons": [
+        "Precio ligeramente superior a gamas domésticas",
+        "Mayor peso en vacío"
+      ],
+      "analysis": "La serie Pujadas Inox Pro está pensada para cocinas profesionales y resuelve uno de los retos cotidianos de la quesería en casa: mantener la temperatura estable durante la coagulación. Gracias al espesor de su fondo y a la calidad de su acero inoxidable 18/10, sufre menos oscilaciones térmicas al apagar el fuego y resiste perfectamente el paso continuo de la lira corta cuajada o el uso de sanitizantes ácidos.",
+      "queryES": "Pujadas Inox Pro",
+      "queryUS": "Commercial Stainless Steel Stockpot 18/10"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reaccion-quimica-aluminio-hierro-cobre",
+      "heading": "Qué pasa químicamente cuando el suero ácido toca aluminio o hierro",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la leche fresca parte de un pH casi neutro (6,6 - 6,7), en cuanto añades fermentos lácticos o ácido cítrico el medio se vuelve progresivamente ácido hasta alcanzar pH 5,2 en pastas prensadas o pH 4,5 en quesos frescos lácticos y ricotta.",
+        "El aluminio, el hierro fundido sin esmaltar y el cobre desnudo son metales reactivos en medio ácido. El lactosuero disuelve pequeñas cantidades de óxidos superficiales y libera iones metálicos en la leche, generando un sabor metálico persistente, tonos grisáceos en la cuajada y estrés tóxico para las bacterias lácticas."
+      ]
+    },
+    {
+      "id": "mitos-sobre-calderas-de-cobre-tradicionales",
+      "heading": "Por qué en los Alpes usan cobre y por qué en casa es mala idea",
+      "level": 2,
+      "paragraphs": [
+        "Es cierto que quesos históricos como el Comté, el Gruyère o el Parmigiano Reggiano se elaboran en grandes calderas de cobre. Sin embargo, esas cubas se pulen a diario, trabajan con leche cruda en ciclos muy específicos y aportan trazas controladas de cobre que modulan bacterias propiónicas en maduraciones de más de 12 meses.",
+        "En una cocina doméstica, usar un cazo de cobre viejo sin estañar o con pátina verdosa (cardenillo) supone un riesgo real de toxicidad aguda por sales de cobre y altera por completo los fermentos de quesos frescos y semiblandos."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-materiales-ollas-queseria",
+      "heading": "Tabla técnica de materiales para ollas de quesería",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla resume la idoneidad alimentaria y térmica de los materiales habituales en cocina:"
+      ],
+      "table": {
+        "caption": "Evaluación técnica de ollas según material de fabricación",
+        "headers": [
+          "Material",
+          "Reacción con suero ácido",
+          "Conductividad térmica",
+          "Veredicto en quesería"
+        ],
+        "rows": [
+          [
+            "Acero inoxidable 18/10 (304)",
+            "Nula (totalmente inerte)",
+            "Media (excelente con fondo sándwich)",
+            "Estándar recomendado"
+          ],
+          [
+            "Hierro esmaltado intacto",
+            "Nula si no tiene desconchones",
+            "Lenta pero muy estable",
+            "Válido salvo golpes"
+          ],
+          [
+            "Aluminio",
+            "Alta (libera iones y se pica)",
+            "Muy alta",
+            "No usar"
+          ],
+          [
+            "Hierro fundido desnudo",
+            "Alta (oxida y tiñe la leche)",
+            "Muy alta retención",
+            "Prohibido"
+          ],
+          [
+            "Antiadherente rayado (PTFE)",
+            "Baja, pero riesgo de partículas",
+            "Media",
+            "Evitar al cortar con lira"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-peligro-oculto-del-teflon-y-la-lira",
+      "heading": "Por qué evitar ollas antiadherentes al cortar la cuajada",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente recurre a su olla antiadherente más grande para hacer queso pensando que así no se pegará la leche. El problema aparece veinte minutos después, cuando introduces un cuchillo largo o una lira de acero inoxidable para cortar la cuajada en cubos.",
+        "Cada pasada de la hoja raspa el recubrimiento antiadherente del fondo y las paredes, incorporando microfragmentos plásticos al queso y dejando expuesto el núcleo de aluminio inferior."
+      ]
+    },
+    {
+      "id": "como-elegir-la-olla-inox-definitiva",
+      "heading": "Cómo elegir una olla de acero inoxidable para durar décadas",
+      "level": 2,
+      "paragraphs": [
+        "Busca siempre la marca grabada 18/10 o AISI 304 (18 % cromo y 10 % níquel), con un fondo encapsulado grueso de al menos 4-5 mm si cocinas en gas o vitrocerámica. Evita ollas muy finas de bazar cuyo fondo fino quema la proteína láctica en cuanto subes la llama.",
+        "Una capacidad de 12 a 15 litros te permite procesar cómodamente lotes de 8 a 10 litros de leche dejando margen superior para manejar la lira sin derrames."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar una olla de aluminio anodizado duro para hacer queso?",
+      "answer": "Es menos reactivo que el aluminio crudo, pero si la capa anodizada tiene microarañazos o usas limpiadores alcalinos, acaba reaccionando con el suero ácido. El acero inoxidable 18/10 sigue siendo mucho más seguro."
+    },
+    {
+      "question": "¿Sirve una olla esmaltada tipo abuela?",
+      "answer": "Sí, siempre que el esmalte vítreo esté completamente intacto sin ningún desconchón en el interior ni en el fondo que deje hierro al descubierto."
+    },
+    {
+      "question": "¿Por qué se pega la leche en el fondo de algunas ollas de acero?",
+      "answer": "Ocurre cuando la olla tiene fondo muy fino sin difusor o cuando se calienta a fuego fuerte sin remover. Usa fuego medio-bajo y remueve suavemente en forma de ocho."
+    },
+    {
+      "question": "¿Puedo usar una olla de acero inoxidable 18/0?",
+      "answer": "Es segura en contacto con alimentos y funciona bien en inducción, aunque el acero 18/10 resiste mejor la corrosión prolongada de salmueras y sueros muy ácidos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ollas-acero-inoxidable-para-hacer-queso",
+    "mejores-telas-de-queseria-gasas-muselina",
+    "olla-acero-inoxidable-lacor-15-litros-queseria",
+    "olla-electrica-termostato-weck-wat-24a-leche",
+    "mejores-medidores-ph-para-queso-alimentos"
+  ]
+}

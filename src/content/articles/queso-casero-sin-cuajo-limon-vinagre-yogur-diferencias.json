@@ -1,0 +1,188 @@
+{
+  "id": 284,
+  "slug": "queso-casero-sin-cuajo-limon-vinagre-yogur-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-hacer-queso",
+  "title": "Queso Casero Sin Cuajo: Limón vs Vinagre vs Yogur",
+  "metaDescription": "Guía práctica paso a paso sobre queso casero sin cuajo limon vinagre: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomend",
+  "primaryKeyword": "queso casero sin cuajo limon vinagre",
+  "secondaryKeywords": [
+    "queso casero sin cuajo limon vinagre",
+    "lékué cheese maker",
+    "ácido cítrico alimentario",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"queso casero sin cuajo limon vinagre\"",
+  "amazonBrandsModels": [
+    "Lékué Cheese Maker",
+    "Ácido Cítrico Alimentario"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "17 % - 21 % (170-210 g/L)",
+    "phTarget": "4,6 - 5,1 punto isoeléctrico",
+    "agingTemp": "Consumo fresco (2 °C - 4 °C)",
+    "milkType": "Vaca entera fresca pasteurizada (o UHT en ácida)",
+    "pressForce": "0,5 - 1 kg suave durante 1-2 h"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-19",
+  "publishedAt": "2027-04-19",
+  "updatedAt": "2027-04-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso casero sin cuajo mediante coagulación ácido-térmica (a 88 °C - 92 °C), el zumo de limón aporta un aroma cítrico fresco ideal para ricotta y queso fresco dulce; el vinagre blanco ofrece el corte más neutro y firme tipo paneer; y el yogur natural o kéfir genera una pasta cremosa, untable y ligeramente láctica sin sabor ácido punzante. Con los tres métodos se precipita la caseína al acercarse a su punto isoeléctrico (pH 4,6).",
+  "products": [
+    {
+      "name": "Lékué Cheese Maker",
+      "badge": "Especialista sin cuajo",
+      "bestFor": "Preparar queso fresco sin cuajo en 15-20 minutos con limón, vinagre o yogur",
+      "priceRange": "20 € - 28 €",
+      "keySpecs": [
+        "Recipiente de silicona platino de 1 L con colador integrado",
+        "Apto para microondas, nevera y lavavajillas",
+        "Tapa que actúa como prensa ligera durante el enfriado"
+      ],
+      "pros": [
+        "Calientas, coagulas y escurres en un solo utensilio",
+        "Cero necesidad de termómetros ni gasas desechables",
+        "Resultados repetibles con leche fresca entera"
+      ],
+      "cons": [
+        "Capacidad limitada a 1 litro por tanda",
+        "No sirve para quesos madurados ni pasta hilada"
+      ],
+      "analysis": "El Lékué Cheese Maker está diseñado específicamente para la coagulación ácido-térmica sin cuajo. En lugar de calentar una olla grande, ensuciar un termómetro y colgar una gasa en el fregadero, mides un litro de leche fresca, lo llevas a unos 90 °C en el microondas, añades el ácido elegido (limón, vinagre o yogur) y encajas el cestillo colador. En 10 minutos el suero se separa limpio y la tapa ejerce una ligera presión para compactar unos 200 g de queso fresco listo para cenar.",
+      "queryES": "Lekue Cheese Maker",
+      "queryUS": "Lekue Cheese Maker"
+    },
+    {
+      "name": "Ácido Cítrico Alimentario",
+      "badge": "Acidez exacta",
+      "bestFor": "Coagular leche sin alterar el sabor con aromas de limón o vinagre",
+      "priceRange": "8 € - 13 €",
+      "keySpecs": [
+        "Polvo cristalino anhidro E330 grado alimentario 100 % puro",
+        "Dosis estándar de 2 a 2,5 g disueltos en agua por litro de leche",
+        "Estabilidad indefinida en bote hermético seco"
+      ],
+      "pros": [
+        "Acidez repetible al gramo (a diferencia de limones con distinta madurez)",
+        "Sabor mucho más limpio y lácteo que el vinagre",
+        "Imprescindible también para mozzarella rápida en 30 minutos"
+      ],
+      "cons": [
+        "Requiere báscula de precisión de 0,1 g para lotes pequeños",
+        "Un exceso mínimo vuelve la cuajada arenosa"
+      ],
+      "analysis": "Si haces queso sin cuajo a menudo y te molesta que un limón sea más ácido que otro o que el vinagre deje olor residual, el ácido cítrico alimentario en polvo es la solución técnica más limpia. Disolver 2,2 gramos de ácido cítrico en 30 ml de agua por cada litro de leche a 88 °C produce una precipitación uniforme sin aceites esenciales cítricos ni ácido acético volátil. Además, te servirá más adelante si decides dar el salto a la mozzarella rápida.",
+      "queryES": "acido citrico alimentario grado alimenticio",
+      "queryUS": "food grade citric acid cheesemaking"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-coagulacion-acido-termica",
+      "heading": "Cómo funciona la coagulación sin cuajo",
+      "level": 2,
+      "paragraphs": [
+        "Las micelas de caseína flotan en la leche gracias a su carga eléctrica negativa superficial, que hace que se repelan entre sí. Al añadir un ácido (cítrico del limón, acético del vinagre o láctico del yogur) y elevar la temperatura a 88 °C - 92 °C, neutralizamos esa carga eléctrica hasta alcanzar el punto isoeléctrico (pH 4,6).",
+        "En ese instante, las proteínas pierden su repulsión y precipitan formando grumos visibles que atrapan parte de la grasa láctea. A diferencia del cuajo enzimático, aquí también precipita parte de las proteínas del suero por el calor alto, lo que explica un rendimiento muy alto pero una pasta incapaz de fundirse."
+      ]
+    },
+    {
+      "id": "comparativa-limon-vinagre-yogur",
+      "heading": "Limón vs. vinagre vs. yogur: tabla comparativa real",
+      "level": 2,
+      "paragraphs": [
+        "Aunque los tres ácidos coagulan un litro de leche fresca caliente, el perfil sensorial, la firmeza del grano y el uso culinario cambian notablemente:"
+      ],
+      "table": {
+        "caption": "Diferencias prácticas por cada litro de leche entera a 90 °C",
+        "headers": [
+          "Coagulante",
+          "Dosis por 1 L",
+          "Sabor final",
+          "Textura y uso ideal"
+        ],
+        "rows": [
+          [
+            "Zumo de limón colado",
+            "25 - 30 ml",
+            "Fresco, toque cítrico sutil",
+            "Suave y húmeda (tostadas, miel, fruta)"
+          ],
+          [
+            "Vinagre blanco / manzana",
+            "20 - 25 ml",
+            "Muy neutro si se escurre bien",
+            "Grano firme (paneer, plancha, ensaladas)"
+          ],
+          [
+            "Yogur natural (sin azúcar)",
+            "150 - 200 g",
+            "Lácteo dulce y cremoso",
+            "Untable o muy tierna (cremas, rellenos)"
+          ],
+          [
+            "Ácido cítrico en polvo",
+            "2,0 - 2,5 g en agua",
+            "Limpio, cero notas extrañas",
+            "Uniforme y predecible (ricotta, fresco)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-con-yogur-y-con-limon",
+      "heading": "Ajustes clave según el ingrediente elegido",
+      "level": 2,
+      "paragraphs": [
+        "No añadas el coagulante de golpe con el fuego encendido o crearás grumos duros y arenosos. Sigue estas pautas específicas para cada variante:"
+      ],
+      "bullets": [
+        "Con limón o vinagre: calienta la leche removiendo para que no se pegue al fondo hasta 88 °C - 90 °C (cuando empieza a formar espuma fina en el borde, sin hervir a borbotones). Apaga el fuego, vierte el ácido en hilo fino removiendo despacio 15 segundos y deja reposar tapado 10 minutos.",
+        "Con yogur natural: bate primero 180 g de yogur natural entero con un poco de la leche templada para evitar grumos fríos. Incorpóralo cuando la leche alcance 85 °C - 88 °C, remueve suavemente y mantén el calor muy bajo 2-3 minutos sin hervir hasta ver el suero claro verdoso.",
+        "Si el suero sigue blanco lechoso tras 10 minutos de reposo, añade 5 ml extra de limón o vinagre y remueve con suavidad."
+      ]
+    },
+    {
+      "id": "limites-queso-sin-cuajo",
+      "heading": "Qué quesos NO puedes hacer sin cuajo",
+      "level": 2,
+      "paragraphs": [
+        "Es importante evitar frustraciones: ningún queso sin cuajo puede madurarse durante semanas en cava ni hilarse como mozzarella o fundirse en una pizza. Al coagular por calor y ácido, las proteínas desnaturalizadas pierden su elasticidad y su capacidad de retener calcio estructural. Tómalo siempre fresco en un plazo de 4 a 5 días en nevera, o prénsalo firme (estilo paneer indio) para saltearlo en cubos sin que se deshaga."
+      ],
+      "callout": {
+        "label": "Dato útil sobre la leche UHT",
+        "text": "A diferencia del cuajo enzimático, la coagulación ácida a 90 °C sí funciona con leche UHT de brik si no tienes leche fresca, aunque el grano resulta algo más menudo y húmedo."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál deja menos sabor raro: el limón o el vinagre?",
+      "answer": "Bien dosificado y bien escurrido, el vinagre blanco de alcohol suele dejar un sabor más neutro en quesos salados, mientras que el limón encaja mejor con miel, hierbas o preparaciones dulces. El yogur es el más lácteo de todos."
+    },
+    {
+      "question": "¿Se puede usar vinagre de manzana o de vino?",
+      "answer": "Sí, el vinagre de manzana aporta un matiz afrutado agradable y suave. Evita vinagres oscuros como el balsámico o el de Jerez porque tiñen la pasta de color pardo y dominan por completo el sabor."
+    },
+    {
+      "question": "¿Por qué me quedó el queso arenoso y seco?",
+      "answer": "Ocurre por hervir la leche por encima de 95 °C, por añadir demasiado limón/vinagre de golpe o por prensar en exceso un queso ácido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-queso-en-casa",
+    "mejores-kits-queso-fresco-mozzarella",
+    "lekue-cheese-maker-opiniones-analisis",
+    "kefirko-cheese-maker-analisis-opiniones",
+    "mejores-envasadoras-al-vacio-para-quesos"
+  ]
+}

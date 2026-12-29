@@ -1,0 +1,191 @@
+{
+  "id": 142,
+  "slug": "protocolo-limpieza-alcalina-acida-piedra-de-leche",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "higiene-limpieza-emprendimiento-quesero",
+  "title": "Protocolo Alcalino y Ácido para Eliminar la Piedra de Leche",
+  "metaDescription": "Guía práctica paso a paso sobre como quitar piedra de leche acero inoxidable: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo ",
+  "primaryKeyword": "como quitar piedra de leche acero inoxidable",
+  "secondaryKeywords": [
+    "como quitar piedra de leche acero inoxidable",
+    "pbw five star",
+    "star san five star",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como quitar piedra de leche acero inoxidable\"",
+  "amazonBrandsModels": [
+    "PBW Five Star",
+    "Star San Five Star"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Acero AISI 304/316 impecable",
+    "phTarget": "pH 11-12 (alcalino) / pH <2,5 (ácido)",
+    "agingTemp": "Lavado a 50 °C - 60 °C",
+    "milkType": "Residuos lácteos en cubas y moldes",
+    "pressForce": "N/A (protocolo CIP / manual)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para quitar la piedra de leche del acero inoxidable sin rayar la capa pasiva nunca uses estropajos metálicos ni lejía: aplica primero un lavado alcalino caliente (50 °C - 60 °C) con PBW Five Star para disolver grasas y proteínas, aclara con agua tibia y realiza después un ciclo ácido con Star San Five Star (o ácido fosfórico/cítrico alimentario) para disolver los depósitos minerales de calcio y magnesio.",
+  "products": [
+    {
+      "name": "PBW Five Star",
+      "badge": "Fase alcalina",
+      "bestFor": "Disolver películas de grasa láctea, caseína quemada y biofilm orgánico",
+      "priceRange": "16 € - 25 €",
+      "keySpecs": [
+        "Limpiador alcalino tamponado con oxígeno activo no cáustico",
+        "Seguro para acero inoxidable, silicona, vidrio y plásticos alimentarios",
+        "Dosis habitual de 7 a 15 g por litro de agua caliente (50-60 °C)"
+      ],
+      "pros": [
+        "Desincrusta restos proteicos sin frotar ni rayar el metal",
+        "Mucho más seguro de manipular que la sosa cáustica pura en casa",
+        "No ataca juntas de silicona ni moldes de polipropileno"
+      ],
+      "cons": [
+        "No disuelve por sí solo las incrustaciones minerales blancas (necesita fase ácida)",
+        "Requiere aclarado abundante con agua tibia tras el remojo"
+      ],
+      "analysis": "La piedra de leche es un depósito mixto de proteína desnaturalizada y fosfato cálcico; si aplicas ácido directamente sobre una capa grasienta, el ácido no llega al mineral. PBW Five Star actúa como primer paso imprescindible: su alcalinidad suave combinada con oxígeno activo rompe las cadenas de grasa y caseína adheridas en ollas, liras y mesas de desuerado en 20 minutos de remojo a 55 °C, dejando expuesto el esqueleto mineral para que el lavado ácido posterior lo elimine sin esfuerzo.",
+      "queryES": "Five Star PBW limpiador alcalino",
+      "queryUS": "Five Star PBW Powdered Brewery Wash"
+    },
+    {
+      "name": "Star San Five Star",
+      "badge": "Fase ácida",
+      "bestFor": "Desincrustar manchas calcáreas blancas y desinfectar superficies antes de elaborar",
+      "priceRange": "18 € - 28 €",
+      "keySpecs": [
+        "Formulación ácida a base de ácido fosfórico y surfactante aniónico",
+        "Doble función: desincrustante mineral suave y desinfectante sin aclarado",
+        "pH de trabajo inferior a 3,0 en dilución estándar"
+      ],
+      "pros": [
+        "Disuelve el velo blanco de calcio y devuelve el brillo al acero inox",
+        "No corroe el acero inoxidable como el ácido clorhídrico o la lejía",
+        "Apto para contacto alimentario sin enjuague en dosis normal"
+      ],
+      "cons": [
+        "En piedra de leche muy gruesa requiere concentración mayor y aclarado posterior",
+        "No debe mezclarse jamás directamente con limpiadores alcalinos o cloro"
+      ],
+      "analysis": "El Star San Five Star contiene ácido fosfórico, exactamente el mismo principio activo usado en los desincrustantes ácidos de las centrales lecheras profesionales (CIP). En mantenimiento rutinario a 1,5-2 ml por litro desinfecta cubas y moldes; cuando aparece un velo blanquecino mate en el fondo de la olla, una pasada con solución ácida ligeramente más concentrada (o un baño de ácido cítrico/fosfórico templado tras el PBW) disuelve el calcio precipitado al instante y repasiva la superficie del acero inoxidable.",
+      "queryES": "Star San Five Star desinfectante",
+      "queryUS": "Five Star Star San Acid Sanitizer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-la-piedra-de-leche",
+      "heading": "Qué es la piedra de leche y por qué arruina tus quesos",
+      "level": 2,
+      "paragraphs": [
+        "La piedra de leche (milkstone) es esa película blanquecina, grisácea o irisada que se adhiere progresivamente a las paredes de ollas, liras y moldes aunque los laves con lavavajillas convencional. Se forma cuando el calcio y el magnesio del agua dura y de la leche precipitan junto con proteínas y grasas residuales por efecto del calor.",
+        "El problema no es solo estético: su superficie porosa y microscópica atrapa bacterias coliformes, levaduras y esporas que sobreviven al jabón neutro y contaminan los lotes siguientes provocando hinchazón precoz o sabores amargos."
+      ],
+      "callout": {
+        "label": "Prohibida la lejía en acero inoxidable",
+        "text": "Nunca uses lejía (hipoclorito sódico) ni estropajos de lana de acero para quitar piedra de leche: el cloro provoca corrosión por picadura (pitting) en el acero inox y destruye su capa protectora."
+      }
+    },
+    {
+      "id": "protocolo-paso-a-paso-alcalino-acido",
+      "heading": "Protocolo completo en 5 pasos (secuencia alcalino + ácido)",
+      "level": 2,
+      "paragraphs": [
+        "Para eliminar por completo tanto la materia orgánica como la incrustación mineral acumulada en ollas y utillaje, respeta siempre este orden sin saltar pasos:"
+      ],
+      "bullets": [
+        "1. Preenjuague templado (35 °C - 40 °C): arrastra el suero fresco nada más terminar. Nunca uses agua hirviendo al principio o cocinarás la proteína sobre el metal.",
+        "2. Lavado alcalino (50 °C - 60 °C): disuelve 10-15 g/L de PBW Five Star y deja en remojo 20-30 minutos; frota suavemente con esponja azul no abrasiva.",
+        "3. Aclarado intermedio: enjuaga con agua limpia hasta eliminar cualquier resto jabonoso o alcalino.",
+        "4. Lavado ácido desincrustante: aplica solución de ácido fosfórico alimentario (Star San concentrado o ácido cítrico al 2 % a 45 °C) durante 15 minutos para disolver el calcio blanco.",
+        "5. Aclarado final y secado al aire: enjuaga bien si usaste dosis alta de ácido y deja escurrir boca abajo. Justo antes del siguiente queso, pulveriza Star San a dosis estándar de desinfección."
+      ]
+    },
+    {
+      "id": "tabla-quimica-de-limpieza-quesera",
+      "heading": "Tabla técnica: qué elimina cada producto químico",
+      "level": 2,
+      "paragraphs": [
+        "Comprender qué suciedad ataca cada agente evita perder tiempo frotando en vano."
+      ],
+      "table": {
+        "caption": "Acción específica de limpieza en quesería artesanal",
+        "headers": [
+          "Fase / Agente",
+          "pH aproximado",
+          "Qué elimina",
+          "Frecuencia recomendada"
+        ],
+        "rows": [
+          [
+            "Agua templada (38 °C)",
+            "7,0",
+            "Lactosa y suero líquido fresco",
+            "Tras cada elaboración"
+          ],
+          [
+            "Alcalino (PBW Five Star)",
+            "11,0 - 12,0",
+            "Grasa láctea, caseína y biofilm",
+            "Tras cada elaboración"
+          ],
+          [
+            "Ácido (Fosforico / Cítrico)",
+            "1,5 - 2,5",
+            "Piedra de leche (calcio/magnesio)",
+            "Cada 4-5 lotes o si hay velo blanco"
+          ],
+          [
+            "Desinfección final (Star San)",
+            "2,2 - 2,8",
+            "Bacterias y levaduras residuales",
+            "Justo antes de empezar el lote"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "limpieza-de-moldes-y-telas-de-queseria",
+      "heading": "Cómo aplicar el protocolo en moldes plásticos y gasas",
+      "level": 2,
+      "paragraphs": [
+        "Los moldes microperforados de polipropileno también acumulan piedra de leche en sus orificios. Sumérgelos en un cubo con PBW a 50 °C, repasa con un cepillo de cerdas blandas y haz un baño ácido rápido cada mes para destapar los microporos.",
+        "En el caso de las telas de muselina de algodón, lávalas primero con agua fría y percarbonato o PBW suave (nunca suavizante), aclara y hiérvelas 5 minutos en agua limpia con unas gotas de vinagre blanco o ácido cítrico si el agua de tu zona es muy calcárea."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo mezclar el limpiador alcalino y el ácido en el mismo lavado para ahorrar tiempo?",
+      "answer": "Nunca. Un álcali y un ácido se neutralizan mutuamente generando agua, sales y calor, perdiendo por completo tanto la capacidad detergente como la desincrustante. Siempre deben aplicarse en ciclos separados con aclarado intermedio."
+    },
+    {
+      "question": "¿Sirve el vinagre blanco de limpieza para quitar piedra de leche en acero inoxidable?",
+      "answer": "El vinagre (ácido acético al 5-8 %) ayuda en incrustaciones muy leves, pero es menos eficaz que el ácido fosfórico o cítrico caliente frente a depósitos antiguos y deja olor penetrante si no aclaras muy bien."
+    },
+    {
+      "question": "¿Cómo sé que he eliminado toda la piedra de leche de mi olla?",
+      "answer": "Una vez seca la olla, pasa la mano limpia por el fondo y míralo a contraluz: el acero debe estar completamente liso y uniforme, sin manchas blancas mates, tacto áspero ni reflejos azulados o amarillentos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria",
+    "desinfectante-star-san-five-star-queseria",
+    "limpiador-alcalino-pbw-five-star-piedra-leche",
+    "cuantos-litros-leche-para-hacer-un-kilo-de-queso",
+    "mejores-termometros-para-leche-y-queseria"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": 41,
+  "slug": "como-limpiar-electrodo-ph-grasa-proteinas-queso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-ph",
+  "title": "Cómo Limpiar y Guardar un Electrodo de pH Tras Medir Queso",
+  "metaDescription": "Guía práctica paso a paso sobre como limpiar electrodo ph queso grasa: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomen",
+  "primaryKeyword": "como limpiar electrodo ph queso grasa",
+  "secondaryKeywords": [
+    "como limpiar electrodo ph queso grasa",
+    "hanna hi70642 limpiador proteínas",
+    "solución kcl 3m",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como limpiar electrodo ph queso grasa\"",
+  "amazonBrandsModels": [
+    "Hanna HI70642 Limpiador Proteínas",
+    "Solución KCl 3M"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Duplica la vida útil de la sonda",
+    "phTarget": "Estabilización < 20 segundos",
+    "agingTemp": "Almacenaje vertical a 15 °C - 25 °C",
+    "milkType": "Tras leche, suero y pastas grasas",
+    "pressForce": "Prohibido frotar el bulbo con papel"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 975,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tras medir leche o queso, aclara inmediatamente la sonda con agua tibia (35 °C) y una gota de detergente neutro sin frotar el bulbo de vidrio. Cada 2 o 3 usos, sumerge la punta 15 minutos en una solución limpiadora específica para proteínas lácteas (como Hanna HI70642 con pepsina) y guárdala siempre hidratada dentro de su capuchón con solución KCl 3M, nunca en agua destilada ni en seco.",
+  "products": [
+    {
+      "name": "Hanna HI70642 Limpiador Proteínas",
+      "badge": "Limpieza enzimática",
+      "bestFor": "Disolver depósitos invisibles de caseína y grasa en electrodos de pH",
+      "priceRange": "18 € - 28 €",
+      "keySpecs": [
+        "Formulación ácida con enzima pepsina específica para residuos lácteos",
+        "Botella de 500 ml o sobres monodosis listos para usar",
+        "No daña la membrana de vidrio sensible ni el diafragma abierto"
+      ],
+      "pros": [
+        "Devuelve la velocidad de respuesta a sondas lentas o atascadas",
+        "Elimina proteínas donde el jabón de cocina no llega",
+        "Compatible con electrodos Apera, Hanna, Testo y Milwaukee"
+      ],
+      "cons": [
+        "Requiere rehidratar 30 min en KCl 3M tras limpiezas largas",
+        "Los sobres pierden actividad enzimática si se dejan abiertos"
+      ],
+      "analysis": "La causa número uno de que un electrodo de pH para queso deje de calibrar al cabo de seis meses no es un golpe, sino la acumulación microscópica de caseína y grasa láctea sobre el bulbo de vidrio y la unión de referencia. Hanna HI70642 combina acidez controlada con enzimas proteolíticas que digieren esa película sin necesidad de frotar mecánicamente el vidrio. Un remojo de 15 minutos cada pocas elaboraciones mantiene la pendiente de calibración por encima del 95 %.",
+      "queryES": "Hanna HI70642 Limpiador Proteínas",
+      "queryUS": "Hanna Instruments HI70642 Protein Cleaning Solution"
+    },
+    {
+      "name": "Solución KCl 3M",
+      "badge": "Almacenamiento obligatorio",
+      "bestFor": "Mantener hidratado el bulbo y estable el electrolito de referencia",
+      "priceRange": "10 € - 16 €",
+      "keySpecs": [
+        "Cloruro de potasio 3 Molar (o 3,5 M según fabricante) grado analítico",
+        "Evita la deshidratación de la capa de gel del bulbo de vidrio",
+        "Impide que el electrolito interno salga por ósmosis"
+      ],
+      "pros": [
+        "Mantiene la sonda lista para medir al instante sin tiempos de espera",
+        "Previene la deriva de lectura y alarga la vida útil de la unión",
+        "Un frasco de 230 ml dura más de un año rellenando el capuchón"
+      ],
+      "cons": [
+        "Forma pequeños cristales blancos de sal en el borde si se evapora",
+        "No debe confundirse con agua destilada ni con tampón pH 7"
+      ],
+      "analysis": "El capuchón protector de cualquier medidor de pH para queso debe contener siempre unos mililitros de solución de almacenamiento KCl 3M (o una esponjita empapada en ella). Si guardas la sonda en agua destilada, la diferencia de concentración provoca que el cloruro de potasio interno escape del electrodo por ósmosis y lo arruina en pocas semanas. Reponer el KCl del capuchón cada mes es el mantenimiento más barato y efectivo para tu equipo.",
+      "queryES": "Solución Almacenamiento KCl 3M Electrodo pH",
+      "queryUS": "pH Electrode Storage Solution KCl 3M"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-ensucia-electrodo-queso",
+      "heading": "Por qué la grasa y la caseína ciegan los electrodos de pH",
+      "level": 2,
+      "paragraphs": [
+        "Para medir el pH, la membrana delgada de vidrio del electrodo debe intercambiar iones hidrógeno (H+) con la muestra húmeda y cerrar el circuito eléctrico a través de la unión de referencia. Al pinchar una cuajada tibia o un queso semicurado, la grasa fundida y las proteínas forman una barrera hidrófoba aislante.",
+        "Cuando esa capa se seca al aire o se limpia solo con agua fría, el medidor empieza a mostrar lecturas erráticas, tarda más de dos minutos en estabilizarse o rechaza la calibración en pH 4,00."
+      ]
+    },
+    {
+      "id": "rutina-limpieza-diaria-y-profunda",
+      "heading": "Rutina de limpieza tras cada uso y limpieza profunda mensual",
+      "level": 2,
+      "paragraphs": [
+        "Divide el cuidado del electrodo en dos hábitos sencillos:"
+      ],
+      "bullets": [
+        "Justo después de medir: enjuaga la punta bajo agua tibia (30 °C - 35 °C) para fluidificar la grasa. Si pinchaste queso maduro graso, sumerge 2 minutos en agua tibia con una gota de lavavajillas neutro suave y aclara con agua destilada.",
+        "Secado sin fricción: seca el cuerpo plástico con papel suave, pero jamás frotes la punta de vidrio ni la rasques con estropajos o cepillos; generarías cargas estáticas y microarañazos.",
+        "Limpieza enzimática periódica: cada 3 o 4 quesadas (o si la lectura se vuelve lenta), sumerge la punta 15-20 minutos en Hanna HI70642 (limpiador de proteínas), aclara con agua destilada y déjala reposar 30 minutos en KCl 3M antes de calibrar."
+      ],
+      "callout": {
+        "label": "Emergencia sin limpiador comercial",
+        "text": "Si estás a mitad de una elaboración y la sonda se engrasa sin tener HI70642 a mano, sumérgela 5 minutos en agua tibia a 35 °C con detergente neutro suave, aclara con agua destilada y vuelve a comprobar en tampón 4,00."
+      }
+    },
+    {
+      "id": "tabla-almacenamiento-electrodo",
+      "heading": "Tabla de almacenamiento: qué usar y qué destruye la sonda",
+      "level": 2,
+      "paragraphs": [
+        "Guardar el electrodo en el líquido equivocado reduce su vida útil de dos años a pocos meses:"
+      ],
+      "table": {
+        "caption": "Guía rápida de líquidos para guardar un electrodo de pH",
+        "headers": [
+          "Medio de almacenamiento",
+          "Efecto sobre el electrodo",
+          "Veredicto"
+        ],
+        "rows": [
+          [
+            "Solución KCl 3M / 3,5M",
+            "Mantiene hidratada la capa de gel y el electrolito interno",
+            "Óptimo (siempre recomendado)"
+          ],
+          [
+            "Tampón pH 4,00 (solo emergencia)",
+            "Mantiene humedad temporal unos días sin dañar vidrio",
+            "Aceptable 24-48 h si falta KCl"
+          ],
+          [
+            "Agua del grifo o mineral",
+            "Diluye el electrolito interno y deja depósitos de cal",
+            "No recomendado"
+          ],
+          [
+            "Agua destilada / ósmosis",
+            "Agota el KCl interno por ósmosis y arruina la unión",
+            "Prohibido (destruye la sonda)"
+          ],
+          [
+            "En seco (al aire)",
+            "Deshidrata la membrana; tarda horas en responder",
+            "Prohibido (acorta la vida útil)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cristales-blancos-y-recuperacion",
+      "heading": "Cristales blancos en el capuchón y recuperación de sondas secas",
+      "level": 2,
+      "paragraphs": [
+        "Es completamente normal observar pequeños cristales blancos alrededor de la rosca o en la tapa del electrodo cuando usas KCl 3M: es simplemente sal de cloruro de potasio que ha cristalizado por evaporación. No indica que la sonda esté rota; basta con enjuagar la tapa con agua tibia y rellenar con KCl fresco.",
+        "Si olvidaste cerrar el capuchón y la sonda se quedó seca durante semanas, no la deseches todavía: sumérgela en solución de almacenamiento KCl 3M durante al menos 4 a 12 horas, limpia luego con HI70642 e intenta calibrarla en dos puntos. Muchas sondas de lanza recuperan su pendiente normal tras una rehidratación paciente."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo desinfectar el electrodo de pH hirviéndolo en agua o con lejía?",
+      "answer": "Nunca lo hiervas ni lo metas en agua a más de 60 °C, ya que el vidrio y el gel interno se dañan de forma irreversible. Tampoco uses lejía concentrada; tras limpiar, puedes pasar brevemente alcohol isopropílico o Star San diluido solo por el cuerpo exterior y aclarar con agua destilada."
+    },
+    {
+      "question": "¿Puedo medir directamente en leche caliente a 53 °C durante un Parmesano?",
+      "answer": "Consulta el límite máximo de tu sonda (muchas soportan hasta 50 °C - 60 °C), pero para prolongar su vida útil es mejor tomar una pequeña muestra de suero en un vaso y enfriarla a 30 °C - 35 °C antes de medir."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que cambiar la punta o electrodo de repuesto?",
+      "answer": "Con limpieza enzimática regular y almacenamiento en KCl 3M, una sonda de lanza en quesería doméstica suele durar entre 18 y 30 meses manteniendo buena pendiente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-ph-para-queso-alimentos",
+    "mejores-termometros-para-leche-y-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso",
+    "apera-ph60s-z-bluetooth-zentest-analisis",
+    "molde-queso-manchego-pleita-con-tapa"
+  ]
+}

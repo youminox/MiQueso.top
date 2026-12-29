@@ -1,0 +1,211 @@
+{
+  "id": 156,
+  "slug": "como-hacer-queso-oaxaca-quesillo-artesanal-hilado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-hacer-queso",
+  "title": "Cómo Hacer Queso Oaxaca o Quesillo Artesanal con Hilado Real",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso oaxaca quesillo: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado ",
+  "primaryKeyword": "como hacer queso oaxaca quesillo",
+  "secondaryKeywords": [
+    "como hacer queso oaxaca quesillo",
+    "apera instruments ph60s",
+    "olla lacor 15l",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso oaxaca quesillo\"",
+  "amazonBrandsModels": [
+    "Apera Instruments PH60S",
+    "Olla Lacor 15L"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "10 % - 12 % (100-120 g/L)",
+    "phTarget": "5.1 - 5.3 antes del hilado",
+    "agingTemp": "Consumo fresco (2 °C - 5 °C)",
+    "milkType": "Vaca entera fresca o cruda",
+    "pressForce": "Sin prensa (amasado e hilado)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "6 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso Oaxaca o quesillo artesanal con hebras largas y elásticas, el secreto no está en el amasado sino en el pH exacto de la cuajada: debes dejarla acidificar entre 5,1 y 5,3 antes de sumergirla en agua caliente a 72 °C - 78 °C. A ese pH se solubiliza el calcio unido a la caseína y permite estirar cintas finas que luego se enfrían en agua salada y se enrollan en madeja.",
+  "products": [
+    {
+      "name": "Apera Instruments PH60S",
+      "badge": "Clave para el hilado",
+      "bestFor": "Medir con exactitud el pH 5,1 - 5,3 en el corazón de la cuajada antes de hilar",
+      "priceRange": "85 € - 110 €",
+      "keySpecs": [
+        "Sonda de lanza Swiss LabSen para perforar cuajada semisólida",
+        "Resolución de 0,01 pH y compensación automática de temperatura",
+        "Pantalla retroiluminada resistente a salpicaduras IP67"
+      ],
+      "pros": [
+        "Elimina las conjeturas al decidir el momento exacto del hilado",
+        "Evita que la masa se rompa como requesón por pH alto o bajo",
+        "Sensor reemplazable de larga vida útil"
+      ],
+      "cons": [
+        "Inversión superior a tiras reactivas básicas",
+        "Exige limpieza cuidadosa de grasa tras pinchar la cuajada"
+      ],
+      "analysis": "En el queso Oaxaca tradicional, esperar a que la cuajada baje de pH 6,5 hasta 5,2 puede tardar entre 2,5 y 5 horas según la temperatura ambiente y el vigor del fermento. Con el Apera Instruments PH60S pinchas directamente la masa en desuerado sin esperar a recoger suero aparte: en cuanto marca 5,25, realizas una prueba de hilado con un dado pequeño en agua a 75 °C y consigues hebras sedosas con una tasa de éxito prácticamente total.",
+      "queryES": "Apera Instruments PH60S Medidor pH Queso",
+      "queryUS": "Apera Instruments PH60S Spear pH Meter"
+    },
+    {
+      "name": "Olla Lacor 15L",
+      "badge": "Base térmica estable",
+      "bestFor": "Calentar 10 litros de leche de forma uniforme y disponer de baño amplio para el hilado",
+      "priceRange": "65 € - 90 €",
+      "keySpecs": [
+        "Acero inoxidable 18/10 con fondo termodifusor sándwich",
+        "Capacidad de 15 litros apta para inducción, gas y vitrocerámica",
+        "Asas remachadas frías al tacto y fácil desinfección"
+      ],
+      "pros": [
+        "Mantiene los 35 °C de coagulación sin puntos calientes en el fondo",
+        "Permite elaborar lotes de 10 L (1 kg de quesillo real)",
+        "Material neutro resistente a ácidos lácticos y limpiadores alcalinos"
+      ],
+      "cons": [
+        "No incluye tapa en algunas referencias básicas (verificar ficha)",
+        "Requiere fogón amplio para calentar rápido"
+      ],
+      "analysis": "El queso Oaxaca rinde alrededor de 1 kg por cada 10 litros de leche entera, por lo que trabajar en ollas pequeñas de 3 litros resulta poco práctico tras varias horas de fermentación. La Olla Lacor 15L ofrece un fondo grueso que evita quemar las proteínas de la leche al subir a 35 °C y conserva la inercia térmica durante los 40 minutos de coagulación enzimática, facilitando además el manejo cómodo del baño caliente de estirado.",
+      "queryES": "Olla Acero Inoxidable Lacor 15 Litros",
+      "queryUS": "Stainless Steel Stockpot 16 Quart Heavy Bottom"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-del-hilado-en-el-quesillo",
+      "heading": "La ciencia del hilado: por qué el pH 5,1 - 5,3 lo decide todo",
+      "level": 2,
+      "paragraphs": [
+        "El queso Oaxaca pertenece a la familia de las pastas filatas, junto con la mozzarella y el provolone. Cuando el cuajo coagula la leche a pH 6,6, las micelas de caseína permanecen unidas por puentes de fosfato cálcico coloidal que forman una red rígida incapaz de estirarse.",
+        "Al añadir cultivos termófilos (Streptococcus thermophilus) o leche bronca con su propia flora, las bacterias transforman lactosa en ácido láctico. Ese descenso progresivo del pH disuelve parte del calcio estructural: al llegar a pH 5,1 - 5,3 y aplicar calor (72 °C - 78 °C), las fibras de paracaseína se deslizan unas sobre otras formando cintas elásticas continuas."
+      ]
+    },
+    {
+      "id": "paso-a-paso-queso-oaxaca-10-litros",
+      "heading": "Proceso paso a paso para 10 litros de leche entera fresca",
+      "level": 2,
+      "paragraphs": [
+        "Prepara 10 litros de leche entera fresca pasteurizada (nunca UHT) junto con 2 ml de cloruro cálcico al 33 %, cultivo termófilo (o 150 g de yogur natural sin azúcar si trabajas sin liofilizados) y cuajo líquido:"
+      ],
+      "bullets": [
+        "Calienta la leche a 35 °C, añade el cloruro cálcico y el fermento; deja madurar tapado 45 minutos para iniciar la acidificación.",
+        "Incorpora el cuajo diluido en agua sin cloro, mezcla 20 segundos y reposa 40 minutos hasta obtener fractura limpia.",
+        "Corta en cubos de 1,5 cm, agita suavemente 15 minutos subiendo despacio la temperatura a 38 °C para expulsar suero.",
+        "Retira el suero y mantén la masa en la olla tibia (36 °C - 38 °C) volteándola cada 30 minutos hasta alcanzar pH 5,20.",
+        "Corta la masa en tiras, sumérgelas en agua a 75 °C durante 2 minutos, estira en cinta larga, enfría en agua helada con 4 % de sal y enrolla en bola."
+      ]
+    },
+    {
+      "id": "tabla-parametros-queso-oaxaca",
+      "heading": "Tabla técnica de control de pH, temperatura y salado",
+      "level": 2,
+      "paragraphs": [
+        "Seguir estas ventanas exactas evita tanto las pastas quebradizas como el exceso de pérdida grasa en el agua de hilado:"
+      ],
+      "table": {
+        "caption": "Parámetros críticos en la elaboración de queso Oaxaca artesanal",
+        "headers": [
+          "Fase del proceso",
+          "Temperatura",
+          "pH objetivo",
+          "Tiempo orientativo"
+        ],
+        "rows": [
+          [
+            "Inoculación de fermento",
+            "35 °C - 36 °C",
+            "6,55 - 6,65",
+            "45 min"
+          ],
+          [
+            "Coagulación enzimática",
+            "35 °C",
+            "6,45 - 6,55",
+            "35 - 45 min"
+          ],
+          [
+            "Cocción suave del grano",
+            "38 °C - 39 °C",
+            "6,30 - 6,40",
+            "15 - 20 min"
+          ],
+          [
+            "Fermentación en masa (cheddarizado)",
+            "36 °C - 38 °C",
+            "5,15 - 5,30",
+            "2,5 - 4,5 horas"
+          ],
+          [
+            "Hilado en agua caliente",
+            "72 °C - 78 °C",
+            "5,15 - 5,25",
+            "2 - 4 min por tanda"
+          ],
+          [
+            "Choque térmico y salado",
+            "4 °C - 8 °C (4 % sal)",
+            "5,10 - 5,20",
+            "10 - 15 min"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prueba-del-hilado-sin-ph-metro",
+      "heading": "Cómo hacer la prueba rápida de hilado antes de estirar toda la masa",
+      "level": 2,
+      "paragraphs": [
+        "Aunque tengas pH-metro, haz siempre la prueba práctica con un trozo de cuajada del tamaño de una nuez. Sumérgelo en un vaso con agua a 75 °C durante 45 segundos y trata de estirarlo con dos cucharas o con guantes térmicos.",
+        "Si se parte en grumos duros y no estira, el pH aún está alto (espera 30 minutos más). Si forma una cinta lisa, brillante y capaz de estirarse más de 40 cm sin romperse, la masa está en su punto óptimo."
+      ],
+      "callout": {
+        "label": "Agua de estirado vs. salmuera fría",
+        "text": "Salando ligeramente la cinta durante el choque en agua fría (40 g de sal por litro) o espolvoreando sal fina antes de enrollar, consigues un quesillo sabroso sin endurecer prematuramente la fibra caliente."
+      }
+    },
+    {
+      "id": "errores-comunes-al-enrollar-madeja",
+      "heading": "Errores frecuentes que arruinan las hebras del quesillo",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común es usar agua hirviendo (90 °C - 100 °C) para hilar: funde la grasa en exceso, deja una pasta chiclosa y encoge la proteína. Tampoco debes enrollar la bola mientras la cinta sigue caliente a más de 45 °C, porque las capas se fusionan entre sí y pierdes el deshebrado clásico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer queso Oaxaca rápido con ácido cítrico en lugar de fermentos?",
+      "answer": "Se puede lograr un queso hilado rápido tipo mozzarella de 30 minutos, pero le faltará el aroma láctico fermentado y la tenacidad de hebra del quesillo tradicional."
+    },
+    {
+      "question": "¿Por qué la masa se deshizo en el agua caliente como si fuera requesón?",
+      "answer": "Porque la cuajada se sobreacidificó por debajo de pH 4,9. En ese punto se pierde demasiado calcio y la red proteica ya no puede estirarse."
+    },
+    {
+      "question": "¿Cuánto dura el queso Oaxaca casero en el refrigerador?",
+      "answer": "Bien escurrido y envuelto en papel film o bolsa sellada entre 2 °C y 4 °C, se conserva fresco entre 10 y 14 días."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-queso-en-casa",
+    "mejores-kits-queso-fresco-mozzarella",
+    "lekue-cheese-maker-opiniones-analisis",
+    "kefirko-cheese-maker-analisis-opiniones",
+    "mejores-envasadoras-al-vacio-para-quesos"
+  ]
+}

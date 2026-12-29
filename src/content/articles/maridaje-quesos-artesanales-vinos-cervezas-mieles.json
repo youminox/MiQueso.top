@@ -1,0 +1,209 @@
+{
+  "id": 184,
+  "slug": "maridaje-quesos-artesanales-vinos-cervezas-mieles",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "corte-cuchillos-servicio-queso",
+  "title": "Maridaje de Quesos Artesanales con Vinos, Cervezas y Mieles",
+  "metaDescription": "Guía práctica paso a paso sobre maridaje quesos artesanales vinos cervezas: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo re",
+  "primaryKeyword": "maridaje quesos artesanales vinos cervezas",
+  "secondaryKeywords": [
+    "maridaje quesos artesanales vinos cervezas",
+    "tabla de quesos pizarra",
+    "boska monaco+ set",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"maridaje quesos artesanales vinos cervezas\"",
+  "amazonBrandsModels": [
+    "Tabla de Quesos Pizarra",
+    "Boska Monaco+ Set"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Servicio 80 - 120 g/persona",
+    "phTarget": "4.8 - 5.8 según maduración",
+    "agingTemp": "Servicio óptimo a 18 °C - 21 °C",
+    "milkType": "Vaca, cabra, oveja y mezclas",
+    "pressForce": "Orden degustación: suave a intenso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-28",
+  "publishedAt": "2027-02-28",
+  "updatedAt": "2027-02-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El secreto del maridaje de quesos artesanales reside en equilibrar grasa, salinidad y acidez: los quesos frescos y de cabra lácticos brillan con blancos secos ácidos (Sauvignon Blanc, Albariño) o cervezas de trigo; las cortezas lavadas piden cervezas belgas de abadía; los curados de oveja armonizan con tintos estructurados o amontillados; y los quesos azules alcanzan su cumbre por contraste con vinos dulces y mieles florales.",
+  "products": [
+    {
+      "name": "Tabla de Quesos Pizarra",
+      "badge": "Presentación térmica",
+      "bestFor": "Servir tablas de degustación atemperadas con contraste visual limpio",
+      "priceRange": "18 € - 28 €",
+      "keySpecs": [
+        "Pizarra natural tratada con pies antideslizantes",
+        "Superficie amplia para 4-6 variedades y acompañamientos",
+        "Permite rotular nombres con tiza alimentaria"
+      ],
+      "pros": [
+        "Mantiene la temperatura estable sin enfriar en exceso el queso",
+        "No absorbe aromas intensos de quesos azules o cortezas lavadas",
+        "Estética elegante para catas en casa"
+      ],
+      "cons": [
+        "No se debe cortar con fuerza directamente sobre la piedra para no mellar cuchillos",
+        "Frágil ante golpes o caídas"
+      ],
+      "analysis": "Atemperar los quesos fuera de la nevera entre 45 y 60 minutos antes de la cata libera sus compuestos aromáticos volátiles y suaviza la grasa láctea. Una Tabla de Quesos Pizarra ofrece el soporte ideal para presentar los cortes en sentido horario de menor a mayor intensidad, permitiendo escribir con tiza el tipo de leche, los días de maduración y el maridaje sugerido junto a cada porción.",
+      "queryES": "tabla de quesos pizarra natural",
+      "queryUS": "slate cheese board serving platter"
+    },
+    {
+      "name": "Boska Monaco+ Set",
+      "badge": "Corte sin mezcla de aromas",
+      "bestFor": "Cortar cada familia de queso con su hoja específica sin contaminar sabores",
+      "priceRange": "45 € - 65 €",
+      "keySpecs": [
+        "Acero inoxidable antiadherente con patrón wafle en la hoja",
+        "Incluye cuchillo de pasta blanda, semidura, dura y queso azul",
+        "Mangos ergonómicos de acero hueco equilibrado"
+      ],
+      "pros": [
+        "Evita que el Camembert se pegue a la hoja al porcionar",
+        "Un cuchillo distinto por queso evita mezclar mohos azules con cabra fresco",
+        "Excelente durabilidad y afilado de fábrica"
+      ],
+      "cons": [
+        "Inversión superior a sets básicos de cocina",
+        "Mejor lavar a mano para cuidar el filo"
+      ],
+      "analysis": "En una cata de maridaje, cortar un queso azul y acto seguido usar el mismo cuchillo para un rulo de cabra fresco arruina la degustación. El Boska Monaco+ Set resuelve este problema con cuatro herramientas especializadas: la hoja estrecha perforada desliza limpiamente por pastas blandas sin arrastrar la crema, mientras el cuchillo robusto de doble bisel astilla con precisión las lascas de curados de oveja y Parmigiano.",
+      "queryES": "Boska Monaco+ set cuchillos queso",
+      "queryUS": "Boska Monaco+ cheese knife set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "principios-fisicos-del-maridaje",
+      "heading": "Los dos principios del maridaje: armonía y contraste",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia del mito popular que asocia automáticamente queso y vino tinto, los taninos agresivos de muchos tintos jóvenes chocan con la grasa y la acidez de los quesos frescos o enmohecidos, dejando un regusto metálico en boca. La norma profesional distingue dos caminos: armonía (unir perfiles similares) y contraste (compensar salinidad o acidez).",
+        "Por armonía, un queso fresco de cabra ácido pide un vino blanco vibrante y cítrico que acompañe su frescura. Por contraste, la potencia salina y picante de un Cabrales o un Roquefort necesita el dulzor envolvente de un Pedro Ximénez, un Oporto o una miel de castaño para redondear el paladar."
+      ]
+    },
+    {
+      "id": "maridaje-con-vinos-blancos-y-generosos",
+      "heading": "Por qué los vinos blancos y generosos superan al tinto en la mayoría de tablas",
+      "level": 2,
+      "paragraphs": [
+        "Los vinos blancos poseen acidez natural que limpia la película grasa que el queso deja sobre la lengua, preparando el paladar para el siguiente bocado. Además, los vinos generosos de Jerez (Fino, Manzanilla, Amontillado y Oloroso) son probablemente los mejores aliados universales de los quesos españoles.",
+        "Un Amontillado seco multiplica las notas de frutos secos y caramelo tostado de un Manchego curado de 12 meses, mientras que un espumoso Brut Nature corta limpiamente la untuosidad de un Brie o un Camembert maduro."
+      ]
+    },
+    {
+      "id": "maridaje-con-cervezas-artesanales",
+      "heading": "Cervezas artesanales: el aliado efervescente infravalorado",
+      "level": 2,
+      "paragraphs": [
+        "La carbonatación natural de la cerveza actúa como un limpiador mecánico del paladar frente a las grasas lácteas, y su malta tostada aporta dulzor residual sin taninos astringentes:"
+      ],
+      "bullets": [
+        "Quesos frescos y rulos de cabra jóvenes: cervezas de trigo (Witbier o Weissbier) con notas cítricas y baja amargura.",
+        "Pastas semiduras lavadas (Gouda, Chanco, Havarti): Pale Ale suave o Amber Ale que realza las notas mantecosas.",
+        "Cortezas lavadas aromáticas (Munster, Époisses, Taleggio): Saison belga o Dubbel de abadía con especias.",
+        "Quesos curados añejos y azules: Imperial Stout o Barleywine cuyas notas de café, cacao y caramelo abrazan la salinidad."
+      ]
+    },
+    {
+      "id": "tabla-completa-maridaje-quesos",
+      "heading": "Guía rápida de maridaje: queso, bebida y miel o fruta",
+      "level": 2,
+      "paragraphs": [
+        "Usa esta tabla para diseñar una tabla equilibrada de 4 a 5 quesos en casa:"
+      ],
+      "table": {
+        "caption": "Combinaciones recomendadas por familia de queso artesanal",
+        "headers": [
+          "Familia de queso",
+          "Vino ideal",
+          "Cerveza recomendada",
+          "Miel o acompañamiento"
+        ],
+        "rows": [
+          [
+            "Fresco / Cabra joven",
+            "Sauvignon Blanc, Albariño",
+            "Witbier / Pilsner suave",
+            "Miel de azahar, higos frescos"
+          ],
+          [
+            "Corteza enmohecida (Brie)",
+            "Cava Brut Nature, Chardonnay",
+            "Saison / Blonde Ale",
+            "Miel de romero, nueces"
+          ],
+          [
+            "Semiduro de vaca (Chanco)",
+            "Garnacha joven, Verdejo barrica",
+            "Amber Ale / Märzen",
+            "Membrillo, manzana ácida"
+          ],
+          [
+            "Curado de oveja (Manchego)",
+            "Amontillado, Rioja Reserva",
+            "Bock / Brown Ale",
+            "Miel de brezo, almendras tostadas"
+          ],
+          [
+            "Azul intenso (Cabrales)",
+            "Oporto Tawny, Pedro Ximénez",
+            "Imperial Stout / Barleywine",
+            "Miel de castaño, pera madura"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reglas-de-servicio-temperatura-y-orden",
+      "heading": "Reglas de oro de servicio: temperatura, orden y mieles",
+      "level": 2,
+      "paragraphs": [
+        "Saca los quesos de la nevera entre 45 y 60 minutos antes de servirlos para que alcancen 18 °C - 21 °C (salvo los quesos frescos de alta humedad, que deben servirse más frescos a 10 °C - 12 °C). Organiza la tabla en sentido de las agujas del reloj, desde el más suave y húmedo hasta el más curado o azul.",
+        "Respecto a las mieles y mermeladas, sírvelas siempre en pequeños cuencos aparte en lugar de verterlas directamente sobre las cuñas: así cada comensal puede probar primero el queso solo para apreciar el trabajo de la leche y el fermento, y después experimentar el contraste dulce."
+      ],
+      "callout": {
+        "label": "Limpieza de paladar",
+        "text": "Acompaña la cata con picos neutros, pan de masa madre sin especias fuertes o láminas finas de manzana verde para resetear las papilas entre variedades."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no debo poner miel encima de toda la tabla de quesos?",
+      "answer": "La miel tiene un poder aromático muy alto que enmascara los matices sutiles de la leche de pasto o el afinado. Es mejor ofrecerla en un cuenco aparte para probarla en el segundo bocado."
+    },
+    {
+      "question": "¿Qué vino tinto funciona mejor si mis invitados solo beben tinto?",
+      "answer": "Elige tintos con poca madera y taninos sedosos (Pinot Noir, Mencía, Garnacha de altura) para pastas blandas y semicuradas, reservando los Crianzas y Reservas estructurados para quesos curados de oveja."
+    },
+    {
+      "question": "¿Cuántos gramos de queso calcular por persona en una cata?",
+      "answer": "Como aperitivo o tabla compartida calcula 80-100 g por persona repartidos en 4 variedades. Si la tabla de quesos es el plato principal de la cena, sube a 150-180 g por comensal."
+    },
+    {
+      "question": "¿En qué orden se prueban los quesos durante una degustación?",
+      "answer": "Siempre de menor a mayor intensidad aromática y salinidad: frescos, cabra lácticos, cortezas blancas, semicurados de vaca, curados de oveja, cortezas lavadas y finalmente quesos azules."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuchillos-para-queso-profesionales",
+    "mejores-cortadores-de-alambre-y-liras-para-queso",
+    "set-cuchillos-queso-boska-monaco-plus",
+    "como-cortar-cada-tipo-de-queso-sin-desmoronar",
+    "kefirko-cheese-maker-analisis-opiniones"
+  ]
+}

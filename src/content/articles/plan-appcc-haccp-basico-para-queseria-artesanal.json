@@ -1,0 +1,202 @@
+{
+  "id": 190,
+  "slug": "plan-appcc-haccp-basico-para-queseria-artesanal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "higiene-limpieza-emprendimiento-quesero",
+  "title": "Plan APPCC / HACCP Básico para Queserías Artesanales",
+  "metaDescription": "Guía práctica paso a paso sobre plan appcc haccp queseria artesanal: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomenda",
+  "primaryKeyword": "plan appcc haccp queseria artesanal",
+  "secondaryKeywords": [
+    "plan appcc haccp queseria artesanal",
+    "apera ph60s-z",
+    "govee h5075",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"plan appcc haccp queseria artesanal\"",
+  "amazonBrandsModels": [
+    "Apera PH60S-Z",
+    "Govee H5075"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Trazabilidad 100 % por lote",
+    "phTarget": "Descenso a < 5.30 en 24 h",
+    "agingTemp": "Registro continuo 4 °C / 12 °C",
+    "milkType": "Leche cruda o pasteurizada",
+    "pressForce": "Puntos Críticos (PCC) auditables"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un plan APPCC (HACCP) básico para quesería artesanal identifica y controla los Puntos Críticos de Control que evitan patógenos como Listeria monocytogenes, Salmonella, E. coli y Staphylococcus aureus. Sus pilares obligatorios son: recepción de leche fría (≤ 4 °C), pasteurización verificada (63 °C / 30 min o 72 °C / 15 s), registro del descenso de pH a ≤ 5,30 en las primeras 24 horas y monitoreo continuo de temperatura y humedad en cava.",
+  "products": [
+    {
+      "name": "Apera PH60S-Z",
+      "badge": "Registro digital APPCC",
+      "bestFor": "Documentar curvas de pH por lote con fecha, hora y exportación CSV desde el móvil",
+      "priceRange": "135 € - 165 €",
+      "keySpecs": [
+        "Sonda de lanza para sólidos + conectividad Bluetooth ZenTest",
+        "Registro automático de lecturas con sello de tiempo y temperatura",
+        "Historial de calibración guardado para inspecciones"
+      ],
+      "pros": [
+        "Elimina errores de transcripción en hojas de lote",
+        "Demuestra ante auditoría sanitaria que el pH bajó a tiempo",
+        "Electrodo específico para cuajada y pasta prensada"
+      ],
+      "cons": [
+        "Requiere teléfono o tablet cerca de la cuba",
+        "Mantenimiento habitual en solución KCl"
+      ],
+      "analysis": "En una quesería artesanal, no basta con acidificar bien la leche: hay que poder demostrarlo con registros trazables. El Apera PH60S-Z conecta su sonda punzante por Bluetooth con la aplicación ZenTest, permitiendo guardar el pH inicial de recepción de leche, el pH de desuerado y el pH a las 24 horas de cada lote con hora exacta y temperatura, listo para exportar a tu cuaderno de control APPCC.",
+      "queryES": "Apera PH60S-Z bluetooth medidor pH",
+      "queryUS": "Apera PH60S-Z bluetooth pH tester"
+    },
+    {
+      "name": "Govee H5075",
+      "badge": "Trazabilidad en cava",
+      "bestFor": "Registrar temperatura y humedad de cámaras de refrigeración y cavas de maduración",
+      "priceRange": "14 € - 20 €",
+      "keySpecs": [
+        "Sensor suizo Sensirion de alta precisión (±0,3 °C y ±3 % HR)",
+        "Memoria interna de 20 días y exportación CSV histórica por Bluetooth",
+        "Alertas configurables si la nevera supera el límite térmico"
+      ],
+      "pros": [
+        "Sustituye anotaciones manuales diarias con gráficas continuas",
+        "Coste muy bajo para colocar uno en cada cámara",
+        "Exporta informes semanales listos para archivar"
+      ],
+      "cons": [
+        "Sin Wi-Fi directo (requiere pasar cerca con el móvil o añadir hub)",
+        "No es sumergible ante chorros de agua directa"
+      ],
+      "analysis": "Uno de los puntos más vigilados en inspecciones sanitarias es el mantenimiento de la cadena de frío en leche cruda (≤ 4 °C) y la estabilidad térmica de la cava de maduración. Colocar un Govee H5075 en cada cámara genera un historial gráfico minuto a minuto exportable a hoja de cálculo, detectando al instante fallos nocturnos del compresor o aperturas prolongadas de puerta.",
+      "queryES": "Govee H5075 termohigrometro bluetooth",
+      "queryUS": "Govee H5075 bluetooth hygrometer thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-el-appcc-y-los-prerrequisitos",
+      "heading": "Prerrequisitos previos antes de redactar el plan APPCC",
+      "level": 2,
+      "paragraphs": [
+        "El sistema de Análisis de Peligros y Puntos de Control Críticos (APPCC / HACCP) no sustituye a la higiene básica, sino que se apoya en ella. Antes de definir puntos críticos, toda microquesería debe contar con Planes Generales de Higiene (prerrequisitos): limpieza y desinfección documentada, control de agua potable, control de plagas, formación de manipuladores, mantenimiento de equipos y trazabilidad de proveedores.",
+        "Incluso si elaboras queso únicamente para consumo familiar en casa, aplicar la lógica APPCC reduce prácticamente a cero el riesgo de intoxicaciones alimentarias y defectos por bacterias contaminantes."
+      ]
+    },
+    {
+      "id": "peligros-biologicos-clave-en-queseria",
+      "heading": "Los 4 patógenos críticos en leche y queso artesanal",
+      "level": 2,
+      "paragraphs": [
+        "El análisis de peligros biológicos en lácteos se centra en cuatro microorganismos principales:"
+      ],
+      "bullets": [
+        "Listeria monocytogenes: capaz de crecer incluso en refrigeración (4 °C) y tolerar salmueras; especialmente peligrosa en quesos de pasta blanda y cortezas lavadas de pH cercano a 6,0.",
+        "Staphylococcus aureus: produce toxinas termoestables si la leche se mantiene tibia demasiado tiempo sin que arranque la acidificación del cultivo láctico.",
+        "Escherichia coli (incluyendo cepas STEC) y Salmonella spp.: asociados a contaminación fecal en ordeño o leche cruda mal refrigerada."
+      ]
+    },
+    {
+      "id": "tabla-pcc-queseria-artesanal",
+      "heading": "Tabla maestra de Puntos Críticos de Control (PCC) en quesería",
+      "level": 2,
+      "paragraphs": [
+        "Esta matriz resume los puntos críticos estándar, sus límites de seguridad y la acción correctora inmediata:"
+      ],
+      "table": {
+        "caption": "Esquema básico APPCC para elaboración de quesos artesanales",
+        "headers": [
+          "Fase / PCC",
+          "Límite crítico",
+          "Vigilancia",
+          "Acción correctora si falla"
+        ],
+        "rows": [
+          [
+            "PCC 1: Recepción leche",
+            "T ≤ 4 °C; pH 6,60 - 6,80; sin antibióticos",
+            "Termómetro + pH + test inhibidores",
+            "Rechazar leche o destinar a descarte"
+          ],
+          [
+            "PCC 2: Pasteurización",
+            "63 °C / 30 min o 72 °C / 15 s",
+            "Termómetro calibrado + temporizador",
+            "Repasteurizar de inmediato si baja T"
+          ],
+          [
+            "PCC 3: Acidificación",
+            "pH ≤ 5,30 en 24 h (prensados)",
+            "pH-metro de sonda al final de prensa",
+            "Retener lote, analizar S. aureus/E. coli"
+          ],
+          [
+            "PCC 4: Maduración (leche cruda)",
+            "Mínimo 60 días a ≥ 2 °C (o según norma)",
+            "Datalogger continuo + etiqueta lote",
+            "No liberar a venta antes del plazo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "importancia-del-control-de-ph-como-barrera",
+      "heading": "Por qué la velocidad de acidificación es tu mejor escudo sanitario",
+      "level": 2,
+      "paragraphs": [
+        "En quesos elaborados con leche cruda (donde no existe el PCC térmico de pasteurización) o en pastas frescas, la competencia bacteriana y el descenso rápido del pH son la barrera principal frente a Staphylococcus aureus y coliformes.",
+        "Si un cultivo láctico activo logra bajar el pH por debajo de 5,30 durante las primeras 6 a 12 horas en cuba y prensa, inhibe la multiplicación de patógenos y evita la formación de enterotoxinas. Por eso medir el pH de cada lote es mucho más fiable que mirar solo el reloj."
+      ],
+      "callout": {
+        "label": "Regla de trazabilidad",
+        "text": "Asigna un código de lote único a cada elaboración (por ejemplo, 20270303-M1) y anota en la ficha los gramos de fermento, cuajo, temperaturas y lecturas de pH."
+      }
+    },
+    {
+      "id": "higiene-de-salmuera-y-superficies",
+      "heading": "Control de salmuera y prevención de contaminación cruzada",
+      "level": 2,
+      "paragraphs": [
+        "Una vez pasteurizada la leche o acidificada la cuajada, el mayor peligro pasa a ser la recontaminación ambiental desde mesas, trapos, salmueras viejas o estanterías de madera sin higienizar.",
+        "Mantén la salmuera siempre por debajo de 12 °C y pasteurízala periódicamente, utiliza cepillos codificados por colores, sustituye los trapos de tela multiusos por papel desechable para secar superficies y separa estrictamente la zona de recepción de leche cruda de la sala de maduración y envasado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio tener un plan APPCC si solo vendo en mercados locales o finca?",
+      "answer": "Sí. En la Unión Europea y la mayoría de países de Latinoamérica, cualquier operador que comercialice o ceda queso al público debe implantar un sistema basado en los principios APPCC adaptado al tamaño de su obrador."
+    },
+    {
+      "question": "¿Cuánto tiempo debo guardar los registros de temperatura y pH?",
+      "answer": "Como mínimo durante toda la vida útil del lote más un margen de seguridad (habitualmente entre 1 y 2 años según la legislación sanitaria local)."
+    },
+    {
+      "question": "¿El queso fresco con leche cruda es seguro si solo madura 2 días?",
+      "answer": "No se recomienda elaborar quesos frescos de consumo inmediato con leche cruda sin pasteurizar salvo que procedan de rebaños certificados libres de brucelosis/tuberculosis y bajo estricto control analítico; la pasteurización a 63 °C / 30 min elimina ese riesgo."
+    },
+    {
+      "question": "¿Sirve un termómetro doméstico de pincho para validar la pasteurización?",
+      "answer": "Sirve para empezar en casa, pero en un plan APPCC profesional debes verificar su exactitud periódicamente frente a un termómetro patrón o agua con hielo (0 °C) y ebullición (100 °C)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria",
+    "desinfectante-star-san-five-star-queseria",
+    "limpiador-alcalino-pbw-five-star-piedra-leche",
+    "cuantos-litros-leche-para-hacer-un-kilo-de-queso",
+    "mejores-cortadores-de-alambre-y-liras-para-queso"
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "id": 176,
+  "slug": "exceso-acidez-pasta-yesosa-quebradiza-queso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-ph",
+  "title": "Exceso de Acidez y Pasta Yesosa en Quesos: Causas y Solución",
+  "metaDescription": "Guía práctica paso a paso sobre queso acido pasta yesosa solucion: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado",
+  "primaryKeyword": "queso acido pasta yesosa solucion",
+  "secondaryKeywords": [
+    "queso acido pasta yesosa solucion",
+    "apera ph60s",
+    "cultivo mesófilo ma 4001",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"queso acido pasta yesosa solucion\"",
+  "amazonBrandsModels": [
+    "Apera PH60S",
+    "Cultivo Mesófilo MA 4001"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "10 % - 13 % (pasta prensada)",
+    "phTarget": "5.15 - 5.35 tras prensado",
+    "agingTemp": "10 °C - 13 °C (80 - 85 % HR)",
+    "milkType": "Vaca, cabra u oveja entera",
+    "pressForce": "Progresiva 4 - 12 kg según formato"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-24",
+  "publishedAt": "2027-02-24",
+  "updatedAt": "2027-02-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un queso ácido de pasta yesosa y quebradiza se produce cuando el pH desciende por debajo de 4,90 antes o durante el prensado, disolviendo el fosfato cálcico coloidal de las micelas de caseína. Para evitarlo, mide el pH real de la cuajada y el suero, reduce la dosis de fermento o el tiempo de premaduración, corta en grano más grande o lava la cuajada con agua tibia a 38 °C para retirar lactosa residual.",
+  "products": [
+    {
+      "name": "Apera PH60S",
+      "badge": "Control de pH exacto",
+      "bestFor": "Medir pH directamente en masa de cuajada y queso antes de que baje de 5,0",
+      "priceRange": "115 € - 140 €",
+      "keySpecs": [
+        "Sonda de lanza Swiss LabSen para sólidos y semiblándos",
+        "Precisión ±0,01 pH con compensación automática de temperatura",
+        "Calibración guiada en 2 o 3 puntos con buffers incluidos"
+      ],
+      "pros": [
+        "Pincha la pasta sin romper la unión de referencia",
+        "Detecta la caída crítica de pH antes del salado",
+        "Estabilidad rápida en leche tibia y suero"
+      ],
+      "cons": [
+        "Requiere limpieza proteica periódica y almacenamiento en KCl",
+        "Inversión superior a un medidor básico de líquidos"
+      ],
+      "analysis": "Sin un pH-metro de sonda punzante como el Apera PH60S, corregir una pasta yesosa se reduce a adivinar por sabor o reloj. En quesería artesanal, la diferencia entre una pasta elástica (pH 5,20) y una pasta agria y desmenuzable (pH 4,75) ocurre en apenas 45 minutos de desuerado en habitación cálida. Su electrodo de lanza permite pinchar la masa bajo prensa y detener la acidificación llevando el queso inmediatamente a salmuera fría a 10 °C, frenando la fermentación láctica a tiempo.",
+      "queryES": "Apera PH60S medidor pH queso",
+      "queryUS": "Apera PH60S spear pH meter cheese"
+    },
+    {
+      "name": "Cultivo Mesófilo MA 4001",
+      "badge": "Acidificación equilibrada",
+      "bestFor": "Quesos semiduros de pasta lavada o prensada con descenso suave de pH",
+      "priceRange": "12 € - 18 €",
+      "keySpecs": [
+        "Mezcla liofilizada de Lactococcus lactis, cremoris, diacetylactis y Streptococcus thermophilus",
+        "Sobre dosificado para 100 a 500 litros de leche",
+        "Perfil aromático mantecoso con acidificación controlada"
+      ],
+      "pros": [
+        "Curva de acidificación predecible sin picos agresivos",
+        "Aporta notas de mantequilla y avellana en maduración",
+        "Funciona bien tanto en pasta semiblanda como prensada"
+      ],
+      "cons": [
+        "Debe conservarse en congelador a -18 °C tras abrir",
+        "Exige báscula de precisión 0,01 g para lotes de 5-10 L"
+      ],
+      "analysis": "Muchos defectos de pasta ácida nacen al sobredosificar fermentos domésticos o usar yogur comercial demasiado activo en quesos prensados. El Cultivo Mesófilo MA 4001 ofrece una fermentación balanceada donde las cepas mesófilas y una fracción termófila moderada transforman la lactosa de forma gradual. Dosificado con exactitud entre 0,02 y 0,04 g por litro de leche, evita el desplome brusco del pH durante las primeras 4 horas de moldeado y facilita una pasta flexible y cremosa.",
+      "queryES": "Cultivo Mesófilo MA 4001 Danisco",
+      "queryUS": "Danisco Choozit MA 4001 mesophilic culture"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-calcio-y-ph",
+      "heading": "Por qué el exceso de ácido vuelve yesosa la pasta del queso",
+      "level": 2,
+      "paragraphs": [
+        "En la leche fresca, las micelas de caseína se mantienen unidas gracias a puentes de fosfato cálcico coloidal. Este calcio mineral es el responsable directo de que un queso joven tenga elasticidad, capacidad de fundido y un corte liso.",
+        "Cuando las bacterias lácticas consumen demasiada lactosa y producen ácido láctico en exceso, el pH cae por debajo de 4,90. En ese umbral ácido, el fosfato cálcico se solubiliza y abandona la matriz proteica junto con el suero. Sin su pegamento mineral, las proteínas se compactan en agregados secos, ásperos y quebradizos que se deshacen al cortar."
+      ],
+      "callout": {
+        "label": "Umbral crítico en obrador",
+        "text": "Si tu queso semiduro baja de pH 5,00 antes de entrar en salmuera, la desmineralización ya habrá comenzado y la pasta quedará seca tras 3 semanas de cava."
+      }
+    },
+    {
+      "id": "causas-principales-en-cuba",
+      "heading": "Las 5 causas técnicas del exceso de acidez en cuba y prensa",
+      "level": 2,
+      "paragraphs": [
+        "Detectar en qué fase se disparó la acidificación permite corregir la receta desde el siguiente lote sin desperdiciar leche:"
+      ],
+      "bullets": [
+        "Sobredosificación de fermento o premaduración demasiado larga: añadir más cultivo del necesario o dejar la leche por encima de 32 °C más de 60 minutos antes de echar el cuajo dispara la población bacteriana inicial.",
+        "Retención excesiva de suero en el grano: un corte grueso o una agitación insuficiente atrapan demasiada lactosa dentro de la cuajada, que seguirá fermentando dentro del molde.",
+        "Uso de leche con alta acidez inicial: leche cruda mal refrigerada (por encima de 6 °C) o envejecida ya parte con pH inferior a 6,55 antes de empezar.",
+        "Prensado en sala demasiado cálida: prensar por encima de 24 °C acelera exponencialmente a las bacterias mesófilas mientras el queso aún contiene lactosa libre.",
+        "Salado tardío o insuficiente: la sal frena la actividad láctica; si tardas más de 12 horas en salar un formato mediano, el pH seguirá cayendo sin freno."
+      ]
+    },
+    {
+      "id": "tabla-diagnostico-ph-defecto",
+      "heading": "Tabla de diagnóstico: valores de pH y síntomas en la pasta",
+      "level": 2,
+      "paragraphs": [
+        "Compara el pH medido a las 24 horas con la textura real del queso para ajustar el proceso:"
+      ],
+      "table": {
+        "caption": "Relación entre pH a las 24 horas, pérdida de calcio y defectos de textura",
+        "headers": [
+          "Rango de pH (24 h)",
+          "Estado del calcio micelar",
+          "Textura resultante",
+          "Ajuste recomendado"
+        ],
+        "rows": [
+          [
+            "5,50 - 5,80",
+            "Retención alta (pasta elástica)",
+            "Gomosa, poco carácter láctico",
+            "Aumentar 15 min premaduración"
+          ],
+          [
+            "5,15 - 5,35",
+            "Equilibrio óptimo",
+            "Firme, flexible, corte limpio",
+            "Mantener protocolo actual"
+          ],
+          [
+            "4,90 - 5,10",
+            "Desmineralización parcial",
+            "Ligeramente ácida, centro seco",
+            "Reducir fermento un 20 %"
+          ],
+          [
+            "< 4,85",
+            "Pérdida severa de calcio",
+            "Yesosa, tiza, se desmigaja",
+            "Lavar cuajada + enfriar prensado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-corregir-en-el-siguiente-lote",
+      "heading": "Protocolo paso a paso para evitar la pasta yesosa en futuros lotes",
+      "level": 2,
+      "paragraphs": [
+        "Si vienes sufriendo quesos agrios y quebradizos, aplica estos cuatro ajustes combinados en tu próxima elaboración:"
+      ],
+      "bullets": [
+        "Reduce el fermento y acorta la premaduración: baja la dosis de cultivo entre un 20 % y un 30 % y limita la maduración previa a la adición del cuajo a 30-40 minutos.",
+        "Aplica lavado de cuajada (estilo Gouda o Chanco): tras cortar y agitar 15 minutos, retira un 30 % del suero y sustitúyelo lentamente por agua potable sin cloro a 38 °C - 40 °C. Esto diluye la lactosa disponible sin dañar la proteína.",
+        "Controla el pH de desuerado y salado: mide el pH del suero al moldear (objetivo 6,15 - 6,30 en prensadas) y lleva el queso a salmuera a 10 °C - 12 °C en cuanto la pasta alcance pH 5,25.",
+        "Prensa en ambiente templado-fresco: mantén la sala de prensado entre 18 °C y 20 °C para evitar fermentaciones desbocadas durante las primeras horas."
+      ]
+    },
+    {
+      "id": "que-hacer-con-queso-ya-acido",
+      "heading": "¿Se puede salvar un queso que ya quedó ácido y quebradizo?",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que el fosfato cálcico se ha disuelto y perdido en el suero, no es posible revertir químicamente la estructura para devolverle elasticidad al corte. Sin embargo, el queso sigue siendo completamente seguro para el consumo si se elaboró higiénicamente.",
+        "La mejor salida culinaria para un lote yesoso es dejarlo secar ligeramente en nevera envuelto en papel microperforado y utilizarlo rallado en gratinados suaves, mezclado con queso crema para untables, o incorporado en masas horneadas como pan de queso, quiches y empanadas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué un queso fresco con limón queda granuloso pero no yesoso?",
+      "answer": "En la coagulación ácida con calor alto (90 °C), la precipitación ocurre de golpe en el punto isoeléctrico (pH 4,6) y el queso se consume el mismo día con alta humedad. El defecto yesoso ocurre en quesos enzimáticos madurados que pierden calcio progresivamente y luego se deshidratan en cava."
+    },
+    {
+      "question": "¿El exceso de cuajo vuelve ácido el queso?",
+      "answer": "No directamente. El exceso de cuajo endurece demasiado rápido la cuajada y genera amargor enzimático en maduración por proteólisis excesiva, pero la acidez y la pasta yesosa dependen casi exclusivamente de las bacterias lácticas y la lactosa retenida."
+    },
+    {
+      "question": "¿A qué temperatura debo guardar la salmuera para frenar la acidez?",
+      "answer": "Mantén la salmuera refrigerada entre 10 °C y 12 °C. Al sumergir el queso recién prensado en baño frío al 18-20 % de sal, reduces drásticamente el metabolismo de los cultivos mesófilos y estabilizas el pH en la zona segura de 5,20."
+    },
+    {
+      "question": "¿Sirven las tiras reactivas para evitar la pasta yesosa?",
+      "answer": "Las tiras de rango estrecho (pH 4,5 a 6,5) sirven para medir el suero de drenaje como orientación básica, pero no miden el interior de la masa prensada. Un electrodo punzante ofrece una lectura directa dentro del queso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-ph-para-queso-alimentos",
+    "mejores-termometros-para-leche-y-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso",
+    "apera-ph60s-z-bluetooth-zentest-analisis",
+    "mejores-moldes-para-hacer-queso"
+  ]
+}

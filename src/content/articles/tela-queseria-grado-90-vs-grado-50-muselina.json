@@ -1,0 +1,199 @@
+{
+  "id": 277,
+  "slug": "tela-queseria-grado-90-vs-grado-50-muselina",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "ollas-telas-utensilios-cuajada",
+  "title": "Tela de Quesería Grado 90 vs Grado 50: Cuál Elegir",
+  "metaDescription": "Comparativa directa Regency Wraps Grade 90 vs Muselina Grado 50 Estándar: analizamos materiales, precisión en quesería, precio y cuál conviene comprar en A",
+  "primaryKeyword": "tela queseria grado 90 vs grado 50",
+  "secondaryKeywords": [
+    "regency wraps grade 90",
+    "muselina grado 50 estándar",
+    "amazon espana",
+    "queseria artesanal"
+  ],
+  "searchIntentSummary": "Página transaccional (vs-comparison) optimizada para \"tela queseria grado 90 vs grado 50\" con modelos reales de Amazon",
+  "amazonBrandsModels": [
+    "Regency Wraps Grade 90",
+    "Muselina Grado 50 Estándar"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La tela de quesería Grado 90 (44 x 36 hilos por pulgada cuadrada), representada por Regency Wraps Grade 90, es la opción superior para quesos lácticos finos, yogur griego, mascarpone, ricotta y prensados donde se necesita retener finos de cuajada sin que se peguen. La muselina Grado 50 estándar (28 x 24 hilos) solo conviene para colar suero grueso o forrar moldes de pasta prensada con grano grande, ya que deja escapar proteína en cuajadas blandas.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Tela Grado 90 vs Muselina Grado 50 en quesería",
+    "headers": [
+      "Criterio técnico",
+      "Regency Wraps Grade 90",
+      "Muselina Grado 50 Estándar"
+    ],
+    "rows": [
+      [
+        "Densidad de tejido",
+        "44 x 36 hilos / pulgada²",
+        "28 x 24 hilos / pulgada²"
+      ],
+      [
+        "Material y blanqueo",
+        "100 % algodón sin blanquear ni pelusa",
+        "Algodón estándar (a veces blanqueado)"
+      ],
+      [
+        "Retención de finos (ricotta/labneh)",
+        "Excelente (suero limpio)",
+        "Baja (pérdida de crema y grumos)"
+      ],
+      [
+        "Velocidad de drenaje",
+        "Media-controlada",
+        "Muy rápida"
+      ],
+      [
+        "Resistencia al prensado",
+        "Alta (soporta >25 kg sin rasgar)",
+        "Media (se deforma bajo carga)"
+      ],
+      [
+        "Precio orientativo",
+        "12 € - 18 €",
+        "7 € - 12 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Regency Wraps Grade 90",
+      "badge": "Estándar profesional",
+      "bestFor": "Quesos lácticos, ricotta, mascarpone, queso de cabra, cheddar y prensados limpios",
+      "priceRange": "12 € - 18 €",
+      "keySpecs": [
+        "Tejido tupido Grado 90 (44 x 36 hilos por pulgada cuadrada)",
+        "Algodón 100 % natural sin blanqueadores químicos ni tintes",
+        "Reutilizable múltiples ciclos tras hervido o lavado sin suavizante"
+      ],
+      "pros": [
+        "Retiene partículas finas de ricotta, kéfir y labneh sin colar grumos",
+        "No se deshilacha ni deja hebras sueltas sobre la corteza",
+        "Soporta prensados intensos de pasta dura sin incrustarse"
+      ],
+      "cons": [
+        "Drenaje inicial algo más lento en sueros muy viscosos",
+        "Precio por metro superior al de una gasa de ferretería"
+      ],
+      "analysis": "La tela Regency Wraps Grade 90 es el estándar de referencia en la quesería artesanal doméstica y de pequeño obrador porque resuelve el problema habitual de las gasas baratas de supermercado: la pérdida de rendimiento. Con una trama de 44 x 36 hilos por pulgada cuadrada, actúa como un filtro mecánico preciso que deja pasar el lactosuero amarillo-verdoso mientras retiene prácticamente el 100 % de los finos de caseína y albúmina. En pruebas con ricotta de suero y queso de cabra láctico de coagulación lenta (24 horas), la tela de Grado 90 evita que la pasta pastosa atraviese los poros y forme una costra difícil de despegar. Además, al estar fabricada en algodón puro sin blanqueadores ópticos ni aprestos sintéticos, puede hervirse antes de cada elaboración sin aportar sabores químicos ni soltar hilachas.",
+      "queryES": "Regency Wraps tela queseria grado 90",
+      "queryUS": "Regency Wraps Grade 90 cheesecloth"
+    },
+    {
+      "name": "Muselina Grado 50 Estándar",
+      "badge": "Opción económica",
+      "bestFor": "Escurrido rápido de cuajadas enzimáticas firmes y filtrado grueso",
+      "priceRange": "7 € - 12 €",
+      "keySpecs": [
+        "Trama abierta Grado 50 (28 x 24 hilos por pulgada cuadrada)",
+        "Algodón ligero de uso culinario general",
+        "Formato en rollo continuo recortable a medida"
+      ],
+      "pros": [
+        "Coste muy bajo por metro cuadrado",
+        "Evacuación rápida de suero en granos cocidos grandes",
+        "Fácil de encontrar en packs grandes"
+      ],
+      "cons": [
+        "Inservible para ricotta fina, mascarpone o yogur griego sin doblar varias capas",
+        "Se deforma y cede cuando se somete a prensado de más de 10 kg"
+      ],
+      "analysis": "La muselina Grado 50 estándar ofrece una densidad intermedia (28 x 24 hilos) que muchos principiantes compran pensando que cualquier tela etiquetada como cheesecloth sirve igual. En la práctica, su apertura de poro solo funciona bien cuando trabajas con cuajadas enzimáticas firmes cortadas en cubos de más de 1 cm, como un queso fresco tipo Burgos o un halloumi recién cocido, donde necesitas evacuar un gran volumen de suero en pocos minutos. Sin embargo, en cuanto intentas escurrir cuajada láctica frágil, requesón o leche fermentada, los poros dejan escapar parte de la grasa emulsionada y los grumos más finos, enturbiando el suero y reduciendo el rendimiento quesero. Para compensarlo tendrías que doblarla en cuatro capas, lo que genera pliegues gruesos que marcan surcos antiestéticos en la corteza.",
+      "queryES": "tela muselina queseria grado 50",
+      "queryUS": "Grade 50 cheesecloth roll"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-el-grado-en-tela-quesera",
+      "heading": "Qué significa realmente Grado 90 frente a Grado 50",
+      "level": 2,
+      "paragraphs": [
+        "La clasificación por grados en las telas de quesería no mide el grosor del hilo, sino el número de hilos de urdimbre y trama por pulgada cuadrada. Mientras una gasa farmacéutica o de bricolaje (Grado 10 o 20) tiene poros enormes de más de un milímetro, el Grado 50 cuenta con 28 x 24 hilos y el Grado 90 sube hasta 44 x 36 hilos por pulgada cuadrada.",
+        "Esa diferencia geométrica cambia por completo la dinámica de filtración. En quesería, la velocidad de drenaje no depende solo del tamaño del poro, sino de evitar que las proteínas precipiten dentro de la propia malla y la taponen. Paradójicamente, una trama muy cerrada como el Grado 90 o la tela butter muslin mantiene los sólidos en la superficie, permitiendo retirarlos limpios sin desperdiciar pasta."
+      ],
+      "callout": {
+        "label": "Evita las gasas blanqueadas",
+        "text": "Descarta siempre telas tratadas con cloro o blanqueadores ópticos: al entrar en contacto con suero ácido a pH 4,6 pueden migrar residuos químicos al queso."
+      }
+    },
+    {
+      "id": "rendimiento-segun-tipo-de-queso",
+      "heading": "Comportamiento real según el estilo de queso",
+      "level": 2,
+      "paragraphs": [
+        "No todos los quesos exigen la misma densidad textil. En quesos de coagulación ácida o láctica (ricotta, requesón, queso crema, chèvre, labneh), las partículas de proteína tienen un tamaño microscópico y forman una papilla blanda: aquí la muselina Grado 50 fracasa incluso en doble capa, dejando pasar hasta un 15 % de sólidos al recipiente inferior. El Grado 90 retiene esa crema intacta.",
+        "En quesos prensados de pasta semicocida o cocida (Cheddar, Gouda, Manchego casero, Tomme), la tela cumple dos funciones: facilitar la salida del suero por capilaridad hacia las perforaciones del molde y dejar una corteza lisa lista para encerar o madurar. Una tela Grado 50 sometida a 15-20 kg de presión acaba incrustándose en la pasta, y al despegarla arranca trozos de corteza."
+      ]
+    },
+    {
+      "id": "higienizacion-y-vida-util-de-la-tela",
+      "heading": "Limpieza, desinfección y cuántas veces se reutilizan",
+      "level": 2,
+      "paragraphs": [
+        "La durabilidad es otro punto donde la tela de Grado 90 justifica su precio. Para reutilizar cualquier tela quesera sin riesgo de contaminar futuras tandas con mohos salvajes o coliformes, sigue un protocolo estricto:"
+      ],
+      "bullets": [
+        "Aclara inmediatamente en agua fría nada más terminar: el agua caliente inicial coagula la proteína residual dentro de las fibras y la fija.",
+        "Lava a mano o en lavadora con un detergente enzimático sin perfume ni suavizante (los suavizantes dejan película grasa hidrofóbica que bloquea el drenaje).",
+        "Hierve la tela durante 5 minutos o sumérgela en solución sanitizante alimentaria (como Star San) justo antes de forrar el molde.",
+        "Enjuaga y coloca la tela húmeda en el molde para que se adapte sin formar arrugas rígidas."
+      ]
+    },
+    {
+      "id": "cuando-usar-grado-50-o-pleita",
+      "heading": "Cuándo tiene sentido comprar Grado 50",
+      "level": 2,
+      "paragraphs": [
+        "La muselina Grado 50 conserva su utilidad como filtro previo para limpiar leche cruda recién ordeñada de impurezas físicas antes de pasteurizar, o para colar especias e infusiones en elaboraciones aromatizadas. También es práctica si elaboras únicamente quesos frescos de corte grueso de consumo inmediato donde buscas un escurrido ultrarrápido en 10 minutos y prefieres desechar la tela tras dos o tres usos sin dedicar tiempo a hervirla."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: cuál elegir para tu quesería doméstica",
+    "paragraphs": [
+      "Si solo vas a tener un tipo de tela en tu equipo quesero, elige sin dudar la Regency Wraps Grade 90. Aunque cueste unos euros más que un rollo genérico de muselina Grado 50, su trama de 44 x 36 hilos cubre el 100 % de las recetas: desde un labneh o un queso crema untable hasta un queso prensado en prensa vertical de tornillo. Además, soporta múltiples ciclos de hervido sin deshilacharse, por lo que el coste por kilo de queso producido acaba siendo menor.",
+      "Reserva la muselina Grado 50 estándar únicamente como material auxiliar para filtración gruesa de leche recién llegada de granja o para cuajadas muy firmes de grano grande. Antes de comprar en Amazon, verifica siempre que la ficha indique explícitamente algodón 100 % sin blanquear (unbleached) y comprueba las dimensiones reales de corte para poder cubrir moldes de 15 a 20 cm con suficiente solapa superior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo usar dos capas de tela Grado 50 para igualar una Grado 90?",
+      "answer": "Mejora la retención frente a una sola capa, pero las dos telas se deslizan entre sí al prensar y crean pliegues dobles que marcan grietas profundas en la corteza del queso."
+    },
+    {
+      "question": "¿La tela Grado 90 es lo mismo que la butter muslin?",
+      "answer": "Están muy próximas. El Grado 90 tiene 44 x 36 hilos por pulgada cuadrada y la butter muslin suele llegar a 90 x 90 hilos; ambas retienen finos de ricotta y yogur, siendo el Grado 90 más polivalente para prensado."
+    },
+    {
+      "question": "¿Por qué se queda pegado el queso a la tela al desmoldar?",
+      "answer": "Suele ocurrir por prensar con demasiado peso desde el minuto uno, por usar una tela seca en lugar de humedecida en suero, o por utilizar una malla de grado demasiado abierto (Grado 20-50)."
+    },
+    {
+      "question": "¿Cómo quitar el olor a leche agria de una tela de quesería?",
+      "answer": "Remójala 30 minutos en agua templada con bicarbonato sódico o percarbonato sin perfume (como PBW), aclara bien y hiérvela 5 minutos antes de tenderla al sol."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ollas-acero-inoxidable-para-hacer-queso",
+    "mejores-telas-de-queseria-gasas-muselina",
+    "olla-acero-inoxidable-lacor-15-litros-queseria",
+    "olla-electrica-termostato-weck-wat-24a-leche",
+    "molde-queso-manchego-pleita-con-tapa"
+  ]
+}

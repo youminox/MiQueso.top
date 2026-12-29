@@ -1,0 +1,198 @@
+{
+  "id": 58,
+  "slug": "formula-van-slyke-rendimiento-quesero-explicada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "higiene-limpieza-emprendimiento-quesero",
+  "title": "Fórmula de Van Slyke Explicada para Predecir tu Rendimiento",
+  "metaDescription": "Guía práctica paso a paso sobre formula van slyke rendimiento queso: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomenda",
+  "primaryKeyword": "formula van slyke rendimiento queso",
+  "secondaryKeywords": [
+    "formula van slyke rendimiento queso",
+    "refractómetro brix atc",
+    "lactodensímetro quevenne",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"formula van slyke rendimiento queso\"",
+  "amazonBrandsModels": [
+    "Refractómetro Brix ATC",
+    "Lactodensímetro Quevenne"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Precisión teórica ±0,3 %",
+    "phTarget": "Factor retención grasa 0,93",
+    "agingTemp": "Base humedad estándar 37 % - 42 %",
+    "milkType": "Vaca, oveja o cabra",
+    "pressForce": "Ajustable según extracto seco"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La fórmula de Van Slyke permite predecir cuántos kilos de queso obtendrás por cada 100 kg de leche a partir de su porcentaje de grasa (G), caseína (C) y humedad objetivo (H): R = [(0,93 × G + C - 0,1) × 1,09] / (1 - H). Así sabes antes de cuajar si una bajada de kilos se debe a la leche o a pérdidas en cuba.",
+  "products": [
+    {
+      "name": "Refractómetro Brix ATC",
+      "badge": "Control rápido",
+      "bestFor": "Estimar sólidos totales en leche y seguir la concentración en suero o salmueras",
+      "priceRange": "18 € - 28 €",
+      "keySpecs": [
+        "Escala 0 - 32 % Brix con compensación automática de temperatura (ATC)",
+        "Lectura óptica instantánea con apenas 2 gotas de muestra",
+        "Cuerpo metálico con prisma calibrable con agua destilada"
+      ],
+      "pros": [
+        "Mide en segundos variaciones de sólidos totales entre lotes",
+        "Útil también para verificar concentración de salmuera",
+        "Sin consumibles ni calibraciones electrónicas complejas"
+      ],
+      "cons": [
+        "No separa grasa de proteína de forma individual",
+        "Requiere buena luz natural o LED para leer el límite azul-blanco"
+      ],
+      "analysis": "Aunque un analizador ultrasónico de laboratorio cuesta miles de euros, un refractómetro Brix ATC ofrece al quesero artesanal una referencia rápida y repetible de los sólidos totales de su leche y del lactosuero. Al comparar la lectura de la leche cruda con la del suero tras el corte, detectas inmediatamente si tu técnica está arrastrando demasiados sólidos fuera de la cuajada.",
+      "queryES": "Refractómetro Brix 0-32 ATC leche",
+      "queryUS": "Brix Refractometer 0-32 ATC Milk"
+    },
+    {
+      "name": "Lactodensímetro Quevenne",
+      "badge": "Densidad láctea",
+      "bestFor": "Comprobar densidad específica de la leche antes de aplicar Van Slyke",
+      "priceRange": "15 € - 24 €",
+      "keySpecs": [
+        "Rango 1,020 a 1,040 g/ml específico para leche entera",
+        "Lectura directa en grados Quevenne (28 a 38)",
+        "Vidrio de laboratorio calibrado para probeta estándar"
+      ],
+      "pros": [
+        "Detecta leche aguada que falsearía tus cálculos",
+        "Complementa los datos de grasa del boletín ganadero",
+        "Durabilidad indefinida con cuidado básico"
+      ],
+      "cons": [
+        "Exige corrección si la muestra no está a 15 °C",
+        "No mide el porcentaje exacto de caseína por sí solo"
+      ],
+      "analysis": "Para que la fórmula de Van Slyke sea fiable, los datos de partida deben corresponder a leche íntegra. El lactodensímetro Quevenne permite validar en menos de un minuto que la densidad de la leche recibida coincide con el histórico de tu ganadero, evitando achacar a la receta una caída de rendimiento provocada por agua añadida o leche descremada.",
+      "queryES": "Lactodensímetro Quevenne leche",
+      "queryUS": "Quevenne Milk Lactometer Hydrometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "desglose-ecuacion-van-slyke",
+      "heading": "Cómo funciona la ecuación de Van Slyke paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Desarrollada originalmente por Lucius Van Slyke en la estación experimental de Nueva York para queso Cheddar, la fórmula sigue siendo la herramienta estándar en tecnología láctea para auditar el rendimiento de cualquier queso prensado o semiduro:",
+        "R = [ (0,93 × G + C - 0,1) × 1,09 ] / (1 - H)",
+        "Cada coeficiente responde a un fenómeno físico real dentro de la cuba:"
+      ],
+      "bullets": [
+        "0,93 × G: representa que, en condiciones normales de corte y agitación, el 93 % de la grasa de la leche queda retenida en la cuajada y el 7 % se pierde en el suero.",
+        "C - 0,1: es el porcentaje de caseína (aproximadamente el 78 % de la proteína total en vaca) menos una pérdida fija del 0,1 % en finos.",
+        "× 1,09: añade el peso de los sólidos no grasos ni proteicos retenidos en el queso (sales minerales, fosfato cálcico y sal añadida).",
+        "(1 - H): divide entre la fracción de materia seca objetivo del queso, donde H es la humedad expresada en tanto por uno (por ejemplo, 0,38 para un queso con 38 % de humedad)."
+      ]
+    },
+    {
+      "id": "ejemplo-practico-calculado",
+      "heading": "Ejemplo práctico calculado con leche de vaca y de oveja",
+      "level": 2,
+      "paragraphs": [
+        "Supongamos que recibes un boletín del ganadero con 3,8 % de grasa (G = 3,8) y 3,3 % de proteína total. La caseína estimada será C = 3,3 × 0,78 = 2,57 %. Si vas a elaborar un queso semiduro con un 40 % de humedad final (H = 0,40):",
+        "Numerador: (0,93 × 3,8 + 2,57 - 0,1) × 1,09 = (3,534 + 2,47) × 1,09 = 6,004 × 1,09 = 6,544. Dividiendo entre (1 - 0,40) = 0,60, obtenemos R = 10,91 kg de queso por cada 100 kg de leche (10,91 %)."
+      ],
+      "table": {
+        "caption": "Simulación de rendimiento teórico con Van Slyke según especie y humedad",
+        "headers": [
+          "Especie y leche",
+          "Grasa (G)",
+          "Caseína est. (C)",
+          "Humedad (H)",
+          "Rendimiento teórico"
+        ],
+        "rows": [
+          [
+            "Vaca primavera",
+            "3,5 %",
+            "2,45 %",
+            "40 % (0,40)",
+            "10,18 % (9,8 L/kg)"
+          ],
+          [
+            "Vaca otoño",
+            "4,1 %",
+            "2,65 %",
+            "40 % (0,40)",
+            "11,56 % (8,6 L/kg)"
+          ],
+          [
+            "Cabra estándar",
+            "4,5 %",
+            "2,70 %",
+            "42 % (0,42)",
+            "12,75 % (7,8 L/kg)"
+          ],
+          [
+            "Oveja manchega",
+            "7,2 %",
+            "4,45 %",
+            "36 % (0,36)",
+            "18,82 % (5,3 L/kg)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-usar-formula-auditoria",
+      "heading": "Cómo usar Van Slyke para detectar fallos en tu quesería",
+      "level": 2,
+      "paragraphs": [
+        "La utilidad real de esta fórmula no es solo matemática: sirve para separar errores de materia prima de errores de proceso. Si tu rendimiento real en báscula es un 0,8 % o un 1 % inferior al teórico de Van Slyke manteniendo la misma humedad, significa que estás perdiendo grasa o caseína en el suero.",
+        "Las causas más comunes de esa desviación son una lira con alambres flojos o rotos que aplastan el grano, temperaturas de cocción demasiado rápidas que sellan la superficie del grano dejando suero atrapado o no añadir cloruro cálcico cuando la leche ha sido refrigerada más de 48 horas."
+      ],
+      "callout": {
+        "label": "Ajuste para quesos distintos al Cheddar",
+        "text": "En quesos de pasta blanda con menor agitación el factor de retención de grasa puede subir a 0,94 - 0,95, mientras que en pasta hilada (mozzarella) baja a 0,86 - 0,89 porque el agua caliente de hilado arrastra parte de la grasa libre."
+      }
+    },
+    {
+      "id": "registro-historico-lotes-leche",
+      "heading": "Cómo llevar un registro práctico de Van Slyke por estación",
+      "level": 2,
+      "paragraphs": [
+        "Para aprovechar la fórmula sin convertir la quesería en un laboratorio, anota en una hoja de cálculo tres datos por cada lote: porcentaje de grasa y proteína del boletín de análisis, peso del queso al desmoldar y porcentaje de merma tras la maduración.",
+        "Al comparar el rendimiento teórico de Van Slyke con tu rendimiento real corregido a la misma humedad durante doce meses, verás con claridad las curvas estacionales de tu ganadería y sabrás de antemano cuántos kilos vendibles producirá cada cuba en primavera frente al otoño."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo sé el porcentaje de caseína si mi ganadero solo me da la proteína total?",
+      "answer": "En leche de vaca la caseína representa de media entre el 77 % y el 79 % de la proteína bruta total (multiplica proteína × 0,78). En oveja suele situarse en torno al 78 % - 80 % y en cabra alrededor del 75 % - 76 %."
+    },
+    {
+      "question": "¿Sirve la fórmula de Van Slyke para quesos frescos sin prensado?",
+      "answer": "No con los mismos coeficientes exactos, porque un queso fresco retiene mucha más agua (60 % - 70 % de humedad) y parte de las proteínas séricas si se calienta por encima de 80 °C, lo que requiere factores adaptados."
+    },
+    {
+      "question": "¿Qué humedad media tiene un queso semicurado frente a uno curado?",
+      "answer": "Un queso semicurado prensado ronda el 39 % - 43 % de humedad, mientras que un queso curado de 6 meses baja al 33 % - 36 %."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria",
+    "desinfectante-star-san-five-star-queseria",
+    "limpiador-alcalino-pbw-five-star-piedra-leche",
+    "cuantos-litros-leche-para-hacer-un-kilo-de-queso",
+    "mejores-kits-hacer-queso-en-casa"
+  ]
+}

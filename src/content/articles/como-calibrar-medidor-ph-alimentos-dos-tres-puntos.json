@@ -1,0 +1,186 @@
+{
+  "id": 40,
+  "slug": "como-calibrar-medidor-ph-alimentos-dos-tres-puntos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-ph",
+  "title": "Cómo Calibrar un Medidor de pH para Queso en 2 y 3 Puntos",
+  "metaDescription": "Guía práctica paso a paso sobre como calibrar medidor ph alimentos: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendad",
+  "primaryKeyword": "como calibrar medidor ph alimentos",
+  "secondaryKeywords": [
+    "como calibrar medidor ph alimentos",
+    "apera kit calibración ph 4.00/7.00",
+    "apera ph60s",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como calibrar medidor ph alimentos\"",
+  "amazonBrandsModels": [
+    "Apera Kit Calibración pH 4.00/7.00",
+    "Apera PH60S"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Precisión objetivo ±0.02 pH",
+    "phTarget": "Calibración en pH 7.00 y pH 4.00 (rango ácido)",
+    "agingTemp": "Tampones a 20 °C - 25 °C",
+    "milkType": "Válido para leche, suero y pastas sólidas",
+    "pressForce": "Calibrar antes de cada jornada quesera"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calibrar un medidor de pH para queso en 2 puntos, empieza siempre por la solución tampón neutra de pH 7,00 (o 7,01) para fijar el punto cero del electrodo y continúa con el tampón ácido de pH 4,00 (o 4,01) para ajustar la pendiente en la zona quesera (4,4 - 6,7). Aclara la sonda con agua destilada entre frascos, nunca metas el electrodo directo en la botella grande y añade un tercer punto (10,01) solo si usas soluciones alcalinas.",
+  "products": [
+    {
+      "name": "Apera Kit Calibración pH 4.00/7.00",
+      "badge": "Insumo esencial",
+      "bestFor": "Calibración fiable en 2 puntos con tampones trazables y KCl 3M",
+      "priceRange": "18 € - 26 €",
+      "keySpecs": [
+        "Botellas de solución tampón pH 4,00 y pH 7,00 de grado laboratorio",
+        "Incluye solución de almacenamiento KCl 3M para el capuchón",
+        "Estabilidad garantizada con código de color para evitar errores"
+      ],
+      "pros": [
+        "Cubre exactamente el rango de trabajo de toda la quesería (4,0 a 7,0)",
+        "Más económico y rápido que preparar sobres en polvo cada semana",
+        "Incluye el electrolito KCl necesario para no secar el bulbo"
+      ],
+      "cons": [
+        "Las botellas abiertas caducan a los 6-12 meses si se contaminan",
+        "No incluye tampón 10,01 (innecesario en quesos)"
+      ],
+      "analysis": "Un medidor de pH de 150 euros con tampones caducados o contaminados mide peor que no tener medidor. El kit de calibración de Apera reúne los dos puntos exactos que enmarcan todo el proceso quesero (desde leche fresca a 6,65 hasta cuajada láctica a 4,45) junto con KCl 3M para conservar el electrodo hidratado. Al venir en formato líquido listo para usar y con código de color, reduces errores de dilución con agua del grifo.",
+      "queryES": "Apera Kit Calibración pH 4.00 7.00",
+      "queryUS": "Apera Instruments pH Calibration Buffer Solution Kit"
+    },
+    {
+      "name": "Apera PH60S",
+      "badge": "Equipo compatible",
+      "bestFor": "Calibración automática en 1, 2 o 3 puntos con reconocimiento de tampón",
+      "priceRange": "135 € - 165 €",
+      "keySpecs": [
+        "Reconocimiento automático de estándares USA (4.00/7.00) y NIST (4.01/6.86)",
+        "Indicador de pendiente (slope %) para saber cuándo limpiar o cambiar sonda",
+        "Compensación automática de temperatura (ATC) durante la calibración"
+      ],
+      "pros": [
+        "El menú guiado evita confundir el orden de los tampones",
+        "Avisa en pantalla si el electrodo está sucio o agotado",
+        "Sonda de lanza fácil de enjuagar entre vasos de calibración"
+      ],
+      "cons": [
+        "Exige comprobar que el estándar seleccionado (USA vs NIST) coincide con tus botes",
+        "Requiere agua destilada aparte para los aclarados"
+      ],
+      "analysis": "El Apera PH60S simplifica la calibración a dos pulsaciones largas de botón gracias al reconocimiento automático de tampones. Además, tras completar el segundo punto, muestra el porcentaje de salud del electrodo (idealmente entre 95 % y 105 %). Si la pendiente cae por debajo del 90 %, te avisa de inmediato de que la punta tiene grasa adherida o necesita una limpieza enzimática antes de arruinar la lectura de tu queso.",
+      "queryES": "Apera Instruments PH60S",
+      "queryUS": "Apera Instruments PH60S Spear pH Tester"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calibracion-2-puntos-vs-3-puntos",
+      "heading": "Por qué en quesería basta calibrar en 2 puntos (7,00 y 4,00)",
+      "level": 2,
+      "paragraphs": [
+        "La calibración en 1 punto (solo pH 7,00) únicamente corrige el desplazamiento del punto cero (offset), pero no corrige la pendiente de respuesta del vidrio cuando el pH baja hacia 5,0. Por eso, en quesería una calibración de un solo punto puede darte un error de 0,15 a 0,25 unidades justo en el momento crítico del hilado o del prensado.",
+        "La calibración en 2 puntos usando pH 7,00 y pH 4,00 encierra matemáticamente todo el espectro lácteo (de 6,7 a 4,4). El tercer punto (pH 10,00 o 10,01) solo se necesita si vas a medir soluciones alcalinas de limpieza como sosa o PBW; además, los tampones de pH 10 absorben CO2 del aire y se degradan en semanas."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-calibracion",
+      "heading": "Protocolo paso a paso sin contaminar los tampones",
+      "level": 2,
+      "paragraphs": [
+        "Dedica tres minutos al empezar la jornada quesera y sigue este orden exacto:"
+      ],
+      "bullets": [
+        "Prepara tres vasitos limpios: uno con agua destilada para aclarar, otro con 20 ml de tampón pH 7,00 y otro con 20 ml de tampón pH 4,00 (a unos 20 °C - 25 °C).",
+        "Enciende el medidor, aclara la sonda con agua destilada y seca las gotas tocando suavemente con papel limpio sin frotar el bulbo de vidrio.",
+        "Punto 1 (pH 7,00): sumerge la sonda en el vasito de 7,00, agita suavemente 3 segundos para eliminar burbujas, espera a que estabilice y pulsa CAL.",
+        "Aclarado intermedio: enjuaga la sonda en agua destilada y seca con toques suaves para no arrastrar tampón 7,00 al vaso ácido.",
+        "Punto 2 (pH 4,00): sumerge en el vasito de 4,00, espera la estabilización y confirma el segundo punto. Desecha el contenido de los vasitos tras calibrar."
+      ],
+      "callout": {
+        "label": "Prohibido meter la sonda en la botella",
+        "text": "Nunca introduzcas el electrodo directamente en el frasco grande de solución tampón. Cada inmersión arrastra agua o trazas de KCl que alteran el pH del bote entero para futuras calibraciones."
+      }
+    },
+    {
+      "id": "tabla-errores-calibracion",
+      "heading": "Tabla de diagnóstico: errores comunes y lectura de pendiente",
+      "level": 2,
+      "paragraphs": [
+        "Si tu medidor da error al calibrar o tarda demasiado en fijar el número, revisa esta tabla:"
+      ],
+      "table": {
+        "caption": "Solución de problemas habituales durante la calibración de pH",
+        "headers": [
+          "Síntoma en pantalla",
+          "Causa probable",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "Error al pulsar CAL en 7,00",
+            "Tampón contaminado o estándar NIST/USA cambiado",
+            "Usa tampón nuevo y verifica modo USA (4.00/7.00)"
+          ],
+          [
+            "Pendiente (Slope) < 90 %",
+            "Grasa o proteína pegada en el bulbo",
+            "Remojo 15 min en limpiador enzimático de proteínas"
+          ],
+          [
+            "Lectura inestable que baila",
+            "Bulbo seco o burbuja atrapada",
+            "Hidratar 2 horas en KCl 3M y agitar suave"
+          ],
+          [
+            "Desviación > 0,15 pH en leche",
+            "Calibraste solo en 1 punto",
+            "Repetir calibración completa en 2 puntos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "frecuencia-calibracion-y-cuidado",
+      "heading": "Cada cuánto calibrar y cómo influye la temperatura",
+      "level": 2,
+      "paragraphs": [
+        "Si elaboras queso los fines de semana, calibra justo antes de empezar cada tanda. En producciones diarias continuas, basta con calibrar al inicio de la jornada y verificar a media tarde sumergiendo la sonda en un vasito de pH 4,00: si marca entre 3,98 y 4,02, sigue lista para trabajar.",
+        "Recuerda verificar que los tampones y el electrodo estén a temperatura ambiente estable. Aunque los equipos modernos incluyen compensación automática de temperatura (ATC), esta corrige la respuesta eléctrica del electrodo de vidrio, pero el pH real de la leche y de los tampones también cambia ligeramente con la temperatura."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar agua del grifo o agua mineral para aclarar la sonda entre tampones?",
+      "answer": "No es recomendable porque el agua del grifo contiene sales y cloro que desvían ligeramente el tampón si quedan gotas. Usa siempre agua destilada o desionizada."
+    },
+    {
+      "question": "¿Qué diferencia hay entre tampones pH 4,00 / 7,00 (USA) y 4,01 / 6,86 (NIST)?",
+      "answer": "Son dos escalas internacionales válidas. Solo debes asegurarte de que la configuración interna de tu medidor (USA o NIST) coincida con los botes que has comprado."
+    },
+    {
+      "question": "¿Cuánto duran los sobres en polvo de calibración frente a las botellas líquidas?",
+      "answer": "Los sobres sellados duran años sin abrir, pero una vez disueltos en 250 ml de agua destilada conviene usarlos en pocos días. Las botellas líquidas preparadas son más cómodas para usar en pequeñas dosis."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-ph-para-queso-alimentos",
+    "mejores-termometros-para-leche-y-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso",
+    "apera-ph60s-z-bluetooth-zentest-analisis",
+    "mejores-moldes-para-hacer-queso"
+  ]
+}

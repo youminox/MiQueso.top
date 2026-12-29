@@ -1,0 +1,191 @@
+{
+  "id": 78,
+  "slug": "como-hacer-queso-azul-artesanal-pinchado-y-cava",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuajos-fermentos-cultivos",
+  "title": "Cómo Hacer Queso Azul Artesanal: Inoculación y Pinchado",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso azul cabrales roquefort: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo reco",
+  "primaryKeyword": "como hacer queso azul cabrales roquefort",
+  "secondaryKeywords": [
+    "como hacer queso azul cabrales roquefort",
+    "penicillium roqueforti",
+    "govee h5075",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso azul cabrales roquefort\"",
+  "amazonBrandsModels": [
+    "Penicillium roqueforti",
+    "Govee H5075"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "12 % - 14 % (vaca) / 16 % (oveja)",
+    "phTarget": "4.6 - 4.8 tras desuerado",
+    "agingTemp": "9 °C - 11 °C (90 - 95 % HR)",
+    "milkType": "Vaca, oveja o mezcla entera",
+    "pressForce": "Sin prensa (autoprensado)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-06",
+  "publishedAt": "2027-01-06",
+  "updatedAt": "2027-01-06",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso azul artesanal (estilo Roquefort, Cabrales o Stilton) debes inocular la leche entera a 30 °C - 32 °C con cultivo mesófilo y esporas de Penicillium roqueforti, cortar la cuajada dejando grano irregular para crear huecos mecánicos y moldear sin prensar. Tras salar en seco al 2,5 - 3 %, el paso decisivo es pinchar el queso a los 10-14 días para que entre oxígeno y el moho azul colonice las vetas internas en cava al 92 % HR.",
+  "products": [
+    {
+      "name": "Penicillium roqueforti",
+      "badge": "Cultivo esencial",
+      "bestFor": "Desarrollar vetas azul-verdosas y aromas de metilcetonas en pasta abierta",
+      "priceRange": "9 € - 16 €",
+      "keySpecs": [
+        "Cepas liofilizadas de alta viabilidad (PR / PV)",
+        "Sobre dosificado para 100 a 500 litros según fabricante",
+        "Conservación en congelador a -18 °C"
+      ],
+      "pros": [
+        "Resultados reproducibles sin depender de contaminación ambiental",
+        "Cepas suaves o intensas según el estilo buscado",
+        "Se integra directamente en la leche tibia o sobre el grano"
+      ],
+      "cons": [
+        "Contamina fácilmente otros quesos si no se limpian bien los utensilios",
+        "Requiere dosificación mínima muy precisa (punta de cuchillo)"
+      ],
+      "analysis": "El Penicillium roqueforti comercial es el motor bioquímico de cualquier queso azul doméstico. A diferencia de los mohos blancos superficiales, esta especie tolera concentraciones de sal del 3 % al 5 % y bajos niveles de oxígeno, aunque necesita aire fresco en las cavidades internas para esporular y virar al azul característico. Sus enzimas lipolíticas y proteolíticas transforman los ácidos grasos en metilcetonas (2-heptanona y 2-nonanona), responsables del aroma picante y cremoso. Basta añadir una dosis minúscula junto con el cultivo mesófilo para garantizar una colonización limpia.",
+      "queryES": "Penicillium roqueforti cultivo queso azul",
+      "queryUS": "Penicillium roqueforti Blue Mold Culture"
+    },
+    {
+      "name": "Govee H5075",
+      "badge": "Control de cava",
+      "bestFor": "Vigilar que la humedad no caiga por debajo del 90 % HR en maduración",
+      "priceRange": "13 € - 18 €",
+      "keySpecs": [
+        "Sensor digital Sensirion de alta precisión en humedad alta",
+        "Registro continuo Bluetooth para revisar picos en el móvil",
+        "Tamaño compacto ideal para cajas de maduración"
+      ],
+      "pros": [
+        "Imprescindible para evitar que el queso azul se reseque y cierre sus poros",
+        "Permite ajustar el ventilador o la tapa de la caja de maduración",
+        "Excelente relación precisión-precio"
+      ],
+      "cons": [
+        "Exposición prolongada al 95 % HR requiere airearlo ocasionalmente",
+        "No regula la humedad de forma activa"
+      ],
+      "analysis": "El fracaso más habitual al hacer queso azul en casa es una humedad insuficiente durante los primeros 30 días: si la corteza se seca por debajo del 85 % HR, se sella, los canales del pinchado colapsan y el moho no respira. Colocar un Govee H5075 dentro de la caja de maduración o cava permite confirmar que la humedad relativa se mantiene entre el 90 % y el 95 % HR y la temperatura entre 9 °C y 11 °C sin necesidad de abrir la tapa constantemente.",
+      "queryES": "Govee H5075 higrometro",
+      "queryUS": "Govee H5075 Hygrometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "inoculacion-y-estructura-abierta",
+      "heading": "Inoculación y cómo lograr una cuajada de textura abierta",
+      "level": 2,
+      "paragraphs": [
+        "Un queso azul necesita millones de microcavidades internas donde pueda crecer el Penicillium roqueforti. Por eso, a diferencia de los quesos prensados, aquí nunca se busca compactar la masa sino preservar huecos irregulares entre los granos.",
+        "Calienta 6 a 8 litros de leche entera a 31 °C, añade un cultivo mesófilo productor de gas (como Flora Danica o Choozit MA 4001, cuyas bacterias generan pequeños ojos de CO2) junto con el Penicillium roqueforti y deja madurar 45 minutos. Coagula con cuajo durante 60 minutos hasta obtener un gel bien firme y corta en cubos de 1,5 a 2 cm. Remueve suavemente en intervalos cortos durante 40 minutos para que el grano adquiera firmeza sin redondearse en exceso."
+      ]
+    },
+    {
+      "id": "desuerado-sin-prensa-y-salado",
+      "heading": "Moldeado por gravedad y salado en seco",
+      "level": 2,
+      "paragraphs": [
+        "Escurre el suero en un colador forrado con tela durante 15 minutos y pasa los granos sueltos a un molde cilíndrico alto sin usar seguidor ni pesas. Voltéalo cada 30 minutos las dos primeras horas y luego cada 4 horas durante 24 horas a 20 °C - 22 °C para que el pH descienda hasta 4,6 - 4,8.",
+        "Desmolda y frota toda la superficie con un 2,5 % a 3 % de sal fina sin yodo repartida en dos o tres días consecutivos. La sal regula la flora superficial, evita bacterias indeseadas y selecciona al Penicillium roqueforti frente a otros mohos oportunistas."
+      ]
+    },
+    {
+      "id": "tabla-fases-queso-azul",
+      "heading": "Tabla técnica de maduración del queso azul",
+      "level": 2,
+      "paragraphs": [
+        "Controlar los tiempos de oreado, pinchado y envoltura final evita sabores amoniacales o amargos."
+      ],
+      "table": {
+        "caption": "Cronograma y parámetros de cava para queso azul artesanal",
+        "headers": [
+          "Etapa",
+          "Días",
+          "Temp. y Humedad",
+          "Acción clave"
+        ],
+        "rows": [
+          [
+            "Desuerado y acidificación",
+            "Día 1",
+            "20 °C - 22 °C / 80 % HR",
+            "Volteos frecuentes sin prensa hasta pH 4,7"
+          ],
+          [
+            "Salado y oreado",
+            "Días 2 - 5",
+            "12 °C - 14 °C / 85 % HR",
+            "2,5 - 3 % sal sin yodo en varias pasadas"
+          ],
+          [
+            "Pre-maduración",
+            "Días 6 - 12",
+            "10 °C - 11 °C / 92 % HR",
+            "Aparición de pelusa blanca/azul exterior"
+          ],
+          [
+            "Pinchado (aireación)",
+            "Día 12 - 14",
+            "10 °C / 92 - 95 % HR",
+            "30-40 perforaciones de lado a lado con aguja 3 mm"
+          ],
+          [
+            "Maduración interna",
+            "Días 15 - 60",
+            "9 °C - 10 °C / 92 % HR",
+            "Envolver en papel de aluminio tras ver vetas azules (día 35-45)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tecnica-del-pinchado-y-papel-aluminio",
+      "heading": "El pinchado con aguja y el paso a frío en papel de aluminio",
+      "level": 2,
+      "paragraphs": [
+        "Hacia el día 12 o 14, cuando la pasta ya tiene consistencia firme, desinfecta una aguja de acero inoxidable de 2,5 a 3 mm de grosor (una brocheta metálica gruesa o aguja de punto) en alcohol alimentario o agua hirviendo. Perfora toda la cara superior y los laterales formando una cuadrícula cada 2 cm, atravesando el queso casi hasta el lado opuesto.",
+        "En los 15-20 días siguientes el oxígeno penetra por esos túneles y dispara el crecimiento del moho azul en todo el interior. Cuando las vetas estén bien desarrolladas (alrededor del día 40), raspa ligeramente el exceso de moho superficial, envuelve el queso en papel de aluminio o papel microporoso de quesería y pásalo a 4 °C - 6 °C durante otras 3 a 6 semanas para que la pasta se vuelva mantecosa y compleja sin sobre-oxidarse."
+      ],
+      "callout": {
+        "label": "Higiene cruzada en casa",
+        "text": "Las esporas de Penicillium roqueforti vuelan con facilidad y contaminan otros quesos. Madura tus azules dentro de una caja cerrada independiente y esteriliza utensilios y encimera tras cada manipulación."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi queso azul no tiene vetas azules por dentro después de un mes?",
+      "answer": "Las dos causas principales son haber prensado o compactado demasiado la cuajada (sin huecos internos) o haber pinchado con una aguja demasiado fina cuyos canales se cerraron al instante por baja consistencia o exceso de humedad."
+    },
+    {
+      "question": "¿Puedo usar un trozo de queso azul comercial como inóculo en lugar de cultivo puro?",
+      "answer": "Sí, aunque conlleva mayor variabilidad. Ralla unos 10 gramos de pasta azul bien vetada de un queso artesanal y bátelos con un poco de leche tibia antes de añadirlo junto con el fermento mesófilo."
+    },
+    {
+      "question": "¿Por qué sabe muy amoniacal o picante en exceso?",
+      "answer": "Suele ocurrir si la cava supera los 13 °C o si el queso pasa demasiado tiempo sin envolverse una vez colonizado, acelerando la proteólisis y la liberación de amoníaco."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuajos-para-hacer-queso",
+    "mejores-fermentos-lacticos-cultivos-queseria",
+    "cuajo-liquido-nievi-analisis-dosis",
+    "cuajo-chr-hansen-chy-max-queseria",
+    "mejores-moldes-para-hacer-queso"
+  ]
+}

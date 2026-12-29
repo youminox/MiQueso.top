@@ -1,0 +1,226 @@
+{
+  "id": 100,
+  "slug": "temperaturas-exactas-cuajado-y-coccion-por-queso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-ph",
+  "title": "Temperaturas Exactas de Cuajado y Cocción Según el Queso",
+  "metaDescription": "Guía práctica paso a paso sobre temperaturas cuajado coccion queso: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendad",
+  "primaryKeyword": "temperaturas cuajado coccion queso",
+  "secondaryKeywords": [
+    "temperaturas cuajado coccion queso",
+    "inkbird ibt-4xs",
+    "thermopro tp17",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"temperaturas cuajado coccion queso\"",
+  "amazonBrandsModels": [
+    "Inkbird IBT-4XS",
+    "ThermoPro TP17"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "8 % - 22 % según humedad final",
+    "phTarget": "4.5 - 6.5 según familia quesera",
+    "agingTemp": "4 °C frescos / 10-13 °C madurados",
+    "milkType": "Vaca, cabra y oveja",
+    "pressForce": "0 a 40 kg según pasta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1040,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Cada familia quesera exige temperaturas precisas: los quesos lácticos de cabra coagulan a 22 °C - 24 °C sin cocción; los quesos frescos enzimáticos y pastas blandas (Brie, Tetilla, Feta) cuajan a 30 °C - 35 °C; los semiduros prensados (Manchego, Gouda, Cheddar) cuajan a 30 °C - 32 °C y se recuecen a 37 °C - 40 °C; y las pastas cocidas (Parmesano, Gruyère) suben a 52 °C - 55 °C, mientras que la ricotta precipita a 88 °C - 92 °C.",
+  "products": [
+    {
+      "name": "Inkbird IBT-4XS",
+      "badge": "Control multizona",
+      "bestFor": "Seguir rampas térmicas lentas de cocción desde el móvil con gráficas",
+      "priceRange": "38 € - 52 €",
+      "keySpecs": [
+        "Hasta 4 sondas de acero inoxidable simultáneas",
+        "Conexión Bluetooth con alarmas personalizables por rango",
+        "Batería recargable integrada y base magnética"
+      ],
+      "pros": [
+        "Vigila leche, baño maría y cámara de estufado a la vez",
+        "La gráfica permite verificar que la rampa no subió más de 1 °C cada 3 min",
+        "Alertas en el smartphone si te alejas de la cocina"
+      ],
+      "cons": [
+        "Precio superior a un termómetro de cocina básico",
+        "Las sondas de cable requieren cuidado al lavarlas para no mojar la junta"
+      ],
+      "analysis": "En quesos de pasta semicocida o cocida (como Cheddar, Manchego o Gruyère), subir la temperatura demasiado rápido sella el exterior del grano de cuajada y atrapa suero ácido dentro. El Inkbird IBT-4XS te permite colocar una sonda en la leche y otra en el baño maría, vigilando en la gráfica del móvil que la subida sea suave y constante sin sobresaltos.",
+      "queryES": "Inkbird IBT-4XS termometro bluetooth",
+      "queryUS": "Inkbird IBT-4XS Bluetooth Thermometer"
+    },
+    {
+      "name": "ThermoPro TP17",
+      "badge": "Mejor relación precio",
+      "bestFor": "Controlar temperatura de cuajado y cocción con doble sonda y alarma local",
+      "priceRange": "20 € - 28 €",
+      "keySpecs": [
+        "Doble sonda inox con cable de 1 metro",
+        "Alarma acústica programable + temporizador integrado",
+        "Pantalla retroiluminada de lectura directa sin móvil"
+      ],
+      "pros": [
+        "Excelente precisión y fiabilidad para pasteurizar a 63 °C",
+        "Avisa al instante al llegar a 32 °C, 38 °C o 90 °C",
+        "Precio muy accesible para cualquier quesero casero"
+      ],
+      "cons": [
+        "Sin registro gráfico ni app móvil",
+        "No incluye pinza de sujeción para el borde de la olla"
+      ],
+      "analysis": "El ThermoPro TP17 cubre el 95 % de las necesidades térmicas de una quesería doméstica. Programar su alarma 1 °C por debajo de tu objetivo (por ejemplo a 31 °C si buscas 32 °C) te permite apagar el fuego a tiempo y compensar la inercia del fondo difusor de la olla.",
+      "queryES": "ThermoPro TP17 termometro doble sonda",
+      "queryUS": "ThermoPro TP17 Dual Probe Thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-cada-grado-en-queseria",
+      "heading": "Por qué 2 °C de diferencia cambian por completo tu queso",
+      "level": 2,
+      "paragraphs": [
+        "En quesería artesanal la temperatura regula tres procesos simultáneos: la velocidad de la enzima quimosina (máxima actividad entre 38 °C y 42 °C, se inactiva por encima de 55 °C), el metabolismo de las bacterias lácticas (mesófilas entre 20 °C y 37 °C; termófilas entre 38 °C y 48 °C) y la sinéresis o expulsión de suero del grano cortado.",
+        "Si cuajas un queso blando a 38 °C en lugar de 31 °C, la cuajada endurece demasiado rápido, expulsa agua en exceso y obtendrás un queso seco y correoso. Si intentas hacer ricotta a 78 °C en vez de 90 °C, las proteínas séricas ni siquiera precipitarán."
+      ]
+    },
+    {
+      "id": "tabla-maestra-temperaturas-queseria",
+      "heading": "Tabla maestra de temperaturas por familia de queso",
+      "level": 2,
+      "paragraphs": [
+        "Guarda esta tabla de referencia rápida para consultar antes de encender el fuego en cualquier elaboración:"
+      ],
+      "table": {
+        "caption": "Temperaturas de inoculación, cuajado y cocción/recocido según estilo",
+        "headers": [
+          "Estilo / Queso",
+          "Cuajado",
+          "Cocción / Recocido",
+          "Cultivo principal"
+        ],
+        "rows": [
+          [
+            "Cabra láctico (Crottin / Rulo)",
+            "22 °C - 24 °C",
+            "Sin cocción",
+            "Mesófilo (18-24 h)"
+          ],
+          [
+            "Brie / Camembert",
+            "31 °C - 32 °C",
+            "Sin cocción",
+            "Mesófilo + P. candidum"
+          ],
+          [
+            "Queso Fresco / Burgos (cuajo)",
+            "34 °C - 36 °C",
+            "Sin cocción",
+            "Sin cultivo o mesófilo"
+          ],
+          [
+            "Tetilla / Pasta blanda",
+            "30 °C - 32 °C",
+            "32 °C - 33 °C máx.",
+            "Mesófilo (MA 4001)"
+          ],
+          [
+            "Azul (Cabrales / Roquefort)",
+            "30 °C - 32 °C",
+            "Sin cocción (32 °C)",
+            "Mesófilo + P. roqueforti"
+          ],
+          [
+            "Gouda / Edam (lavado)",
+            "30 °C - 31 °C",
+            "36 °C - 38 °C (agua tibia)",
+            "Mesófilo (Flora Danica)"
+          ],
+          [
+            "Manchego / Idiazábal / Cheddar",
+            "30 °C - 32 °C",
+            "37 °C - 40 °C",
+            "Mesófilo / Mixto"
+          ],
+          [
+            "Mozzarella (pasta hilada)",
+            "32 °C - 36 °C",
+            "Hilado a 75 °C - 82 °C",
+            "Termófilo (TA 61) o cítrico"
+          ],
+          [
+            "Gruyère / Parmesano",
+            "32 °C - 34 °C",
+            "52 °C - 55 °C",
+            "Termófilo (TA 61 + LH)"
+          ],
+          [
+            "Ricotta / Requesón (suero)",
+            "N/A (ácido)",
+            "88 °C - 92 °C",
+            "Precipitación térmica"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-rampa-termica-lenta",
+      "heading": "La regla de la rampa térmica: nunca subas más de 1 °C cada 3 minutos",
+      "level": 2,
+      "paragraphs": [
+        "En todos los quesos que llevan fase de recocido tras el corte (Manchego, Idiazábal, Cheddar, Gruyère), la velocidad a la que calientas es tan importante como la temperatura final.",
+        "Si subes de 32 °C a 40 °C en 5 minutos a fuego alto, la superficie de cada cubito de cuajada se deshidrata y forma una piel impermeable (case hardening) que encierra el lactosuero dentro. Días después en cava, esa humedad atrapada fermentará provocando hinchazón o sabor ácido. Calienta siempre despacio —a razón de 1 °C cada 3 a 5 minutos— removiendo sin parar."
+      ],
+      "bullets": [
+        "Apaga el fuego 1 °C antes de llegar al objetivo para compensar el calor residual de la placa o gas.",
+        "Usa baño maría siempre que proceses lotes pequeños de menos de 6 litros, donde la inercia es difícil de controlar.",
+        "Comprueba la temperatura en el centro de la olla tras remover, nunca pegado a la pared."
+      ],
+      "callout": {
+        "label": "Temperaturas límite de seguridad enzimática",
+        "text": "Nunca añadas el cuajo por encima de 42 °C ni pasteurices por encima de 65 °C en casa: el calor excesivo destruye la quimosina o bloquea la kappa-caseína."
+      }
+    },
+    {
+      "id": "temperaturas-post-cuajado-salmuera-y-cava",
+      "heading": "Más allá de la olla: temperaturas de prensado, salmuera y cava",
+      "level": 2,
+      "paragraphs": [
+        "El control térmico no termina al sacar la cuajada de la olla. Durante el prensado, mantén la sala entre 18 °C y 22 °C para que los cultivos sigan acidificando hasta pH 5,2; si prensas en una habitación a 10 °C, el queso se enfriará antes de tiempo y quedará dulce y húmedo.",
+        "Después, asegúrate de enfriar la pieza antes de meterla en la salmuera (10 °C - 12 °C) y pasa finalmente a cava de maduración entre 9 °C y 13 °C según el estilo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué pasa si la leche se enfría 3 °C durante los 45 minutos de coagulación?",
+      "answer": "En invierno es habitual perder calor. Si baja de 32 °C a 29 °C la coagulación tardará unos 10-15 minutos extra, pero no arruina el queso. Envuelve la olla tapada con una manta o toalla gruesa durante el reposo."
+    },
+    {
+      "question": "¿A qué temperatura debo diluir el cuajo líquido o en pastilla?",
+      "answer": "En agua mineral sin cloro a temperatura ambiente (18 °C - 22 °C) justo antes de añadirlo a la leche. Nunca uses agua caliente porque desnaturalizaría la enzima."
+    },
+    {
+      "question": "¿A qué temperatura se debe almacenar la leche antes de empezar?",
+      "answer": "Refrigerada entre 2 °C y 4 °C hasta el momento de calentarla. Si usas leche fresca para mozzarella rápida con ácido cítrico, añade el ácido con la leche aún fría (< 10 °C) antes de subir a 32 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-ph-para-queso-alimentos",
+    "mejores-termometros-para-leche-y-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso",
+    "apera-ph60s-z-bluetooth-zentest-analisis",
+    "mejores-cuchillos-para-queso-profesionales"
+  ]
+}

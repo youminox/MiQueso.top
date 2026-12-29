@@ -1,0 +1,198 @@
+{
+  "id": 31,
+  "slug": "como-hacer-queso-fresco-casero-paso-a-paso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-hacer-queso",
+  "title": "Cómo Hacer Queso Fresco Casero Paso a Paso (Con y Sin Cuajo)",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso fresco casero: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado en",
+  "primaryKeyword": "como hacer queso fresco casero",
+  "secondaryKeywords": [
+    "como hacer queso fresco casero",
+    "lékué cheese maker",
+    "cuajo líquido nievi",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso fresco casero\"",
+  "amazonBrandsModels": [
+    "Lékué Cheese Maker",
+    "Cuajo Líquido Nievi"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "18 % - 22 % (180-220 g/L)",
+    "phTarget": "5.1 - 6.4 según método",
+    "agingTemp": "Consumo fresco (2 °C - 4 °C)",
+    "milkType": "Vaca, cabra u oveja fresca pasteurizada",
+    "pressForce": "Gravedad o 0,5 - 1 kg"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 971,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso fresco casero tienes dos métodos fiables: por coagulación ácida (calentando leche fresca entera a 88 °C - 90 °C y añadiendo 45 ml de zumo de limón o vinagre por cada 2 litros, listo en 20 minutos) o por coagulación enzimática con cuajo (calentando a 34 °C - 36 °C y dejando reposar 40 minutos hasta lograr corte limpio). En ambos casos, nunca uses leche UHT.",
+  "products": [
+    {
+      "name": "Lékué Cheese Maker",
+      "badge": "Ideal sin cuajo",
+      "bestFor": "Queso fresco rápido por coagulación ácida en tandas de 1 litro",
+      "priceRange": "20 € - 28 €",
+      "keySpecs": [
+        "Silicona platino apta para microondas y lavavajillas",
+        "Colador integrado para separar el suero sin gasas",
+        "Capacidad exacta de 1 litro por tanda"
+      ],
+      "pros": [
+        "Queso fresco listo en menos de 20 minutos",
+        "Cero gasto en cuajos ni consumibles",
+        "Limpieza inmediata y formato compacto"
+      ],
+      "cons": [
+        "Limitado a lotes de 1 litro por elaboración",
+        "No apto para coagulación enzimática con cuajo"
+      ],
+      "analysis": "Si vas a preparar queso fresco casero sin cuajo varias veces por semana para desayunos o ensaladas, el Lékué Cheese Maker simplifica todo el proceso de calentamiento y drenaje en una sola pieza. Al integrar el colador dentro del mismo recipiente de silicona platino donde calientas la leche en microondas, evitas trasvasar líquido a 90 °C y reduces el riesgo de salpicaduras. Además, su tapa ejerce una ligera presión uniforme sobre la cuajada ácida para dejar una textura compacta tipo queso fresco de corte limpio, con cero gasto en consumibles ni gasas desechables y una limpieza inmediata en lavavajillas tras cada uso.",
+      "queryES": "Lékué Cheese Maker",
+      "queryUS": "Lekue Cheese Maker"
+    },
+    {
+      "name": "Cuajo Líquido Nievi",
+      "badge": "Referencia con cuajo",
+      "bestFor": "Queso fresco tipo Burgos o queso blanco tradicional de sabor lácteo dulce",
+      "priceRange": "8 € - 14 €",
+      "keySpecs": [
+        "Cuajo líquido tradicional con gotero dosificador",
+        "Dosis doméstica orientativa de 5-8 gotas por litro",
+        "Conservación refrigerada tras apertura"
+      ],
+      "pros": [
+        "Textura fina, elástica y húmeda imposible con limón",
+        "Sabor lácteo neutro sin notas ácidas",
+        "Un frasco rinde para decenas de litros"
+      ],
+      "cons": [
+        "Falla con leche UHT de brik",
+        "Exige controlar temperatura entre 34 °C y 36 °C"
+      ],
+      "analysis": "El Cuajo Líquido Nievi es un clásico en las cocinas españolas y latinoamericanas cuando se busca ese queso fresco tierno, brillante y ligeramente dulce imposible de replicar con zumo de limón o vinagre. Su formato líquido con gotero permite dosificar con exactitud entre 5 y 8 gotas por litro de leche entera fresca previamente atemperada a 35 °C. Al lograr una coagulación enzimática suave sin acidificación brusca, la red tridimensional de caseína retiene mejor la humedad y el sabor natural de la nata, ofreciendo un corte sedoso en boca y un rendimiento muy constante por cada litro procesado en casa.",
+      "queryES": "Cuajo Líquido Nievi",
+      "queryUS": "Liquid Animal Rennet Cheesemaking"
+    }
+  ],
+  "sections": [
+    {
+      "id": "eleccion-de-la-leche",
+      "heading": "La materia prima: qué leche elegir y por qué falla la UHT",
+      "level": 2,
+      "paragraphs": [
+        "El éxito de cómo hacer queso fresco casero empieza en el pasillo refrigerado del supermercado. La leche UHT en brik se somete a más de 135 °C durante unos segundos, desnaturalizando las proteínas séricas e impidiendo que el cuajo forme una red firme.",
+        "Usa siempre leche fresca entera pasteurizada (conservada en frío a 2 °C - 4 °C) o leche cruda recién higienizada en casa a 63 °C durante 30 minutos. Si usas leche comercial de vaca con cuajo, añadir unas gotas de cloruro cálcico mejora la firmeza del coágulo."
+      ]
+    },
+    {
+      "id": "metodo-1-sin-cuajo-acido",
+      "heading": "Método 1: Queso fresco sin cuajo (coagulación ácida)",
+      "level": 2,
+      "paragraphs": [
+        "Este método precipita las proteínas combinando calor alto y acidez (pH 4,6 - 5,1) en apenas 20 minutos para 2 litros de leche fresca:"
+      ],
+      "bullets": [
+        "Calienta la leche removiendo el fondo hasta 88 °C - 90 °C sin dejar que hierva.",
+        "Apaga el fuego, añade 45 ml de zumo de limón colado o vinagre blanco y remueve 20 segundos.",
+        "Deja reposar tapado 10 minutos hasta que los grumos se separen de un suero verdoso claro.",
+        "Escurre sobre gasa o en un Lékué Cheese Maker, añade 10 g de sal fina sin yodo y refrigera."
+      ]
+    },
+    {
+      "id": "metodo-2-con-cuajo-enzimatico",
+      "heading": "Método 2: Queso fresco tradicional con cuajo (tipo Burgos)",
+      "level": 2,
+      "paragraphs": [
+        "Calienta 2 litros de leche fresca a 35 °C y retira del fuego. Disuelve 12-15 gotas de cuajo líquido en 30 ml de agua mineral sin cloro, mezcla 15 segundos y deja reposar tapado 40 minutos hasta lograr corte limpio.",
+        "Corta en cubos de 2 cm, reposa 5 minutos, pasa a moldes perforados con 1 % de sal (unos 4 g) y deja drenar en nevera entre 4 y 8 horas."
+      ]
+    },
+    {
+      "id": "comparativa-tecnica-metodos",
+      "heading": "Tabla técnica: queso fresco con cuajo vs. sin cuajo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos reciben el nombre de queso fresco, su textura y acidez final son muy distintas."
+      ],
+      "table": {
+        "caption": "Parámetros técnicos según método de coagulación",
+        "headers": [
+          "Parámetro",
+          "Método Ácido",
+          "Método Enzimático"
+        ],
+        "rows": [
+          [
+            "Temperatura",
+            "88 °C - 90 °C",
+            "34 °C - 36 °C"
+          ],
+          [
+            "Coagulación",
+            "Inmediata + 10 min",
+            "35 - 45 min reposo"
+          ],
+          [
+            "pH final",
+            "4,8 - 5,2",
+            "6,2 - 6,5"
+          ],
+          [
+            "Textura",
+            "Granulosa y firme",
+            "Gelatinosa suave y húmeda"
+          ],
+          [
+            "Rendimiento (2 L)",
+            "360 - 420 g",
+            "380 - 450 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "conservacion-y-errores",
+      "heading": "Conservación segura y errores frecuentes",
+      "level": 2,
+      "paragraphs": [
+        "Guarda el queso fresco en envase hermético entre 2 °C y 4 °C y consúmelo en 5 o 6 días. Evita hervir la leche, diluir el cuajo en agua clorada del grifo o mover la olla durante el reposo enzimático."
+      ],
+      "callout": {
+        "label": "Aprovecha el suero",
+        "text": "Si usaste cuajo, calienta el suero dulce sobrante a 90 °C con un chorrito de limón para extraer requesón fresco."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué no me ha cuajado la leche con el cuajo?",
+      "answer": "Ocurre por usar leche UHT de brik, añadir el cuajo por encima de 42 °C o disolverlo en agua del grifo con cloro."
+    },
+    {
+      "question": "¿Se nota el sabor a limón o vinagre sin cuajo?",
+      "answer": "Dosificando 20-25 ml por litro y escurriendo bien el suero queda muy sutil; el vinagre blanco suele ser aún más neutro."
+    },
+    {
+      "question": "¿Cuánta sal debo añadir?",
+      "answer": "Entre el 0,8 % y el 1,2 % del peso de la cuajada escurrida (unos 4 a 5 gramos de sal sin yodo por cada 400 gramos)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-queso-en-casa",
+    "mejores-kits-queso-fresco-mozzarella",
+    "lekue-cheese-maker-opiniones-analisis",
+    "kefirko-cheese-maker-analisis-opiniones",
+    "mejores-cortadores-de-alambre-y-liras-para-queso"
+  ]
+}

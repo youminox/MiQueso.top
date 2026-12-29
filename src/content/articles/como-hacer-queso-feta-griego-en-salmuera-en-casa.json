@@ -1,0 +1,205 @@
+{
+  "id": 102,
+  "slug": "como-hacer-queso-feta-griego-en-salmuera-en-casa",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuajos-fermentos-cultivos",
+  "title": "Cómo Hacer Queso Feta Artesanal de Oveja y Cabra en Salmuera",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso feta griego: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado en A",
+  "primaryKeyword": "como hacer queso feta griego",
+  "secondaryKeywords": [
+    "como hacer queso feta griego",
+    "molde cuadrado feta",
+    "pesasales areómetro baumé",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso feta griego\"",
+  "amazonBrandsModels": [
+    "Molde Cuadrado Feta",
+    "Pesasales Areómetro Baumé"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "15 % - 19 % (150-190 g/L)",
+    "phTarget": "4.5 - 4.7 antes de salmuera",
+    "agingTemp": "10 °C - 12 °C (maduración en salmuera)",
+    "milkType": "Oveja (70-100 %) y cabra (0-30 %) pasteurizada",
+    "pressForce": "Gravedad o volteo sin prensa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso feta griego en casa debes usar leche fresca de oveja y cabra pasteurizada a baja temperatura, inocular fermento mesófilo o mezcla termófila-mesófila a 34 °C, cuajar durante 45 minutos, cortar en cubos de 2 cm y desuerar por gravedad sin prensado fuerte hasta alcanzar un pH de 4,6. Después, sala en seco 24 horas y madura los bloques sumergidos en salmuera al 7-8 % a 10 °C durante al menos tres semanas.",
+  "products": [
+    {
+      "name": "Molde Cuadrado Feta",
+      "badge": "Formato tradicional",
+      "bestFor": "Dar forma rectangular de corte limpio y facilitar el desuerado por gravedad",
+      "priceRange": "12 € - 22 €",
+      "keySpecs": [
+        "Polipropileno alimentario perforado en base y laterales",
+        "Geometría cuadrada ideal para cortar bloques de salmuera",
+        "Resistente a desinfección térmica y lavavajillas"
+      ],
+      "pros": [
+        "Permite drenar el suero sin apelmazar la cuajada",
+        "Bloques uniformes que encajan en tarros de maduración",
+        "Fácil volteo gracias a sus paredes rectas"
+      ],
+      "cons": [
+        "Sin base extraíble en modelos económicos",
+        "Capacidad limitada a lotes de 4 a 6 litros por molde"
+      ],
+      "analysis": "El queso feta no se prensa con pesos elevados porque necesita mantener una estructura ligeramente abierta y friable que absorba la salmuera de manera uniforme. Un Molde Cuadrado Feta con perforaciones distribuidas por las cuatro caras y el fondo permite que el lactosuero drene exclusivamente por gravedad mientras la acidez desciende poco a poco. Además, obtener bloques prismáticos regulares simplifica enormemente el corte en pastillas iguales para almacenarlas sumergidas en tarros de vidrio o cubetas herméticas sin desperdiciar espacio.",
+      "queryES": "Molde Cuadrado Feta",
+      "queryUS": "Square Feta Cheese Mold"
+    },
+    {
+      "name": "Pesasales Areómetro Baumé",
+      "badge": "Control de salmuera",
+      "bestFor": "Medir la concentración exacta de sal y evitar que el feta se deshaga",
+      "priceRange": "10 € - 18 €",
+      "keySpecs": [
+        "Escala graduada en grados Baumé (0 a 30 °Bé)",
+        "Vidrio de laboratorio calibrado para soluciones salinas",
+        "Lectura directa por flotación en probeta"
+      ],
+      "pros": [
+        "Evita errores de pesaje tras reutilizar salmuera",
+        "Previene el ablandamiento viscoso por salmuera débil",
+        "No requiere pilas ni calibración electrónica"
+      ],
+      "cons": [
+        "Frágil ante golpes en fregadero",
+        "Necesita probeta alta para sumergirse libremente"
+      ],
+      "analysis": "Uno de los fallos más frustrantes al elaborar queso feta en casa ocurre cuando los bloques se vuelven babosos o se disuelven parcialmente en la salmuera tras dos semanas. Eso sucede por desequilibrio osmótico entre el queso y el líquido. Con un Pesasales Areómetro Baumé compruebas en segundos que tu baño mantiene entre 7 °Bé y 8 °Bé (aproximadamente 7-8 % de sal), corrigiendo al instante la dilución que provoca el propio suero que sigue soltando el queso durante la maduración.",
+      "queryES": "Pesasales Areómetro Baumé",
+      "queryUS": "Brine Hydrometer Baume Salometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "leche-fermentos-para-feta-autentico",
+      "heading": "Leche y fermentos: la base del feta griego tradicional",
+      "level": 2,
+      "paragraphs": [
+        "El auténtico queso feta combina un mínimo del 70 % de leche de oveja con hasta un 30 % de leche de cabra. La grasa de oveja aporta esa cremosidad firme que evita que el queso quede arenoso, mientras que la cabra suma notas caprílicas limpias y un blanco brillante.",
+        "Si utilizas leche fresca pasteurizada comercial, añade cloruro cálcico (0,2 g por litro) para restituir el calcio soluble. Inocula un cultivo mesófilo aromático junto con una pequeña fracción de Streptococcus thermophilus (o yogur natural sin azúcar a razón de 1 cucharada por 4 litros) para asegurar una bajada constante del pH."
+      ]
+    },
+    {
+      "id": "coagulacion-corte-y-desuerado-gravedad",
+      "heading": "Coagulación, corte y desuerado sin prensa",
+      "level": 2,
+      "paragraphs": [
+        "Calienta 5 litros de leche a 34 °C, añade el fermento hidratado y deja madurar 45 minutos en olla tapada para que las bacterias inicien la acidificación. Disuelve el cuajo en agua sin cloro, mezcla 20 segundos y deja reposar 45 minutos hasta observar fractura limpia.",
+        "Corta la cuajada en cubos de 2 cm, reposa 10 minutos para que cicatricen y remueve suavemente durante 15 minutos sin calentar. Transfiere los granos con espumadera al molde cuadrado perforado y voltea el bloque a los 30 minutos, a las 2 horas y a las 6 horas."
+      ],
+      "bullets": [
+        "Temperatura de sala durante el drenaje: 20 °C - 22 °C para no frenar la acidificación.",
+        "Punto objetivo antes de salar: pH 4,6 - 4,7 (sabor claramente ácido y textura firme).",
+        "No apliques prensado pesado; el propio peso de la masa basta para cohesionar el bloque."
+      ]
+    },
+    {
+      "id": "tabla-tecnica-salado-maduracion",
+      "heading": "Tabla técnica de parámetros críticos del queso feta",
+      "level": 2,
+      "paragraphs": [
+        "Controlar la relación entre acidez, temperatura y salinidad impide defectos de textura durante la conservación en salmuera."
+      ],
+      "table": {
+        "caption": "Parámetros técnicos paso a paso para 5 litros de leche de oveja/cabra",
+        "headers": [
+          "Fase del proceso",
+          "Temperatura",
+          "Tiempo / Parámetro",
+          "Objetivo técnico"
+        ],
+        "rows": [
+          [
+            "Inoculación de fermento",
+            "34 °C",
+            "45 minutos",
+            "Iniciar descenso de pH antes del cuajo"
+          ],
+          [
+            "Coagulación enzimática",
+            "34 °C",
+            "40 - 50 minutos",
+            "Coágulo firme de fractura limpia"
+          ],
+          [
+            "Desuerado en molde",
+            "20 °C - 22 °C",
+            "18 - 24 horas (pH 4,6)",
+            "Drenaje lento sin prensar"
+          ],
+          [
+            "Salado en seco",
+            "14 °C - 16 °C",
+            "24 horas (2,5 % sal gruesa)",
+            "Formar piel superficial estable"
+          ],
+          [
+            "Maduración en salmuera",
+            "10 °C - 12 °C",
+            "21 - 60 días (7-8 % sal)",
+            "Proteólisis suave y sabor salino equilibrado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "preparacion-salmuera-sin-que-se-deshaga",
+      "heading": "Cómo preparar la salmuera para que el queso no se ablande",
+      "level": 2,
+      "paragraphs": [
+        "El error más grave en casa es sumergir el feta recién desmoldado en agua con sal común sin ajustar el calcio ni el pH. Cuando la salmuera carece de calcio y tiene pH neutro, extrae el calcio estructural de la caseína y convierte la superficie del queso en una pasta viscosa.",
+        "Prepara la salmuera disolviendo 75 g de sal marina sin yodo por cada litro de agua hervida y enfriada (o mejor aún, lactosuero limpio pasteurizado). Añade 2 ml de cloruro cálcico al 33 % por litro de salmuera y ajusta la acidez con unas gotas de ácido láctico o vinagre blanco hasta situarla cerca de pH 4,6 - 4,8."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-y-soluciones",
+      "heading": "Errores comunes al madurar feta en casa",
+      "level": 2,
+      "paragraphs": [
+        "Si el queso flota o desarrolla burbujas internas con olor a levadura, la fermentación se contaminó con coliformes o levaduras por falta de higiene o por una acidificación demasiado lenta. Mantener la temperatura de desuerado en 21 °C ayuda a que el fermento láctico domine desde las primeras horas.",
+        "Si por el contrario el feta queda duro como goma y poco ácido, probablemente lo metiste en salmuera demasiado pronto, cuando el pH aún estaba por encima de 5,2 y la sal frenó por completo a las bacterias."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer queso feta casero solo con leche de vaca?",
+      "answer": "Sí, obtendrás un queso en salmuera muy rico, aunque más amarillo y menos aromático que el de oveja y cabra. Añade cloruro cálcico si usas leche fresca pasteurizada."
+    },
+    {
+      "question": "¿Por qué se pone baboso el queso feta dentro de la salmuera?",
+      "answer": "Ocurre cuando la salmuera tiene menos del 6 % de sal, falta calcio en el líquido o el queso entró en salmuera con pH alto (>5,2). Corrige con sal al 7-8 %, cloruro cálcico y acidez cercana a pH 4,6."
+    },
+    {
+      "question": "¿Cuánto tiempo dura el feta casero en su salmuera?",
+      "answer": "Bien acidificado y conservado en nevera entre 4 °C y 8 °C tras las primeras tres semanas de maduración a 10 °C, se mantiene en perfecto estado entre 3 y 6 meses."
+    },
+    {
+      "question": "¿Es obligatorio usar sal sin yodo para la salmuera?",
+      "answer": "Sí. El yodo y los antiaglomerantes de la sal de mesa refinada inhiben la flora madurativa y pueden aportar notas metálicas o amarillear la superficie del queso."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuajos-para-hacer-queso",
+    "mejores-fermentos-lacticos-cultivos-queseria",
+    "cuajo-liquido-nievi-analisis-dosis",
+    "cuajo-chr-hansen-chy-max-queseria",
+    "mejores-telas-de-queseria-gasas-muselina"
+  ]
+}

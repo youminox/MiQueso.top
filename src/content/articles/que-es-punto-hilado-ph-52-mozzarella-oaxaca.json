@@ -1,0 +1,189 @@
+{
+  "id": 70,
+  "slug": "que-es-punto-hilado-ph-52-mozzarella-oaxaca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-ph",
+  "title": "El Punto de Hilado (pH 5,15–5,30): Clave en Mozzarella y Oaxaca",
+  "metaDescription": "Guía práctica paso a paso sobre ph punto hilado mozzarella oaxaca: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado",
+  "primaryKeyword": "ph punto hilado mozzarella oaxaca",
+  "secondaryKeywords": [
+    "ph punto hilado mozzarella oaxaca",
+    "apera ph60s-z",
+    "testo 205",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"ph punto hilado mozzarella oaxaca\"",
+  "amazonBrandsModels": [
+    "Apera PH60S-Z",
+    "Testo 205"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "10 % - 11,5 % (8,5-9,5 L/kg)",
+    "phTarget": "5.15 - 5.30 (ventana crítica)",
+    "agingTemp": "Agua hilado: 75 °C - 82 °C",
+    "milkType": "Vaca entera o búfala fresca",
+    "pressForce": "Sin prensa (amasado en caliente)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El punto de hilado es el rango exacto de acidez (pH 5,15 a 5,30 en leche de vaca) en el que las micelas de caseína pierden parte del calcio que las mantiene rígidas y pueden alinearse en fibras elásticas y brillantes al sumergirse en agua a 75 °C - 82 °C. Por encima de pH 5,45 la cuajada se rompe como goma; por debajo de pH 4,90 se deshace y suelta grasa.",
+  "products": [
+    {
+      "name": "Apera PH60S-Z",
+      "badge": "Seguimiento Bluetooth",
+      "bestFor": "Monitorizar la caída de pH durante la fermentación de la cuajada hasta alcanzar exactamente 5,20",
+      "priceRange": "140 € - 175 €",
+      "keySpecs": [
+        "Sonda de lanza suiza LabSen reemplazable para pinchar cuajada",
+        "Estanqueidad IP67 y app Bluetooth ZenTest con registro de curvas",
+        "Precisión de ±0,01 pH con compensación automática térmica"
+      ],
+      "pros": [
+        "Resolución de 0,01 pH clave para no pasarse de 5,15",
+        "Cabezal reemplazable tras uso intensivo en cuajada",
+        "Alertas en smartphone cuando se acerca el punto de hilado"
+      ],
+      "cons": [
+        "Punta de lanza requiere cuidado al guardar",
+        "No mide directamente dentro de agua hirviendo (>50 °C)"
+      ],
+      "analysis": "En mozzarella tradicional y queso Oaxaca, el tramo entre pH 5,50 y pH 5,20 puede ocurrir en apenas 25 minutos si la masa está tibia. El Apera PH60S-Z permite pinchar el bloque de cuajada escurrida cada 15 minutos con precisión de centésima y seguir la pendiente de bajada en la pantalla o en la app ZenTest para entrar al agua caliente en el minuto exacto.",
+      "queryES": "Apera PH60S-Z medidor pH queso",
+      "queryUS": "Apera Instruments PH60S-Z pH Tester"
+    },
+    {
+      "name": "Testo 205",
+      "badge": "Robustez en mesa",
+      "bestFor": "Medir pH y temperatura interna de la cuajada en una sola mano durante jornadas de pasta hilada",
+      "priceRange": "175 € - 220 €",
+      "keySpecs": [
+        "Punta de penetración sólida con electrolito en gel y sensor térmico NTC",
+        "Auto-Hold que fija el valor estable en pantalla retroiluminada",
+        "Capuchón con gel KCl para mantener la sonda lista siempre"
+      ],
+      "pros": [
+        "Mide temperatura de masa y pH a la vez",
+        "Diafragma de orificio inmune a grasa de mozzarella",
+        "Cero cables ni dependencia de móvil"
+      ],
+      "cons": [
+        "Sin registro gráfico en app",
+        "Precio algo superior al Apera PH60S"
+      ],
+      "analysis": "Cuando trabajas con quesillo Oaxaca o mozzarella en serie, las manos están húmedas de suero caliente. El Testo 205 ofrece un agarre robusto y muestra simultáneamente la temperatura de fermentación de la cuajada (ideal 36 °C - 40 °C) y su pH exacto con Auto-Hold, evitando dudas mientras preparas la olla de agua de hilado.",
+      "queryES": "Testo 205 medidor ph alimentos",
+      "queryUS": "Testo 205 pH Temperature Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "quimica-calcio-caseina-hilado",
+      "heading": "Qué ocurre dentro de la cuajada al llegar a pH 5,20",
+      "level": 2,
+      "paragraphs": [
+        "En la leche recién cuajada a pH 6,5, el fosfato cálcico coloidal actúa como un pegamento rígido que mantiene unidas las submicelas de caseína en una red tridimensional firme. Si metes esa cuajada en agua a 80 °C, se endurece y se desmigaja como goma de borrar.",
+        "A medida que las bacterias termófilas producen ácido láctico (o cuando acidificas con ácido cítrico en recetas exprés), el calcio se solubiliza y pasa al suero. Justo en la ventana de pH 5,15 a 5,30 queda la proporción exacta de calcio ligado para que, al calentar la proteína por encima de 58 °C - 60 °C, las fibras de caseína se deslicen unas sobre otras formando láminas sedosas y elásticas."
+      ]
+    },
+    {
+      "id": "tabla-comportamiento-segun-ph",
+      "heading": "Qué pasa si hilas fuera de rango: diagnóstico por pH",
+      "level": 2,
+      "paragraphs": [
+        "Observar cómo reacciona la masa al estirarla en agua caliente te indica inmediatamente en qué punto de acidez se encuentra la cuajada:"
+      ],
+      "table": {
+        "caption": "Comportamiento de la pasta hilada según el pH de la cuajada",
+        "headers": [
+          "Rango de pH",
+          "Comportamiento en agua (78 °C)",
+          "Resultado en el queso"
+        ],
+        "rows": [
+          [
+            "pH > 5,50",
+            "No estira, se parte en trozos duros y ásperos",
+            "Textura gomosa y opaca"
+          ],
+          [
+            "pH 5,35 - 5,45",
+            "Estira poco y exige fuerza; rompe pronto",
+            "Fibras gruesas y secas"
+          ],
+          [
+            "pH 5,15 - 5,30",
+            "Brillante, sedosa, estira 1 metro sin romperse",
+            "Óptimo (Mozzarella jugosa / Oaxaca en hebras)"
+          ],
+          [
+            "pH 4,95 - 5,10",
+            "Estira blanda y libera mucha grasa blanca al agua",
+            "Queso seco tras enfriar, piel áspera"
+          ],
+          [
+            "pH < 4,90",
+            "Se disuelve en grumos arenosos tipo requesón",
+            "Imposible hilar (sobreacidificada)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prueba-practica-sin-phmetro",
+      "heading": "La prueba de la tira en agua caliente (y cómo combinarla con pH-metro)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de usar el pH-metro o como verificación final justo antes de procesar todo el bloque, los maestros queseros hacen la prueba de hilado: corta una loncha fina de cuajada de unos 20 g, sumérgela 30 segundos en un cuenco con agua a 80 °C y trata de estirarla lentamente con las manos o dos cucharas.",
+        "Si la loncha se funde en una cinta lisa, brillante y elástica que se estira más de 30-40 cm sin rasgarse, toda la masa está lista. En queso Oaxaca tradicional se busca un pH ligeramente más bajo dentro de la ventana (5,15 - 5,22) para lograr hebras largas y bien definidas que se deshebran fácilmente en frío."
+      ],
+      "callout": {
+        "label": "Frenar la acidificación a tiempo",
+        "text": "Si tu masa llega a pH 5,25 y aún no tienes lista el agua caliente, sumerge las tiras cortadas en agua helada o mételas en nevera: el frío frena las bacterias termófilas para no pasarte del punto."
+      }
+    },
+    {
+      "id": "temperatura-agua-y-cuidado-grasa",
+      "heading": "Temperatura del agua de hilado y cuidado del amasado",
+      "level": 2,
+      "paragraphs": [
+        "Alcanzar el pH exacto no sirve de nada si quemas la masa en agua hirviendo. Trabaja siempre con agua entre 75 °C y 82 °C (la temperatura interna de la masa debe alcanzar 58 °C - 63 °C, nunca más de 65 °C). Sigue estas precauciones:"
+      ],
+      "bullets": [
+        "Corta la cuajada en dados o tiras finas de 1 cm para que el calor penetre de manera uniforme sin sobrecalentar el exterior.",
+        "No amases ni estires en exceso como si fuera masa de pan: dobla suavemente sobre sí misma 4 o 5 veces hasta lograr brillo satinado.",
+        "Enfría las bolas de mozzarella inmediatamente en agua helada (4 °C - 8 °C) para fijar la estructura y conservar jugosidad."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué en la mozzarella rápida de 30 minutos con ácido cítrico el pH objetivo varía?",
+      "answer": "En la mozzarella ácida directa sin fermentos, la bajada de pH es química y rápida; suele hilar bien entre pH 5,20 y 5,40 dependiendo de la mineralización de la leche, aunque su textura es algo más firme y menos aromática que la fermentada."
+    },
+    {
+      "question": "¿Cuánto tarda en bajar de pH 6,4 a pH 5,20 con cultivo termófilo?",
+      "answer": "Manteniendo la cuajada escurrida tibia entre 36 °C y 40 °C, un cultivo termófilo estándar (como S. thermophilus) suele tardar entre 2,5 y 4 horas en alcanzar pH 5,20."
+    },
+    {
+      "question": "¿Puedo medir el pH en el suero que escurre en lugar de pinchar la cuajada?",
+      "answer": "El suero que drena suele ir entre 0,15 y 0,25 unidades por debajo o por encima según la fase de desuerado debido a la capacidad tampón de las proteínas. Para precisión real, mide directamente dentro de la pasta de cuajada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-ph-para-queso-alimentos",
+    "mejores-termometros-para-leche-y-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso",
+    "apera-ph60s-z-bluetooth-zentest-analisis",
+    "mejores-kits-queso-fresco-mozzarella"
+  ]
+}

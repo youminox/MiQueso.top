@@ -1,0 +1,217 @@
+{
+  "id": 23,
+  "slug": "cuajo-liquido-nievi-analisis-dosis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cuajos-fermentos-cultivos",
+  "title": "Cuajo Líquido Nievi: Análisis, Fuerza y Dosis Exactas",
+  "metaDescription": "Análisis real de Cuajo Líquido Nievi para quesería artesanal: especificaciones técnicas, pros y contras y comparativa frente a Chr. Hansen CHY-MAX en Amazo",
+  "primaryKeyword": "cuajo liquido nievi para queso",
+  "secondaryKeywords": [
+    "cuajo líquido nievi",
+    "chr. hansen chy-max",
+    "cuajo natural de ternero 1:10000",
+    "amazon espana",
+    "queseria artesanal"
+  ],
+  "searchIntentSummary": "Página transaccional (single-product) optimizada para \"cuajo liquido nievi para queso\" con modelos reales de Amazon",
+  "amazonBrandsModels": [
+    "Cuajo Líquido Nievi",
+    "Chr. Hansen CHY-MAX",
+    "Cuajo Natural de Ternero 1:10000"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1226,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Cuajo Líquido Nievi es el coagulante doméstico más práctico en España para elaborar queso fresco, requesón, queso tierno y semicurados tradicionales con leche fresca a 32 °C - 36 °C. Con una fuerza estándar en torno a 1:10.000, su dosis real es de 5 a 8 gotas (0,25 - 0,4 ml) por litro de leche, ofreciendo un sabor lácteo dulce imposible de lograr con limón o vinagre.",
+  "comparisonTable": {
+    "caption": "Cuajo Líquido Nievi frente a alternativas profesionales y tradicionales",
+    "headers": [
+      "Cuajo",
+      "Origen enzimático",
+      "Dosis por 10 L leche",
+      "Apto vegetariano",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Cuajo Líquido Nievi",
+        "Animal tradicional (quimosina/pepsina)",
+        "2,5 - 4 ml (50-80 gotas)",
+        "No",
+        "8 € - 14 €"
+      ],
+      [
+        "Chr. Hansen CHY-MAX",
+        "Quimosina pura por fermentación",
+        "1,5 - 2,5 ml",
+        "Sí",
+        "16 € - 28 €"
+      ],
+      [
+        "Cuajo Natural Ternero 1:10000",
+        "Animal extracto estandarizado",
+        "2 - 3 ml",
+        "No",
+        "12 € - 19 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Cuajo Líquido Nievi",
+      "badge": "Producto analizado",
+      "bestFor": "Queso fresco tipo Burgos, queso de cabra tierno y semicurados en casa",
+      "priceRange": "8 € - 14 €",
+      "keySpecs": [
+        "Cuajo líquido de origen animal con tapón cuentagotas",
+        "Fuerza doméstica equilibrada (aprox. 1:10.000)",
+        "Conservación refrigerada a 4 °C - 6 °C tras apertura"
+      ],
+      "pros": [
+        "Dosificación comodísima por gotas en lotes pequeños de 2-5 L",
+        "Sabor lácteo clásico dulce sin notas amargas en frescos",
+        "Precio muy económico y fácil disponibilidad en España"
+      ],
+      "cons": [
+        "No apto para dietas vegetarianas",
+        "En curaciones muy largas (>6 meses) rinde algo menos que CHY-MAX"
+      ],
+      "analysis": "El Cuajo Líquido Nievi es probablemente el primer cuajo con el que miles de familias españolas han hecho queso fresco tipo Burgos o queso tierno de cabra. Su éxito técnico se apoya en dos factores: una concentración moderada que evita errores graves por exceso al medir en litros pequeños (2 a 6 litros), y un perfil enzimático animal tradicional que produce coágulos suaves, brillantes y con excelente desuerado natural. A diferencia de los coagulantes vegetales agresivos o del ácido cítrico, Nievi respeta el pH dulce de la leche fresca (6,5 - 6,6) cuando haces queso fresco tradicional, obteniendo esa textura gelatinosa delicada y nada granulosa. Si trabajas con leche pasteurizada refrigerada de supermercado, combinarlo con unas gotas de cloruro cálcico mejora aún más la fractura limpia a los 40 minutos.",
+      "queryES": "Cuajo Liquido Nievi Queso",
+      "queryUS": "Liquid Animal Rennet Cheesemaking"
+    },
+    {
+      "name": "Chr. Hansen CHY-MAX",
+      "badge": "Alternativa curados",
+      "bestFor": "Quesos madurados >6 meses (Cheddar, Manchego curado) y dieta vegetariana",
+      "priceRange": "16 € - 28 €",
+      "keySpecs": [
+        "Quimosina pura 100 % obtenida por fermentación",
+        "Cero pepsinas secundarias (sin proteólisis amarga)",
+        "Fuerza profesional constante lote a lote"
+      ],
+      "pros": [
+        "Mayor rendimiento quesero y cero amargor en quesos añejos",
+        "Apto para vegetarianos",
+        "Vida útil muy estable en frío"
+      ],
+      "cons": [
+        "Más concentrado: incómodo de dosificar sin jeringa de 1 ml",
+        "Precio superior al frasco doméstico Nievi"
+      ],
+      "analysis": "Mientras Nievi brilla en queso fresco, queso tierno y semicurados de hasta 3 meses, Chr. Hansen CHY-MAX es el rey cuando maduras quesos de pasta dura durante medio año o un año entero. Al contener únicamente quimosina pura sin pepsinas residuales, evita que la pasta desarrolle amargor tardío en cava y retiene un poco más de grasa dentro del grano.",
+      "queryES": "Chr Hansen CHY MAX Cuajo",
+      "queryUS": "Chr Hansen CHY-MAX Rennet"
+    },
+    {
+      "name": "Cuajo Natural de Ternero 1:10000",
+      "badge": "Extracto clásico",
+      "bestFor": "Recetas tradicionales francesas e italianas de granja",
+      "priceRange": "12 € - 19 €",
+      "keySpecs": [
+        "Extracto líquido estandarizado 80 % quimosina / 20 % pepsina",
+        "Título 1:10.000 certificado para obrador",
+        "Sin conservantes agresivos en versiones artesanales"
+      ],
+      "pros": [
+        "Aporta carácter tradicional en quesos de pasta lavada o alpina",
+        "Fuerza declarada con exactitud para cálculos de floculación",
+        "Excelente comportamiento con leche cruda de oveja o vaca"
+      ],
+      "cons": [
+        "Suele venderse en formatos de 250 ml o 500 ml grandes para casa",
+        "También no apto para vegetarianos"
+      ],
+      "analysis": "Un extracto natural de ternero 1:10.000 certificado ofrece una proporción declarada de quimosina frente a pepsina, útil si trabajas con leche cruda en lotes de 15 a 30 litros y aplicas el método de floculación exacto. Para lotes pequeños de 2 a 8 litros en cocina, el formato cuentagotas de Nievi resulta mucho más manejable y económico.",
+      "queryES": "Cuajo Natural Ternero 1 10000 Queso",
+      "queryUS": "Calf Rennet 1:10000 Liquid Cheesemaking"
+    }
+  ],
+  "sections": [
+    {
+      "id": "dosis-exactas-cuajo-nievi-por-litros",
+      "heading": "Tabla de dosis exactas del Cuajo Líquido Nievi según litros de leche",
+      "level": 2,
+      "paragraphs": [
+        "La dosis exacta depende ligeramente de la frescura del frasco, de la especie animal (la leche de oveja suele requerir un 15 % menos que la de vaca) y de si usas fermentos previos que bajen el pH. Como referencia práctica contrastada a 34 °C - 35 °C:"
+      ],
+      "bullets": [
+        "1 litro de leche → 6 a 8 gotas (aprox. 0,35 ml) diluidas en 20 ml de agua sin cloro.",
+        "2 litros de leche → 12 a 15 gotas (aprox. 0,7 ml) diluidas en 30 ml de agua.",
+        "5 litros de leche → 1,7 a 2 ml (unas 35-40 gotas) medidos con jeringa de farmacia.",
+        "10 litros de leche → 3 a 4 ml diluidos en 50 ml de agua mineral."
+      ],
+      "callout": {
+        "label": "Agua mineral obligatoria",
+        "text": "Nunca disuelvas las gotas de Cuajo Nievi en agua del grifo: el cloro libre destruye la quimosina antes de llegar a la olla. Usa siempre agua embotellada sin gas."
+      }
+    },
+    {
+      "id": "por-que-no-cuaja-errores-comunes",
+      "heading": "Los 4 motivos por los que a veces no cuaja la leche con Nievi",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un queso no cuaja a los 45 minutos, el problema casi nunca es que el frasco venga defectuoso, sino uno de estos cuatro fallos técnicos:"
+      ],
+      "bullets": [
+        "Usar leche UHT de brik: el tratamiento a 138 °C desnaturaliza las proteínas e impide formar el gel.",
+        "Añadir el cuajo demasiado caliente (>42 °C): la enzima se inactiva térmicamente.",
+        "Omitir cloruro cálcico en leche fresca pasteurizada muy tratada o homogeneizada.",
+        "Agitar demasiado rato tras echar el cuajo (más de 30 segundos), rompiendo los primeros puentes moleculares."
+      ]
+    },
+    {
+      "id": "prueba-corte-limpio-y-tiempos",
+      "heading": "Cuándo cortar la cuajada: prueba del corte limpio frente al reloj",
+      "level": 2,
+      "paragraphs": [
+        "Tras mezclar el cuajo durante 15-20 segundos, detén el movimiento de la leche apoyando la espumadera suavemente y tapa la olla. A los 35-45 minutos, introduce la hoja de un cuchillo en ángulo de 45° y levanta despacio: si la cuajada se abre con una línea nítida como porcelana y el suero en la grieta es claro verdoso, está lista para cortar. Si aún parece yogur blando, espera 10 minutos más."
+      ]
+    },
+    {
+      "id": "conservacion-caducidad-cuajo-liquido",
+      "heading": "Cómo conservar el frasco abierto y comprobar su fuerza",
+      "level": 2,
+      "paragraphs": [
+        "Guarda el Cuajo Líquido Nievi bien cerrado en la nevera entre 4 °C y 6 °C, nunca en el congelador. En frío mantiene buena potencia durante 9 a 14 meses tras abrirlo. Si notas que la cuajada empieza a tardar 60 minutos en lugar de 40, simplemente incrementa la dosis en un 20 %."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: cuándo comprar Cuajo Líquido Nievi",
+    "paragraphs": [
+      "El Cuajo Líquido Nievi es la compra más sensata, económica y cómoda si elaboras quesos frescos tipo Burgos, requesón del suero, queso tierno de cabra, mozzarella rápida o semicurados de consumo a 1-3 meses en lotes domésticos de 2 a 10 litros.",
+      "Solo te recomendamos mirar alternativas si sigues una dieta estrictamente vegetariana (en cuyo caso Chr. Hansen Hannilase o CHY-MAX son las opciones indicadas) o si te especializas en quesos de guarda muy larga de 8 a 18 meses donde la quimosina pura CHY-MAX evita cualquier amargor proteolítico tardío."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Cuajo Líquido Nievi es natural o químico?",
+      "answer": "Es un cuajo natural tradicional de origen animal (extracto enzimático con quimosina y pepsina)."
+    },
+    {
+      "question": "¿Puedo usar Cuajo Nievi con leche sin lactosa?",
+      "answer": "Sí, siempre que sea leche fresca pasteurizada refrigerada (no UHT), ya que el cuajo actúa sobre la caseína, no sobre la lactosa."
+    },
+    {
+      "question": "¿Qué hago si eché el doble de gotas por error?",
+      "answer": "La leche cuajará en 15-20 minutos con un coágulo más rígido; corta cuanto antes en cuanto dé corte limpio para evitar que el queso quede seco o ligeramente amargo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuajos-para-hacer-queso",
+    "mejores-fermentos-lacticos-cultivos-queseria",
+    "cuajo-chr-hansen-chy-max-queseria",
+    "metodo-floculacion-multiplicador-corte-cuajada",
+    "mejores-prensas-para-queso-artesanal"
+  ]
+}

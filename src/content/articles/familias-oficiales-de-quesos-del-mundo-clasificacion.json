@@ -1,0 +1,207 @@
+{
+  "id": 296,
+  "slug": "familias-oficiales-de-quesos-del-mundo-clasificacion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "corte-cuchillos-servicio-queso",
+  "title": "Las 7 Familias de Quesos del Mundo: Guía Visual y Técnica",
+  "metaDescription": "Guía práctica paso a paso sobre clasificacion familias de quesos: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado ",
+  "primaryKeyword": "clasificacion familias de quesos",
+  "secondaryKeywords": [
+    "clasificacion familias de quesos",
+    "boska monaco+ set",
+    "campana cristal quesos",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"clasificacion familias de quesos\"",
+  "amazonBrandsModels": [
+    "Boska Monaco+ Set",
+    "Campana Cristal Quesos"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "7 familias tecnológicas principales",
+    "phTarget": "4,3 (lácticos) a 6,5 (frescos)",
+    "agingTemp": "Servicio óptimo a 16 °C - 20 °C",
+    "milkType": "Vaca, oveja, cabra y búfala",
+    "pressForce": "De 0 kg (desuerado) a 50 kg (prensados)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-25",
+  "publishedAt": "2027-04-25",
+  "updatedAt": "2027-04-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En tecnología láctea y sumillería quesera, las más de 1.500 variedades del mundo se agrupan en 7 familias oficiales según su tipo de coagulación, cocción de la cuajada y flora de maduración: 1) Frescos y lácticos, 2) Pasta blanda de corteza enmohecida, 3) Pasta blanda de corteza lavada, 4) Pastas azules, 5) Pasta prensada no cocida, 6) Pasta prensada cocida y 7) Pasta hilada. Cada familia exige un cuchillo y una temperatura de servicio distintos.",
+  "products": [
+    {
+      "name": "Boska Monaco+ Set",
+      "badge": "Set por familias",
+      "bestFor": "Cortar y servir cada familia quesera sin aplastar pastas blandas ni desmoronar curados",
+      "priceRange": "38 € - 55 €",
+      "keySpecs": [
+        "Juego de 3 o 4 cuchillos especializados en acero inox de una pieza",
+        "Incluye hoja perforada (blandos), cuchillo plano (semiduros) y puntilla (duros)",
+        "Recubrimiento antiadherente o acabado cepillado de alta higiene"
+      ],
+      "pros": [
+        "Cubre prácticamente las 7 familias sin contaminar aromas entre quesos",
+        "Diseño ergonómico sin juntas donde se acumule pasta",
+        "Apto para lavavajillas (aunque es mejor lavar a mano)"
+      ],
+      "cons": [
+        "No incluye cortador de alambre para quesos azules extremadamente cremosos",
+        "Tamaño compacto pensado para servicio en mesa, no para partir ruedas de 4 kg"
+      ],
+      "analysis": "Servir una tabla con tres o cuatro familias distintas usando un único cuchillo de cocina arruina la experiencia: el moho azul o la pasta pegajosa de un Camembert se transfiere al queso fresco o al Manchego curado. El set Boska Monaco+ resuelve esto aportando una geometría dedicada para cada textura —hoja con alvéolos antiadherentes para pastas blandas, hoja larga para semicurados y puntilla robusta para lascas de pasta cocida— manteniendo el corte limpio y profesional.",
+      "queryES": "Boska Monaco+ set cuchillos queso",
+      "queryUS": "Boska Monaco+ cheese knife set"
+    },
+    {
+      "name": "Campana Cristal Quesos",
+      "badge": "Atemperado perfecto",
+      "bestFor": "Atemperar los quesos a 18 °C - 20 °C antes de la cata sin resecar la superficie",
+      "priceRange": "24 € - 38 €",
+      "keySpecs": [
+        "Cúpula de vidrio grueso transparente sobre base de madera o pizarra",
+        "Mantiene la humedad microclimática alrededor de la tabla",
+        "Protege de insectos y corrientes de aire durante el atemperado"
+      ],
+      "pros": [
+        "Permite que las grasas fundan ligeramente y liberen aromas antes de comer",
+        "Presentación elegante en mesa y conservación corta en nevera",
+        "No transfiere olores plásticos como los tuppers baratos"
+      ],
+      "cons": [
+        "No debe guardarse cerrada semanas en nevera (condensa humedad)",
+        "Vidrio frágil ante golpes en encimera"
+      ],
+      "analysis": "Un error muy común al catar distintas familias de quesos es sacarlos de la nevera a 4 °C y comerlos al instante, cuando las grasas lácteas siguen sólidas e inodoras. Colocar las porciones bajo una campana de cristal 45-60 minutos antes de servir permite que suban suavemente a 18 °C - 20 °C, despertando los compuestos volátiles sin que la corriente de aire reseque los bordes cortados.",
+      "queryES": "campana cristal queso tabla madera",
+      "queryUS": "glass cheese dome cloche board"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tabla-maestra-7-familias-queseras",
+      "heading": "Tabla técnica de las 7 familias oficiales de quesos",
+      "level": 2,
+      "paragraphs": [
+        "Esta clasificación tecnológica permite predecir el comportamiento de cualquier queso del mundo con solo conocer cómo se trató su leche y su cuajada:"
+      ],
+      "table": {
+        "caption": "Clasificación oficial de las 7 familias queseras y ejemplos clave",
+        "headers": [
+          "Familia quesera",
+          "Proceso clave",
+          "Humedad / pH típico",
+          "Ejemplos emblemáticos"
+        ],
+        "rows": [
+          [
+            "1. Frescos y lácticos",
+            "Coagulación ácida o mixta, sin maduración",
+            "55 % - 75 % / pH 4,4 - 6,4",
+            "Burgos, Ricotta, Feta, Chèvre fresco"
+          ],
+          [
+            "2. Pasta blanda corteza enmohecida",
+            "Sin prensar + Penicillium candidum",
+            "48 % - 54 % / pH 4,7 → 6,5",
+            "Brie, Camembert, Chaource"
+          ],
+          [
+            "3. Pasta blanda corteza lavada",
+            "Lavados con salmuera + B. linens",
+            "46 % - 52 % / pH 5,1 → 6,3",
+            "Époisses, Taleggio, Munster, Torta"
+          ],
+          [
+            "4. Pastas azules",
+            "Punción interna + Penicillium roqueforti",
+            "42 % - 48 % / pH 4,8 → 6,2",
+            "Cabrales, Roquefort, Gorgonzola, Stilton"
+          ],
+          [
+            "5. Pasta prensada no cocida",
+            "Prensado mecánico, grano a ≤ 40 °C",
+            "34 % - 42 % / pH 5,1 - 5,3",
+            "Manchego, Cheddar, Gouda, Idiazábal"
+          ],
+          [
+            "6. Pasta prensada cocida",
+            "Cocción de grano a 50 °C - 55 °C + prensa",
+            "30 % - 36 % / pH 5,2 - 5,4",
+            "Parmigiano, Comté, Gruyère, Emmental"
+          ],
+          [
+            "7. Pasta hilada (filata)",
+            "Acidificación + estirado a 75 °C - 82 °C",
+            "40 % - 58 % / pH 5,1 - 5,3",
+            "Mozzarella, Burrata, Provolone, Scamorza"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-entre-prensados-cocidos-y-no-cocidos",
+      "heading": "Por qué se separan los prensados cocidos de los no cocidos",
+      "level": 2,
+      "paragraphs": [
+        "Aunque un Manchego viejo y un Parmigiano Reggiano parezcan similares al tacto por su dureza, pertenecen a familias tecnológicas distintas. En los prensados no cocidos (familia 5), la cuajada nunca supera los 38 °C - 40 °C (o se lava con agua tibia como en el Gouda), utilizando fermentos mesófilos.",
+        "En los prensados cocidos (familia 6), el grano cortado diminuto se cuece hasta 52 °C - 55 °C, temperatura que destruye las bacterias mesófilas y selecciona fermentos termófilos (como Lactobacillus helveticus y Propionibacterium en el Emmental). Esa cocción extrae mucha más agua y permite maduraciones seguras de 12 a 36 meses con aromas dulces a fruto seco tostado."
+      ]
+    },
+    {
+      "id": "orden-de-cata-y-cuchillos",
+      "heading": "Cómo ordenar una degustación de las 7 familias sin saturar el paladar",
+      "level": 2,
+      "paragraphs": [
+        "Al montar una tabla variada en casa o en una cata guiada, sigue siempre una progresión creciente de intensidad salina, grasa y aromática:"
+      ],
+      "bullets": [
+        "Empieza por frescos y lácticos (familia 1) y pasta hilada suave (familia 7), usando cuchillo ligero o de alambre.",
+        "Continúa con pasta blanda de corteza enmohecida blanca (familia 2), cortando en cuñas radiales con hoja perforada para que cada comensal reciba corteza y corazón.",
+        "Pasa a pastas prensadas no cocidas (familia 5) y cocidas añejas (familia 6), usando cuchillo rígido o puntilla almendrada para sacar lascas irregulares.",
+        "Deja para el final las cortezas lavadas intensas (familia 3) y los quesos azules (familia 4), que son los más salados y persistentes en boca."
+      ],
+      "callout": {
+        "label": "Un cuchillo por familia",
+        "text": "Nunca cortes un queso azul y acto seguido un Camembert o un queso fresco con la misma hoja: las esporas azules y la sal residual alteran visualmente y en sabor las piezas suaves."
+      }
+    },
+    {
+      "id": "como-aprovechar-esta-guia-si-haces-queso",
+      "heading": "Qué familia elegir si estás aprendiendo a hacer queso",
+      "level": 2,
+      "paragraphs": [
+        "Si elaboras queso artesanal en casa, respeta la curva de aprendizaje por familias: domina primero la familia 1 (frescos) y la familia 7 rápida (mozzarella), da el salto a la familia 5 semicurada (Gouda/Tomme con prensa), explora después la familia 2 y 4 en cajas de maduración pequeñas, y deja las cortezas lavadas y prensados cocidos de gran formato para cuando tengas una cava estable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el queso de torta (Torta del Casar) está en cortezas lavadas o pastas blandas si lleva cardo?",
+      "answer": "Tecnológicamente se agrupa dentro de las pastas blandas (no cocidas ni prensadas fuertemente) con alta humedad y proteólisis enzimática por flor de cardo, presentando características mixtas entre corteza natural/lavada y pasta blanda madurada."
+    },
+    {
+      "question": "¿Los quesos de cabra son una familia aparte?",
+      "answer": "No. La especie animal (vaca, cabra, oveja, búfala) es transversal a las 7 familias: hay quesos de cabra frescos lácticos (familia 1), enmohecidos tipo Crottin (familia 2), prensados tipo Majorero (familia 5) o azules de cabra (familia 4)."
+    },
+    {
+      "question": "¿A qué temperatura se conservan mejor estas 7 familias en casa?",
+      "answer": "Una vez comprados en tienda, guárdalos en el cajón menos frío de la nevera (entre 5 °C y 8 °C) envueltos en papel quesero transpirable, excepto los frescos en suero que deben estar a 2 °C - 4 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuchillos-para-queso-profesionales",
+    "mejores-cortadores-de-alambre-y-liras-para-queso",
+    "set-cuchillos-queso-boska-monaco-plus",
+    "como-cortar-cada-tipo-de-queso-sin-desmoronar",
+    "mejores-medidores-ph-para-queso-alimentos"
+  ]
+}

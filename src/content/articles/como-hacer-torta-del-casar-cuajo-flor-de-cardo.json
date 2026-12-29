@@ -1,0 +1,195 @@
+{
+  "id": 64,
+  "slug": "como-hacer-torta-del-casar-cuajo-flor-de-cardo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuajos-fermentos-cultivos",
+  "title": "Elaboración de Quesos Cremosos con Cuajo de Flor de Cardo",
+  "metaDescription": "Guía práctica paso a paso sobre queso cuajo vegetal flor de cardo: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado",
+  "primaryKeyword": "queso cuajo vegetal flor de cardo",
+  "secondaryKeywords": [
+    "queso cuajo vegetal flor de cardo",
+    "cuajo vegetal flor de cardo",
+    "molde cilíndrico 1 kg",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"queso cuajo vegetal flor de cardo\"",
+  "amazonBrandsModels": [
+    "Cuajo Vegetal Flor de Cardo",
+    "Molde Cilíndrico 1 kg"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "16 % - 19 % en oveja | 12 % en cabra/vaca",
+    "phTarget": "5.1 - 5.3 tras desuerado",
+    "agingTemp": "10 °C - 13 °C (85 % - 90 % HR)",
+    "milkType": "Oveja ideal (también cabra/vaca)",
+    "pressForce": "Autoprensado + vendaje lateral"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-30",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1015,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para elaborar quesos cremosos tipo Torta del Casar con cuajo vegetal de flor de cardo (Cynara cardunculus), coagula leche de oveja (o mezcla rica) entre 28 °C y 32 °C durante 50 a 75 minutos sin exceso de temperatura. Corta en grano grueso de 1,5 - 2 cm, moldea sin prensado fuerte (autoprensado y vendaje lateral) y madura 45 - 60 días a 11 °C - 13 °C y 88 % HR.",
+  "products": [
+    {
+      "name": "Cuajo Vegetal Flor de Cardo",
+      "badge": "Enzima tradicional",
+      "bestFor": "Lograr la proteólisis intensa y el amargor elegante característico de las tortas ibéricas",
+      "priceRange": "12 € - 19 €",
+      "keySpecs": [
+        "Extracto natural de pistilos de Cynara cardunculus (en flor seca o extracto líquido)",
+        "Apto para quesería vegetariana tradicional sin cuajo animal",
+        "Actividad proteolítica alta (cardosinas A y B)"
+      ],
+      "pros": [
+        "Licúa el interior de la pasta durante la maduración",
+        "Aporta notas herbáceas y ligeramente amargas auténticas",
+        "Funciona muy bien a temperaturas templadas (28 °C - 32 °C)"
+      ],
+      "cons": [
+        "Rinde algo menos que la quimosina pura si se corta demasiado pronto",
+        "En leche de vaca puede producir amargor excesivo en curaciones largas"
+      ],
+      "analysis": "El cuajo de flor de cardo no es un simple sustituto vegetariano del cuajo animal: bioquímicamente contiene cardosinas mucho más proteolíticas que la quimosina de ternera. Mientras el cuajo animal corta la kappa-caseína de forma quirúrgica, la flor de cardo sigue degradando las cadenas de caseína durante toda la maduración, transformando una pasta inicialmente firme en una crema untuosa lista para abrir con cuchara.",
+      "queryES": "Cuajo vegetal flor de cardo Cynara cardunculus",
+      "queryUS": "Cardoon Thistle Vegetarian Rennet Cynara"
+    },
+    {
+      "name": "Molde Cilíndrico 1 kg",
+      "badge": "Formato torta",
+      "bestFor": "Dar altura baja y diámetro ancho para que la corteza soporte la pasta fluida sin desfondarse",
+      "priceRange": "14 € - 22 €",
+      "keySpecs": [
+        "Polipropileno alimentario microperforado para desuerado lento por gravedad",
+        "Diámetro aproximado de 14-15 cm por 8-10 cm de altura",
+        "Tapa seguidora incluida para asentamiento uniforme"
+      ],
+      "pros": [
+        "Proporción ancho/alto ideal para quesos tipo torta",
+        "Microperforaciones que evitan marcas gruesas en la corteza",
+        "Fácil desinfección frente a moldes de esparto"
+      ],
+      "cons": [
+        "Para madurar piezas muy cremosas conviene vendar el lateral con tela",
+        "Sin prensa integrada (autoprensado o peso ligero de 1 kg)"
+      ],
+      "analysis": "En quesos cremosos de flor de cardo, la geometría del molde es estructural: si haces una pieza muy estrecha y alta, al licuarse el interior la pared lateral cede y el queso se desparrama. Un molde cilíndrico ancho de 1 kg permite formar una corteza firme y equilibrada que contiene la crema interior durante los 60 días de afinado.",
+      "queryES": "Molde queso cilindrico 1 kg microperforado",
+      "queryUS": "1 kg Cylindrical Cheese Mold Perforated"
+    }
+  ],
+  "sections": [
+    {
+      "id": "bioquimica-cynara-cardunculus",
+      "heading": "Por qué la flor de cardo convierte la pasta en crema",
+      "level": 2,
+      "paragraphs": [
+        "Los pistilos violáceos secos del cardo silvestre (Cynara cardunculus) contienen dos enzimas proteolíticas principales: la cardosina A y la cardosina B. Su comportamiento en la cuba y en la cava es radicalmente distinto al del cuajo animal o microbiano estándar.",
+        "Durante la maduración, estas enzimas continúan rompiendo la red tridimensional de alfa-s1 y beta-caseína en péptidos pequeños solubles. Cuando la humedad retenida es alta (alrededor del 45 % - 48 % al entrar en cava) y el pH se estabiliza en torno a 5,2 - 5,4, la estructura sólida colapsa suavemente desde el centro hacia afuera creando la textura untuosa de cuchara."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-torta",
+      "heading": "Protocolo paso a paso para elaborar queso cremoso con flor de cardo",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas flor seca tradicional, macera entre 0,5 g y 0,8 g de pistilos limpios por cada litro de leche en 30 ml de agua tibia sin cloro durante 4 horas (o toda la noche en frío), machácalos en mortero y cuela el líquido marrón por gasa fina. Si usas extracto líquido comercial de cardo, sigue la dosis del fabricante."
+      ],
+      "table": {
+        "caption": "Parámetros clave de elaboración para queso tipo Torta (5 L de leche de oveja)",
+        "headers": [
+          "Etapa",
+          "Parámetro objetivo",
+          "Detalle técnico"
+        ],
+        "rows": [
+          [
+            "Maduración leche",
+            "29 °C - 31 °C (30 min)",
+            "Cultivo mesófilo suave (si leche pasteurizada)"
+          ],
+          [
+            "Coagulación",
+            "28 °C - 32 °C | 50 - 75 min",
+            "Nunca superar 34 °C para evitar amargor"
+          ],
+          [
+            "Corte",
+            "Cubos de 1,5 - 2 cm",
+            "Reposo 10 min; agitación mínima y muy lenta"
+          ],
+          [
+            "Moldeado",
+            "Molde cilíndrico 1 kg",
+            "Autoprensado 12-16 h (máx. 1 kg encima)"
+          ],
+          [
+            "Salado",
+            "Sal seca fina (1,5 % peso)",
+            "Frotar caras y laterales en 2 días"
+          ],
+          [
+            "Afinado en cava",
+            "10 °C - 13 °C | 86 % - 90 % HR",
+            "45 - 60 días con vendaje textil lateral"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "papel-crucial-leche-y-vendaje",
+      "heading": "Por qué funciona mejor en leche de oveja y cómo vendar el lateral",
+      "level": 2,
+      "paragraphs": [
+        "La flor de cardo y la leche de oveja forman un matrimonio bioquímico perfecto: la alta proporción de grasa y caseína de la oveja amortigua el toque amargo natural de los péptidos hidrofóbicos generados por la cardosina. En leche de vaca pura, especialmente si se madura más de 40 días o se usa demasiado cuajo, el amargor puede volverse dominante.",
+        "Para evitar que el queso se deforme o reviente por el costado durante la tercera o cuarta semana en cava:"
+      ],
+      "bullets": [
+        "Rodea el perímetro del queso con una venda de tela limpia de algodón o papel quesero firme sujeta con cuerda alimentaria.",
+        "Voltea la pieza cada 2 días sobre esterillas limpias para repartir la humedad de arriba abajo y formar una corteza uniforme.",
+        "Si la corteza empieza a abombarse suavemente al tacto hacia el día 45, baja la temperatura a 6 °C - 8 °C para frenar la proteólisis."
+      ],
+      "callout": {
+        "label": "Control de pH recomendado",
+        "text": "Evita que el pH baje de 5,0 en los primeros días: un queso demasiado ácido queda yesoso en lugar de cremoso, incluso usando cuajo de cardo."
+      }
+    },
+    {
+      "id": "conservacion-y-servicio-de-la-torta",
+      "heading": "Cómo abrir, servir y conservar un queso cremoso de cardo",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la torta alcanza su madurez entre los 45 y 65 días, sácala de la nevera o cava al menos 60-90 minutos antes de servirla para que la pasta alcance los 20 °C - 22 °C y fluya con suavidad. Con un cuchillo afilado, recorta una tapa circular en la corteza superior dejando un borde de 1,5 cm.",
+        "Una vez abierta, vuelve a colocar la tapa de corteza encima, envuelve la pieza en papel sulfurizado o guárdala en un recipiente hermético amplio en nevera (4 °C - 6 °C) y consúmela en los siguientes 7 a 10 días para disfrutarla antes de que aparezcan notas picantes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer queso con flor de cardo usando leche de vaca o cabra?",
+      "answer": "Sí, especialmente en leche de cabra o mezcla cabra-oveja. Si usas solo leche de vaca, reduce un 15 % la dosis de cardo, evita temperaturas de cuajado superiores a 30 °C y consúmelo entre los 25 y 35 días antes de que aparezca amargor excesivo."
+    },
+    {
+      "question": "¿Por qué no cuaja bien la leche si hiervo la flor de cardo?",
+      "answer": "Las cardosinas son enzimas proteicas que se desnaturalizan por encima de 55 °C - 60 °C. La maceración debe hacerse siempre en agua fría o tibia (máximo 30 °C)."
+    },
+    {
+      "question": "¿Por qué mi torta quedó dura en vez de cremosa por dentro?",
+      "answer": "Las causas principales son haber cortado la cuajada demasiado pequeña, haberla prensado con mucho peso (expulsando demasiada humedad) o haber madurado en un ambiente demasiado seco (<80 % HR)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuajos-para-hacer-queso",
+    "mejores-fermentos-lacticos-cultivos-queseria",
+    "cuajo-liquido-nievi-analisis-dosis",
+    "cuajo-chr-hansen-chy-max-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso"
+  ]
+}

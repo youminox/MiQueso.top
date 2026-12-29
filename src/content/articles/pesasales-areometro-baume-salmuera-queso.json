@@ -1,0 +1,219 @@
+{
+  "id": 123,
+  "slug": "pesasales-areometro-baume-salmuera-queso",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "higiene-limpieza-emprendimiento-quesero",
+  "title": "Pesasales Areómetro Baumé 0–30° para Salmuera de Quesería",
+  "metaDescription": "Análisis real de Areómetro Pesasales Baumé 0-30° con Probeta para quesería artesanal: especificaciones técnicas, pros y contras y comparativa frente a Refr",
+  "primaryKeyword": "pesasales areometro baume salmuera queso",
+  "secondaryKeywords": [
+    "areómetro pesasales baumé 0-30° con probeta",
+    "refractómetro salinidad atc",
+    "sal no yodada quesería",
+    "amazon espana",
+    "queseria artesanal"
+  ],
+  "searchIntentSummary": "Página transaccional (single-product) optimizada para \"pesasales areometro baume salmuera queso\" con modelos reales de Amazon",
+  "amazonBrandsModels": [
+    "Areómetro Pesasales Baumé 0-30° con Probeta",
+    "Refractómetro Salinidad ATC",
+    "Sal No Yodada Quesería"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1405,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Areómetro Pesasales Baumé 0-30° con Probeta es la herramienta más económica y fiable para verificar la concentración exacta de tu salmuera quesera (por ejemplo, 7-8 °Bé para feta o 18-20 °Bé para quesos prensados como Manchego o Gouda) sin depender de pilas ni calibraciones complejas. Frente al Refractómetro Salinidad ATC (más resistente a golpes y rápido con una gota), el pesasales ofrece lectura directa en escala Baumé tradicional a menor precio, siempre acompañado de Sal No Yodada Quesería.",
+  "comparisonTable": {
+    "caption": "Comparativa de instrumentos de control salino e insumos para salmuera en Amazon",
+    "headers": [
+      "Producto",
+      "Principio / función",
+      "Rango de medición / uso",
+      "Ventaja principal",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Areómetro Pesasales Baumé 0-30° con Probeta",
+        "Flotación por densidad en probeta",
+        "0 °Bé a 30 °Bé (~0 % a 30 % sal)",
+        "Barato, sin pilas, escala estándar",
+        "12 € - 20 €"
+      ],
+      [
+        "Refractómetro Salinidad ATC",
+        "Refracción óptica con compensación térmica",
+        "0 % a 28 % NaCl (según modelo)",
+        "Irrompible al agua, basta una gota",
+        "22 € - 35 €"
+      ],
+      [
+        "Sal No Yodada Quesería",
+        "Cloruro sódico puro sin aditivos",
+        "Salmueras y salado en seco",
+        "No inhibe fermentos ni mancha corteza",
+        "6 € - 12 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Areómetro Pesasales Baumé 0-30° con Probeta",
+      "badge": "Estándar quesero",
+      "bestFor": "Comprobar y reajustar salmueras reutilizadas de feta, mozzarella y quesos prensados",
+      "priceRange": "12 € - 20 €",
+      "keySpecs": [
+        "Escala graduada de 0° a 30° Baumé calibrada a 15 °C - 20 °C",
+        "Incluye probeta alta transparente para inmersión vertical",
+        "Cuerpo de vidrio de laboratorio con lastre sellado"
+      ],
+      "pros": [
+        "Lectura directa de los grados Baumé citados en libros queseros",
+        "Cero mantenimiento electrónico ni baterías agotadas",
+        "Incluye probeta ajustada para no gastar litros de muestra"
+      ],
+      "cons": [
+        "Vidrio frágil si se golpea contra el fregadero",
+        "La lectura varía ligeramente si la salmuera está muy fría (4 °C)"
+      ],
+      "analysis": "Cuando preparas una salmuera nueva puedes pesar los gramos de sal con báscula, pero en cuanto la reutilizas para un segundo o tercer queso el cálculo deja de servir: cada pieza absorbe sal y expulsa lactosuero, diluyendo el baño progresivamente. El Areómetro Pesasales Baumé 0-30° con Probeta resuelve esa incertidumbre en diez segundos. Al sumergirlo en la probeta llena de salmuera, flota más alto cuanto mayor es la densidad salina; en quesería, los grados Baumé equivalen casi exactamente al porcentaje en peso de sal hasta el 20 % (por ejemplo, 18 °Bé equivale aproximadamente a un 18 % de sal). Incluir la probeta en el mismo pack evita que tengas que llenar un cubo hondo solo para medir.",
+      "queryES": "Areómetro Pesasales Baumé 0-30° con Probeta",
+      "queryUS": "Baume Hydrometer 0-30 Brine Salometer with Cylinder"
+    },
+    {
+      "name": "Refractómetro Salinidad ATC",
+      "badge": "Alternativa robusta",
+      "bestFor": "Medir salinidad con una sola gota sin riesgo de romper vidrio",
+      "priceRange": "22 € - 35 €",
+      "keySpecs": [
+        "Prisma óptico con compensación automática de temperatura (ATC)",
+        "Escala de 0 % a 28 % de salinidad (comprobar rango antes de comprar)",
+        "Estuche rígido con pipeta y destornillador de calibración"
+      ],
+      "pros": [
+        "No se rompe si cae al suelo como un areómetro de cristal",
+        "Solo necesita 2 gotas de salmuera para leer al instante",
+        "Compensa automáticamente diferencias de temperatura"
+      ],
+      "cons": [
+        "Cuidado al elegir: muchos refractómetros de acuario solo llegan al 10 %",
+        "Requiere calibración ocasional con agua destilada"
+      ],
+      "analysis": "Si has roto alguna vez un densímetro de vidrio en el fregadero o trabajas con cubetas pequeñas donde apenas sobra líquido, el Refractómetro Salinidad ATC resulta muy práctico. Depositas dos gotas de salmuera sobre el prisma, cierras la tapa y miras hacia la luz para leer el porcentaje directo de cloruro sódico. Su compensación automática de temperatura (ATC) corrige la lectura entre 10 °C y 30 °C, algo útil cuando mides una salmuera fría recién sacada de la cava. Eso sí, asegúrate de comprar la versión de salinidad alimentaria de 0-28 % (los modelos de acuario marino miden solo hasta el 10 % y no sirven para quesos prensados).",
+      "queryES": "Refractómetro Salinidad ATC",
+      "queryUS": "Salinity Refractometer 0-28% Food Brine"
+    },
+    {
+      "name": "Sal No Yodada Quesería",
+      "badge": "Insumo imprescindible",
+      "bestFor": "Preparar salmueras limpias sin aditivos que enturbien o frenen cultivos",
+      "priceRange": "6 € - 12 €",
+      "keySpecs": [
+        "Cloruro sódico 100 % libre de yodo y antiaglomerantes",
+        "Disolución rápida y transparente en agua fría o tibia",
+        "Granulometría fina o media apta para salado en seco y baño"
+      ],
+      "pros": [
+        "No inhibe bacterias lácticas ni flora superficial deseada",
+        "Evita sedimentos turbios en el fondo de la salmuera",
+        "Sabor salino limpio sin notas químicas"
+      ],
+      "cons": [
+        "Puede apelmazarse ligeramente si se guarda en lugar húmedo",
+        "Precio por kilo superior a la sal de mesa común"
+      ],
+      "analysis": "Medir con precisión el grado Baumé sirve de poco si preparas el baño con sal fina de supermercado cargada de yoduro potásico y ferrocianuros antiaglomerantes. El yodo actúa como antimicrobiano frente a los fermentos del queso y los antiaglomerantes dejan un poso blanco turbio que ensucia la salmuera. Utilizar Sal No Yodada Quesería (sal marina pura sin aditivos o sal kosher pura) garantiza disoluciones cristalinas y una fermentación estable en la corteza.",
+      "queryES": "Sal No Yodada Quesería",
+      "queryUS": "Non Iodized Cheese Salt"
+    }
+  ],
+  "sections": [
+    {
+      "id": "equivalencia-grados-baume-y-porcentaje-sal",
+      "heading": "Equivalencia entre grados Baumé y porcentaje real de sal en quesería",
+      "level": 2,
+      "paragraphs": [
+        "En la literatura quesera española y francesa es habitual encontrar recetas expresadas en grados Baumé (°Bé) en lugar de gramos por litro. Hasta concentraciones del 20 %, la escala Baumé coincide de forma muy aproximada con el porcentaje de sal en peso/peso.",
+        "Por ejemplo, una salmuera ligera para feta o mozzarella ronda los 7 °Bé - 8 °Bé (unos 75-85 g de sal por litro de agua), mientras que una salmuera casi saturada para Manchego, Gouda o Cheddar se sitúa entre 18 °Bé y 21 °Bé (unos 220-260 g de sal por litro)."
+      ],
+      "callout": {
+        "label": "Regla de temperatura en el pesasales",
+        "text": "Los areómetros estándar vienen calibrados a 15 °C - 20 °C; si mides una salmuera muy fría a 4 °C, la mayor densidad del agua hará que marque aproximadamente 0,5 °Bé a 1 °Bé de más."
+      }
+    },
+    {
+      "id": "por-que-reutilizar-salmuera-y-como-corregirla",
+      "heading": "Por qué reutilizar la salmuera mejora el queso (y exige medirla siempre)",
+      "level": 2,
+      "paragraphs": [
+        "Una salmuera madura que ya ha salado varios quesos contiene calcio y lactosa en equilibrio con la pasta, por lo que respeta mucho mejor la corteza que una salmuera recién hecha de agua del grifo.",
+        "Sin embargo, en cada baño el queso absorbe sal y cede suero, bajando la concentración entre 1 °Bé y 2 °Bé. Midiendo con el areómetro Baumé antes de meter el siguiente queso, sabes exactamente cuánta sal sin yodo añadir para devolverla al nivel objetivo."
+      ],
+      "bullets": [
+        "Salmuera de feta (7-8 °Bé): añade siempre cloruro cálcico y ajusta acidez a pH 4,6 para que el bloque no se ablande.",
+        "Salmuera de quesos prensados (18-20 °Bé): fíltrala por tela tras cada lote y guárdala tapada en nevera a 8 °C - 12 °C.",
+        "Saturación máxima (~24 °Bé / 26,4 %): si ves sal sin disolver en el fondo tras remover bien, el baño está saturado."
+      ]
+    },
+    {
+      "id": "ajuste-de-calcio-y-ph-en-salmuera-nueva",
+      "heading": "Ajuste obligatorio de calcio y acidez al preparar salmuera desde cero",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a estrenar una salmuera con agua mineral o hervida, no te quedes solo en la lectura del pesasales Baumé. El agua pura con sal carece de calcio y tiene pH ~7,0, lo que disuelve parcialmente la capa superficial del queso dejándola resbaladiza.",
+        "Añade 2 ml de cloruro cálcico al 33 % y unas gotas de ácido láctico o vinagre blanco por cada litro hasta situar el pH cerca de 5,1 - 5,3 (o 4,6 en feta) antes de sumergir tu primer queso."
+      ]
+    },
+    {
+      "id": "como-limpiar-y-guardar-el-areometro",
+      "heading": "Lectura sin errores y cuidado del areómetro de vidrio",
+      "level": 2,
+      "paragraphs": [
+        "Llena la probeta dejando margen para que no rebose al meter el pesasales, suéltalo con suavidad y dale un giro ligero con los dedos para despegar posibles burbujas de aire adheridas al cristal.",
+        "Lee siempre en la base del menisco (la línea recta del líquido, no la película que trepa por el vidrio), enjuaga tanto el areómetro como la probeta con agua limpia y guárdalos dentro de su tubo protector rígido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: ¿Areómetro Baumé o Refractómetro ATC?",
+    "paragraphs": [
+      "El Areómetro Pesasales Baumé 0-30° con Probeta es la opción más directa, económica y fiel a las recetas queseras tradicionales. Por menos de 20 euros tienes un instrumento eterno (si no se cae al suelo) que cubre desde salmueras suaves de queso fresco hasta baños saturados de queso curado.",
+      "Elige el Refractómetro Salinidad ATC (asegurándote de que su escala llegue al 28 %) si eres propenso a romper material de vidrio o si quieres medir concentraciones con apenas dos gotas sin gastar volumen en probetas.",
+      "En cualquiera de los dos casos, acompaña siempre tu equipo con un paquete de Sal No Yodada Quesería para garantizar salmueras limpias, transparentes y seguras para tus cultivos."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve el mismo pesasales Baumé para medir azúcar o mosto?",
+      "answer": "Sí, la escala Baumé mide densidad relativa en líquidos, por lo que el mismo rango 0-30 °Bé se usa en salmueras, almíbares y control básico de densidad."
+    },
+    {
+      "question": "¿Cuánto dura una salmuera de queso guardada en nevera?",
+      "answer": "Una salmuera al 18-20 % bien filtrada y refrigerada a 8 °C - 12 °C puede durar muchos meses o años; si se enturbia o huele raro, hiérvela 10 minutos, fíltrala por tela, enfría y reajusta el grado Baumé."
+    },
+    {
+      "question": "¿Qué hago si mi salmuera marca 22 °Bé y quiero bajarla a 18 °Bé?",
+      "answer": "Añade pequeñas porciones de agua fría hervida (o lactosuero limpio pasteurizado), mezcla bien y vuelve a medir con el areómetro hasta clavar los 18 °Bé."
+    },
+    {
+      "question": "¿Por qué flota mi queso en la salmuera?",
+      "answer": "Porque la densidad de una salmuera al 18-20 % es mayor que la del queso. Es totalmente normal: espolvorea una pizca de sal seca sobre la parte superior que sobresale y dale la vuelta a mitad del tiempo de salado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria",
+    "desinfectante-star-san-five-star-queseria",
+    "limpiador-alcalino-pbw-five-star-piedra-leche",
+    "cuantos-litros-leche-para-hacer-un-kilo-de-queso",
+    "mejores-termometros-para-leche-y-queseria"
+  ]
+}

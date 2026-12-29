@@ -1,0 +1,201 @@
+{
+  "id": 246,
+  "slug": "que-es-coagulacion-enzimatica-vs-coagulacion-lactica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuajos-fermentos-cultivos",
+  "title": "Coagulación Enzimática vs Láctica: Texturas y Diferencias",
+  "metaDescription": "Guía práctica paso a paso sobre coagulacion enzimatica vs lactica queso: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recom",
+  "primaryKeyword": "coagulacion enzimatica vs lactica queso",
+  "secondaryKeywords": [
+    "coagulacion enzimatica vs lactica queso",
+    "cuajo chr. hansen chy-max",
+    "cultivo mesófilo ma 4001",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"coagulacion enzimatica vs lactica queso\"",
+  "amazonBrandsModels": [
+    "Cuajo Chr. Hansen CHY-MAX",
+    "Cultivo Mesófilo MA 4001"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "10 % - 13 % (enzimática) / 16 % - 22 % (láctica)",
+    "phTarget": "6.3 - 6.5 (enzimática) / 4.4 - 4.6 (láctica)",
+    "agingTemp": "32 °C - 36 °C (cuajo) / 20 °C - 24 °C (láctica)",
+    "milkType": "Vaca, cabra u oveja",
+    "pressForce": "Alta en enzimática; 0 kg en láctica"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-31",
+  "publishedAt": "2027-03-31",
+  "updatedAt": "2027-03-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageHeight": null,
+  "imageWidth": null,
+  "directAnswer": "La coagulación enzimática utiliza cuajo (quimosina) a 32 °C - 36 °C para cortar la kappa-caseína a pH casi neutro (6,3 - 6,5), formando un gel firme y elástico rico en calcio ideal para Manchego, Gouda o Cheddar. La coagulación láctica fermenta la leche durante 16-24 horas a 20 °C - 24 °C hasta alcanzar pH 4,4 - 4,6 (punto isoeléctrico), disolviendo el calcio y creando cuajadas frágiles, húmedas y untuosas como el queso de cabra francés o el quark.",
+  "products": [
+    {
+      "name": "Cuajo Chr. Hansen CHY-MAX",
+      "badge": "Coagulación enzimática",
+      "bestFor": "Quesos prensados, pasta hilada y cortezas naturales que requieren gel elástico y alto calcio",
+      "priceRange": "18 € - 28 €",
+      "keySpecs": [
+        "Quimosina pura por fermentación (FPC) sin pepsina animal",
+        "Acción específica sobre la kappa-caseína en 30-45 minutos",
+        "Apto para dietas vegetarianas y largas curaciones sin amargor"
+      ],
+      "pros": [
+        "Máxima firmeza de coágulo y fractura limpia al cortar",
+        "Minimiza la pérdida de grasa y finos en el lactosuero",
+        "Dosis calibrada tanto para leche cruda como pasteurizada con CaCl2"
+      ],
+      "cons": [
+        "Exige agua sin cloro para diluir y control de temperatura a 32 °C - 36 °C",
+        "No sirve con leche UHT tratada a ultra alta temperatura"
+      ],
+      "analysis": "Cuando buscas una cuajada elástica capaz de resistir el corte en granos pequeños, el calentamiento y horas bajo la prensa, el protagonista absoluto es el cuajo. El Cuajo Chr. Hansen CHY-MAX aporta quimosina pura de altísima especificidad que rompe únicamente el enlace estabilizador de las micelas de caseína, permitiendo que estas se unan mediante puentes de calcio sin perder minerales. En elaboraciones de coagulación mixta (como Camembert o rulo de cabra tradicional), también se utiliza en microdosis (1-2 gotas cada 5 L) para dar un mínimo de cohesión al coágulo láctico.",
+      "queryES": "Cuajo Chr Hansen CHY MAX Queso",
+      "queryUS": "Chr Hansen CHY-MAX Liquid Rennet"
+    },
+    {
+      "name": "Cultivo Mesófilo MA 4001",
+      "badge": "Coagulación láctica y mixta",
+      "bestFor": "Acidificar suavemente la leche a 22 °C - 30 °C en quesos de cabra, Brie, Gouda y quark",
+      "priceRange": "12 € - 18 €",
+      "keySpecs": [
+        "Mezcla mesófila-termófila equilibrada (Lactococcus + Streptococcus thermophilus)",
+        "Sobre liofilizado DVS de inoculación directa para 500 L (dosificable en casa)",
+        "Acidificación progresiva y limpia sin producción excesiva de gas"
+      ],
+      "pros": [
+        "Permite trabajar tanto coagulaciones lácticas de 18 h como prensados semiduros",
+        "Aporta aroma láctico limpio y ligeramente mantecoso",
+        "Larga estabilidad en congelador a -18 °C"
+      ],
+      "cons": [
+        "Requiere cucharas micro para dosificar lotes pequeños de 5-10 litros",
+        "Tarda 14-24 horas en cuajar si se usa sin cuajo (vía láctica pura)"
+      ],
+      "analysis": "El Cultivo Mesófilo MA 4001 (de la familia Choozit Danisco) es un cultivo todoterreno muy apreciado en obradores artesanales porque combina bacterias mesófilas aromáticas con un ligero soporte termófilo. En coagulación láctica o mixta a 22 °C - 24 °C, transforma gradualmente la lactosa en ácido láctico hasta llevar la leche al punto isoeléctrico de la caseína (pH 4,6), creando una pasta fina, húmeda y fresca al paladar. En quesos enzimáticos prensados, prepara la acidez inicial exacta para que el cuajo actúe con rapidez y proteja el queso durante la cava.",
+      "queryES": "Cultivo Mesofilo MA 4001 Queso",
+      "queryUS": "Danisco Choozit MA 4001 Mesophilic Culture"
+    }
+  ],
+  "sections": [
+    {
+      "id": "mecanismo-micelas-de-caseina",
+      "heading": "Qué ocurre dentro de la leche en cada tipo de coagulación",
+      "level": 2,
+      "paragraphs": [
+        "En la leche fresca, las proteínas de caseína flotan en pequeñas esferas llamadas micelas, recubiertas por una 'pelusa' protectora de kappa-caseína con carga negativa que hace que se repelan entre sí y permanezcan en suspensión líquida.",
+        "La coagulación enzimática (cuajo) actúa como unas tijeras moleculares: la quimosina corta esa capa protectora a pH 6,4 - 6,6, dejando las micelas desnudas para que se unan entre sí a través de puentes de calcio. La coagulación láctica, en cambio, no corta nada: las bacterias producen ácido láctico hasta bajar el pH a 4,6, neutralizando las cargas negativas y disolviendo el calcio interno; al perder repulsión eléctrica, las micelas se agrupan formando un gel frágil y muy hidratado."
+      ],
+      "callout": {
+        "label": "La tercera vía: coagulación mixta",
+        "text": "Quesos famosos como el Camembert, el Brie o el rulo de cabra combinan ambas: llevan cultivo láctico para acidificar durante 12-18 horas más una microdosis de cuajo (un 10 %-20 % de la dosis normal) para evitar que la cuajada se deshaga al enmoldar."
+      }
+    },
+    {
+      "id": "tabla-comparativa-textura-y-calcio",
+      "heading": "Comparativa técnica: parámetros, calcio y comportamiento en boca",
+      "level": 2,
+      "paragraphs": [
+        "Comprender estas diferencias explica por qué un queso de cabra láctico se deshace en la lengua como mantequilla fresca mientras un Manchego o una mozzarella soportan el corte firme y el calor."
+      ],
+      "table": {
+        "caption": "Diferencias estructurales entre coagulación enzimática y láctica",
+        "headers": [
+          "Parámetro técnico",
+          "Coagulación Enzimática",
+          "Coagulación Láctica",
+          "Coagulación Mixta"
+        ],
+        "rows": [
+          [
+            "Agente principal",
+            "Cuajo (quimosina)",
+            "Bacterias lácticas (o ácido)",
+            "Cultivo + microdosis cuajo"
+          ],
+          [
+            "Temperatura de trabajo",
+            "32 °C - 36 °C",
+            "20 °C - 24 °C",
+            "22 °C - 30 °C"
+          ],
+          [
+            "Tiempo de cuajado",
+            "30 - 50 minutos",
+            "16 - 24 horas",
+            "12 - 18 horas"
+          ],
+          [
+            "pH al enmoldar",
+            "6,2 - 6,5",
+            "4,4 - 4,6",
+            "4,6 - 4,9"
+          ],
+          [
+            "Calcio retenido",
+            "Alto (estructura elástica)",
+            "Muy bajo (pasta friable)",
+            "Medio-bajo (cremoso)"
+          ],
+          [
+            "Ejemplos clásicos",
+            "Manchego, Gouda, Cheddar, Burgos",
+            "Quark, Petit Suisse, cabra ácido",
+            "Camembert, Brie, Crottin, Valençay"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-cambia-el-desuerado",
+      "heading": "Cómo cambia el corte, el desuerado y la conservación",
+      "level": 2,
+      "paragraphs": [
+        "Un coágulo enzimático es impermeable y elástico: si lo dejas entero en un colador, apenas soltará suero. Por eso debes cortarlo con cuchillo o lira en cubos, agitarlo y prensarlo para expulsar el lactosuero.",
+        "Un coágulo láctico es todo lo contrario: poroso y quebradizo. No admite corte en cubos ni prensado mecánico porque se convertiría en puré turbio; se trasvasa suavemente con cazo o sobre una tela fina y drena por gravedad durante 12-24 horas. Además, su alta acidez (pH 4,5) actúa como conservante natural frente a bacterias patógenas."
+      ]
+    },
+    {
+      "id": "que-coagulacion-elegir-en-casa",
+      "heading": "Qué método elegir según el queso que quieres elaborar en casa",
+      "level": 2,
+      "paragraphs": [
+        "Guíate por la textura final que buscas en el plato:"
+      ],
+      "bullets": [
+        "Elige enzimática pura si quieres queso fresco cortable tipo Burgos, queso para freír, mozzarella hilada o cualquier queso prensado curado.",
+        "Elige láctica pura para quesos untables tipo quark, queso crema artesanal o cabra muy ácido y desmenuzable.",
+        "Elige mixta si tu objetivo son pastas blandas afinadas con moho blanco (Brie, Camembert) o cortezas cenizadas de cabra."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El queso fresco hecho con limón o vinagre es coagulación láctica?",
+      "answer": "Químicamente produce el mismo efecto isoeléctrico (precipitar la caseína por pH ácido de 4,6-5,0), pero se denomina coagulación ácida directa o ácido-térmica (a 88 °C - 90 °C), sin fermentación bacteriana ni desarrollo de aromas lácticos."
+    },
+    {
+      "question": "¿Por qué un queso láctico no se derrite en hilos como la mozzarella?",
+      "answer": "Porque al bajar el pH a 4,5 antes de desuerar, casi todo el calcio estructural escapó con el lactosuero; sin puentes de calcio suficientes, la pasta se ablanda en crema o se desmiga al calentarse en lugar de formar hilos elásticos."
+    },
+    {
+      "question": "¿Se puede usar kéfir o yogur para hacer coagulación láctica en casa?",
+      "answer": "Sí, añadiendo un 2 % de yogur natural vivo o suero de kéfir a leche fresca a 24 °C durante 18 horas obtendrás una cuajada láctica, aunque los cultivos liofilizados específicos (como MA 4001 o Flora Danica) ofrecen un perfil mucho más limpio y repetible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuajos-para-hacer-queso",
+    "mejores-fermentos-lacticos-cultivos-queseria",
+    "cuajo-liquido-nievi-analisis-dosis",
+    "cuajo-chr-hansen-chy-max-queseria",
+    "mejores-telas-de-queseria-gasas-muselina"
+  ]
+}

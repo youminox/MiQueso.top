@@ -1,0 +1,185 @@
+{
+  "id": 130,
+  "slug": "como-hacer-queso-cotija-anejo-mexicano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensas-moldes-queso",
+  "title": "Cómo Hacer Queso Cotija Añejo de Pasta Seca y Desmoronable",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso cotija anejo: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado en ",
+  "primaryKeyword": "como hacer queso cotija anejo",
+  "secondaryKeywords": [
+    "como hacer queso cotija anejo",
+    "prensa holandesa de palanca",
+    "sal sin yodo quesería",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso cotija anejo\"",
+  "amazonBrandsModels": [
+    "Prensa Holandesa de Palanca",
+    "Sal Sin Yodo Quesería"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "9 % - 10,5 % (90-105 g/L)",
+    "phTarget": "5.1 - 5.3 antes de salar",
+    "agingTemp": "12 °C - 16 °C / 75-80 % HR",
+    "milkType": "Vaca entera fresca o cruda",
+    "pressForce": "8x - 12x peso del queso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso Cotija añejo de pasta firme y desmoronable se parte de leche entera de vaca cuajada a 32 °C - 34 °C con cultivo mesófilo-termófilo, corte fino en grano de maíz (5 mm), cocción gradual hasta 40 °C - 42 °C, salado en masa con 2,8 % - 3,2 % de sal sin yodo y prensado intenso durante 24 horas antes de madurar de 3 a 6 meses.",
+  "products": [
+    {
+      "name": "Prensa Holandesa de Palanca",
+      "badge": "Prensado intenso",
+      "bestFor": "Aplicar presión progresiva de 15 a 30 kg en quesos de pasta dura y seca",
+      "priceRange": "110 € - 180 €",
+      "keySpecs": [
+        "Brazo multiplicador de palanca 4:1 o 5:1 en acero o madera tratada",
+        "Base estable con canal de recogida de suero",
+        "Compatible con moldes cilíndricos de 1 a 4 kg"
+      ],
+      "pros": [
+        "Multiplica la fuerza con discos de peso pequeños",
+        "Mantiene presión constante aunque la pieza pierda altura",
+        "Indispensable para cerrar cortezas en pastas secas"
+      ],
+      "cons": [
+        "Ocupa más espacio en encimera que una prensa vertical de tornillo",
+        "Requiere contrapeso adicional (pesas o garrafas)"
+      ],
+      "analysis": "El queso Cotija añejo no perdona un prensado tímido: si queda suero atrapado entre los granos salados, la pasta desarrollará ojos irregulares o acidez excesiva durante los meses de cava. Una Prensa Holandesa de Palanca permite escalar la fuerza desde 5 kg iniciales para asentar el grano hasta superar los 25 kg en la fase final sin necesidad de apilar cubos inestables encima del molde. Al trabajar por gravedad mediante brazo de palanca, la presión sigue bajando con el disco seguidor conforme la pieza se compacta, garantizando una corteza cerrada y una pasta granulosa que se desmorona limpio al rallar o desmenuzar.",
+      "queryES": "prensa holandesa palanca queso",
+      "queryUS": "Dutch style lever cheese press"
+    },
+    {
+      "name": "Sal Sin Yodo Quesería",
+      "badge": "Salado en masa",
+      "bestFor": "Salado directo de la cuajada desmenuzada en estilos Cotija, Cheddar o Parmesano",
+      "priceRange": "7 € - 14 €",
+      "keySpecs": [
+        "Cloruro sódico puro alimentario sin yodo ni ferrocianuro",
+        "Granulometría fina de disolución homogénea",
+        "Envase hermético de 1 a 2 kg para obrador"
+      ],
+      "pros": [
+        "No inhibe los fermentos lácticos residuales",
+        "Evita sabores metálicos o manchas pardas en curaciones largas",
+        "Dosificación exacta por porcentaje de peso"
+      ],
+      "cons": [
+        "Puede apelmazarse en ambientes muy húmedos al no llevar antiaglomerante",
+        "Exige pesaje preciso en báscula"
+      ],
+      "analysis": "A diferencia de los quesos europeos salados en salmuera, el Cotija tradicional recibe la sal directamente sobre el grano escurrido antes del prensado, en una proporción alta cercana al 3 %. Usar sal de mesa común yodada o con antiaglomerantes altera la flora de maduración y deja notas amargas tras noventa días de cava. Contar con sal pura sin yodo para quesería asegura una difusión osmótica limpia: extrae la última película de lactosuero libre durante el prensado y frena las bacterias contaminantes sin bloquear la proteólisis lenta que da al Cotija su perfil intenso y salino.",
+      "queryES": "sal sin yodo para hacer queso",
+      "queryUS": "non iodized cheese salt"
+    }
+  ],
+  "sections": [
+    {
+      "id": "perfil-tecnico-del-queso-cotija",
+      "heading": "Qué define técnicamente a un Cotija añejo auténtico",
+      "level": 2,
+      "paragraphs": [
+        "El Cotija es un queso mexicano de pasta prensada no cocida o semicocida, seco, firme y desmoronable, con un contenido de sal superior al estándar europeo (entre 2,8 % y 3,5 % sobre cuajada) que le permitía conservarse durante meses en climas cálidos sin refrigeración industrial.",
+        "Su textura característica —que se desgrana en trozos secos sin fundir fácilmente— se consigue combinando un corte muy fino del coágulo, un ligero calentamiento en suero, un desuerado profundo antes de salar y una maduración prolongada donde la humedad baja por debajo del 36 %."
+      ]
+    },
+    {
+      "id": "proceso-paso-a-paso-elaboracion",
+      "heading": "Elaboración paso a paso: de la leche al prensado",
+      "level": 2,
+      "paragraphs": [
+        "Para procesar 15 litros de leche entera fresca de vaca (obteniendo una pieza de 1,4 a 1,5 kg tras la curación), sigue esta secuencia técnica:"
+      ],
+      "bullets": [
+        "Atemperado y fermentos: calienta a 32 °C, añade 2 ml de cloruro cálcico (si usas leche pasteurizada) y un cultivo mixto mesófilo-termófilo (por ejemplo MA 4001); reposa 40 minutos.",
+        "Coagulación y corte: añade el cuajo líquido diluido, deja reposar 40 minutos hasta corte limpio y corta en cubos muy pequeños de 5 a 6 mm (tamaño grano de maíz).",
+        "Agitación y cocción suave: remueve suavemente 15 minutos y sube la temperatura a razón de 1 °C cada 3 minutos hasta alcanzar 40 °C; mantén otros 20 minutos hasta que el grano suene firme al apretar.",
+        "Desuerado y salado en masa: retira el suero por completo, desmenuza la cuajada tibia y mezcla de forma uniforme 45 g de sal sin yodo (unos 30 g por kilo de grano húmedo).",
+        "Prensado progresivo: encesta en molde forrado con tela de quesería; prensa 30 min a 5 kg, voltea, sube a 12 kg durante 2 horas, voltea y mantén 20-25 kg durante 18 a 24 horas."
+      ]
+    },
+    {
+      "id": "parametros-de-maduracion-y-oreo",
+      "heading": "Curado y control de merma durante 3 a 6 meses",
+      "level": 2,
+      "paragraphs": [
+        "Una vez fuera de prensa, el bloque debe secarse en cava ventilada girándolo cada dos días durante el primer mes para evitar humedad estancada en la cara inferior."
+      ],
+      "table": {
+        "caption": "Parámetros de control para maduración de queso estilo Cotija",
+        "headers": [
+          "Etapa",
+          "Temperatura",
+          "Humedad relativa",
+          "Objetivo técnico"
+        ],
+        "rows": [
+          [
+            "Oreo inicial (5 días)",
+            "15 °C - 17 °C",
+            "65 % - 70 %",
+            "Formar corteza seca sin grietas superficiales"
+          ],
+          [
+            "Maduración media (1-3 meses)",
+            "12 °C - 14 °C",
+            "75 % - 80 %",
+            "Pérdida gradual de agua y lipólisis limpia"
+          ],
+          [
+            "Añejamiento largo (4-6 meses)",
+            "11 °C - 13 °C",
+            "72 % - 78 %",
+            "Textura quebradiza y cristales aromáticos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-se-agrieta-o-queda-gomoso",
+      "heading": "Errores frecuentes: corteza agrietada o pasta gomosa",
+      "level": 2,
+      "paragraphs": [
+        "Si el grano se sala cuando aún retiene demasiado suero o se aplica la presión máxima desde el primer minuto, el exterior se sella pero queda humedad atrapada en el centro, generando grietas internas y sabores picantes indeseados. Sube la presión siempre de menor a mayor y respeta el tiempo de escurrido previo al salado.",
+        "Por el contrario, si la pasta sale elástica y gomosa en lugar de desmoronarse, faltó acidez antes de salar o el corte fue demasiado grande (superior a 1 cm), impidiendo que el grano soltara el lactosuero necesario."
+      ],
+      "callout": {
+        "label": "Conservación de la corteza",
+        "text": "Si aparece moho superficial verde o blanco durante el segundo mes, cepíllalo en seco y frota ligeramente la corteza con aceite de oliva neutro o manteca para protegerla sin sellar del todo la transpiración."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede hacer queso Cotija con leche pasteurizada de supermercado?",
+      "answer": "Sí, siempre que sea leche fresca pasteurizada entera (nunca UHT) y añadas cloruro cálcico antes del cuajo, además de un fermento láctico mesófilo-termófilo para reponer la flora aromática que la pasteurización elimina."
+    },
+    {
+      "question": "¿Por qué el Cotija no se derrite al calentarlo?",
+      "answer": "Por su combinación de bajo contenido de humedad tras meses de maduración, alta concentración de sal y una red proteica muy compactada y rica en calcio que no permite el flujo de grasa al aplicar calor."
+    },
+    {
+      "question": "¿Cuánto peso pierde el queso Cotija durante la maduración?",
+      "answer": "Es habitual una merma de entre el 18 % y el 25 % respecto al peso recién salido de prensa al cabo de 4 meses de curación, concentrando su sabor salino y láctico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-prensas-para-queso-artesanal",
+    "mejores-moldes-para-hacer-queso",
+    "molde-queso-manchego-pleita-con-tapa",
+    "prensa-queso-acero-inoxidable-vevor-analisis",
+    "mejores-telas-de-queseria-gasas-muselina"
+  ]
+}

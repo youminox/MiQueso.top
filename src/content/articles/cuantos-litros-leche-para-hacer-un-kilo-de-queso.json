@@ -1,0 +1,209 @@
+{
+  "id": 57,
+  "slug": "cuantos-litros-leche-para-hacer-un-kilo-de-queso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "higiene-limpieza-emprendimiento-quesero",
+  "title": "Cuántos Litros de Leche Se Necesitan para 1 Kilo de Queso",
+  "metaDescription": "Guía práctica paso a paso sobre cuantos litros de leche para un kilo de queso: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo",
+  "primaryKeyword": "cuantos litros de leche para un kilo de queso",
+  "secondaryKeywords": [
+    "cuantos litros de leche para un kilo de queso",
+    "lactodensímetro quevenne",
+    "steinberg systems báscula inox",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"cuantos litros de leche para un kilo de queso\"",
+  "amazonBrandsModels": [
+    "Lactodensímetro Quevenne",
+    "Steinberg Systems Báscula Inox"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "4 L a 14 L por kg de queso",
+    "phTarget": "6.6 - 6.7 leche fresca",
+    "agingTemp": "Merma adicional 10 % - 20 %",
+    "milkType": "Vaca (10 L), Cabra (8-9 L), Oveja (5-6 L)",
+    "pressForce": "A más prensado, menos rendimiento"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 990,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer 1 kilo de queso se necesitan de media entre 8 y 10 litros de leche de vaca para quesos semicurados, unos 5 a 6 litros si es leche de oveja (muy rica en sólidos) y entre 8 y 9 litros de leche de cabra. En quesos frescos con alta humedad bastan 4 a 5 litros, mientras que un añejo muy duro de vaca como el Parmesano requiere entre 13 y 15 litros por kilo.",
+  "products": [
+    {
+      "name": "Lactodensímetro Quevenne",
+      "badge": "Control de sólidos",
+      "bestFor": "Verificar la densidad real de la leche cruda o fresca y detectar aguado antes de cuajar",
+      "priceRange": "15 € - 24 €",
+      "keySpecs": [
+        "Escala Quevenne graduada de 1,020 a 1,040 g/ml calibrada a 15 °C",
+        "Incluye termómetro integrado o tabla de corrección térmica",
+        "Vidrio borosilicato para uso con probeta de 250 ml"
+      ],
+      "pros": [
+        "Detecta al instante leche aguada o baja en extracto seco",
+        "No necesita baterías ni reactivos químicos",
+        "Permite comparar lotes estacionales de ganadería"
+      ],
+      "cons": [
+        "Requiere corregir lectura si la leche no está a 15 °C",
+        "Frágil ante golpes si no se guarda en tubo protector"
+      ],
+      "analysis": "Cuando el rendimiento de tu cuba baja de repente de 11 % a 9 %, el primer sospechoso es la composición de la leche. El lactodensímetro Quevenne mide la densidad específica de la leche entera (normalmente entre 1,028 y 1,033 g/ml en vaca y hasta 1,038 en oveja). Aunque no sustituye a un analizador de grasa y proteína, permite descartar leche adulterada con agua y controlar la variación estacional entre primavera y otoño.",
+      "queryES": "Lactodensímetro Quevenne leche",
+      "queryUS": "Quevenne Milk Lactometer Hydrometer"
+    },
+    {
+      "name": "Steinberg Systems Báscula Inox",
+      "badge": "Control de merma",
+      "bestFor": "Pesar cuajada fresca, salazón al 1,5 % y pérdida de peso semanal en cava",
+      "priceRange": "45 € - 75 €",
+      "keySpecs": [
+        "Plataforma de acero inoxidable lavable con precisión de 1 g a 2 g",
+        "Capacidad habitual de 15 kg a 30 kg para moldes y quesos enteros",
+        "Función tara y pantalla retroiluminada resistente a salpicaduras"
+      ],
+      "pros": [
+        "Calcula el rendimiento exacto en porcentaje tras el desmolde",
+        "Permite controlar la merma semanal durante la maduración",
+        "Superficie higiénica resistente a salmuera y suero"
+      ],
+      "cons": [
+        "Necesita toma de corriente o recarga periódica",
+        "Ocupa más espacio que una báscula de bolsillo"
+      ],
+      "analysis": "Medir el rendimiento quesero a ojo lleva a errores de rentabilidad enormes. Con una báscula de plataforma inoxidable Steinberg Systems puedes pesar la leche inicial, el queso recién salido de prensa (rendimiento en verde) y cada pieza a los 30 y 90 días de maduración. Registrar esos tres datos revela al instante si estás perdiendo finos en el corte o evaporando demasiada agua en la cava.",
+      "queryES": "Steinberg Systems báscula plataforma acero inoxidable",
+      "queryUS": "Steinberg Systems Stainless Steel Digital Scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "factores-determinan-rendimiento",
+      "heading": "Por qué cambia tanto el rendimiento: especie, sólidos y humedad",
+      "level": 2,
+      "paragraphs": [
+        "La leche está compuesta aproximadamente por un 87 % de agua en vaca (y alrededor de un 81 % en oveja). Al hacer queso, prácticamente toda la caseína y la mayor parte de la grasa quedan atrapadas en la matriz sólida junto con una fracción controlada de agua (suero), mientras que la lactosa, las proteínas séricas y el agua restante se evacuan en el lactosuero.",
+        "Por eso dos factores mandan sobre cuántos litros necesitas para 1 kilo de queso: el contenido de caseína y grasa de la leche de origen, y cuánta agua decides retener mediante el tamaño de corte de la cuajada, la temperatura de cocción y la fuerza de prensado."
+      ]
+    },
+    {
+      "id": "tabla-litros-por-kilo",
+      "heading": "Tabla de litros necesarios por cada kilo de queso terminado",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla recoge los rangos reales observados en quesería artesanal tanto en rendimiento en fresco (al salir de prensa) como tras la merma de maduración."
+      ],
+      "table": {
+        "caption": "Litros de leche necesarios para obtener 1 kg de queso según variedad y especie",
+        "headers": [
+          "Tipo de queso",
+          "Leche de Vaca",
+          "Leche de Cabra",
+          "Leche de Oveja",
+          "Rendimiento (%)"
+        ],
+        "rows": [
+          [
+            "Queso fresco (Burgos / Blanco)",
+            "4,5 - 5,5 L",
+            "4,2 - 5,0 L",
+            "3,2 - 3,8 L",
+            "18 % - 28 %"
+          ],
+          [
+            "Pasta blanda (Camembert / Brie)",
+            "7,5 - 8,5 L",
+            "7,0 - 8,0 L",
+            "4,8 - 5,5 L",
+            "12 % - 20 %"
+          ],
+          [
+            "Mozzarella / Pasta hilada",
+            "8,5 - 9,5 L",
+            "8,0 - 9,0 L",
+            "5,2 - 6,0 L",
+            "10,5 % - 18 %"
+          ],
+          [
+            "Semicurado prensado (Gouda, Tierno)",
+            "9,5 - 10,5 L",
+            "8,5 - 9,5 L",
+            "5,5 - 6,2 L",
+            "9,5 % - 17 %"
+          ],
+          [
+            "Curado 6+ meses (Manchego, Cheddar)",
+            "10,5 - 12,0 L",
+            "9,5 - 11,0 L",
+            "6,0 - 6,8 L",
+            "8,5 % - 15 %"
+          ],
+          [
+            "Muy duro añejo (Parmesano 24m)",
+            "13,5 - 15,0 L",
+            "No aplica",
+            "7,5 - 8,5 L",
+            "6,5 % - 12 %"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "impacto-de-la-merma-en-cava",
+      "heading": "Rendimiento en verde vs. peso final tras la maduración",
+      "level": 2,
+      "paragraphs": [
+        "Al calcular cuántos litros necesitas, nunca confundas el peso recién desmoldado con el peso listo para la venta. Un queso semiduro prensado de 1,15 kg recién salido de prensa (obtenido con 10 litros de leche de vaca) perderá entre un 12 % y un 18 % de humedad durante 60 a 90 días en cava, quedando exactamente en 950 g - 1.000 g finales.",
+        "Además, la época del año modifica drásticamente la cuenta: en primavera, con pasto tierno y alta producción láctea, las vacas producen leche más diluida (menos grasa y proteína), por lo que puedes necesitar 11 litros donde en noviembre bastaban 9,5 litros."
+      ],
+      "callout": {
+        "label": "Aprovechamiento del lactosuero",
+        "text": "De los 9 litros de suero sobrantes al hacer 1 kg de queso de vaca o cabra todavía puedes recuperar entre 300 y 450 g de requesón (ricotta) calentando el suero dulce a 90 °C con un toque ácido."
+      }
+    },
+    {
+      "id": "como-no-perder-rendimiento-en-cuba",
+      "heading": "Errores en la cuba que te hacen gastar más leche de la necesaria",
+      "level": 2,
+      "paragraphs": [
+        "Si obtienes sistemáticamente menos queso de lo esperado para tu leche, revisa estos cuatro puntos técnicos:"
+      ],
+      "bullets": [
+        "Corte prematuro de la cuajada: cortar antes de lograr fractura limpia rompe el gel débil y libera finos de caseína y grasa al suero (suero blanco lechoso en lugar de amarillo verdoso translúcido).",
+        "Falta de calcio en leche pasteurizada: sin cloruro cálcico (0,2 g/L), la red proteica queda laxa y pierde sólidos al agitar.",
+        "Agitación violenta en los primeros 5 minutos tras el corte, cuando el grano aún es frágil.",
+        "Uso de leche homogeneizada comercial en quesos prensados: los glóbulos de grasa rotos a veces escapan o retienen agua excesiva de forma irregular."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué la leche de oveja rinde casi el doble que la de vaca?",
+      "answer": "La leche de oveja contiene alrededor de un 7 % - 8 % de grasa y un 5,5 % - 6 % de proteína (frente al 3,7 % de grasa y 3,2 % de proteína en vaca), lo que aporta casi el doble de sólidos coagulables por litro."
+    },
+    {
+      "question": "¿Se puede hacer queso con leche desnatada y cuántos litros requiere?",
+      "answer": "Sí, aunque el queso quedará muy seco y gomoso. Al eliminar la grasa, el rendimiento cae aproximadamente un 30 % - 35 %, necesitando entre 13 y 15 litros de leche desnatada de vaca para 1 kg de queso semiduro."
+    },
+    {
+      "question": "¿La leche UHT da menos rendimiento?",
+      "answer": "Con cuajo enzimático ni siquiera forma un coágulo válido; en coagulación ácida con limón sí precipita junto a parte de la albúmina, dando un rendimiento alto en queso fresco blando pero sin capacidad de prensado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria",
+    "desinfectante-star-san-five-star-queseria",
+    "limpiador-alcalino-pbw-five-star-piedra-leche",
+    "formula-van-slyke-rendimiento-quesero-explicada",
+    "mejores-cortadores-de-alambre-y-liras-para-queso"
+  ]
+}

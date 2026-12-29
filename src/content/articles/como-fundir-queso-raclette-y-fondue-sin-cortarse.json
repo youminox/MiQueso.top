@@ -1,0 +1,203 @@
+{
+  "id": 168,
+  "slug": "como-fundir-queso-raclette-y-fondue-sin-cortarse",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "corte-cuchillos-servicio-queso",
+  "title": "Ciencia del Fundido: Por Qué Unos Quesos Se Cortan y Otros No",
+  "metaDescription": "Guía práctica paso a paso sobre como fundir queso raclette fondue: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado",
+  "primaryKeyword": "como fundir queso raclette fondue",
+  "secondaryKeywords": [
+    "como fundir queso raclette fondue",
+    "boska milano rebanador",
+    "microplane master series",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como fundir queso raclette fondue\"",
+  "amazonBrandsModels": [
+    "Boska Milano Rebanador",
+    "Microplane Master Series"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Punto de fusión grasa: 32 °C - 38 °C",
+    "phTarget": "5.2 - 5.5 (óptimo para fundido liso)",
+    "agingTemp": "Servicio fundido 55 °C - 68 °C",
+    "milkType": "Vaca u oveja (pastas semiduras)",
+    "pressForce": "Prensado medio (Raclette, Gruyère, Comté)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-20",
+  "publishedAt": "2027-02-20",
+  "updatedAt": "2027-02-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un queso se funde sin cortarse cuando mantiene intacta la emulsión entre grasa, agua y caseína hidratada; se corta y suelta aceite si supera los 70 °C - 75 °C, si tiene un pH muy bajo (<4,9) o si está demasiado curado y deshidratado. Para una fondue o raclette sedosa, elige pastas semiduras con pH 5,2 - 5,5 (Gruyère, Emmental, Raclette), ralla fino y funde a fuego suave añadiendo vino blanco ácido y almidón.",
+  "products": [
+    {
+      "name": "Boska Milano Rebanador",
+      "badge": "Corte para raclette",
+      "bestFor": "Sacar lonchas finas y uniformes de queso Raclette, Gouda o Emmental para fundido rápido",
+      "priceRange": "18 € - 26 €",
+      "keySpecs": [
+        "Hoja de acero inoxidable afilada para quesos semiduros",
+        "Diseño ergonómico tipo cepillo de queso holandés (cheese plane)",
+        "Apto para lavavajillas"
+      ],
+      "pros": [
+        "Garantiza un grosor homogéneo para que todas las paletas fundan a la vez",
+        "Evita bloques gruesos que se queman por arriba antes de fundir dentro",
+        "Muy rápido para preparar bandejas de raclette para grupos"
+      ],
+      "cons": [
+        "No sirve para quesos blandos cremosos ni muy añejos quebradizos",
+        "Requiere pasar con ángulo constante sobre la cuña"
+      ],
+      "analysis": "En una raclette, cortar lonchas desiguales con cuchillo provoca que las finas se resequen y suelten grasa mientras las gruesas quedan frías en el centro. El rebanador Boska Milano Rebanador saca láminas continuas de unos 2 a 3 milímetros de espesor que reciben el calor infrarrojo de la resistencia de manera uniforme, fundiéndose en crema brillante en apenas dos minutos sin llegar a hervir.",
+      "queryES": "Boska Milano Rebanador Queso",
+      "queryUS": "Boska Milano Cheese Slicer"
+    },
+    {
+      "name": "Microplane Master Series",
+      "badge": "Rallado para fondue",
+      "bestFor": "Rallar Gruyère, Comté y Emmental en hebras finas que se integran al instante en el caquelon",
+      "priceRange": "35 € - 48 €",
+      "keySpecs": [
+        "Cuchillas fotograbadas que cortan sin apelmazar la grasa",
+        "Bastidor rígido de acero con apoyo antideslizante",
+        "Mango de nogal americano"
+      ],
+      "pros": [
+        "Multiplica la superficie de contacto para fundir a menor temperatura",
+        "Evita grumos gomosos en el fondo de la olla de fondue",
+        "Ideal también para añadir un toque de queso añejo al final"
+      ],
+      "cons": [
+        "Lavar a mano sin lavavajillas",
+        "En quesos muy tiernos conviene usar versión gruesa (Coarse)"
+      ],
+      "analysis": "Echar dados grandes de queso en una fondue obliga a subir el fuego o esperar demasiado tiempo mientras la parte exterior ya se está separando. Rallar el queso previamente con una Microplane Master Series (preferiblemente hoja gruesa o media) permite que cada hebra se disuelva de forma casi instantánea al tocar el vino caliente a 65 °C, logrando una textura aterciopelada con el mínimo estrés térmico.",
+      "queryES": "Microplane Master Series Rallador",
+      "queryUS": "Microplane Master Series Cheese Grater"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-corta-un-queso-al-calentar",
+      "heading": "La física del fundido: caseína, calcio y temperatura límite",
+      "level": 2,
+      "paragraphs": [
+        "Un queso semiduro es una esponja microscópica de proteínas (caseína) que retiene agua y glóbulos de grasa en su interior. Al calentar entre 32 °C y 40 °C, la grasa sólida se vuelve líquida. Entre 55 °C y 65 °C, los enlaces proteicos se relajan y el queso fluye como crema continua.",
+        "Si superas los 72 °C - 75 °C, las proteínas se contraen bruscamente, expulsan el agua y dejan escapar el aceite amarillo a la superficie: el queso se ha cortado formando hebras gomosas y un charco de grasa."
+      ]
+    },
+    {
+      "id": "que-quesos-funden-mejor-tabla-tecnica",
+      "heading": "Qué quesos funden como seda y cuáles se deshacen o no funden",
+      "level": 2,
+      "paragraphs": [
+        "El comportamiento al calor depende del método de coagulación y del nivel de calcio unido a la caseína:"
+      ],
+      "table": {
+        "caption": "Comportamiento térmico de distintos quesos al fundir",
+        "headers": [
+          "Estilo de queso",
+          "pH habitual",
+          "Comportamiento al calor",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "Raclette, Gruyère, Comté, Fontina",
+            "5,2 - 5,5",
+            "Fundido liso, cremoso y elástico",
+            "Raclette y fondue clásica"
+          ],
+          [
+            "Mozzarella y Provolone joven",
+            "5,1 - 5,3",
+            "Hila largo y elástico",
+            "Pizzas y gratinados"
+          ],
+          [
+            "Cheddar curado o Gouda añejo",
+            "5,0 - 5,2",
+            "Tiende a soltar grasa si pasa 68 °C",
+            "Mezclar con base joven o almidón"
+          ],
+          [
+            "Halloumi, Panela, Queso Fresco",
+            "6,2 - 6,5 (o ácido)",
+            "No funde (mantiene forma)",
+            "Plancha y sartén directa"
+          ],
+          [
+            "Parmigiano Reggiano 24m+",
+            "5,3 - 5,4 (muy seco)",
+            "Granuloso si va solo",
+            "Emulsión con agua de pasta o crema"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "secreto-quimico-de-la-fondue-suiza",
+      "heading": "El truco químico de la fondue suiza: vino blanco + maicena",
+      "level": 2,
+      "paragraphs": [
+        "La receta tradicional suiza (mitad Gruyère, mitad Vacherin Fribourgeois o Emmental) no usa vino blanco seco solo por sabor: el ácido tartárico y málico del vino actúa como agente quelante suave que secuestra parte del calcio de la caseína, ayudando a que las proteínas se hidraten y fluyan sin formar grumos.",
+        "Por su parte, mezclar el queso rallado con 1 cucharada de maicena (almidón de maíz) por cada 400 g de queso crea una red de almidón gelatinizado que atrapa el agua libre y estabiliza la emulsión."
+      ],
+      "callout": {
+        "label": "Si se corta en el caquelon",
+        "text": "Retira la olla del fuego, añade 1 cucharada de zumo de limón disuelto con media cucharadita de maicena y bate enérgicamente en círculos suaves: la acidez extra y el almidón suelen recuperar la emulsión en 30 segundos."
+      }
+    },
+    {
+      "id": "reglas-para-raclette-perfecta",
+      "heading": "Cómo evitar que el queso de raclette suelte aceite en la paleta",
+      "level": 2,
+      "paragraphs": [
+        "El queso Raclette joven o semicurado (2 a 4 meses) tiene el equilibrio exacto de humedad y proteólisis para fundir suave. Sigue estas tres pautas:"
+      ],
+      "bullets": [
+        "Saca el queso de la nevera 30 minutos antes y córtalo en lonchas uniformes de 3-4 mm.",
+        "No llenes la paleta hasta tocar la resistencia superior; deja 1,5 cm de espacio.",
+        "Retira la paleta en cuanto burbujee suavemente en los bordes; dejarla 2 minutos extra separa la grasa."
+      ]
+    },
+    {
+      "id": "alternativa-moderna-citrato-sodico",
+      "heading": "Sales fundentes (citrato sódico) para fundir quesos añejos imposibles",
+      "level": 2,
+      "paragraphs": [
+        "Si quieres hacer una salsa de queso ultra sedosa con Cheddar muy curado o Parmesano sin que se corte ni al enfriarse, la cocina moderna emplea citrato sódico alimentario (al 2 % - 3 % del peso del queso disuelto en agua o cerveza). El citrato reemplaza los puentes de calcio entre caseínas por iones sodio solubles, logrando una emulsión impecable incluso en quesos de 24 meses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué el queso fresco o el halloumi no se derriten en la sartén?",
+      "answer": "En los quesos frescos ácidos (tipo Burgos ácido o paneer) las proteínas precipitaron en su punto isoeléctrico formando agregados cerrados irreversibles; en el halloumi, la cocción alta previa en suero contrae la red proteica impidiendo que fluya."
+    },
+    {
+      "question": "¿Puedo congelar queso rallado para fondue?",
+      "answer": "Sí, aunque al descongelarse la cristalización del agua puede dejar la pasta algo más quebradiza; mezclarlo con maicena y fundir a fuego muy bajo compensa bien esa pérdida."
+    },
+    {
+      "question": "¿Se quita la corteza del queso Raclette antes de fundir?",
+      "answer": "La corteza natural lavada del Raclette auténtico es comestible y aporta mucho aroma al tostarse ligeramente, aunque si es muy gruesa o encerada conviene retirarla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuchillos-para-queso-profesionales",
+    "mejores-cortadores-de-alambre-y-liras-para-queso",
+    "set-cuchillos-queso-boska-monaco-plus",
+    "como-cortar-cada-tipo-de-queso-sin-desmoronar",
+    "mejores-moldes-para-hacer-queso"
+  ]
+}

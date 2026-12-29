@@ -1,0 +1,225 @@
+{
+  "id": 27,
+  "slug": "inkbird-itc-308-wifi-termostato-cava-quesos",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "maduracion-cavas-conservacion",
+  "title": "Inkbird ITC-308 WiFi: Termostato para Cava de Quesos",
+  "metaDescription": "Análisis real de Inkbird ITC-308 WiFi para quesería artesanal: especificaciones técnicas, pros y contras y comparativa frente a Inkbird ITC-308 Estándar en",
+  "primaryKeyword": "inkbird itc 308 wifi cava quesos",
+  "secondaryKeywords": [
+    "inkbird itc-308 wifi",
+    "inkbird itc-308 estándar",
+    "inkbird itc-608t",
+    "amazon espana",
+    "queseria artesanal"
+  ],
+  "searchIntentSummary": "Página transaccional (single-product) optimizada para \"inkbird itc 308 wifi cava quesos\" con modelos reales de Amazon",
+  "amazonBrandsModels": [
+    "Inkbird ITC-308 WiFi",
+    "Inkbird ITC-308 Estándar",
+    "Inkbird ITC-608T"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Inkbird ITC-308 WiFi es el controlador de temperatura más práctico para transformar una vinoteca o nevera doméstica en una cava de maduración de quesos entre 8 °C y 14 °C. Permite programar histéresis, retardo de compresor para proteger el motor del frigorífico y recibir alertas en el móvil si falla la puerta o sube la temperatura, superando en comodidad al ITC-308 estándar sin conectividad y siendo más compacto que el ITC-608T.",
+  "comparisonTable": {
+    "caption": "Comparativa de termostatos Inkbird para cavas de maduración de quesos",
+    "headers": [
+      "Modelo",
+      "Conectividad",
+      "Salidas y carga",
+      "Funciones clave",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Inkbird ITC-308 WiFi",
+        "WiFi 2.4 GHz + App",
+        "Frío + Calor (2.200 W)",
+        "Alarmas push, gráficas y retardo compresor",
+        "42 € - 52 €"
+      ],
+      [
+        "Inkbird ITC-308 Estándar",
+        "Sin WiFi (local)",
+        "Frío + Calor (2.200 W)",
+        "Doble relé y retardo compresor",
+        "32 € - 40 €"
+      ],
+      [
+        "Inkbird ITC-608T",
+        "Sin WiFi (local)",
+        "Temp + Humedad (1.800 W)",
+        "Control dual Tª y HR% en un equipo",
+        "65 € - 80 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Inkbird ITC-308 WiFi",
+      "badge": "Más completo",
+      "bestFor": "Controlar temperatura de cava casera con historial y alarmas en el móvil",
+      "capacitySpec": "Carga máx. 10 A / 2.200 W (230 V)",
+      "materialSpec": "Sonda inox NTC impermeable 2 m",
+      "priceRange": "42 € - 52 €",
+      "keySpecs": [
+        "Doble enchufe automático: refrigeración (Cooling) y calefacción (Heating)",
+        "Rango de control de -40 °C a 100 °C con resolución de 0,1 °C",
+        "Retardo de arranque del compresor configurable de 1 a 10 minutos"
+      ],
+      "pros": [
+        "Historial gráfico y avisos instantáneos en la app si sube la temperatura",
+        "Plug-and-play sin cableado eléctrico",
+        "Calibración manual de la sonda desde el teléfono"
+      ],
+      "cons": [
+        "Solo funciona en redes WiFi de 2.4 GHz (no 5 GHz)",
+        "No controla humedad relativa por sí solo (requiere IHC-200 aparte)"
+      ],
+      "analysis": "En una cava de maduración casera hecha con un frigorífico de segunda mano, el termostato de fábrica está diseñado para enfriar a 3 °C o 4 °C, lo que congela o frena en exceso la actividad enzimática y fúngica de quesos como Camembert, Gouda o Manchego. El Inkbird ITC-308 WiFi intercepta la alimentación de la nevera y mantiene la cámara estable entre 10 °C y 13 °C con una histéresis ajustable de 0,5 °C a 1 °C. Su gran ventaja frente a los termostatos analógicos es el retardo de compresor (PT), imprescindible para no quemar el motor del frigorífico con arranques continuos, junto con el registro continuo en la aplicación móvil. Si una puerta queda mal cerrada o el compresor falla en pleno agosto, recibes una alerta antes de que se arruine un lote madurado durante meses. Además, la segunda toma permite conectar una pequeña manta térmica si la cava está en un garaje invernal por debajo de 6 °C.",
+      "queryES": "Inkbird ITC-308 WiFi",
+      "queryUS": "Inkbird ITC-308 WiFi Temperature Controller"
+    },
+    {
+      "name": "Inkbird ITC-308 Estándar",
+      "badge": "Opción económica",
+      "bestFor": "Cavas en casa con revisión visual diaria sin necesidad de app",
+      "capacitySpec": "Carga máx. 10 A / 2.200 W",
+      "materialSpec": "Sonda NTC estándar 2 m",
+      "priceRange": "32 € - 40 €",
+      "keySpecs": [
+        "Misma precisión de 0,1 °C y doble relé frío/calor",
+        "Alarma sonora local por alta/baja temperatura o fallo de sonda",
+        "Botones físicos frontales sin emparejamiento de red"
+      ],
+      "pros": [
+        "Más barato y cero dependencia de cobertura WiFi en sótanos",
+        "Configuración directa en 60 segundos",
+        "Fiabilidad contrastada sin actualizaciones de app"
+      ],
+      "cons": [
+        "Sin historial de temperatura ni alertas remotas",
+        "Si está en un trastero lejano no oirás el pitido de alarma"
+      ],
+      "analysis": "El Inkbird ITC-308 estándar comparte exactamente la misma lógica de relés, precisión térmica y protección de compresor que su hermano WiFi, pero prescinde de la conectividad inalámbrica. En la práctica, resulta la alternativa más sensata cuando la cava de quesos se instala en un sótano rural o un trastero sin señal de router, o cuando volteas tus quesos a diario dentro de casa y miras la pantalla LED al pasar. Su electrónica es igual de robusta, incorpora alarma acústica integrada si la sonda se suelta o la temperatura se desvía del umbral marcado, y te ahorra unos 10 euros que puedes destinar a un higrómetro o a esterillas de drenaje.",
+      "queryES": "Inkbird ITC-308 Termostato",
+      "queryUS": "Inkbird ITC-308 Digital Temperature Controller"
+    },
+    {
+      "name": "Inkbird ITC-608T",
+      "badge": "Temperatura + Humedad",
+      "bestFor": "Unificar temperatura y humidificador en un solo aparato con sonda dual",
+      "capacitySpec": "Carga máx. 15 A / 1.800 W",
+      "materialSpec": "Carcasa con sonda intercambiable",
+      "priceRange": "65 € - 80 €",
+      "keySpecs": [
+        "Control simultáneo de temperatura y humedad relativa (con sonda dual)",
+        "Hasta 12 periodos programables de tiempo y temperatura",
+        "Doble salida configurable según el modo elegido"
+      ],
+      "pros": [
+        "Permite gestionar ciclos de secado inicial y maduración prolongada",
+        "Sondas reemplazables mediante conector roscado",
+        "Ahorra espacio frente a instalar dos controladores"
+      ],
+      "cons": [
+        "No tiene WiFi y la programación por menú es más densa",
+        "En modo dual solo dedica una toma a temperatura y otra a humedad"
+      ],
+      "analysis": "El Inkbird ITC-608T juega en otra categoría: está pensado para quienes quieren gobernar tanto la temperatura como la humedad desde un único chasis, o programar rampas por días para secar cortezas a 15 °C antes de bajar a 11 °C. Sin embargo, para una cava de quesos convencional tiene una limitación importante: al disponer de dos enchufes, si utilizas uno para la nevera (temperatura) y otro para el humidificador ultrasónico (humedad), pierdes la toma de calefacción auxiliar. Por ello, en climas con inviernos fríos sigue siendo más versátil combinar un ITC-308 WiFi para frío/calor con un controlador independiente de humedad tipo IHC-200.",
+      "queryES": "Inkbird ITC-608T",
+      "queryUS": "Inkbird ITC-608T Temperature Humidity Controller"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesitas-termostato-externo",
+      "heading": "Por qué el termostato de una nevera doméstica arruina la maduración",
+      "level": 2,
+      "paragraphs": [
+        "Un frigorífico convencional opera entre 2 °C y 5 °C para frenar el crecimiento microbiano en alimentos perecederos. A esa temperatura, las bacterias lácticas residuales, las enzimas del cuajo y los mohos nobles como Penicillium candidum o Geotrichum candidum quedan prácticamente paralizados, dando lugar a quesos insípidos, quebradizos o con cortezas húmedas que no florecen.",
+        "La maduración de la mayoría de pastas prensadas y cortezas enmohecidas exige entre 10 °C y 13 °C (salvo secados iniciales o maduraciones en frío de pastas muy blandas). El Inkbird ITC-308 WiFi permite fijar exactamente 11,5 °C con un margen de ±0,5 °C sin tener que desmontar ni modificar el circuito interno del frigorífico."
+      ]
+    },
+    {
+      "id": "parametros-recomendados-cava-quesos",
+      "heading": "Ajustes exactos del Inkbird ITC-308 WiFi para una cava de quesos",
+      "level": 2,
+      "paragraphs": [
+        "Configurar correctamente los parámetros internos del ITC-308 WiFi alarga la vida del compresor y evita condensaciones excesivas en el evaporador:"
+      ],
+      "bullets": [
+        "TS (Temperatura objetivo): 11,0 °C a 12,5 °C para semicurados, Gouda, Manchego o Cheddar; 9,0 °C a 10,5 °C para azules.",
+        "CD (Diferencial de refrigeración): 0,8 °C o 1,0 °C para evitar ciclos de encendido cada cinco minutos.",
+        "HD (Diferencial de calefacción): 1,0 °C si conectas cable o esterilla térmica en invierno.",
+        "PT (Retardo del compresor): mínimo 5 minutos (recomendado 7 minutos) para proteger el motor de la nevera.",
+        "AH / AL (Alarmas): +3 °C por encima y -2 °C por debajo de tu objetivo para detectar fallos a tiempo."
+      ],
+      "callout": {
+        "label": "Ubicación de la sonda",
+        "text": "Nunca pegues la sonda metálica a la pared trasera fría ni la dejes colgando en el aire libre junto a la puerta. Sumérgela en un pequeño frasco con agua o fíjala a una botella sellada en la balda central para leer la temperatura térmica real de los quesos, no las ráfagas de aire al abrir."
+      }
+    },
+    {
+      "id": "instalacion-y-gestion-humedad",
+      "heading": "Cómo integrarlo con el control de humedad (80 % - 90 % HR)",
+      "level": 2,
+      "paragraphs": [
+        "El Inkbird ITC-308 WiFi controla únicamente la temperatura. En una nevera doméstica de frío estático o No-Frost, cada vez que arranca el compresor la humedad relativa cae en picado por debajo del 55 %, agrietando las cortezas jóvenes.",
+        "Para resolverlo, puedes introducir los quesos en cajas plásticas alimentarias con tapa entreabierta y esterilla perforada, o bien instalar un humidificador ultrasónico pequeño gobernado por un controlador de humedad Inkbird IHC-200 WiFi independiente. De este modo, ambos equipos trabajan en paralelo y supervisas temperatura y humedad desde la misma aplicación."
+      ]
+    },
+    {
+      "id": "fiabilidad-sonda-y-calibracion",
+      "heading": "Calibración de la sonda NTC y mantenimiento preventivo",
+      "level": 2,
+      "paragraphs": [
+        "De fábrica, la sonda del ITC-308 WiFi suele presentar una precisión dentro de ±0,5 °C, pero conviene contrastarla una vez al año mediante un baño de agua con hielo picado (0,0 °C) o junto a un termómetro patrón de quesería. Si detectas una desviación de 0,4 °C, el parámetro CA de la aplicación permite corregirlo al instante.",
+        "Ten en cuenta que la goma del cable plano de la sonda cabe perfectamente a través del burlete magnético de la puerta sin necesidad de taladrar las paredes del frigorífico, evitando perforar tuberías de gas refrigerante."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: qué controlador Inkbird elegir según tu cava",
+    "paragraphs": [
+      "Si estás montando tu primera cava de maduración en casa con una vinoteca o un frigorífico usado, el Inkbird ITC-308 WiFi es la inversión con mejor retorno técnico. El sobreprecio frente al modelo estándar suele rondar los 10 euros, y a cambio te ofrece gráficas continuas para comprobar si tu nevera sufre picos nocturnos, además de avisos en el móvil si alguien deja la puerta mal cerrada o salta un diferencial eléctrico.",
+      "Solo tiene sentido optar por el ITC-308 estándar si vas a colocar la cava en un sótano o nave agrícola donde no llega la señal WiFi de 2.4 GHz, ya que la versión sin conectividad comparte la misma robustez de relés. Por último, evita comprar termostatos industriales sueltos sin caja ni enchufes si no dominas el cableado eléctrico en ambientes húmedos: el formato premontado de Inkbird reduce riesgos de cortocircuitos dentro de la sala de maduración."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Inkbird ITC-308 WiFi sirve para una vinoteca termoeléctrica (Peltier)?",
+      "answer": "Sí, pero debes ajustar el retardo de compresor (PT) a 1 minuto y vigilar que la vinoteca tenga potencia suficiente para bajar a 11 °C si la habitación supera los 26 °C en verano."
+    },
+    {
+      "question": "¿Qué ocurre si se va la luz? ¿Pierde la configuración?",
+      "answer": "No. El ITC-308 WiFi guarda todos los parámetros de temperatura, diferenciales y retardo en memoria no volátil y reanuda el control automáticamente al volver la corriente."
+    },
+    {
+      "question": "¿Puedo usarlo también para controlar una olla o baño María al hacer queso?",
+      "answer": "Sí, su sonda inoxidable es impermeable y soporta hasta 100 °C. Conectando una resistencia o placa de hasta 2.200 W en la toma Heating puedes mantener agua a 34 °C o 63 °C, aunque la respuesta térmica será más lenta que en la leche directa."
+    },
+    {
+      "question": "¿Es compatible con Alexa o redes WiFi de 5 GHz?",
+      "answer": "Solo se vincula a redes WiFi de 2.4 GHz. Si tu router unifica ambas bandas bajo un mismo nombre, conviene separar temporalmente la banda 2.4 GHz durante el emparejamiento inicial."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladores-temperatura-humedad-cava-quesos",
+    "mejores-envasadoras-al-vacio-para-quesos",
+    "mejores-ceras-alimentarias-para-recubrir-quesos",
+    "como-construir-cava-maduracion-quesos-casera",
+    "apera-instruments-ph60s-medidor-ph-queso"
+  ]
+}

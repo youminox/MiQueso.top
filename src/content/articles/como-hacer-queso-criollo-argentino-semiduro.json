@@ -1,0 +1,212 @@
+{
+  "id": 162,
+  "slug": "como-hacer-queso-criollo-argentino-semiduro",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensas-moldes-queso",
+  "title": "Cómo Hacer Queso Criollo Argentino Semiduro Paso a Paso",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso criollo argentino: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendad",
+  "primaryKeyword": "como hacer queso criollo argentino",
+  "secondaryKeywords": [
+    "como hacer queso criollo argentino",
+    "molde con seguidor 2 kg",
+    "cuajo líquido nievi",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso criollo argentino\"",
+  "amazonBrandsModels": [
+    "Molde con Seguidor 2 kg",
+    "Cuajo Líquido Nievi"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "10 % - 11,5 % (100-115 g/L)",
+    "phTarget": "5.25 - 5.45 tras prensado",
+    "agingTemp": "11 °C - 13 °C (15 a 45 días)",
+    "milkType": "Vaca entera fresca pasteurizada",
+    "pressForce": "8 - 12 kg/kg de cuajada"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso criollo argentino semiduro en casa, coagula leche entera fresca a 35 °C con fermento mesófilo-termófilo suave y cuajo líquido, corta en granos del tamaño de un maíz, realiza una cocción suave hasta 40 °C - 42 °C y prensa progresivamente en molde de 2 kg antes de salar en salmuera al 20 %. Madura entre 20 y 45 días a 12 °C para lograr su pasta elástica y sabor mantecoso.",
+  "products": [
+    {
+      "name": "Molde con Seguidor 2 kg",
+      "badge": "Formato ideal",
+      "bestFor": "Prensar hormas cilíndricas de 1,2 a 2 kg con corteza cerrada y lisa",
+      "priceRange": "24 € - 34 €",
+      "keySpecs": [
+        "Polipropileno alimentario resistente hasta 25 kg de carga",
+        "Disco seguidor plano para prensado uniforme",
+        "Orificios calibrados para drenaje rápido de suero"
+      ],
+      "pros": [
+        "Tamaño clásico para lotes de 12 a 16 litros de leche",
+        "Fácil desmolde y limpieza entre tandas",
+        "Compatible con prensas domésticas o pesas apiladas"
+      ],
+      "cons": [
+        "Conviene usar gasa fina en el primer prensado",
+        "No incluye pesos externos"
+      ],
+      "analysis": "El queso criollo argentino tradicional requiere un prensado moderado pero constante para cerrar la pasta sin deshidratarla en exceso como un sardo duro. Un Molde con Seguidor 2 kg permite trabajar con una horma de altura equilibrada (8-9 cm) a partir de 12 litros de leche, repartiendo el peso de forma homogénea para que el queso corte en rebanadas flexibles y sin grietas.",
+      "queryES": "Molde Queso Duro con Seguidor 2 kg",
+      "queryUS": "Hard Cheese Mold 2 kg Follower"
+    },
+    {
+      "name": "Cuajo Líquido Nievi",
+      "badge": "Coagulación fiable",
+      "bestFor": "Lograr un coágulo firme y elástico a 35 °C en 35-40 minutos",
+      "priceRange": "8 € - 14 €",
+      "keySpecs": [
+        "Cuajo líquido tradicional con dosificador en gotas",
+        "Estable en refrigeración durante meses",
+        "Apto para quesos semiduros de consumo joven o madurado"
+      ],
+      "pros": [
+        "Dosificación exacta para lotes de 5, 10 o 15 litros",
+        "Corte limpio con baja pérdida de finos en el suero",
+        "Perfil neutro que respeta el sabor mantecoso del fermento"
+      ],
+      "cons": [
+        "No coagula leche UHT en brik",
+        "Requiere dilución en agua sin cloro"
+      ],
+      "analysis": "En el queso criollo de campo, la elasticidad de la pasta depende de que el cuajo actúe de manera progresiva sin pasarse de dosis ni dejar notas amargas en la maduración corta. El Cuajo Líquido Nievi ofrece una respuesta predecible en el rango de 34 °C - 36 °C, permitiendo cortar granos definidos que aguantan la agitación y el calentamiento suave a 41 °C sin deshacerse.",
+      "queryES": "Cuajo Líquido Nievi",
+      "queryUS": "Liquid Rennet Cheesemaking"
+    }
+  ],
+  "sections": [
+    {
+      "id": "perfil-tecnico-del-queso-criollo",
+      "heading": "Qué define al queso criollo argentino frente al Gouda o al Pategrás",
+      "level": 2,
+      "paragraphs": [
+        "El queso criollo de campo (hermano cercano del Tybo o del queso de estancia) es un semiduro de humedad media, pasta cerrada o con pocos ojos mecánicos pequeños, textura elástica que funde bien y un sabor lácteo dulce ligeramente mantecoso.",
+        "A diferencia del Gouda, no suele llevar lavado agresivo de cuajada con agua caliente (o solo un ligero lavado opcional del 15 % si la leche viene muy ácida), y frente al Pategrás madura menos tiempo y con corteza más fina y flexible."
+      ]
+    },
+    {
+      "id": "ingredientes-para-12-litros-de-leche",
+      "heading": "Ingredientes y dosificación exacta para 12 litros de leche",
+      "level": 2,
+      "paragraphs": [
+        "Con 12 litros de leche entera fresca pasteurizada obtendrás una horma de aproximadamente 1,25 a 1,35 kg lista para madurar:"
+      ],
+      "bullets": [
+        "12 litros de leche entera fresca pasteurizada (nunca UHT).",
+        "2,5 ml de cloruro cálcico al 33 % diluido en 30 ml de agua sin cloro.",
+        "Cultivo láctico mesófilo aromático (Lactococcus lactis + Leuconostoc) o mezcla mesófilo-termófilo suave.",
+        "Cuajo líquido (aprox. 60-80 gotas o según fuerza del fabricante) diluido en agua mineral.",
+        "Salmuera al 20 % (200 g de sal sin yodo por cada litro de agua hervida y enfriada a 12 °C)."
+      ]
+    },
+    {
+      "id": "paso-a-paso-y-tabla-de-parametros",
+      "heading": "Proceso paso a paso y tabla técnica de elaboración",
+      "level": 2,
+      "paragraphs": [
+        "Calienta la leche a 35 °C, añade el cloruro cálcico y espolvorea el fermento; hidrata 3 minutos, remueve y madura tapado 35 minutos. Añade el cuajo, mezcla 20 segundos y deja coagular 35-40 minutos hasta obtener fractura limpia.",
+        "Corta en cubos de 1 cm, reposa 5 minutos y agita suavemente durante 25-30 minutos mientras subes la temperatura despacio (1 °C cada 3 minutos) hasta 41 °C. Deja asentar el grano 10 minutos, retira el suero, pasa al molde forrado con gasa húmeda y prensa."
+      ],
+      "table": {
+        "caption": "Parámetros técnicos del queso criollo argentino (lote 12 L)",
+        "headers": [
+          "Etapa",
+          "Temperatura",
+          "Tiempo / Carga",
+          "Objetivo"
+        ],
+        "rows": [
+          [
+            "Maduración de leche",
+            "35 °C",
+            "35 min",
+            "Activar flora mesófila aromática"
+          ],
+          [
+            "Coagulación",
+            "35 °C",
+            "35 - 40 min",
+            "Gel firme de corte limpio"
+          ],
+          [
+            "Corte y agitación",
+            "35 °C -> 41 °C",
+            "25 - 30 min",
+            "Grano tamaño maíz elástico"
+          ],
+          [
+            "Prensado 1 (suave)",
+            "20 °C - 22 °C",
+            "30 min con 4 kg",
+            "Evacuar suero sin sellar bordes"
+          ],
+          [
+            "Prensado 2 (final)",
+            "20 °C - 22 °C",
+            "4 - 6 h con 12 - 15 kg",
+            "Cerrar corteza uniforme"
+          ],
+          [
+            "Salmuera al 20 %",
+            "12 °C - 14 °C",
+            "8 - 10 horas",
+            "Salar 1,8 % y formar piel"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "salado-oreo-y-maduracion-en-cava",
+      "heading": "Salado en salmuera, oreo y afinado entre 20 y 45 días",
+      "level": 2,
+      "paragraphs": [
+        "Tras el prensado, deja reposar el queso 2 horas a temperatura fresca para que baje el pH a 5,3 - 5,4 antes de sumergirlo en salmuera fría al 20 % durante unas 8-10 horas (volteando a mitad de tiempo y espolvoreando un poco de sal seca sobre la cara flotante).",
+        "Orea la horma 2 días sobre rejilla a 12 °C - 14 °C hasta que la superficie esté seca al tacto. Luego puedes madurarla con corteza natural cepillada (80 % humedad) o recubrirla con cera roja o amarilla para conservar una pasta más tierna durante 3 a 6 semanas."
+      ],
+      "callout": {
+        "label": "Momento óptimo de consumo",
+        "text": "A los 20-25 días ya ofrece un corte tierno ideal para tostadas y picadas; a los 45 días concentra notas más intensas de manteca y avellana."
+      }
+    },
+    {
+      "id": "errores-tipicos-en-el-queso-criollo",
+      "heading": "Errores comunes que endurecen o agrietan la pasta",
+      "level": 2,
+      "paragraphs": [
+        "Subir la cocción por encima de 45 °C reseca demasiado el grano y acerca el resultado a un queso duro de rallar en lugar de un semiduro tierno. Por otro lado, prensar con exceso de peso desde el primer minuto atrapa suero dentro de la horma y provoca grietas ácidas al cabo de dos semanas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer queso criollo sin prensa mecánica?",
+      "answer": "Sí, usando un molde con seguidor y apilando encima una tabla plana con garrafas de agua (5 litros al principio y 12-15 litros en el segundo prensado)."
+    },
+    {
+      "question": "¿Qué hago si no consigo fermento láctico comercial?",
+      "answer": "Para una versión casera rápida puedes usar 150 ml de suero de leche cultivado o kéfir de leche suave bien activo, aunque los cultivos mesófilos liofilizados garantizan mayor regularidad."
+    },
+    {
+      "question": "¿Se puede comer recién salido de la salmuera?",
+      "answer": "Aunque es seguro, recién salado tiene la sal concentrada en el borde y textura gomosa. Esperar al menos 15-20 días permite que la sal difunda y la proteólisis suavice la pasta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-prensas-para-queso-artesanal",
+    "mejores-moldes-para-hacer-queso",
+    "molde-queso-manchego-pleita-con-tapa",
+    "prensa-queso-acero-inoxidable-vevor-analisis",
+    "mejores-fermentos-lacticos-cultivos-queseria"
+  ]
+}

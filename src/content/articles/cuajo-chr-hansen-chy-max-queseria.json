@@ -1,0 +1,211 @@
+{
+  "id": 24,
+  "slug": "cuajo-chr-hansen-chy-max-queseria",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "cuajos-fermentos-cultivos",
+  "title": "Cuajo Chr. Hansen CHY-MAX: Análisis Técnico y Rendimiento",
+  "metaDescription": "Análisis real de Chr. Hansen CHY-MAX M para quesería artesanal: especificaciones técnicas, pros y contras y comparativa frente a Chr. Hansen Hannilase en A",
+  "primaryKeyword": "cuajo chr hansen chy max",
+  "secondaryKeywords": [
+    "chr. hansen chy-max m",
+    "chr. hansen hannilase",
+    "cuajo líquido nievi",
+    "amazon espana",
+    "queseria artesanal"
+  ],
+  "searchIntentSummary": "Página transaccional (single-product) optimizada para \"cuajo chr hansen chy max\" con modelos reales de Amazon",
+  "amazonBrandsModels": [
+    "Chr. Hansen CHY-MAX M",
+    "Chr. Hansen Hannilase",
+    "Cuajo Líquido Nievi"
+  ],
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "8 min de lectura",
+  "wordCount": 1141,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Chr. Hansen CHY-MAX M es el coagulante técnico más preciso del mercado para quesos semicurados y curados de larga maduración: al ser 100 % quimosina pura obtenida por fermentación (FPC), logra el mayor rendimiento quesero en gramos por litro y elimina el riesgo de sabores amargos tras 6 a 12 meses en cava, además de ser apto para vegetarianos.",
+  "comparisonTable": {
+    "caption": "Chr. Hansen CHY-MAX M frente a Hannilase y Cuajo Líquido Nievi",
+    "headers": [
+      "Coagulante",
+      "Tipo enzimático",
+      "Rendimiento y corte",
+      "Riesgo de amargor (>6 meses)",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Chr. Hansen CHY-MAX M",
+        "Quimosina pura (FPC)",
+        "Máximo rendimiento (corte específico)",
+        "Nulo / Mínimo",
+        "16 € - 28 €"
+      ],
+      [
+        "Chr. Hansen Hannilase",
+        "Microbiano (R. miehei)",
+        "Bueno (algo menos específico)",
+        "Bajo-Medio",
+        "14 € - 24 €"
+      ],
+      [
+        "Cuajo Líquido Nievi",
+        "Animal (quimosina + pepsina)",
+        "Bueno en frescos/semicurados",
+        "Medio en largas guardas",
+        "8 € - 14 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Chr. Hansen CHY-MAX M",
+      "badge": "Producto analizado",
+      "bestFor": "Manchego curado, Cheddar, Gouda añejo y queserías que buscan máximo rendimiento",
+      "priceRange": "16 € - 28 €",
+      "keySpecs": [
+        "Quimosina 100 % pura producida por fermentación controlada",
+        "Alta especificidad sobre el enlace Phe105-Met106 de la kappa-caseína",
+        "Certificación vegetariana, Kosher y Halal habitual"
+      ],
+      "pros": [
+        "Reduce la pérdida de finos de cuajada y grasa en el lactosuero",
+        "Maduraciones de 6 a 18 meses sin notas amargas ni pasta blanda",
+        "Fuerza estandarizada muy constante para método de floculación"
+      ],
+      "cons": [
+        "Alta concentración: exige jeringa graduada de 1 ml en casa",
+        "Inversión inicial mayor que un gotero doméstico básico"
+      ],
+      "analysis": "En tecnología láctea, no todas las enzimas que cortan la leche trabajan con la misma limpieza. Los cuajos microbianos y animales contienen proteasas secundarias que siguen rompiendo proteínas durante meses dentro de la cava, lo que a partir del cuarto o sexto mes puede traducirse en péptidos amargos y texturas pastosas. Chr. Hansen CHY-MAX M resuelve esto aportando quimosina pura de segunda generación: corta exactamente el punto preciso de la kappa-caseína para precipitar el coágulo y luego permanece prácticamente inerte en la maduración. Además, la variante CHY-MAX M mejora el rendimiento real entre un 0,5 % y un 1,5 % respecto a coagulantes microbianos al retener más sólidos en el grano, y es completamente libre de origen animal.",
+      "queryES": "Chr Hansen CHY MAX M Cuajo",
+      "queryUS": "Chr Hansen CHY-MAX M Rennet"
+    },
+    {
+      "name": "Chr. Hansen Hannilase",
+      "badge": "Alternativa microbiana",
+      "bestFor": "Quesos frescos, mozzarella, feta y semicurados vegetarianos",
+      "priceRange": "14 € - 24 €",
+      "keySpecs": [
+        "Coagulante microbiano termolábil (Rhizomucor miehei)",
+        "Apto para dietas vegetarianas sin ingeniería de fermentación FPC",
+        "Buen comportamiento en un amplio rango de pH"
+      ],
+      "pros": [
+        "Algo más económico por mililitro en formatos pequeños",
+        "Excelente en pastas hiladas y quesos de consumo joven",
+        "Fácil disponibilidad en tiendas de quesería"
+      ],
+      "cons": [
+        "Proteólisis ligeramente superior en curaciones largas",
+        "Menor retención de sólidos que CHY-MAX M"
+      ],
+      "analysis": "Hannilase es la alternativa microbiana clásica dentro del propio catálogo de Chr. Hansen. Para quesos frescos, halloumi, feta o semicurados de hasta 2 meses ofrece resultados muy limpios; sin embargo, si te propones curar un Cheddar o un queso de oveja durante más de 6 meses, CHY-MAX M es técnicamente superior.",
+      "queryES": "Chr Hansen Hannilase Cuajo",
+      "queryUS": "Chr Hansen Hannilase Microbial Rennet"
+    },
+    {
+      "name": "Cuajo Líquido Nievi",
+      "badge": "Alternativa doméstica",
+      "bestFor": "Lotes pequeños de 2-4 litros de queso fresco tradicional",
+      "priceRange": "8 € - 14 €",
+      "keySpecs": [
+        "Cuajo animal líquido con cuentagotas integrado",
+        "Concentración doméstica fácil de medir sin jeringa",
+        "Sabor tradicional español en queso tierno"
+      ],
+      "pros": [
+        "Muy barato y cómodo en tandas pequeñas de cocina",
+        "No requiere pipetas ni micropipetas de laboratorio",
+        "Ideal para iniciarse en queso fresco tipo Burgos"
+      ],
+      "cons": [
+        "No es apto para vegetarianos",
+        "Menor estandarización de fuerza IMCU para recetas avanzadas"
+      ],
+      "analysis": "Si solo haces queso fresco de 2 litros cada dos semanas, Nievi es más cómodo por su gotero directo. En cambio, en cuanto pasas a ollas de 10-20 litros y quesos prensados de guarda media o larga, CHY-MAX M amortiza rápido su precio gracias al mayor rendimiento y estabilidad.",
+      "queryES": "Cuajo Liquido Nievi",
+      "queryUS": "Liquid Animal Rennet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ciencia-especificidad-corte-kappa-caseina",
+      "heading": "Por qué la quimosina pura mejora el rendimiento y evita el amargor",
+      "level": 2,
+      "paragraphs": [
+        "Para coagular la leche solo hace falta romper un enlace específico en la superficie de la micela de caseína (entre los aminoácidos Phe105 y Met106). Cuando una enzima es inespecífica, sigue rompiendo otros enlaces internos de la proteína tanto durante la cuba como durante los meses en cava.",
+        "Esa rotura descontrolada libera fragmentos de proteína al suero (bajando los gramos de queso obtenidos) y genera péptidos hidrofóbicos de sabor amargo. CHY-MAX M maximiza la relación entre actividad coagulante y actividad proteolítica inespecífica."
+      ]
+    },
+    {
+      "id": "como-dosificar-chy-max-en-casa-jeringa",
+      "heading": "Cómo dosificar CHY-MAX M en lotes domésticos de 5 a 20 litros",
+      "level": 2,
+      "paragraphs": [
+        "Como CHY-MAX M suele comercializarse en concentraciones de 200 IMCU/ml o superiores (como 1000 IMCU/ml en formatos profesionales), nunca lo midas a ojo con cucharillas:"
+      ],
+      "bullets": [
+        "Compra una jeringa estéril sin aguja de 1 ml graduada en centésimas (0,01 ml) en cualquier farmacia.",
+        "Para concentración 200 IMCU/ml, la dosis típica oscila entre 0,15 ml y 0,25 ml por litro (1,5 - 2,5 ml por cada 10 litros).",
+        "Para concentración 1000 IMCU/ml (Extra/Plus), la dosis baja a apenas 0,03 - 0,05 ml por litro: diluye primero 1 ml en 9 ml de agua mineral y dosifica esa dilución al 10 %."
+      ],
+      "callout": {
+        "label": "Verifica siempre los IMCU de la etiqueta",
+        "text": "Antes de calcular la dosis, mira en la etiqueta del distribuidor si tu frasco de CHY-MAX M es de 200 IMCU/ml o de alta concentración (600-1000 IMCU/ml)."
+      }
+    },
+    {
+      "id": "uso-con-metodo-de-floculacion",
+      "heading": "Sinergia perfecta con el método de floculación",
+      "level": 2,
+      "paragraphs": [
+        "Al tener una fuerza estandarizada y constante en IMCU, CHY-MAX M es el coagulante ideal para trabajar con el método del cuenco giratorio (floculación). Si añades el cuajo a 32 °C y la leche flocula a los 12 minutos exactos, aplicando un multiplicador de 3x cortarás la cuajada a los 36 minutos con una repetibilidad de laboratorio."
+      ]
+    },
+    {
+      "id": "conservacion-frio-y-estabilidad",
+      "heading": "Conservación en frío y vida útil real",
+      "level": 2,
+      "paragraphs": [
+        "Mantén el frasco en refrigeración constante entre 2 °C y 6 °C dentro de su envase opaco original. En estas condiciones, la pérdida de actividad de la quimosina pura es inferior al 5 % anual, superando ampliamente la estabilidad de muchos extractos animales artesanales."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Veredicto: ¿es Chr. Hansen CHY-MAX M para ti?",
+    "paragraphs": [
+      "Si estás cansado de que tus quesos curados desarrollen un regusto amargo al cuarto mes de cava o buscas exprimir cada gramo de rendimiento en lotes de 10 a 20 litros de leche, Chr. Hansen CHY-MAX M es la mejor actualización técnica que puedes hacer en tus insumos.",
+      "Solo asegúrate de comprobar los IMCU exactos del envase que compres y tener a mano una jeringa graduada de 1 ml junto con agua embotellada sin cloro para diluirlo justo antes de verterlo en la olla."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Es Chr. Hansen CHY-MAX M apto para vegetarianos?",
+      "answer": "Sí, al obtenerse por fermentación microbiana controlada (FPC) no procede de estómagos de animales y es aceptado en dietas vegetarianas."
+    },
+    {
+      "question": "¿Sirve CHY-MAX M para hacer queso fresco o mozzarella?",
+      "answer": "Sí, funciona de maravilla en cualquier queso enzimático, aunque donde más marca la diferencia frente a otros cuajos es en pastas prensadas de larga maduración."
+    },
+    {
+      "question": "¿Puedo usarlo con leche cruda de oveja o cabra?",
+      "answer": "Perfectamente. Con leche cruda de oveja suele requerir entre un 15 % y un 20 % menos de dosis que con leche pasteurizada de vaca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuajos-para-hacer-queso",
+    "mejores-fermentos-lacticos-cultivos-queseria",
+    "cuajo-liquido-nievi-analisis-dosis",
+    "metodo-floculacion-multiplicador-corte-cuajada",
+    "mejores-moldes-para-hacer-queso"
+  ]
+}

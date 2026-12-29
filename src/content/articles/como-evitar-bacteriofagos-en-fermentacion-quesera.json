@@ -1,0 +1,190 @@
+{
+  "id": 294,
+  "slug": "como-evitar-bacteriofagos-en-fermentacion-quesera",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuajos-fermentos-cultivos",
+  "title": "Bacteriófagos en Quesería: Por Qué Se Detiene la Acidificación",
+  "metaDescription": "Guía práctica paso a paso sobre bacteriofagos fermentacion queso: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado ",
+  "primaryKeyword": "bacteriofagos fermentacion queso",
+  "secondaryKeywords": [
+    "bacteriofagos fermentacion queso",
+    "star san five star",
+    "danisco choozit ma 4001",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"bacteriofagos fermentacion queso\"",
+  "amazonBrandsModels": [
+    "Star San Five Star",
+    "Danisco Choozit MA 4001"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Riesgo crítico pH > 5,6 a las 6 h",
+    "phTarget": "Caída normal a 5,2 - 5,4 en 5-6 h",
+    "agingTemp": "Inactivación térmica > 85 °C",
+    "milkType": "Cultivos mesófilos y termófilos",
+    "pressForce": "Rotación de cepas cada 2-4 tandas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-24",
+  "publishedAt": "2027-04-24",
+  "updatedAt": "2027-04-24",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los bacteriófagos (fagos) son virus microscópicos inofensivos para el ser humano que infectan y destruyen específicamente a las bacterias lácticas de tus fermentos, deteniendo en seco la caída del pH durante la elaboración. Para evitarlos en casa o en una microquesería debes rotar periódicamente los cultivos (alternando cepas distintas), desinfectar todo el equipo con sanitizante ácido sin aclarado (como Star San), no reutilizar suero de tandas anteriores como fermento madre y mantener la leche cruda o pasteurizada libre de aerosoles de suero.",
+  "products": [
+    {
+      "name": "Star San Five Star",
+      "badge": "Barrera antifagos",
+      "bestFor": "Desinfectar ollas, liras y mesas antes de inocular fermentos lácticos",
+      "priceRange": "22 € - 32 €",
+      "keySpecs": [
+        "Sanitizante ácido sin aclarado (pH < 3,0 en dilución de uso)",
+        "Actúa en 60 segundos sobre acero inoxidable, plástico y vidrio",
+        "Reduce la carga viral y bacteriana ambiental sin dejar cloro"
+      ],
+      "pros": [
+        "No requiere aclarado posterior con agua del grifo",
+        "Ayuda a romper el ciclo de contaminación por aerosoles de suero",
+        "Totalmente seguro para los cultivos inoculados tras escurrir"
+      ],
+      "cons": [
+        "Los fagos más resistentes exigen alternancia periódica con calor (> 85 °C) o desinfectantes oxidantes",
+        "No limpia restos de grasa si no se lavó antes con detergente"
+      ],
+      "analysis": "Cuando un lote sufre un ataque de bacteriófagos, la población viral se multiplica exponencialmente en el lactosuero y queda adherida en microgotas sobre liras, moldes y encimeras. Pulverizar Star San Five Star sobre todos los utensilios limpios justo antes de empezar la siguiente tanda reduce drásticamente el pH superficial por debajo de 3,0, un entorno hostil donde la mayoría de fagos lácticos pierden infectividad antes de entrar en contacto con la leche fresca.",
+      "queryES": "Star San Five Star desinfectante",
+      "queryUS": "Five Star Star San sanitizer"
+    },
+    {
+      "name": "Danisco Choozit MA 4001",
+      "badge": "Cultivo multicepa",
+      "bestFor": "Fermentación robusta gracias a su mezcla de cepas mesófilas y termófilas",
+      "priceRange": "12 € - 20 €",
+      "keySpecs": [
+        "Cultivo liofilizado DVI de inoculación directa sin repicado previo",
+        "Combina Lactococcus lactis subsp. lactis, cremoris, diacetylactis y S. thermophilus",
+        "Alta resistencia frente a fallos parciales de acidificación"
+      ],
+      "pros": [
+        "Si un fago ataca a una cepa, las demás cepas de la mezcla siguen acidificando",
+        "Evita la propagación en serie de cultivos madre vulnerables",
+        "Estabilidad excelente conservado en congelador a -18 °C"
+      ],
+      "cons": [
+        "Conviene alternarlo con otro cultivo de rotación (como Flora Danica o MM 100) si haces queso semanalmente",
+        "Sobre cerrado sensible a humedad si no se sella bien"
+      ],
+      "analysis": "El uso de fermentos comerciales de inoculación directa (DVI) multicepa como Danisco Choozit MA 4001 es la mejor defensa biológica frente a los bacteriófagos en quesería artesanal. Al no depender de una única cepa pura ni de repicar suero de un día para otro, la diversidad bacteriana del sobre actúa como seguro: incluso si un fago específico estuviera presente en el ambiente o en la leche cruda, el resto de cepas del cultivo mantiene la curva de acidificación.",
+      "queryES": "Danisco Choozit MA 4001 cultivo queso",
+      "queryUS": "Danisco Choozit MA 4001 cheese culture"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-son-los-bacteriofagos-y-sintomas",
+      "heading": "Qué es un ataque de bacteriófagos y cómo detectarlo a tiempo",
+      "level": 2,
+      "paragraphs": [
+        "Un bacteriófago es un virus de tamaño nanométrico que no afecta a las personas ni altera directamente la leche, pero secuestra la maquinaria celular de Lactococcus lactis o Streptococcus thermophilus y la hace estallar en cuestión de 30-45 minutos liberando cientos de copias virales nuevas.",
+        "El síntoma inequívoco en la cuba es una parada brusca de la acidificación: tras una primera hora normal, el pH se estanca en 5,9 - 6,2 durante horas, la cuajada no gana firmeza, el hilado de mozzarella o provolone fracasa por completo y, al día siguiente, la pasta prensada desarrolla ojos irregulares o sabores amargos por crecimiento de bacterias oportunistas (coliformes) que ocupan el hueco dejado por los fermentos muertos."
+      ]
+    },
+    {
+      "id": "diferencia-fagos-vs-antibioticos-en-leche",
+      "heading": "Diagnóstico diferencial: ¿son fagos, antibióticos o cloro?",
+      "level": 2,
+      "paragraphs": [
+        "Antes de culpar a los fagos, descarta otras causas frecuentes de parada de fermentación mediante esta tabla diagnóstica:"
+      ],
+      "table": {
+        "caption": "Causas de fallo en la acidificación láctica y cómo distinguirlas",
+        "headers": [
+          "Causa probable",
+          "Comportamiento del pH",
+          "Señal clave",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "Bacteriófagos (virus)",
+            "Arranca bien y se frena de golpe a las 1,5 - 3 h",
+            "Ocurre usando siempre el mismo cultivo",
+            "Cambiar de cepa/cultivo y hervir equipo"
+          ],
+          [
+            "Residuos de antibióticos en leche",
+            "No baja nada desde el minuto 0",
+            "Afecta a todos los cultivos en esa leche",
+            "Cambiar lote de leche de granja"
+          ],
+          [
+            "Cloro o restos de detergente",
+            "Bajada muy lenta e irregular",
+            "Olor ligero o mal aclarado de cuba",
+            "Usar agua sin cloro y Star San sin aclarar"
+          ],
+          [
+            "Fermento muerto o caducado",
+            "Retraso de 2-3 h o nulo desde el inicio",
+            "Sobre mal cerrado o guardado sin frío",
+            "Renovar cultivo liofilizado DVI"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "medidas-preventivas-en-casa-y-microqueseria",
+      "heading": "Cinco reglas de oro para blindar tu quesería contra fagos",
+      "level": 2,
+      "paragraphs": [
+        "Los bacteriófagos resisten la pasteurización estándar a 63 °C o 72 °C y viajan fácilmente en aerosoles de lactosuero. Aplica estas medidas preventivas:"
+      ],
+      "bullets": [
+        "Rotación de cultivos: si elaboras queso todas las semanas en el mismo espacio, alterna dos o tres cultivos comerciales de distinta composición fágica cada pocas tandas.",
+        "Prohibido reciclar suero viejo: la práctica tradicional de guardar suero de un lote para inocular el siguiente multiplica los fagos exponencialmente tras 3 o 4 ciclos.",
+        "Hervido periódico de utensilios: sumerge liras, cucharas, termómetros y telas en agua a más de 88 °C durante 10 minutos cada mes para destruir partículas virales residuales.",
+        "Separación de zonas: no escurras suero antiguo junto a la olla donde estás inoculando leche fresca nueva.",
+        "Usa fermentos DVI multicepa en lugar de cultivos madre líquidos propagados en casa."
+      ],
+      "callout": {
+        "label": "Resistencia térmica de los fagos",
+        "text": "Muchos fagos sobreviven a 72 °C durante 15 segundos. Para inactivarlos por completo en utensilios metálicos o telas, necesitas superar los 85 °C - 90 °C durante varios minutos o aplicar choque ácido/alcalino."
+      }
+    },
+    {
+      "id": "que-hacer-con-un-lote-fagado",
+      "heading": "Qué hacer si una tanda se detiene a mitad de proceso",
+      "level": 2,
+      "paragraphs": [
+        "Si detectas que el pH se ha clavado por encima de 5,8 y la cuajada ya está cortada, no añadas más dosis del mismo fermento: los fagos que flotan en la cuba lo destruirán en media hora. Puedes salvar la leche cocinando inmediatamente un queso fresco ácido con ácido cítrico o limón (llevando la mezcla a 88 °C, lo que además inactiva los fagos) o bien inocular un fermento de especie totalmente distinta (por ejemplo, termófilo si estabas usando mesófilo) si la temperatura aún lo permite."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es peligroso comer un queso cuyo lote sufrió ataque de bacteriófagos?",
+      "answer": "Los bacteriófagos en sí mismos son totalmente inofensivos para los humanos. El riesgo sanitario indirecto viene de que, al no bajar el pH por debajo de 5,3 en las primeras horas, pueden crecer bacterias patógenas o contaminantes (como Staphylococcus o coliformes) si usaste leche cruda."
+    },
+    {
+      "question": "¿Pueden aparecer bacteriófagos haciendo queso solo una vez al mes en casa?",
+      "answer": "Es mucho menos frecuente que en una quesería diaria, pero pueden llegar en leche cruda o acumularse si reutilizas suero de tandas anteriores o no desinfectas bien los moldes."
+    },
+    {
+      "question": "¿El yogur comercial usado como fermento también sufre ataques de fagos?",
+      "answer": "Sí, especialmente si repicas el mismo yogur generación tras generación en la misma cocina. Usar sobres liofilizados nuevos periódicamente corta el problema de raíz."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuajos-para-hacer-queso",
+    "mejores-fermentos-lacticos-cultivos-queseria",
+    "cuajo-liquido-nievi-analisis-dosis",
+    "cuajo-chr-hansen-chy-max-queseria",
+    "mejores-moldes-para-hacer-queso"
+  ]
+}

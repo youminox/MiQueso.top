@@ -1,0 +1,200 @@
+{
+  "id": 106,
+  "slug": "por-que-se-agrieta-o-raja-corteza-del-queso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "maduracion-cavas-conservacion",
+  "title": "Por Qué Se Agrieta la Corteza del Queso y Cómo Repararla",
+  "metaDescription": "Guía práctica paso a paso sobre por que se agrieta corteza queso: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado ",
+  "primaryKeyword": "por que se agrieta corteza queso",
+  "secondaryKeywords": [
+    "por que se agrieta corteza queso",
+    "inkbird ihc-200",
+    "cera microcristalina",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"por que se agrieta corteza queso\"",
+  "amazonBrandsModels": [
+    "Inkbird IHC-200",
+    "Cera Microcristalina"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "10 % - 14 % en pastas prensadas",
+    "phTarget": "5.1 - 5.3 tras prensado",
+    "agingTemp": "10 °C - 13 °C con 80 % - 85 % HR",
+    "milkType": "Vaca, oveja o cabra",
+    "pressForce": "Progresiva según diámetro"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La corteza del queso se agrieta principalmente por baja humedad relativa en la cava (por debajo del 75 %), corrientes de aire directas que secan la piel demasiado rápido, prensado insuficiente o en frío que impide el cerrado de la pasta, o exceso de acidez (pH inferior a 4,9). Para repararla a tiempo, sube la humedad al 85 %, sella la grieta con mantequilla o aceite de oliva y aplica cera microcristalina o envase al vacío.",
+  "products": [
+    {
+      "name": "Inkbird IHC-200",
+      "badge": "Control de humedad",
+      "bestFor": "Mantener automáticamente la cava entre el 80 % y el 85 % de humedad relativa",
+      "priceRange": "34 € - 45 €",
+      "keySpecs": [
+        "Controlador dual para humidificador y deshumidificador",
+        "Sensor de humedad relativa de 5 % a 99 % HR",
+        "Alarma audible ante caídas bruscas de humedad"
+      ],
+      "pros": [
+        "Evita el agrietamiento por aire seco del compresor",
+        "Permite automatizar un pequeño humidificador ultrasónico",
+        "Fácil lectura y calibración frente a higrómetro de sal"
+      ],
+      "cons": [
+        "Requiere humidificador externo para aportar vapor",
+        "La sonda debe protegerse de salpicaduras directas"
+      ],
+      "analysis": "Más del 70 % de las grietas en quesos caseros aparecen durante las dos primeras semanas de maduración porque la nevera o vinoteca seca el aire por debajo del 60 % de humedad relativa. El Inkbird IHC-200 soluciona esa raíz del problema automatizando un pequeño humidificador dentro de la cava: cuando la humedad baja del 82 %, activa la niebla fría hasta recuperar el 85 %, evitando esa retracción violenta de la corteza exterior frente a un núcleo todavía húmedo.",
+      "queryES": "Inkbird IHC-200",
+      "queryUS": "Inkbird IHC-200 Humidity Controller"
+    },
+    {
+      "name": "Cera Microcristalina",
+      "badge": "Sellado protector",
+      "bestFor": "Frenar la evaporación y proteger quesos con corteza agrietada o seca",
+      "priceRange": "14 € - 22 €",
+      "keySpecs": [
+        "Cera alimentaria flexible a 10 °C - 14 °C",
+        "Punto de fusión entre 75 °C y 85 °C para inmersión o brocha",
+        "Barrera impermeable contra pérdida de agua y mohos"
+      ],
+      "pros": [
+        "Detiene en seco la progresión de grietas superficiales",
+        "No se cuartea al manipular el queso en la cava",
+        "Reutilizable tras limpiar restos de queso"
+      ],
+      "cons": [
+        "No debe aplicarse sobre quesos aún húmedos",
+        "Impide el desarrollo de cortezas naturales floridas"
+      ],
+      "analysis": "Cuando un queso prensado tipo Gouda o Cheddar empieza a mostrar fisuras finas tras el oreo, dejarlo al aire solo agravará la apertura de la grieta y abrirá paso a mohos no deseados hacia el interior. Aplicar una capa uniforme de Cera Microcristalina alimentaria a 80 °C sella la superficie por completo, estabiliza la humedad interna y permite continuar la maduración sin riesgo de resecar ni perder más peso.",
+      "queryES": "Cera Microcristalina",
+      "queryUS": "Microcrystalline Cheese Wax"
+    }
+  ],
+  "sections": [
+    {
+      "id": "causas-principales-grietas-corteza",
+      "heading": "Las cuatro causas técnicas por las que se raja la corteza",
+      "level": 2,
+      "paragraphs": [
+        "Una corteza agrietada suele indicar un desajuste entre la velocidad a la que se seca la piel exterior y la elasticidad del interior del queso. Cuando la capa externa pierde agua demasiado rápido, se encoge y se rompe por tensión.",
+        "Antes de intentar reparar la pieza, identifica cuál de estos cuatro mecanismos provocó la fisura para no repetirlo en el siguiente lote:"
+      ],
+      "bullets": [
+        "Humedad relativa baja (<75 % HR) o ventilador directo: es la causa número uno en neveras domésticas sin caja de maduración.",
+        "Exceso de acidez (pH <4,9): la pasta pierde calcio estructural, se vuelve quebradiza, gredosa y se abre al orear.",
+        "Prensado en frío o con poca carga: si la cuajada se enfría por debajo de 20 °C al prensar, los granos no sueldan bien y dejan líneas débiles.",
+        "Hinchazón por gases (coliformes o clostridios): la presión interna abomba el queso y termina reventando la corteza."
+      ]
+    },
+    {
+      "id": "tabla-diagnostico-grietas-corteza",
+      "heading": "Tabla de diagnóstico rápido según el aspecto de la grieta",
+      "level": 2,
+      "paragraphs": [
+        "Observar en qué momento aparece la grieta y qué forma tiene revela exactamente qué falló en la cuba o en la cava."
+      ],
+      "table": {
+        "caption": "Diagnóstico de grietas en corteza y acción correctiva",
+        "headers": [
+          "Aspecto y momento",
+          "Causa probable",
+          "Riesgo sanitario",
+          "Solución inmediata"
+        ],
+        "rows": [
+          [
+            "Fisuras finas a los 3-7 días",
+            "Aire seco (<75 % HR) o corriente",
+            "Bajo (entrada de moho)",
+            "Subir HR a 85 % y untar aceite/mantequilla"
+          ],
+          [
+            "Corteza reseca que se descama",
+            "Exceso de acidez (pH <4,9)",
+            "Bajo",
+            "Envasar al vacío o encerar tras orear"
+          ],
+          [
+            "Huecos entre granos desde el desmolde",
+            "Prensado insuficiente o cuajada fría",
+            "Medio (moho interno)",
+            "Prensar en agua tibia si es reciente o encerar"
+          ],
+          [
+            "Queso hinchado con grieta profunda",
+            "Contaminación por gas (E. coli / levaduras)",
+            "Alto si hay mal olor",
+            "Descartar si huele a establo o fermento pútrido"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-reparar-una-corteza-agrietada",
+      "heading": "Cómo reparar paso a paso una corteza recién agrietada",
+      "level": 2,
+      "paragraphs": [
+        "Si detectas fisuras limpias sin olor desagradable durante la primera o segunda semana, todavía estás a tiempo de salvar la maduración. Limpia primero la zona con un paño humedecido en salmuera al 10 % para retirar cualquier traza de polvo o esporas superficiales.",
+        "Después aplica una capa fina de mantequilla clarificada, aceite de oliva virgen o manteca sobre la grieta masajeando con los dedos limpios para sellar el poro, y traslada el queso a un ambiente del 85 % de humedad. Si la grieta es profunda en un queso de más de tres semanas, séllala con cera microcristalina o pásalo a bolsa de vacío."
+      ]
+    },
+    {
+      "id": "prevencion-en-prensado-y-salmuera",
+      "heading": "Cómo prevenir grietas desde el prensado y la salmuera",
+      "level": 2,
+      "paragraphs": [
+        "La prevención empieza al llenar el molde: asegúrate de que la cuajada mantiene entre 26 °C y 30 °C durante la primera hora de prensado para que los granos fusionen formando una piel continua sin costuras.",
+        "Al sacar el queso de la salmuera, no lo metas bajo el chorro de un ventilador. Déjalo orear sobre rejilla a temperatura de cava (12 °C - 14 °C) durante 24 a 48 horas con humedad moderada (75-80 %) antes de pasar al régimen de maduración estable."
+      ]
+    },
+    {
+      "id": "cuando-es-mejor-envasar-al-vacio",
+      "heading": "Cuándo conviene rendirse con la corteza natural y pasar al vacío",
+      "level": 2,
+      "paragraphs": [
+        "Si vives en un clima muy seco o tu nevera no logra sostener más del 70 % de humedad ni con recipientes de agua, insistir en una corteza natural solo generará mermas del 25 % y grietas profundas.",
+        "En cuanto el queso haya formado una piel seca al tacto tras 5 a 7 días de oreo, envasarlo al vacío detiene por completo la pérdida de humedad y permite que las enzimas sigan madurando el interior durante meses sin ninguna grieta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es seguro comer un queso cuya corteza se agrietó durante la maduración?",
+      "answer": "Sí, siempre que la grieta se deba a sequedad o prensado flojo y no haya hinchazón ni malos olores. Retira cualquier moho que haya entrado en la fisura antes de consumir."
+    },
+    {
+      "question": "¿Puedo usar aceite de oliva para tapar grietas en el queso?",
+      "answer": "Sí, el aceite de oliva ayuda a reblandecer e impermeabilizar la piel en cortezas naturales como las de cabra u oveja, aunque debe aplicarse en capa muy fina para no atraer exceso de moho húmedo."
+    },
+    {
+      "question": "¿Por qué se abre el queso justo después de encerarlo?",
+      "answer": "Suele ocurrir cuando el queso estaba demasiado frío o húmedo al sumergirlo en cera, o si continúa generando gas en su interior por falta de sal o contaminación."
+    },
+    {
+      "question": "¿Qué humedad exacta evita las grietas en quesos prensados?",
+      "answer": "El rango óptimo para quesos de pasta prensada semidura y dura se sitúa entre el 80 % y el 85 % de humedad relativa a una temperatura de 10 °C a 13 °C."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-controladores-temperatura-humedad-cava-quesos",
+    "mejores-envasadoras-al-vacio-para-quesos",
+    "mejores-ceras-alimentarias-para-recubrir-quesos",
+    "inkbird-itc-308-wifi-termostato-cava-quesos",
+    "kefirko-cheese-maker-analisis-opiniones"
+  ]
+}

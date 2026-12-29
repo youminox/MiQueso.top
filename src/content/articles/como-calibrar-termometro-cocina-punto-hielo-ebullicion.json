@@ -1,0 +1,204 @@
+{
+  "id": 160,
+  "slug": "como-calibrar-termometro-cocina-punto-hielo-ebullicion",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-ph",
+  "title": "Cómo Calibrar tu Termómetro de Quesería con Hielo y Agua",
+  "metaDescription": "Guía práctica paso a paso sobre como calibrar termometro cocina queso: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomen",
+  "primaryKeyword": "como calibrar termometro cocina queso",
+  "secondaryKeywords": [
+    "como calibrar termometro cocina queso",
+    "thermopro tp03h",
+    "lavatools javelin pro duo",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como calibrar termometro cocina queso\"",
+  "amazonBrandsModels": [
+    "ThermoPro TP03H",
+    "Lavatools Javelin PRO Duo"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Precisión requerida: ±0,5 °C",
+    "phTarget": "N/A (Control térmico)",
+    "agingTemp": "Calibración a 0,0 °C y ~100 °C",
+    "milkType": "Vaca, cabra y oveja",
+    "pressForce": "N/A"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calibrar un termómetro de quesería usa el método del baño de hielo: llena un vaso alto con hielo picado, añade agua fría justo hasta cubrir los huecos, remueve 30 segundos y sumerge la sonda 5 cm sin tocar paredes ni fondo; debe marcar exactamente 0,0 °C (32 °F). Comprueba además el punto de ebullición ajustado a tu altitud para verificar la linealidad a temperaturas de pasteurización.",
+  "products": [
+    {
+      "name": "ThermoPro TP03H",
+      "badge": "Calidad-precio",
+      "bestFor": "Control rápido de leche entre 30 °C y 90 °C con botón de calibración integrado",
+      "priceRange": "15 € - 22 €",
+      "keySpecs": [
+        "Lectura en 3 - 4 segundos con precisión declarada de ±0,5 °C",
+        "Resistencia al agua IPX6 e imán trasero para campana o nevera",
+        "Función de recalibración directa desde el panel"
+      ],
+      "pros": [
+        "Permite corregir desviaciones de ±2 °C sin herramientas externas",
+        "Sonda plegable higiénica y pantalla retroiluminada legible",
+        "Precio muy accesible para tener una unidad de respaldo"
+      ],
+      "cons": [
+        "No tiene pinza para quedarse fijo en la olla durante el reposo",
+        "La punta fina exige sujetarlo manualmente al medir"
+      ],
+      "analysis": "Muchos termómetros baratos se desajustan tras varios meses de uso o caídas y no ofrecen ningún tornillo ni botón para corregir el error. El ThermoPro TP03H destaca en cocina quesera porque integra una función de calibración digital en el punto de hielo (0 °C), permitiendo reajustar la lectura en segundos y comprobar que los 32 °C del cuajo o los 63 °C de la pasteurización lenta son reales.",
+      "queryES": "ThermoPro TP03H Termómetro Digital",
+      "queryUS": "ThermoPro TP03H Digital Meat Thermometer"
+    },
+    {
+      "name": "Lavatools Javelin PRO Duo",
+      "badge": "Máxima precisión",
+      "bestFor": "Queseros exigentes que buscan respuesta ultrarrápida y estabilidad certificada",
+      "priceRange": "48 € - 65 €",
+      "keySpecs": [
+        "Tiempo de respuesta de 1 - 2 segundos con sensor termopar",
+        "Precisión de ±0,3 °C con calibración de fábrica verificada",
+        "Pantalla autorrotativa ambidiestra y carcasa sellada IP65"
+      ],
+      "pros": [
+        "Mínima deriva térmica tras cientos de ciclos frío-calor",
+        "Construcción robusta con recubrimiento antimicrobiano",
+        "Lectura instantánea ideal para verificar gradiente en cuajada"
+      ],
+      "cons": [
+        "Coste superior a termómetros domésticos básicos",
+        "Tampoco está diseñado para dejarlo sumergido fijo en olla"
+      ],
+      "analysis": "Cuando elaboras quesos de pasta cocida como Gruyère o Emmental, o cuando pasteurizas en casa a 63 °C durante 30 minutos, un desfase de 2 °C marca la diferencia entre higienizar bien la leche o dañar su capacidad de coagulación. El Lavatools Javelin PRO Duo ofrece una estabilidad de termopar casi instantánea y prácticamente nula histéresis al pasar de baño frío a olla caliente.",
+      "queryES": "Lavatools Javelin PRO Duo Termómetro",
+      "queryUS": "Lavatools Javelin PRO Duo"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-importa-un-grado-en-queseria",
+      "heading": "Por qué un error de 2 °C arruina fermentos, cuajos y pasteurización",
+      "level": 2,
+      "paragraphs": [
+        "En cocina general, medir un asado con 2 °C de error apenas cambia el resultado. En quesería, la ventana biológica es estrecha: los fermentos mesófilos se ralentizan por debajo de 28 °C y mueren por encima de 40 °C; el cuajo pierde fuerza si baja de 30 °C y se inactiva rápidamente sobre 45 °C.",
+        "Más crítico aún es el margen de pasteurización baja (LTLT): si tu termómetro marca 63 °C pero la leche está realmente a 60,5 °C, la higienización es incompleta; si está a 66 °C, precipitas parte del calcio y obtienes una cuajada blanda."
+      ]
+    },
+    {
+      "id": "metodo-punto-de-hielo-paso-a-paso",
+      "heading": "Cómo hacer la prueba del punto de hielo (0,0 °C) sin errores",
+      "level": 2,
+      "paragraphs": [
+        "El baño de hielo es el método más fiable porque la mezcla de agua pura y hielo en equilibrio físico siempre está a 0,0 °C al nivel del mar, independientemente de la presión atmosférica cotidiana:"
+      ],
+      "bullets": [
+        "Llena un vaso estrecho y alto hasta el borde con hielo picado o cubitos pequeños (cuanto más hielo mejor).",
+        "Añade agua fría del grifo solo hasta rellenar los huecos entre el hielo: si el hielo flota arriba, hay demasiada agua y la temperatura será superior a 0 °C.",
+        "Remueve suavemente 30 segundos y deja reposar 1 minuto para equilibrar el baño.",
+        "Introduce al menos 5 cm de sonda en el centro del vaso sin tocar el fondo ni los cubitos directamente y espera a que la lectura se estabilice."
+      ]
+    },
+    {
+      "id": "tabla-ebullicion-segun-altitud",
+      "heading": "Método del punto de ebullición y corrección por altitud",
+      "level": 2,
+      "paragraphs": [
+        "Comprobar el extremo alto (cerca de 100 °C) verifica que el sensor responde de forma lineal en la zona de ricotta (90 °C) y pasteurización. Recuerda que la presión atmosférica baja con la altitud y reduce el punto de ebullición del agua:"
+      ],
+      "table": {
+        "caption": "Temperatura real de ebullición del agua según altitud sobre el nivel del mar",
+        "headers": [
+          "Altitud aproximada",
+          "Ejemplo de ciudad",
+          "Punto de ebullición real",
+          "Lectura esperada"
+        ],
+        "rows": [
+          [
+            "0 metros (nivel del mar)",
+            "Barcelona, Valencia, Málaga",
+            "100,0 °C",
+            "99,5 °C - 100,5 °C"
+          ],
+          [
+            "500 metros",
+            "Córdoba, Zaragoza (entorno)",
+            "98,3 °C",
+            "97,8 °C - 98,8 °C"
+          ],
+          [
+            "650 metros",
+            "Madrid",
+            "97,8 °C",
+            "97,3 °C - 98,3 °C"
+          ],
+          [
+            "1.000 metros",
+            "Ávila, Segovia",
+            "96,6 °C",
+            "96,1 °C - 97,1 °C"
+          ],
+          [
+            "2.240 metros",
+            "Ciudad de México",
+            "92,5 °C",
+            "92,0 °C - 93,0 °C"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-ajustar-analogicos-y-digitales",
+      "heading": "Cómo corregir la desviación en termómetros analógicos y digitales",
+      "level": 2,
+      "paragraphs": [
+        "En termómetros analógicos de dial con pinza, gira con unos alicates pequeños la tuerca hexagonal situada justo debajo de la esfera mientras la sonda permanece en el baño de hielo hasta alinear la aguja con 0 °C.",
+        "En termómetros digitales con botón CAL (como el ThermoPro TP03H), mantén pulsado el botón según su manual durante el baño de hielo. Si tu modelo digital no tiene ajuste, anota el desfase (por ejemplo +1,5 °C) en una etiqueta pegada al cuerpo y compénsalo mentalmente en cada lote."
+      ],
+      "callout": {
+        "label": "Cuándo jubilar un termómetro",
+        "text": "Si un termómetro digital marca bien a 0 °C pero se desvía más de 2 °C en agua hirviendo, o si su lectura baila sin estabilizarse, la sonda tiene humedad interna y debe sustituirse."
+      }
+    },
+    {
+      "id": "frecuencia-recomendada-de-calibracion",
+      "heading": "Cada cuánto revisar la calibración en quesería doméstica",
+      "level": 2,
+      "paragraphs": [
+        "Comprueba el punto de hielo cada 2 o 3 meses si elaboras queso semanalmente, y de forma obligatoria siempre que el termómetro sufra una caída al suelo o un choque térmico brusco. Mantener la sonda limpia de piedra de leche también acelera la transferencia de calor y evita lecturas lentas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi termómetro marca +2 °C en el vaso con hielo?",
+      "answer": "Suele ocurrir por poner demasiada agua y poco hielo, haciendo que el fondo quede más templado, o porque el termómetro realmente tiene un desfase positivo que debes corregir."
+    },
+    {
+      "question": "¿Puedo calibrar un termómetro infrarrojo láser con el baño de hielo?",
+      "answer": "Los termómetros infrarrojos solo leen la temperatura superficial y reflejan mal sobre líquidos y acero inoxidable; no son recomendables para quesería."
+    },
+    {
+      "question": "¿Qué precisión mínima necesito para hacer queso en casa?",
+      "answer": "Una precisión de ±0,5 °C en el rango de 20 °C a 95 °C es ideal para trabajar con seguridad en coagulación, cocción de cuajada y ricotta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-ph-para-queso-alimentos",
+    "mejores-termometros-para-leche-y-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso",
+    "apera-ph60s-z-bluetooth-zentest-analisis",
+    "molde-queso-manchego-pleita-con-tapa"
+  ]
+}

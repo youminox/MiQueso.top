@@ -1,0 +1,211 @@
+{
+  "id": 276,
+  "slug": "como-hacer-queso-provolone-hilado-y-ahumado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ollas-telas-utensilios-cuajada",
+  "title": "Cómo Hacer Queso Provolone Artesanal Hilado y Ahumado",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso provolone casero: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado",
+  "primaryKeyword": "como hacer queso provolone casero",
+  "secondaryKeywords": [
+    "como hacer queso provolone casero",
+    "guantes térmicos nitrilo",
+    "apera ph60s",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso provolone casero\"",
+  "amazonBrandsModels": [
+    "Guantes Térmicos Nitrilo",
+    "Apera PH60S"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "9 % - 10,5 % (90-105 g/L)",
+    "phTarget": "5.1 - 5.25 antes del hilado",
+    "agingTemp": "12 °C - 14 °C / 80 % - 85 % HR",
+    "milkType": "Vaca entera fresca pasteurizada o cruda",
+    "pressForce": "Sin prensa (moldeado térmico manual)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-15",
+  "publishedAt": "2027-04-15",
+  "updatedAt": "2027-04-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso provolone casero necesitas coagular leche entera de vaca con fermentos termófilos (Streptococcus thermophilus y Lactobacillus helveticus) y cuajo a 36 °C, desuerar y dejar acidificar la cuajada en caliente hasta alcanzar exactamente pH 5,15 - 5,25. Solo en ese punto la masa se funde y estira en agua a 80 °C - 82 °C para darle forma de pera o cilindro, salar en salmuera y ahumar en frío con madera de haya o roble.",
+  "products": [
+    {
+      "name": "Guantes Térmicos Nitrilo",
+      "badge": "Protección térmica",
+      "bestFor": "Manipular y estirar cuajada de pasta filata en agua a 80 °C sin quemaduras",
+      "priceRange": "14 € - 22 €",
+      "keySpecs": [
+        "Doble capa con forro térmico interior y recubrimiento de nitrilo alimentario",
+        "Resistencia térmica de contacto hasta 100 °C durante el amasado",
+        "Superficie texturizada antideslizante para sujetar masa caliente"
+      ],
+      "pros": [
+        "Evitan quemaduras al hilar provolone, caciocavallo o mozzarella",
+        "No transfieren olores de látex ni se rompen con facilidad",
+        "Lavables y reutilizables tras cada tanda"
+      ],
+      "cons": [
+        "Reducen ligeramente la sensibilidad táctil frente a la mano desnuda",
+        "Requieren secado completo del forro interior tras lavar"
+      ],
+      "analysis": "Hilar queso provolone requiere sumergir y doblar la cuajada en agua a 80 °C - 82 °C durante varios minutos hasta lograr una estructura fibrosa continua y brillante. Trabajar con guantes finos de látex o nitrilo estándar provoca quemaduras inmediatas y obliga a soltar la masa antes de expulsar las bolsas de aire. Los guantes térmicos de nitrilo alimentario con forro aislante permiten amasar, estirar y cerrar el cuello del provolone con calma, evitando grietas superficiales que luego arruinarían la corteza en cava.",
+      "queryES": "guantes termicos cocina nitrilo alimentario",
+      "queryUS": "insulated nitrile food gloves cheesemaking"
+    },
+    {
+      "name": "Apera PH60S",
+      "badge": "Control de hilado",
+      "bestFor": "Medir el punto exacto de pH (5,15 - 5,25) en cuajada sólida de provolone",
+      "priceRange": "95 € - 125 €",
+      "keySpecs": [
+        "Electrodo de lanza Swiss LabSen para punción directa en cuajada",
+        "Compensación automática de temperatura (ATC) de 0 °C a 50 °C",
+        "Resolución de 0,01 pH con alarma de lectura estable"
+      ],
+      "pros": [
+        "Elimina las conjeturas al decidir cuándo hilar",
+        "Mide directamente en la masa sin diluir muestras",
+        "Sonda reemplazable de larga durabilidad"
+      ],
+      "cons": [
+        "Requiere calibración periódica y solución KCl",
+        "Inversión superior frente a tiras reactivas imprecisas"
+      ],
+      "analysis": "En las pastas hiladas maduradas como el provolone, un error de 0,2 unidades de pH marca la diferencia entre una pasta elástica perfecta y un desastre pastoso. Si hilas a pH 5,50, el exceso de calcio unido a la paracaseína impide que la red proteica fluya; si bajas a pH 4,85, pierdes grasa en el agua caliente y el queso queda seco y quebradizo. El Apera PH60S con punta de lanza permite pinchar la cuajada durante la fermentación y detectar el umbral de 5,20 con precisión de laboratorio.",
+      "queryES": "Apera Instruments PH60S medidor pH",
+      "queryUS": "Apera Instruments PH60S spear pH meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "leche-fermentos-y-cuajo",
+      "heading": "Leche, fermentos termófilos y elección del cuajo",
+      "level": 2,
+      "paragraphs": [
+        "El provolone tradicional exige leche entera de vaca fresca pasteurizada (nunca UHT) con una relación grasa/proteína equilibrada en torno a 1,1:1. Para 10 litros de leche, añade 0,2 g de cloruro cálcico disuelto si trabajas con leche pasteurizada y calienta a 36 °C.",
+        "Inocula un cultivo termófilo compuesto por Streptococcus thermophilus y Lactobacillus helveticus o delbrueckii subsp. bulgaricus, y deja madurar la leche tapada durante 45 minutos. Si buscas el perfil picante del Provolone Piccante, sustituye el cuajo estándar por pasta de cuajo de cabrito o cordero con lipasas naturales; para un Provolone Dolce, utiliza cuajo líquido de ternero o microbiano."
+      ]
+    },
+    {
+      "id": "corte-coccion-y-acidificacion",
+      "heading": "Corte del coágulo, cocción y curva de acidificación",
+      "level": 2,
+      "paragraphs": [
+        "Tras añadir el cuajo y esperar unos 35-40 minutos hasta obtener fractura limpia, corta la cuajada en granos pequeños de 0,8 a 1 cm (tamaño avellana). Deja reposar 5 minutos para que el grano cicatrice y comienza a agitar suavemente mientras subes la temperatura hasta 46 °C - 48 °C en un lapso de 25 minutos.",
+        "Escurre el suero dejando la masa compactarse en bloque dentro de la olla o sobre una rejilla mantenida a 38 °C - 40 °C. Aquí comienza la fase crítica: las bacterias termófilas transforman la lactosa en ácido láctico, disolviendo progresivamente el fosfato cálcico coloidal que mantiene rígidas las micelas de caseína."
+      ],
+      "callout": {
+        "label": "Prueba rápida sin pH-metro",
+        "text": "Si no tienes sonda, corta una tira fina de cuajada y sumérgela en agua a 80 °C durante 30 segundos: debe estirarse más de 20 cm como chicle brillante sin romperse."
+      }
+    },
+    {
+      "id": "tecnica-de-hilado-y-salado",
+      "heading": "Hilado en agua caliente, moldeado y salmuera",
+      "level": 2,
+      "paragraphs": [
+        "Cuando el pH alcance 5,15 - 5,25, corta toda la masa en láminas de 1 cm de grosor para que el calor penetre de manera uniforme. Coloca las láminas en un bol amplio de acero inoxidable y vierte agua caliente a 80 °C - 82 °C (sin hervir) hasta cubrirlas.",
+        "Con los guantes térmicos puestos, espera 60 segundos a que la masa se funda y comienza a plegarla y estirarla suavemente con una espátula y las manos hasta que desaparezcan los grumos y quede una superficie satinada. Forma una bola o pera cerrando el pliegue inferior como un saco, ata el cuello con cuerda alimentaria de cáñamo y sumerge el queso en agua helada a 4 °C durante 30 minutos para fijar la forma.",
+        "Después, traslada el provolone a una salmuera saturada al 18 % - 20 % (180-200 g de sal sin yodo por litro de agua, enfriada a 10 °C - 12 °C) durante 4 a 6 horas por cada kilogramo de queso."
+      ]
+    },
+    {
+      "id": "tabla-parametros-provolone",
+      "heading": "Parámetros técnicos de elaboración del provolone",
+      "level": 2,
+      "paragraphs": [
+        "Controlar cada transición térmica y de acidez evita defectos clásicos como el desmoronamiento en el hilado o la corteza agrietada en maduración."
+      ],
+      "table": {
+        "caption": "Guía de temperaturas, tiempos y pH para 10 litros de leche",
+        "headers": [
+          "Etapa del proceso",
+          "Temperatura",
+          "Tiempo / Duración",
+          "Objetivo de pH"
+        ],
+        "rows": [
+          [
+            "Inoculación termófila",
+            "36 °C",
+            "45 min reposo",
+            "6,55 - 6,60"
+          ],
+          [
+            "Coagulación enzimática",
+            "36 °C",
+            "35 - 40 min",
+            "6,50"
+          ],
+          [
+            "Cocción del grano",
+            "46 °C - 48 °C",
+            "25 - 30 min",
+            "6,25 - 6,35"
+          ],
+          [
+            "Fermentación en bloque",
+            "38 °C - 40 °C",
+            "2,5 - 4 horas",
+            "5,15 - 5,25"
+          ],
+          [
+            "Hilado y formado",
+            "80 °C - 82 °C",
+            "5 - 8 min",
+            "5,15 - 5,20"
+          ],
+          [
+            "Salmuera al 20 %",
+            "10 °C - 12 °C",
+            "4 - 6 h/kg",
+            "5,10"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "oreo-ahumado-y-maduracion",
+      "heading": "Oreo, ahumado en frío y maduración colgado",
+      "level": 2,
+      "paragraphs": [
+        "Tras la salmuera, cuelga el queso en un lugar fresco y ventilado durante 48 a 72 horas hasta que la superficie esté completamente seca al tacto. El ahumado debe realizarse estrictamente en frío (por debajo de 24 °C) durante 2 a 4 horas usando virutas de haya, roble o manzano; si la cámara supera los 28 °C, la grasa sudará y sellará la corteza impidiendo la maduración posterior.",
+        "Madura el provolone colgado de su cuerda a 12 °C - 14 °C y 80 % - 85 % de humedad relativa. Un Provolone Dolce estará listo en 4 a 8 semanas, mientras que un Piccante con lipasas desarrolla su carácter pleno entre 4 y 9 meses."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi cuajada de provolone se deshace en migas al echar el agua caliente?",
+      "answer": "Indica que intentaste hilar antes de tiempo, cuando el pH aún estaba por encima de 5,45. Retira el agua, mantén la cuajada tapada a 38 °C durante 45 minutos más y repite la prueba de estiramiento."
+    },
+    {
+      "question": "¿Puedo hacer provolone sin ahumar?",
+      "answer": "Sí. El ahumado es opcional y tradicionalmente se aplica sobre todo en versiones dulces del sur de Italia o estilos comerciales. Sin humo, el provolone desarrolla una corteza amarillo pálido limpia y notas lácticas más puras."
+    },
+    {
+      "question": "¿Qué diferencia hay entre el provolone y la mozzarella si ambos se hilan?",
+      "answer": "La mozzarella se hila ligeramente más húmeda, lleva menos sal, no se prensa ni se seca al aire y se consume fresca. El provolone se cuece a 48 °C para expulsar más suero, se sala en salmuera concentrada y se madura colgado semanas o meses."
+    },
+    {
+      "question": "¿Se puede usar humo líquido en lugar de ahumador en frío?",
+      "answer": "En cocina doméstica puedes pincelar la corteza ya oreada con una disolución de humo líquido natural al 10 % en agua o añadir unas gotas al suero de salmuera, aunque el aroma resulta más plano que el ahumado real con madera de haya."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ollas-acero-inoxidable-para-hacer-queso",
+    "mejores-telas-de-queseria-gasas-muselina",
+    "olla-acero-inoxidable-lacor-15-litros-queseria",
+    "olla-electrica-termostato-weck-wat-24a-leche",
+    "mejores-moldes-para-hacer-queso"
+  ]
+}

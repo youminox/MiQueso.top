@@ -1,0 +1,213 @@
+{
+  "id": 59,
+  "slug": "como-calcular-costo-produccion-por-kilo-de-queso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "higiene-limpieza-emprendimiento-quesero",
+  "title": "Cómo Calcular el Costo Real por Kilo de Queso Artesanal",
+  "metaDescription": "Guía práctica paso a paso sobre como calcular costo produccion queso artesanal: temperaturas exactas, control de pH, tabla técnica, errores comunes y equip",
+  "primaryKeyword": "como calcular costo produccion queso artesanal",
+  "secondaryKeywords": [
+    "como calcular costo produccion queso artesanal",
+    "steinberg systems báscula inox",
+    "phomemo m110 etiquetadora",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como calcular costo produccion queso artesanal\"",
+  "amazonBrandsModels": [
+    "Steinberg Systems Báscula Inox",
+    "Phomemo M110 Etiquetadora"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Coste leche = 50 % - 65 % del total",
+    "phTarget": "Control de merma por lote",
+    "agingTemp": "Coste cava: luz + espacio/mes",
+    "milkType": "Vaca, cabra u oveja",
+    "pressForce": "Incluye mano de obra y envase"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular el costo real por kilo de queso artesanal debes dividir la suma de materia prima (leche según rendimiento real tras merma), insumos (fermentos, cuajo, sal, envase), energía, limpieza, mano de obra y amortización del obrador entre los kilos netos vendibles al final de la maduración, no entre los kilos recién desmoldados.",
+  "products": [
+    {
+      "name": "Steinberg Systems Báscula Inox",
+      "badge": "Control de peso",
+      "bestFor": "Registrar peso en verde y peso neto vendible tras la merma de cava en cada lote",
+      "priceRange": "45 € - 75 €",
+      "keySpecs": [
+        "Plataforma de acero inoxidable fácil de desinfectar tras salado",
+        "Precisión de 1 g a 2 g con capacidad hasta 30 kg",
+        "Función tara para descontar moldes, cestillos y bandejas"
+      ],
+      "pros": [
+        "Mide la merma real exacta por lote y estación del año",
+        "Evita regalar gramos de más al porcionar cuñas",
+        "Soporta entornos húmedos de sala de elaboración"
+      ],
+      "cons": [
+        "No imprime etiquetas de peso directamente",
+        "Requiere superficie nivelada para lectura estable"
+      ],
+      "analysis": "Un error de 1,5 % en el cálculo de merma puede borrar el margen neto de una quesería pequeña. La báscula inoxidable Steinberg Systems permite pesar cada lote al salir de prensa y justo antes de envasar o etiquetar. Con esos dos números en tu hoja de escandallo conoces el coste real por kilo vendido, y no una estimación optimista sobre leche recién cuajada.",
+      "queryES": "Steinberg Systems báscula acero inoxidable",
+      "queryUS": "Steinberg Systems Stainless Steel Scale"
+    },
+    {
+      "name": "Phomemo M110 Etiquetadora",
+      "badge": "Trazabilidad lote",
+      "bestFor": "Imprimir etiquetas térmicas con peso neto, número de lote, fecha y código de barras desde el móvil",
+      "priceRange": "35 € - 52 €",
+      "keySpecs": [
+        "Impresión térmica directa sin tinta ni tóner",
+        "Etiquetas adhesivas resistentes a humedad y refrigeración",
+        "Conexión Bluetooth con plantillas de lote y caducidad"
+      ],
+      "pros": [
+        "Coste mínimo por etiqueta frente a imprenta externa",
+        "Permite incluir peso exacto y lote en segundos",
+        "Muy compacta para mesas de expedición pequeñas"
+      ],
+      "cons": [
+        "Impresión monocromo únicamente",
+        "Ancho máximo de etiqueta de 48 mm"
+      ],
+      "analysis": "Cuando pasas de elaborar para amigos a vender en ferias o tiendas de barrio, el etiquetado y la trazabilidad consumen tiempo y dinero. La Phomemo M110 agiliza el cierre de lote imprimiendo etiquetas térmicas limpias con número de lote, fecha de elaboración y peso exacto sin encargar tiradas mínimas de miles de pegatinas.",
+      "queryES": "Phomemo M110 etiquetadora térmica",
+      "queryUS": "Phomemo M110 Label Maker"
+    }
+  ],
+  "sections": [
+    {
+      "id": "error-dividir-entre-kilos-verdes",
+      "heading": "El error número uno: calcular sobre kilos recién desmoldados",
+      "level": 2,
+      "paragraphs": [
+        "Muchos emprendedores queseros calculan su coste dividiendo el precio de 100 litros de leche entre los 12 kg que pesan los quesos recién salidos de la prensa. Ese cálculo está inflado artificialmente: tras 60 días de maduración en cava, ese lote habrá perdido alrededor de un 15 % de agua, quedando en 10,2 kg reales vendibles.",
+        "Si vendes a peso neto final, todo el gasto de leche, cuajo, electricidad, limpieza y trabajo debe repartirse estrictamente entre esos 10,2 kg finales, incluyendo además el porcentaje medio de descartes o cuñas de recorte."
+      ]
+    },
+    {
+      "id": "escandallo-completo-por-lote",
+      "heading": "Desglose real de costes por lote (ejemplo 100 L de leche de vaca)",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla muestra un escandallo realista para un queso semiduro artesanal de vaca curado 60 días, partiendo de 100 litros de leche fresca con rendimiento final neto del 10,2 % (10,2 kg vendibles)."
+      ],
+      "table": {
+        "caption": "Estructura de coste por lote de 100 L y repercusión por kilo final (10,2 kg)",
+        "headers": [
+          "Partida de coste",
+          "Coste del lote (100 L)",
+          "Coste por kg final",
+          "Peso en el total"
+        ],
+        "rows": [
+          [
+            "Leche fresca entera (0,55 €/L)",
+            "55,00 €",
+            "5,39 €",
+            "46,2 %"
+          ],
+          [
+            "Fermentos, cuajo, CaCl2 y sal",
+            "4,20 €",
+            "0,41 €",
+            "3,5 %"
+          ],
+          [
+            "Energía (pasteurización + cava 60 días)",
+            "7,50 €",
+            "0,74 €",
+            "6,3 %"
+          ],
+          [
+            "Limpieza, desinfección y análisis",
+            "4,80 €",
+            "0,47 €",
+            "4,0 %"
+          ],
+          [
+            "Envase, papel/bolsa y etiqueta",
+            "5,50 €",
+            "0,54 €",
+            "4,6 %"
+          ],
+          [
+            "Mano de obra directa (elaboración + volteos)",
+            "32,00 €",
+            "3,14 €",
+            "26,9 %"
+          ],
+          [
+            "Amortización equipos y costes fijos",
+            "10,00 €",
+            "0,98 €",
+            "8,4 %"
+          ],
+          [
+            "TOTAL COSTE REAL",
+            "119,00 €",
+            "11,67 €/kg",
+            "100 %"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "costes-ocultos-queseria-artesanal",
+      "heading": "Costes ocultos que suelen olvidarse en el escandallo",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la leche y el cuajo, hay cuatro partidas que disparan el coste real cuando el queso pasa varios meses en cava:"
+      ],
+      "bullets": [
+        "Tiempo de afinado y volteo: cepillar cortezas, lavar con salmuera y voltear estanterías dos veces por semana durante 4 meses suma horas reales de trabajo.",
+        "Electricidad de cava y pasteurización: calentar 100 litros a 63 °C y mantener cámaras a 12 °C todo el verano tiene un impacto directo en la factura eléctrica.",
+        "Mermas y puntas de corte: al porcionar cuñas de 250 g envasadas al vacío siempre quedan recortes o pequeñas desviaciones de báscula.",
+        "Costes de registro sanitario, análisis microbiológicos periódicos y agua caliente de limpieza alcalina/ácida tras cada cuba."
+      ],
+      "callout": {
+        "label": "Impacto de la especie láctea",
+        "text": "Aunque la leche de oveja cuesta más por litro (1,10 € - 1,40 €/L), su rendimiento casi doble (17 % - 19 %) hace que el coste de leche por kilo de queso no suba el doble respecto a la vaca, sino alrededor de un 35 % - 45 % más."
+      }
+    },
+    {
+      "id": "como-reducir-costo-sin-bajar-calidad",
+      "heading": "Cómo optimizar el coste por kilo sin sacrificar calidad",
+      "level": 2,
+      "paragraphs": [
+        "Aumentar la rentabilidad en quesería artesanal raramente pasa por comprar fermentos baratos (que apenas suponen 0,30 €/kg). El verdadero ahorro está en controlar el rendimiento en cuba para no perder grasa en el suero, ajustar la humedad de cava al 82 % - 85 % para evitar mermas excesivas por evaporación y aprovechar el lactosuero dulce para producir requesón o ricotta en la misma jornada."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué porcentaje del coste total representa la leche en un queso artesanal?",
+      "answer": "Habitualmente entre el 45 % y el 60 % del coste de producción total, dependiendo de si es leche propia o comprada, del precio estacional y de las horas de mano de obra asignadas al afinado."
+    },
+    {
+      "question": "¿Debo incluir mi propio salario si trabajo solo en la microquesería?",
+      "answer": "Sí, siempre. Si no imputas tu hora de trabajo dentro del coste de producción, parecerá que ganas dinero cuando en realidad estás regalando tu jornada laboral y no podrás contratar ayuda al crecer."
+    },
+    {
+      "question": "¿Cuánto encarece el coste pasar de semicurado (2 meses) a añejo (12 meses)?",
+      "answer": "Entre un 20 % y un 35 % adicional por kilo vendible debido a la pérdida extra de peso (mayor merma de agua), el consumo eléctrico de cámara durante un año y el capital inmovilizado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria",
+    "desinfectante-star-san-five-star-queseria",
+    "limpiador-alcalino-pbw-five-star-piedra-leche",
+    "cuantos-litros-leche-para-hacer-un-kilo-de-queso",
+    "mejores-kits-queso-fresco-mozzarella"
+  ]
+}

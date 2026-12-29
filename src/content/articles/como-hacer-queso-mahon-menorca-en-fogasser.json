@@ -1,0 +1,195 @@
+{
+  "id": 98,
+  "slug": "como-hacer-queso-mahon-menorca-en-fogasser",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensas-moldes-queso",
+  "title": "Cómo Hacer Queso Estilo Mahón-Menorca Atado en Tela",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso mahon menorca: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado en",
+  "primaryKeyword": "como hacer queso mahon menorca",
+  "secondaryKeywords": [
+    "como hacer queso mahon menorca",
+    "regency wraps grade 90",
+    "prensa madera resortes",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso mahon menorca\"",
+  "amazonBrandsModels": [
+    "Regency Wraps Grade 90",
+    "Prensa Madera Resortes"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "10 % - 12 % (100-120 g/L vaca)",
+    "phTarget": "5.1 - 5.3 antes de salmuera",
+    "agingTemp": "11 °C - 13 °C (82 - 86 % HR)",
+    "milkType": "Vaca entera (opcional 5 % oveja)",
+    "pressForce": "15 - 25 kg en fogasser"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso estilo Mahón-Menorca artesanal no necesitas molde rígido: se coagula leche entera de vaca a 30 °C - 32 °C con cultivo mesófilo, se corta en granos de 4-6 mm y se recoge la cuajada dentro de un paño de algodón cuadrado (fogasser) atado por las cuatro puntas con cordel (lligam). Tras prensarlo bajo tabla plana para darle su forma cuadrada de cantos redondeados, se sala en salmuera y se frota la corteza con manteca y pimentón.",
+  "products": [
+    {
+      "name": "Regency Wraps Grade 90",
+      "badge": "Fogasser perfecto",
+      "bestFor": "Atar la cuajada en fardo cuadrado sin que el paño se rasgue bajo presión",
+      "priceRange": "10 € - 16 €",
+      "keySpecs": [
+        "Algodón 100 % sin blanquear de trama cerrada (grado 90)",
+        "44 x 36 hilos por pulgada cuadrada",
+        "Resiste hervido y torsión fuerte en las cuatro esquinas"
+      ],
+      "pros": [
+        "Deja pasar el suero rápido reteniendo toda la cuajada fina",
+        "No se deshilacha al atar el cordel del lligam",
+        "Marca los pliegues radiales característicos de la cara superior"
+      ],
+      "cons": [
+        "Requiere lavarse bien tras cada uso y hervirse antes del siguiente",
+        "Cortar un cuadrado amplio de al menos 60 x 60 cm para piezas de 1,5 kg"
+      ],
+      "analysis": "En el Mahón-Menorca artesano el paño (fogasser) hace las veces de molde y de filtro al mismo tiempo. Si empleas una gasa abierta de supermercado, la cuajada se cuela por los agujeros y el fardo se desgarra en cuanto aplicas 15 kg de peso. La tela Regency Wraps Grade 90 ofrece la resistencia a la tracción y la densidad justa para formar un bloque firme de bordes redondeados con la clásica huella del nudo superior (mamella).",
+      "queryES": "Regency Wraps Grade 90 tela queseria",
+      "queryUS": "Regency Wraps Grade 90 Cheesecloth"
+    },
+    {
+      "name": "Prensa Madera Resortes",
+      "badge": "Prensado plano",
+      "bestFor": "Aplicar presión constante sobre el fardo atado entre dos tablas planas",
+      "priceRange": "40 € - 65 €",
+      "keySpecs": [
+        "Prensa vertical de dos varillas con muelles de compresión",
+        "Tablas superior e inferior planas sin paredes laterales",
+        "Ajuste progresivo mediante palomillas"
+      ],
+      "pros": [
+        "Permite prensar piezas sin molde rígido manteniendo caras planas",
+        "Los muelles compensan la bajada de altura al expulsar el suero",
+        "Fácil de guardar desmontada en cualquier armario"
+      ],
+      "cons": [
+        "Hay que colocar una bandeja debajo para recoger el suero",
+        "La madera debe protegerse con papel o esterilla para no absorber suero"
+      ],
+      "analysis": "La ventaja de una prensa de tablas y resortes frente a los moldes cerrados es que se adapta directamente al tamaño del fogasser atado. Al presionar el fardo libre entre las dos superficies planas, los laterales se abomban de forma natural creando esa silueta paralelepípeda de aristas suaves tan reconocible del queso menorquín.",
+      "queryES": "Prensa queso madera resortes",
+      "queryUS": "Wooden Spring Cheese Press"
+    }
+  ],
+  "sections": [
+    {
+      "id": "coagulacion-y-corte-mahon",
+      "heading": "Coagulación y corte de la cuajada para pasta semidura",
+      "level": 2,
+      "paragraphs": [
+        "Calienta 12 litros de leche entera fresca de vaca (tradicionalmente de raza Frisona o Menorquina; puedes añadir un 5 % de oveja si deseas un matiz más complejo) a 31 °C. Añade 0,2 g/L de cloruro cálcico si es pasteurizada e inocula 1/8 de cucharadita de cultivo mesófilo (como Danisco Choozit MA 4001) dejando madurar 30 minutos.",
+        "Agrega el cuajo líquido y espera 35-40 minutos hasta corte limpio. Corta la cuajada en cubos pequeños de 5-6 mm, reposa 5 minutos y agita suavemente durante 25 minutos subiendo despacio la temperatura a 35 °C - 36 °C (en Mahón no se recuece tan alto como en el Manchego, conservando una pasta más elástica y mantecosa)."
+      ]
+    },
+    {
+      "id": "tecnica-del-fogasser-y-lligam",
+      "heading": "Cómo atar el fogasser y prensar sin molde rígido",
+      "level": 2,
+      "paragraphs": [
+        "Extiende un cuadrado de tela grado 90 humedecida en suero tibio sobre un colador amplio o cesta cuadrada sin fondo para ayudarte a dar forma inicial. Vuelca toda la cuajada en el centro y deja escurrir 5 minutos mientras presionas suavemente con las manos para compactar la masa."
+      ],
+      "bullets": [
+        "Recoge las cuatro puntas de la tela hacia el centro formando un fardo cuadrado bien tenso.",
+        "Gira el manojo superior para apretar la cuajada y ata fuertemente en la base del cuello con un cordel limpio de algodón (lligam), dejando el nudo característico.",
+        "Coloca el fardo sobre una tabla o prensa con otra tabla plana encima y prensa progresivamente: 5 kg durante 30 min, voltea (sin desatar del todo, solo recolocando pliegues si hace falta) y sube a 15-20 kg durante 6-8 horas."
+      ]
+    },
+    {
+      "id": "tabla-parametros-mahon",
+      "heading": "Tabla técnica del queso estilo Mahón-Menorca",
+      "level": 2,
+      "paragraphs": [
+        "Respeta estos parámetros para lograr el equilibrio entre acidez láctica, elasticidad y corteza anaranjada."
+      ],
+      "table": {
+        "caption": "Parámetros por fase para queso estilo Mahón (~1,3 kg)",
+        "headers": [
+          "Fase",
+          "Temperatura",
+          "Tiempo / Dosis",
+          "Detalles clave"
+        ],
+        "rows": [
+          [
+            "Coagulación",
+            "30 °C - 32 °C",
+            "35 - 40 min",
+            "Cuajada firme para corte de 5-6 mm"
+          ],
+          [
+            "Agitación y calentamiento",
+            "35 °C - 36 °C",
+            "25 min",
+            "Grano elástico, no seco en exceso"
+          ],
+          [
+            "Prensado en fogasser",
+            "18 °C - 20 °C",
+            "15 - 20 kg / 8 horas",
+            "Volteo a los 30 min y a las 3 horas"
+          ],
+          [
+            "Salmuera al 20 %",
+            "10 °C - 12 °C",
+            "12 horas",
+            "Orear 48 h hasta corteza seca"
+          ],
+          [
+            "Untado y cava",
+            "11 °C - 13 °C",
+            "21 - 90 días (84 % HR)",
+            "Frotar con manteca/aceite y pimentón al día 10"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "untado-pimenton-y-manteca",
+      "heading": "El untado tradicional con mantequilla/aceite y pimentón",
+      "level": 2,
+      "paragraphs": [
+        "Tras desatar el fogasser, sumerge el queso 12 horas en salmuera al 20 % a 10 °C - 12 °C y déjalo orear 2 o 3 días sobre rejilla hasta que la piel quede seca. Hacia el día 10 de maduración en cava, prepara una pasta mezclando manteca de cerdo o aceite de oliva virgen con pimentón dulce de la Vera (aprox. 3 partes de grasa por 1 de pimentón).",
+        "Frota toda la pieza con esta mezcla cada 10-15 días durante el afinado. Además de darle su color ocre-anaranjado inconfundible y un aroma cálido, la película grasa frena la pérdida excesiva de agua y protege la corteza frente a mohos indeseados."
+      ],
+      "callout": {
+        "label": "Tierno, semicurado o curado",
+        "text": "Con 21-40 días obtienes un estilo Mahón tierno/semicurado elástico y cremoso; a partir de 60-90 días desarrolla notas tostadas, salinidad marcada y pasta más firme."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede usar un molde cuadrado perforado en lugar de atar el fogasser?",
+      "answer": "Sí, si prefieres comodidad puedes usar un molde cuadrado con tela dentro, aunque la presión del fogasser atado es la que crea los bordes abombados y la marca radial de la mamella superior."
+    },
+    {
+      "question": "¿Por qué me quedó moho verde debajo del pimentón?",
+      "answer": "Ocurre si untas el aceite y pimentón demasiado pronto cuando la corteza aún está húmeda. Deja orear y secar bien la piel durante los primeros 8-10 días antes del primer untado."
+    },
+    {
+      "question": "¿El pimentón da sabor picante al interior del queso?",
+      "answer": "Usando pimentón dulce prácticamente no traspasa picante al corazón de la pasta; aporta color protector y un sutil matiz aromático en la corteza."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-prensas-para-queso-artesanal",
+    "mejores-moldes-para-hacer-queso",
+    "molde-queso-manchego-pleita-con-tapa",
+    "prensa-queso-acero-inoxidable-vevor-analisis",
+    "mejores-envasadoras-al-vacio-para-quesos"
+  ]
+}

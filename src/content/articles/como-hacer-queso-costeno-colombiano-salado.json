@@ -1,0 +1,198 @@
+{
+  "id": 188,
+  "slug": "como-hacer-queso-costeno-colombiano-salado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-hacer-queso",
+  "title": "Cómo Hacer Queso Costeño Colombiano Firme y Salado",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso costeno colombiano: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomenda",
+  "primaryKeyword": "como hacer queso costeno colombiano",
+  "secondaryKeywords": [
+    "como hacer queso costeno colombiano",
+    "molde cuadrado polipropileno",
+    "sal sin yodo quesería",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso costeno colombiano\"",
+  "amazonBrandsModels": [
+    "Molde Cuadrado Polipropileno",
+    "Sal Sin Yodo Quesería"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "12 % - 14 % (120-140 g/L)",
+    "phTarget": "6.10 - 6.45 (fresco enzimático)",
+    "agingTemp": "Consumo fresco o 2-5 días en frío",
+    "milkType": "Vaca entera fresca (no UHT)",
+    "pressForce": "Firme 8 - 15 kg durante 6-12 h"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-02",
+  "publishedAt": "2027-03-02",
+  "updatedAt": "2027-03-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso costeño colombiano firme y salado en casa, coagula leche entera fresca de vaca a 35 °C con cuajo (y cloruro cálcico si es pasteurizada) durante 40 minutos sin añadir fermentos ácidos. Corta en grano pequeño de 0,8 a 1 cm, escurre casi todo el suero, amasa la cuajada con un 3 % a 4 % de sal sin yodo sobre el peso de la masa y prensa con fuerza en un molde cuadrado durante 8 a 12 horas.",
+  "products": [
+    {
+      "name": "Molde Cuadrado Polipropileno",
+      "badge": "Formato tradicional",
+      "bestFor": "Prensar bloques compactos de queso costeño fáciles de rebanar o rallar",
+      "priceRange": "14 € - 24 €",
+      "keySpecs": [
+        "Polipropileno virgen grado alimentario con tapa seguidora",
+        "Microperforaciones laterales y en base para drenaje rápido bajo peso",
+        "Capacidad para bloques de 1 a 1,5 kg"
+      ],
+      "pros": [
+        "Soporta prensado intenso sin deformarse",
+        "Forma cuadrada clásica ideal para cortar bastones o rallar sobre arepas",
+        "Fácil desinfección en lavavajillas o agua caliente"
+      ],
+      "cons": [
+        "Requiere tela de quesería o gasa en las primeras horas si el grano es fino",
+        "Necesita pesas o prensa externa encima de la tapa"
+      ],
+      "analysis": "A diferencia del queso fresco tipo Burgos que solo escurre por gravedad, el auténtico queso costeño del Caribe colombiano necesita expulsar suero bajo presión para lograr esa pasta blanca, seca, firme y ligeramente crujiente que no se derrite al freír ni se apelmaza al rallar. Un Molde Cuadrado Polipropileno con tapa seguidora permite aplicar de 8 a 15 kg encima de forma uniforme, entregando un bloque rectangular compacto idéntico al de las queseras tradicionales de Córdoba o Sucre.",
+      "queryES": "molde cuadrado queso prensado con tapa",
+      "queryUS": "square cheese mold with follower press"
+    },
+    {
+      "name": "Sal Sin Yodo Quesería",
+      "badge": "Salado limpio",
+      "bestFor": "Amasar directamente en cuajada logrando el punto salino característico sin amargor",
+      "priceRange": "6 € - 12 €",
+      "keySpecs": [
+        "Cloruro sódico puro cristalino libre de yodo y antiaglomerantes",
+        "Disolución rápida en cuajada húmeda tibia",
+        "Sabor salino limpio sin notas químicas"
+      ],
+      "pros": [
+        "Conserva el queso fresco durante más días sin acidez",
+        "Evita sabores metálicos al usar dosis altas (3-4 %)",
+        "Ayuda a expulsar el suero residual durante el amasado"
+      ],
+      "cons": [
+        "Puede apelmazarse ligeramente si se guarda en sitio muy húmedo",
+        "Hay que pesarla con precisión para no pasarse de sal"
+      ],
+      "analysis": "El queso costeño lleva bastante más sal que un queso europeo estándar: entre un 3 % y un 4 % del peso de la cuajada escurrida. Usar sal de mesa yodada en esa proporción suele dejar un ligero regusto metálico y altera el color blanco puro. La Sal Sin Yodo Quesería se disuelve limpiamente durante el amasado manual de la cuajada tibia, potencia el sabor lácteo dulce y actúa como conservante natural.",
+      "queryES": "sal sin yodo para hacer queso",
+      "queryUS": "non iodized cheese making salt"
+    }
+  ],
+  "sections": [
+    {
+      "id": "caracteristicas-del-queso-costeno",
+      "heading": "Qué diferencia al queso costeño de otros quesos frescos",
+      "level": 2,
+      "paragraphs": [
+        "El queso costeño colombiano es un queso fresco enzimático (sin cultivos acidificantes añadidos), de pasta blanca marfil, textura firme y semidura al corte, sabor lácteo limpio y un punto salado pronunciado. Gracias a su pH cercano a la neutralidad (6,1 - 6,4) y a su baja humedad tras el prensado, soporta la sartén o la plancha dorándose por fuera sin deshacerse.",
+        "En la cocina diaria es el compañero insustituible de arepas de huevo, mote de queso, bollo limpio, patacones y plátano maduro asado."
+      ]
+    },
+    {
+      "id": "ingredientes-lote-10-litros",
+      "heading": "Ingredientes exactos para 10 litros de leche",
+      "level": 2,
+      "paragraphs": [
+        "Con 10 litros de leche entera obtendrás un bloque firme de aproximadamente 1,2 a 1,35 kg:"
+      ],
+      "bullets": [
+        "10 litros de leche entera fresca pasteurizada (nunca UHT en caja) o leche cruda recién higienizada.",
+        "2,5 ml de cloruro cálcico diluido en 30 ml de agua sin cloro (si usas leche pasteurizada).",
+        "2,5 ml de cuajo líquido estándar (fuerza 1:10.000) diluido en 40 ml de agua mineral.",
+        "35 a 45 g de sal fina sin yodo (equivalente al 3 % - 3,5 % del peso de la cuajada escurrida)."
+      ]
+    },
+    {
+      "id": "paso-a-paso-cuajado-picado-y-salado",
+      "heading": "Paso a paso: coagulación, corte pequeño, salado y amasado",
+      "level": 2,
+      "paragraphs": [
+        "Calienta la leche a 35 °C, añade el cloruro cálcico, mezcla bien y vierte el cuajo diluido removiendo suavemente 20 segundos. Tapa la olla y deja reposar 40 minutos hasta comprobar fractura limpia.",
+        "Corta la cuajada en cubos pequeños de 0,8 a 1 cm. Reposa 5 minutos y luego agita suavemente durante 15-20 minutos manteniendo 35 °C - 36 °C (puedes subir suavemente a 38 °C si buscas un costeño más duro para rallar). Deja asentar la cuajada en el fondo y retira todo el suero posible con un colador o jarra."
+      ],
+      "callout": {
+        "label": "El punto clave del amasado",
+        "text": "Pasa la cuajada tibia a un bol amplio, pesa la masa y añade entre 30 g y 38 g de sal por kilo de cuajada. Amasa con las manos limpias durante 4-5 minutos hasta que la sal se disuelva por completo y salga más suero."
+      }
+    },
+    {
+      "id": "tabla-tecnica-costeno",
+      "heading": "Tabla técnica de parámetros: costeño blando vs. costeño duro",
+      "level": 2,
+      "paragraphs": [
+        "Puedes ajustar ligeramente el grano y el prensado según prefieras un bloque tierno para rebanar o uno más seco para rallar:"
+      ],
+      "table": {
+        "caption": "Ajustes técnicos según textura final deseada",
+        "headers": [
+          "Parámetro",
+          "Costeño firme (rebanar/asar)",
+          "Costeño duro (rallar)"
+        ],
+        "rows": [
+          [
+            "Tamaño de grano",
+            "1,0 cm",
+            "0,5 - 0,7 cm (grano de arroz)"
+          ],
+          [
+            "Temperatura agitación",
+            "35 °C",
+            "38 °C - 39 °C"
+          ],
+          [
+            "Dosis de sal en masa",
+            "3,0 % (30 g/kg cuajada)",
+            "3,5 - 4,0 % (35-40 g/kg)"
+          ],
+          [
+            "Prensado",
+            "8 kg durante 6 - 8 horas",
+            "12 - 15 kg durante 12 horas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prensado-y-conservacion",
+      "heading": "Prensado en bloque y conservación en nevera",
+      "level": 2,
+      "paragraphs": [
+        "Forra el molde cuadrado con una gasa húmeda de algodón, introduce la cuajada ya salada y amasada compactando bien las esquinas con los puños para no dejar huecos de aire. Coloca la tapa seguidora y aplica 5 kg durante los primeros 30 minutos; voltea el bloque, reacomoda la tela y sube a 10-12 kg durante 8 a 12 horas a temperatura fresca (16 °C - 20 °C).",
+        "Al desmoldar, seca la superficie con papel absorbente y refrigera a 4 °C envuelto en papel encerado o recipiente hermético. Gracias a su contenido en sal y baja humedad, se conserva perfectamente de 10 a 15 días en nevera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi queso costeño quedó insípido por dentro?",
+      "answer": "Porque añadiste poca sal o intentaste salarlo por fuera tras prensar. En el costeño, la sal debe amasarse directamente dentro de la cuajada desmenuzada antes de meterla al molde."
+    },
+    {
+      "question": "¿Se puede asar en sartén sin que se derrita?",
+      "answer": "Sí. Al no llevar fermentos lácticos ácidos, mantiene un pH alto (6,2) y mucho calcio estructural, lo que le permite dorarse en la sartén o freidora sin fundirse en líquido."
+    },
+    {
+      "question": "¿Por qué se desmoronó al cortarlo después de prensar?",
+      "answer": "Suele ocurrir si la cuajada se enfrió por debajo de 26 °C antes de prensar o si faltó peso en la prensa durante las primeras horas."
+    },
+    {
+      "question": "¿Puedo usar leche fresca de vaca del supermercado?",
+      "answer": "Sí, siempre que sea leche fresca pasteurizada de la zona refrigerada y añadas cloruro cálcico. Nunca uses leche UHT de larga duración."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-queso-en-casa",
+    "mejores-kits-queso-fresco-mozzarella",
+    "lekue-cheese-maker-opiniones-analisis",
+    "kefirko-cheese-maker-analisis-opiniones",
+    "mejores-envasadoras-al-vacio-para-quesos"
+  ]
+}

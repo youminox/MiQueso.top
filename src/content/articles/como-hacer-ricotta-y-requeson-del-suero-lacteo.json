@@ -1,0 +1,191 @@
+{
+  "id": 84,
+  "slug": "como-hacer-ricotta-y-requeson-del-suero-lacteo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-hacer-queso",
+  "title": "Cómo Hacer Ricotta y Requesón Aprovechando el Suero Lácteo",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer ricotta y requeson: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado en ",
+  "primaryKeyword": "como hacer ricotta y requeson",
+  "secondaryKeywords": [
+    "como hacer ricotta y requeson",
+    "anelli lodi cesta ricotta",
+    "thermopro tp17",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer ricotta y requeson\"",
+  "amazonBrandsModels": [
+    "Anelli Lodi Cesta Ricotta",
+    "ThermoPro TP17"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "3,5 % - 5 % del suero (350-500 g / 10 L)",
+    "phTarget": "5.8 - 6.0 para precipitación óptima",
+    "agingTemp": "Consumo fresco (2 °C - 4 °C)",
+    "milkType": "Suero dulce de vaca, oveja o cabra",
+    "pressForce": "Solo gravedad (sin prensar)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer ricotta o requesón auténtico aprovecha el suero dulce recién extraído de un queso cuajado con cuajo (nunca suero ácido de limón) dentro de las 2 horas siguientes. Caliéntalo a 88 °C - 92 °C removiendo despacio, añade un 10 % de leche entera fresca si quieres más cremosidad y precipita las proteínas séricas con 15-20 ml de vinagre o ácido cítrico disuelto por cada 5 litros hasta que los copos blancos floten.",
+  "products": [
+    {
+      "name": "Anelli Lodi Cesta Ricotta",
+      "badge": "Molde específico",
+      "bestFor": "Drenar copos finos de requesón sin pérdidas y con base elevada",
+      "priceRange": "8 € - 14 €",
+      "keySpecs": [
+        "Polipropileno virgen resistente a más de 95 °C",
+        "Ranurado vertical fino para retener albúmina y lactoglobulina",
+        "Capacidad para ~500 g de ricotta escurrida"
+      ],
+      "pros": [
+        "Evita usar gasas que se impregnan de proteína difícil de lavar",
+        "Drenaje uniforme por gravedad sin aplastar la textura aireada",
+        "Deja la forma cónica estriada tradicional"
+      ],
+      "cons": [
+        "No sirve para prensar quesos duros",
+        "Requiere trabajar en lotes pequeños o usar varias cestas"
+      ],
+      "analysis": "La ricotta es extremadamente frágil al salir de la olla a 90 °C: si la viertes en un colador metálico grueso se escapa por los agujeros, y si la aprietas en una tela pierde su textura esponjosa convirtiéndose en una pasta seca. La cesta Anelli Lodi para ricotta resuelve ambos problemas mediante ranuras verticales calibradas que retienen los copos suaves mientras dejan fluir el suero residual.",
+      "queryES": "Anelli Lodi cesta ricotta",
+      "queryUS": "Anelli Lodi Ricotta Basket Mold"
+    },
+    {
+      "name": "ThermoPro TP17",
+      "badge": "Control térmico",
+      "bestFor": "Vigilar la subida exacta a 88 °C - 92 °C sin que el suero hierva ni se queme",
+      "priceRange": "20 € - 28 €",
+      "keySpecs": [
+        "Doble sonda de acero inoxidable con alarma programable",
+        "Rango de 0 °C a 300 °C con cable resistente al calor",
+        "Base imantada y soporte abatible para encimera"
+      ],
+      "pros": [
+        "Avisa con pitido al llegar a 88 °C para añadir el ácido al instante",
+        "Evita el hervido tumultuoso que rompe los copos de ricotta",
+        "Permite medir simultáneamente olla y baño maría"
+      ],
+      "cons": [
+        "La sonda de cable no debe sumergirse entera más allá de la unión",
+        "Algo voluminoso para tandas de menos de 2 litros"
+      ],
+      "analysis": "En la elaboración de ricotta, pasar de 92 °C a un hervor fuerte de 100 °C destroza los flóculos de proteína y los hunde en el fondo, además de quemar la lactosa en la base de la olla. Programar la alarma del ThermoPro TP17 a 88 °C te permite desatender la olla durante la subida lenta y actuar en el segundo exacto en que las proteínas séricas están listas para flocular.",
+      "queryES": "ThermoPro TP17 termometro cocina",
+      "queryUS": "ThermoPro TP17 Dual Probe Thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-suero-dulce-y-acido",
+      "heading": "Qué suero sirve para hacer ricotta (y por qué a veces no sale nada)",
+      "level": 2,
+      "paragraphs": [
+        "La palabra ricotta significa literalmente «recocida» en italiano, porque se obtiene recociendo las proteínas solubles (albúmina y globulina) que el cuajo no atrapó en la primera quesada. Sin embargo, no todo el suero funciona igual.",
+        "Solo sirve el suero dulce procedente de quesos elaborados con cuajo enzimático (queso fresco con cuajo, mozzarella, manchego, caciotta) cuyo pH esté entre 6,1 y 6,5. Si intentas hacer requesón con el suero ácido sobrante de un queso hecho con limón o vinagre, o con suero que lleva 24 horas fermentando a temperatura ambiente, las proteínas ya han precipitado o el pH es demasiado bajo y apenas obtendrás rendimiento."
+      ]
+    },
+    {
+      "id": "paso-a-paso-ricotta-tradicional",
+      "heading": "Proceso paso a paso: temperatura, acidificación y recogida",
+      "level": 2,
+      "paragraphs": [
+        "Para 8 a 10 litros de suero dulce recién colado (si quieres duplicar el rendimiento y hacerla más cremosa, añade 1 litro de leche entera fresca y 50 ml de nata):"
+      ],
+      "bullets": [
+        "Calienta el suero a fuego medio-bajo removiendo el fondo de vez en cuando para que no se pegue la lactosa.",
+        "Al alcanzar 75 °C añade 1 cucharadita de sal sin yodo (ayuda a la agregación de proteínas).",
+        "Cuando el termómetro marque 88 °C - 90 °C, apaga el fuego o bájalos al mínimo sin dejar que hierva a borbotones.",
+        "Vierte lentamente 25-30 ml de vinagre blanco, zumo de limón colado o 3 g de ácido cítrico disuelto en 50 ml de agua, dando solo dos vueltas suaves en espiral.",
+        "Deja reposar tapado 15 minutos sin tocar la olla: verás formarse una nube blanca densa en la superficie sobre un líquido amarillo verdoso casi transparente.",
+        "Recoge suavemente los copos con espumadera perforada y pásalos a cestas Anelli Lodi para que drenen de 1 a 3 horas."
+      ]
+    },
+    {
+      "id": "tabla-rendimiento-ricotta",
+      "heading": "Tabla técnica de rendimiento según tipo de suero",
+      "level": 2,
+      "paragraphs": [
+        "El rendimiento cambia drásticamente según la especie lechera y si enriqueces el baño con leche entera."
+      ],
+      "table": {
+        "caption": "Rendimiento y parámetros esperados por cada 10 litros de suero",
+        "headers": [
+          "Origen del suero",
+          "Enriquecido",
+          "Temp. de corte",
+          "Rendimiento aprox."
+        ],
+        "rows": [
+          [
+            "Suero puro de vaca",
+            "Sin leche añadida",
+            "90 °C - 92 °C",
+            "300 - 400 g"
+          ],
+          [
+            "Suero de vaca + 10 % leche",
+            "1 L leche entera",
+            "88 °C - 90 °C",
+            "550 - 700 g"
+          ],
+          [
+            "Suero puro de oveja",
+            "Sin leche añadida",
+            "85 °C - 88 °C",
+            "500 - 650 g"
+          ],
+          [
+            "Suero de cabra",
+            "Opcional 5 % leche",
+            "88 °C - 90 °C",
+            "350 - 480 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-comunes-requeson",
+      "heading": "Errores habituales que arruinan la textura del requesón",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente es remover con energía después de echar el ácido: eso rompe los copos en arena fina que se hunde y enturbia el suero. Otro error común es exprimir la ricotta con peso: nunca la prenses, deja que drene por gravedad entre 1 hora (para textura untable de repostería) y 4 horas (para corte limpio o rallar)."
+      ],
+      "callout": {
+        "label": "Conservación en frío",
+        "text": "Al ser un queso muy húmedo y de baja acidez, la ricotta casera dura de 4 a 5 días en nevera a 3 °C. Si quieres alargar su vida, sálala al 1 % cuando esté tibia y guárdala en recipiente hermético."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre ricotta y requesón?",
+      "answer": "En la práctica tecnológica son el mismo producto: precipitado térmico-ácido de las proteínas del lactosuero. Tradicionalmente el término ricotta alude al método italiano (a menudo enriquecido con leche o nata) y requesón a la denominación española."
+    },
+    {
+      "question": "¿Puedo hacer ricotta usando solo leche entera sin suero?",
+      "answer": "Sí, aunque técnicamente eso es una «ricotta de leche entera» o queso fresco ácido similar al paneer blando. El verdadero requesón aprovecha las proteínas séricas del suero sobrante."
+    },
+    {
+      "question": "¿Por qué me quedó el suero lechoso y no flotaron los copos?",
+      "answer": "Faltó temperatura (no llegó a 88 °C), faltó acidez (pH aún por encima de 6,0) o el suero procedía de leche UHT cuyas proteínas ya estaban desnaturalizadas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-queso-en-casa",
+    "mejores-kits-queso-fresco-mozzarella",
+    "lekue-cheese-maker-opiniones-analisis",
+    "kefirko-cheese-maker-analisis-opiniones",
+    "mejores-medidores-ph-para-queso-alimentos"
+  ]
+}

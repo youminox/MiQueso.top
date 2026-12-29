@@ -1,0 +1,190 @@
+{
+  "id": 74,
+  "slug": "como-pasteurizar-leche-en-casa-pasteurizacion-lenta-vat",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-ph",
+  "title": "Cómo Pasteurizar Leche en Casa (VAT 63 °C / 30 min)",
+  "metaDescription": "Guía práctica paso a paso sobre como pasteurizar leche en casa para queso: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo rec",
+  "primaryKeyword": "como pasteurizar leche en casa para queso",
+  "secondaryKeywords": [
+    "como pasteurizar leche en casa para queso",
+    "thermopro tp17",
+    "weck wat 24a",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como pasteurizar leche en casa para queso\"",
+  "amazonBrandsModels": [
+    "ThermoPro TP17",
+    "Weck WAT 24A"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Conserva 98 % aptitud quesera",
+    "phTarget": "6.6 - 6.7 leche fresca cruda",
+    "agingTemp": "63 °C × 30 min -> enfriado rápido",
+    "milkType": "Leche cruda vaca, cabra u oveja",
+    "pressForce": "Requiere CaCl2 (0,2 g/L) tras proceso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-04",
+  "publishedAt": "2027-01-04",
+  "updatedAt": "2027-01-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para pasteurizar leche cruda en casa sin arruinar su capacidad de cuajado, utiliza la pasteurización lenta (LTLT o VAT): calienta la leche al baño María removiendo suavemente hasta alcanzar 63 °C exactos, mantén entre 63 °C y 65 °C durante 30 minutos con tapa y enfría rápidamente en baño de agua con hielo hasta 32 °C - 35 °C. Añade cloruro cálcico antes del cuajo.",
+  "products": [
+    {
+      "name": "ThermoPro TP17",
+      "badge": "Doble sonda + alarma",
+      "bestFor": "Vigilar a la vez la temperatura de la leche y el agua del baño María con alarma de 63 °C",
+      "priceRange": "22 € - 32 €",
+      "keySpecs": [
+        "Doble sonda de acero inoxidable con cables trenzados resistentes al calor",
+        "Temporizador integrado de 30 minutos y alarmas de temperatura máxima/mínima",
+        "Base imantada y soporte abatible para encimera"
+      ],
+      "pros": [
+        "Mide leche y baño de agua simultáneamente",
+        "Avisa con pitido si la leche sube de 65 °C o baja de 63 °C",
+        "Temporizador integrado para controlar los 30 minutos exactos"
+      ],
+      "cons": [
+        "Las sondas no deben sumergirse más allá de la unión del cable",
+        "Sin clip de olla incluido (se sujeta con corcho o pinza)"
+      ],
+      "analysis": "El mayor riesgo al pasteurizar leche en casa es distraerse dos minutos y que la temperatura suba a 74 °C, dañando las proteínas séricas y el calcio soluble. El ThermoPro TP17 resuelve ambos controles en una sola pantalla: fijas la alarma a 63 °C en la sonda de la leche, activas su temporizador integrado de 30 minutos y vigilas con la segunda sonda que el agua del baño María no supere los 70 °C.",
+      "queryES": "ThermoPro TP17 termometro doble sonda",
+      "queryUS": "ThermoPro TP17 Dual Probe Thermometer"
+    },
+    {
+      "name": "Weck WAT 24A",
+      "badge": "Cuba eléctrica 29 L",
+      "bestFor": "Pasteurizar lotes de 10 a 22 litros de leche al baño María con termostato estable",
+      "priceRange": "135 € - 180 €",
+      "keySpecs": [
+        "Olla eléctrica esmaltada o inox de 29 litros con grifo de vaciado y temporizador",
+        "Termostato regulable de 30 °C a 100 °C con potencia de 2000 W",
+        "Ideal como baño María amplio para cubas o tarros de leche"
+      ],
+      "pros": [
+        "Mantiene la temperatura estable sin ocupar fuegos de la cocina",
+        "Permite pasteurizar o elaborar queso en lotes grandes",
+        "El grifo inferior facilita vaciar el agua caliente antes de enfriar con hielo"
+      ],
+      "cons": [
+        "El termostato analógico tiene un margen de ±2 °C (verifica siempre con sonda digital)",
+        "Voluminosa para cocinas muy pequeñas"
+      ],
+      "analysis": "Cuando pasas de 4 litros a 15 o 20 litros de leche cruda, mover una olla gigante llena de agua y leche sobre la vitrocerámica es incómodo y peligroso. La pasteurizadora eléctrica Weck WAT 24A funciona como un baño María autónomo de 29 litros: puedes colocar dentro una olla inox con la leche y vaciar el agua caliente por su grifo lateral al terminar los 30 minutos para llenar inmediatamente de agua fría y hielo.",
+      "queryES": "Weck WAT 24A olla pasteurizadora",
+      "queryUS": "Weck WAT 24A Electric Canning Pot"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-elegir-vat-y-no-hervir",
+      "heading": "Por qué la pasteurización VAT (63 °C / 30 min) supera al hervido doméstico",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente piensa que pasteurizar leche es llevarla a ebullición (100 °C) o calentarla a 75 °C un par de minutos. En quesería, superar los 72 °C - 75 °C durante demasiado tiempo desnaturaliza la beta-lactoglobulina, que se une a la kappa-caseína e impide que el cuajo corte limpiamente la proteína: el resultado es una cuajada blanda, sin firmeza y con pérdidas enormes de rendimiento.",
+        "La pasteurización lenta tipo VAT (Low Temperature Long Time: 63 °C durante 30 minutos) destruye los patógenos vegetativos (Listeria, Salmonella, E. coli, Brucella) manteniendo prácticamente intacta la estructura proteica y el sabor dulce de la leche fresca."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-vat",
+      "heading": "Protocolo paso a paso de pasteurización lenta al baño María",
+      "level": 2,
+      "paragraphs": [
+        "Nunca calientes leche cruda directamente sobre fuego vivo sin baño María si vas a mantenerla 30 minutos: el fondo se quemará y dará sabor a leche cocida. Sigue esta secuencia exacta:"
+      ],
+      "table": {
+        "caption": "Fases de la pasteurización lenta doméstica (VAT) para quesería",
+        "headers": [
+          "Fase",
+          "Temperatura",
+          "Tiempo",
+          "Acción clave"
+        ],
+        "rows": [
+          [
+            "1. Calentamiento",
+            "4 °C -> 63 °C",
+            "20 - 30 min",
+            "Baño María removiendo suave sin hacer espuma"
+          ],
+          [
+            "2. Meseta térmica",
+            "63 °C - 65 °C",
+            "30 min exactos",
+            "Tapar olla; si baja de 63 °C reiniciar cuenta"
+          ],
+          [
+            "3. Enfriado rápido",
+            "63 °C -> 32 °C (o 4 °C)",
+            "15 - 25 min",
+            "Baño de agua fría con hielo en fregadero"
+          ],
+          [
+            "4. Remineralización",
+            "32 °C - 35 °C",
+            "Previo al cuajo",
+            "Añadir cloruro cálcico (0,2 g/L) y fermentos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reglas-higiene-y-enfriado-rapido",
+      "heading": "Por qué el enfriado rápido y la recontaminación son críticos",
+      "level": 2,
+      "paragraphs": [
+        "El enfriado rápido tras los 30 minutos es tan importante como el calentamiento. Si dejas enfriar la olla lentamente sobre la encimera durante 3 horas, la leche atraviesa demasiado despacio la franja de peligro bacteriano (45 °C a 20 °C), donde cualquier espora termorresistente puede germinar.",
+        "Además, recuerda estas tres reglas de higiene básica:"
+      ],
+      "bullets": [
+        "Usa una cuchara o batidor limpio y desinfectado al remover durante el enfriado: si usas el mismo utensilio con el que removiste la leche cruda fría al principio, recontaminarás la leche ya pasteurizada.",
+        "Mantén la olla tapada durante los 30 minutos para que la película superficial de nata también alcance los 63 °C.",
+        "Al pasteurizar destruyes tanto patógenos como bacterias lácticas naturales, por lo que es obligatorio inocular cultivos mesófilos o termófilos después de enfriar."
+      ],
+      "callout": {
+        "label": "Obligatorio: Cloruro Cálcico",
+        "text": "El calor a 63 °C precipita parte del calcio iónico soluble. Antes de añadir el cuajo, disuelve 0,2 g (unas 4-5 gotas de solución al 33 %) de cloruro cálcico por litro de leche para recuperar una fractura limpia."
+      }
+    },
+    {
+      "id": "diferencia-pasteurizacion-comercial-htst",
+      "heading": "Pasteurización lenta (VAT) vs. comercial rápida (HTST)",
+      "level": 2,
+      "paragraphs": [
+        "Las centrales lecheras emplean pasteurización rápida en intercambiador de placas (HTST: 72 °C durante 15 segundos) porque permite procesar miles de litros por hora en flujo continuo. En casa es imposible enfriar 10 litros en 15 segundos sin equipo industrial, por lo que intentar imitar los 72 °C en olla acaba sobrecalentando la leche durante minutos.",
+        "La pasteurización lenta VAT a 63 °C durante 30 minutos logra exactamente la misma seguridad microbiológica con menor impacto térmico sobre las proteínas y un perfil aromático más limpio para quesos artesanales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer queso con leche cruda sin pasteurizar en casa?",
+      "answer": "En quesos madurados más de 60 días (donde la acidez, sal y baja humedad inhiben patógenos) se usa tradicionalmente leche cruda de ganadería sana conocida. Sin embargo, para quesos frescos o tiernos de consumo rápido (<60 días), pasteurizar la leche cruda en casa es la única forma segura de evitar riesgos sanitarios."
+    },
+    {
+      "question": "¿Qué pasa si la leche sube accidentalmente a 68 °C durante 5 minutos?",
+      "answer": "No afecta a la seguridad alimentaria (de hecho pasteuriza más rápido), pero perderás algo más de calcio soluble. Asegúrate de enfriar rápido y usar cloruro cálcico al 0,2 - 0,25 g/L."
+    },
+    {
+      "question": "¿Puedo pasteurizar la leche un día y hacer el queso al día siguiente?",
+      "answer": "Sí. Si la enfrías rápidamente hasta 4 °C en baño de hielo y la guardas en garrafas esterilizadas cerradas en nevera, puedes usarla perfectamente en las 24 a 48 horas siguientes."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-ph-para-queso-alimentos",
+    "mejores-termometros-para-leche-y-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso",
+    "apera-ph60s-z-bluetooth-zentest-analisis",
+    "mejores-moldes-para-hacer-queso"
+  ]
+}

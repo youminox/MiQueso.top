@@ -1,0 +1,189 @@
+{
+  "id": 46,
+  "slug": "como-dosificar-cloruro-de-calcio-leche-pasteurizada",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuajos-fermentos-cultivos",
+  "title": "Cómo Dosificar el Cloruro de Calcio en Leche Pasteurizada",
+  "metaDescription": "Guía práctica paso a paso sobre dosis cloruro de calcio queso: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado en ",
+  "primaryKeyword": "dosis cloruro de calcio queso",
+  "secondaryKeywords": [
+    "dosis cloruro de calcio queso",
+    "cloruro de calcio alimentario 33%",
+    "cuajo líquido nievi",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"dosis cloruro de calcio queso\"",
+  "amazonBrandsModels": [
+    "Cloruro de Calcio Alimentario 33%",
+    "Cuajo Líquido Nievi"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "+8 % a +12 % de rendimiento quesero",
+    "phTarget": "Ligero descenso ~0.05 pH en leche",
+    "agingTemp": "Añadir a 30 °C - 35 °C antes del cuajo",
+    "milkType": "Obligatorio en pasteurizada y refrigerada",
+    "pressForce": "Dosis estándar: 0.2 - 0.3 ml/L (al 33 %)"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 985,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La dosis estándar de cloruro de calcio alimentario al 33 % (E-509) para leche pasteurizada es de 0,2 a 0,25 ml por litro (unas 4 a 5 gotas por litro, o 2 a 2,5 ml por cada 10 litros). Dilúyelo siempre en 30 ml de agua sin cloro y añádelo 5 a 10 minutos antes del cuajo para restituir el calcio soluble, lograr una fractura limpia y evitar cuajadas quebradizas.",
+  "products": [
+    {
+      "name": "Cloruro de Calcio Alimentario 33%",
+      "badge": "Estándar líquido",
+      "bestFor": "Dosificación rápida sin pesar gramos en leche pasteurizada de vaca, cabra u oveja",
+      "priceRange": "9 € - 15 €",
+      "keySpecs": [
+        "Concentración exacta al 33 % - 35 % en agua purificada (E-509)",
+        "Frasco opaco o gotero con larga vida útil a temperatura ambiente",
+        "Disolución inmediata sin residuos insolubles"
+      ],
+      "pros": [
+        "Evita tener que preparar disoluciones desde escamas sólidas higroscópicas",
+        "Mejora drásticamente la firmeza del coágulo y el desuerado",
+        "Un bote de 100 ml rinde para más de 400 litros de leche"
+      ],
+      "cons": [
+        "En exceso aporta notas metálicas o amargas en el queso madurado",
+        "Nunca debe mezclarse en el mismo vaso con el cuajo"
+      ],
+      "analysis": "Comprar cloruro de calcio ya diluido al 33 % es mucho más práctico que adquirir escamas secas al 77 % o 95 %, ya que las escamas absorben humedad del aire en cuanto abres la bolsa y forman bloques duros imposibles de pesar con exactitud. Con la solución líquida al 33 %, medir 2 ml con jeringuilla para una cuba de 10 litros toma cinco segundos y garantiza que las micelas de caseína formen un gel elástico y resistente al corte.",
+      "queryES": "Cloruro de Calcio Alimentario 33%",
+      "queryUS": "Food Grade Calcium Chloride 33% Solution"
+    },
+    {
+      "name": "Cuajo Líquido Nievi",
+      "badge": "Pareja perfecta",
+      "bestFor": "Trabajar en sinergia tras restituir el calcio iónico en la leche",
+      "priceRange": "8 € - 14 €",
+      "keySpecs": [
+        "Cuajo líquido tradicional con gotero dosificador",
+        "Acción enzimática óptima en presencia de Ca2+ libre",
+        "Formato ideal para lotes domésticos de 2 a 15 litros"
+      ],
+      "pros": [
+        "Coagulación nítida cuando se combina con cloruro cálcico",
+        "Sabor lácteo tradicional sin amargores",
+        "Fácil dosificación por gotas en la cuba"
+      ],
+      "cons": [
+        "Pierde fuerza si se mezcla en el mismo vaso que el calcio concentrado",
+        "Debe guardarse siempre refrigerado"
+      ],
+      "analysis": "Muchos principiantes culpan al Cuajo Líquido Nievi cuando su leche fresca de supermercado forma una cuajada blanda, cuando en realidad el cuajo ha hecho perfectamente su fase enzimática (cortar la kappa-caseína) pero la leche carece de calcio iónico suficiente para completar la fase de agregación. Usar 4-5 gotas por litro de cloruro de calcio al 33 % cinco minutos antes de añadir Nievi multiplica la firmeza del coágulo.",
+      "queryES": "Cuajo Líquido Nievi",
+      "queryUS": "Liquid Animal Rennet Cheesemaking"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-pasteurizar-y-enfriar-reduce-el-calcio",
+      "heading": "Por qué la leche pasteurizada y refrigerada necesita calcio extra",
+      "level": 2,
+      "paragraphs": [
+        "La coagulación enzimática ocurre en dos pasos: primero el cuajo corta los 'pelos' protectores (kappa-caseína) de las micelas; después, los iones de calcio libres (Ca2+) actúan como puentes magnéticos que unen esas micelas formando la red tridimensional de la cuajada.",
+        "Cuando la leche se pasteuriza (incluso en casa a 63 °C durante 30 minutos) o simplemente pasa 48 horas refrigerada a 4 °C, parte del calcio soluble migra hacia el interior de las micelas o precipita en forma insoluble. Añadir cloruro de calcio al 33 % devuelve ese calcio iónico disponible sin alterar el sabor natural del queso."
+      ]
+    },
+    {
+      "id": "como-dosificar-en-liquido-y-en-escamas",
+      "heading": "Cómo calcular la dosis: solución líquida al 33 % vs. escamas sólidas",
+      "level": 2,
+      "paragraphs": [
+        "En quesería artesanal se recomienda trabajar por debajo del límite legal habitual (máximo 20 g de CaCl2 anhidro por cada 100 litros de leche, es decir, 0,2 g/L) para evitar sabores amargos o pastas demasiado secas:"
+      ],
+      "bullets": [
+        "Solución líquida al 33 %: utiliza 0,20 a 0,25 ml por litro de leche (equivalente a 4-5 gotas por litro, o 2,0 - 2,5 ml por cada 10 litros).",
+        "Escamas o granulado alimentario (77 % - 80 %): utiliza 0,15 g por litro (1,5 g por cada 10 litros), disueltos previamente en 50 ml de agua sin cloro.",
+        "Leche cruda recién ordeñada: no suele necesitarlo, salvo en vacas de fin de lactación o si la leche lleva más de 24 horas en tanque frío (en cuyo caso basta 0,1 ml/L)."
+      ],
+      "callout": {
+        "label": "Nunca los mezcles en el mismo vaso",
+        "text": "Jamás diluyas el cloruro de calcio y el cuajo juntos en el mismo recipiente antes de echarlos a la leche. La alta concentración salina y el bajo pH del calcio concentrado inactivan la quimosina al contacto."
+      }
+    },
+    {
+      "id": "tabla-dosificacion-por-volumen",
+      "heading": "Tabla práctica de dosificación según litros de leche y tipo de queso",
+      "level": 2,
+      "paragraphs": [
+        "Guía rápida para dosificar cloruro de calcio al 33 % sin errores de cálculo:"
+      ],
+      "table": {
+        "caption": "Dosificación de cloruro de calcio al 33 % en leche fresca pasteurizada",
+        "headers": [
+          "Volumen de leche",
+          "Dosis estándar (0,2 ml/L)",
+          "Dosis reforzada (0,3 ml/L)*",
+          "Agua de dilución"
+        ],
+        "rows": [
+          [
+            "2 litros",
+            "0,4 ml (8 gotas)",
+            "0,6 ml (12 gotas)",
+            "20 ml sin cloro"
+          ],
+          [
+            "5 litros",
+            "1,0 ml (20 gotas)",
+            "1,5 ml (30 gotas)",
+            "30 ml sin cloro"
+          ],
+          [
+            "10 litros",
+            "2,0 ml",
+            "3,0 ml",
+            "40 ml sin cloro"
+          ],
+          [
+            "20 litros",
+            "4,0 ml",
+            "6,0 ml",
+            "60 ml sin cloro"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-anadirlo-y-cuando-evitarlo",
+      "heading": "Momento exacto de adición y cuándo NO debes usarlo",
+      "level": 2,
+      "paragraphs": [
+        "Incorpora el cloruro de calcio diluido cuando la leche ya esté a temperatura de inoculación (30 °C - 35 °C), al menos 5 a 10 minutos antes de verter el cuajo, removiendo bien durante 30 segundos para que se distribuya por toda la cuba.",
+        "Ten en cuenta una excepción importante: en quesos de pasta hilada rápida (como la mozzarella de 30 minutos con ácido cítrico), añadir exceso de cloruro cálcico puede dificultar ligeramente el hilado porque endurece los puentes de calcio entre micelas. En ese estilo concreto, úsalo solo si la leche forma una cuajada demasiado frágil."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué ocurre si me paso con la dosis de cloruro de calcio?",
+      "answer": "Superar los 0,4 - 0,5 ml por litro (al 33 %) produce un regusto metálico o amargo notable, acelera demasiado la sinéresis y puede dejar quesos curados secos y quebradizos."
+    },
+    {
+      "question": "¿Puedo hacer queso con leche fresca pasteurizada sin cloruro de calcio?",
+      "answer": "Algunas marcas de leche fresca entera no homogeneizada cuajan de forma aceptable sin él, pero el coágulo será más frágil y perderás más proteína y grasa blanca en el suero al cortar."
+    },
+    {
+      "question": "¿El cloruro de calcio sirve para leche de cabra y oveja pasteurizada?",
+      "answer": "Sí, aunque en leche de oveja suele bastar una dosis ligeramente menor (0,15 ml/L) debido a su mayor concentración natural de calcio y caseína."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuajos-para-hacer-queso",
+    "mejores-fermentos-lacticos-cultivos-queseria",
+    "cuajo-liquido-nievi-analisis-dosis",
+    "cuajo-chr-hansen-chy-max-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso"
+  ]
+}

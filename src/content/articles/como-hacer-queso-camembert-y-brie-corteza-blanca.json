@@ -1,0 +1,201 @@
+{
+  "id": 68,
+  "slug": "como-hacer-queso-camembert-y-brie-corteza-blanca",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuajos-fermentos-cultivos",
+  "title": "Cómo Hacer Queso Camembert y Brie con Corteza Florida",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso camembert brie: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado e",
+  "primaryKeyword": "como hacer queso camembert brie",
+  "secondaryKeywords": [
+    "como hacer queso camembert brie",
+    "penicillium candidum danisco",
+    "papel dúplex transpirable",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso camembert brie\"",
+  "amazonBrandsModels": [
+    "Penicillium candidum Danisco",
+    "Papel Dúplex Transpirable"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "12 % - 14 % (7,5-8,5 L/kg)",
+    "phTarget": "4.6 - 4.8 al desmoldar",
+    "agingTemp": "11 °C - 13 °C (92 % HR) -> luego 4 °C",
+    "milkType": "Vaca entera fresca (Brie + nata)",
+    "pressForce": "Sin prensa (autoprensado)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-01",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer Camembert y Brie con corteza florida en casa, inocula leche entera fresca con cultivo mesófilo aromático, Geotrichum candidum y Penicillium candidum a 32 °C. Corta en cubos grandes (2 cm), moldea sin prensado dejando escurrir 24 h hasta pH 4,7, sala al 1,8 % y madura 10-12 días a 11 °C - 13 °C y 92 % HR hasta cubrirse de moho blanco antes de envolver en papel dúplex y afinar en nevera.",
+  "products": [
+    {
+      "name": "Penicillium candidum Danisco",
+      "badge": "Manto aterciopelado",
+      "bestFor": "Desarrollar la corteza blanca característica que neutraliza la acidez y vuelve cremosa la pasta",
+      "priceRange": "14 € - 22 €",
+      "keySpecs": [
+        "Cepas seleccionadas de Penicillium candidum (ej. series VS, SAM3 o ABL)",
+        "Formato liofilizado para añadir directo a la leche o pulverizar en superficie",
+        "Trabaja en sinergia con Geotrichum candidum frente a mohos contaminantes"
+      ],
+      "pros": [
+        "Cobertura blanca uniforme en 8 a 11 días a 12 °C",
+        "Controla la proteólisis centrípeta desde la corteza al corazón",
+        "Conservación superior a 18 meses en congelador"
+      ],
+      "cons": [
+        "Sin Geotrichum puede crecer demasiado grueso y despegarse ('piel de sapo')",
+        "Muy sensible a exceso de sal o falta de oxígeno"
+      ],
+      "analysis": "El Penicillium candidum de Danisco es el motor biológico del Camembert y del Brie. Al crecer sobre la corteza, consume ácido láctico y eleva el pH superficial desde 4,7 hasta 7,0, provocando que el fosfato cálcico migre hacia afuera y el interior de la pasta se vuelva cremoso y fundente. Combinarlo con una pequeña dosis de Geotrichum candidum evita que la corteza forme arrugas húmedas y frena las notas amoniacales.",
+      "queryES": "Penicillium candidum fermento queso camembert",
+      "queryUS": "Penicillium candidum Danisco Cheese Culture"
+    },
+    {
+      "name": "Papel Dúplex Transpirable",
+      "badge": "Afinado final",
+      "bestFor": "Envolver Camembert y Brie una vez cubiertos de moho blanco para que sigan madurando sin ahogarse",
+      "priceRange": "12 € - 19 €",
+      "keySpecs": [
+        "Doble capa: papel sulfurizado microperforado + celofán/polipropileno transpirable",
+        "Regula el intercambio de oxígeno y CO2 reteniendo humedad",
+        "Hojas precortadas de 25 x 25 cm o 30 x 30 cm aptas para ruedas"
+      ],
+      "pros": [
+        "Detiene el crecimiento excesivo de pelo blanco y evita amoníaco",
+        "Impide que el queso se seque en nevera doméstica a 4 °C - 6 °C",
+        "Presentación profesional tradicional de quesería francesa"
+      ],
+      "cons": [
+        "No debe usarse antes de que el manto blanco esté completo",
+        "De un solo uso por pieza"
+      ],
+      "analysis": "Envolver un Camembert en film plástico de cocina es la forma más rápida de arruinarlo: el moho vivo se asfixia, produce olores fuertes a amoníaco y la pasta se vuelve amarga. El papel dúplex transpirable permite la micro-respiración exacta durante las 3 a 5 semanas de afinado en frío (4 °C - 6 °C), logrando que la crema avance suavemente hasta el corazón del queso.",
+      "queryES": "Papel duplex queso camembert brie",
+      "queryUS": "Two Ply Cheese Wrap Paper Camembert Brie"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-camembert-vs-brie",
+      "heading": "Diferencias técnicas entre Camembert y Brie en casa",
+      "level": 2,
+      "paragraphs": [
+        "Aunque comparten familia y flora superficial, no son el mismo queso en distintos tamaños. El Camembert tradicional tiene unos 11 cm de diámetro, 3 cm de altura y unos 250-300 g de peso; su relación superficie/volumen es alta, por lo que madura más rápido (3-4 semanas) con notas más intensas a coliflor, champiñón y mantequilla.",
+        "El Brie es más ancho y fino (en casa se suelen usar moldes de 16 a 20 cm), a menudo enriquecido con un 5 % - 10 % de nata fresca añadida a la leche entera. Al tener mayor diámetro y menor acidez relativa en el centro, ofrece un perfil más suave, lácteo y dulce que tarda entre 4 y 6 semanas en alcanzar su punto óptimo."
+      ]
+    },
+    {
+      "id": "etapas-elaboracion-corteza-blanca",
+      "heading": "Protocolo completo paso a paso (para 8 L de leche entera fresca)",
+      "level": 2,
+      "paragraphs": [
+        "Con 8 litros de leche fresca entera pasteurizada (añadiendo 1,5 ml de cloruro cálcico) obtendrás cuatro piezas de Camembert de unos 260 g o dos Brie medianos:"
+      ],
+      "table": {
+        "caption": "Parámetros técnicos para Camembert y Brie de corteza florida",
+        "headers": [
+          "Fase",
+          "Temperatura / Tiempo",
+          "Objetivo crítico"
+        ],
+        "rows": [
+          [
+            "Inoculación",
+            "32 °C | 45 - 60 min",
+            "Mesófilo + P. candidum + Geotrichum"
+          ],
+          [
+            "Coagulación",
+            "32 °C | 60 - 75 min",
+            "Cuajada firme (floculación × 3)"
+          ],
+          [
+            "Corte y reposo",
+            "Cubos de 2 cm | 15 min",
+            "Desuerado suave sin romper el grano"
+          ],
+          [
+            "Moldeado y desuerado",
+            "20 °C - 22 °C | 24 horas",
+            "Volteos cada 4 h hasta pH 4,65 - 4,80"
+          ],
+          [
+            "Salado y oreo",
+            "1,8 % sal fina | 24 - 48 h a 15 °C",
+            "Secar superficie antes de entrar en caja"
+          ],
+          [
+            "Crecimiento moho",
+            "11 °C - 13 °C | 92 % HR (10 días)",
+            "Volteo diario; aparición de manto blanco"
+          ],
+          [
+            "Afinado envuelto",
+            "4 °C - 6 °C | 21 - 35 días",
+            "Envolver en papel dúplex hasta corazón cremoso"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "secretos-evitar-piel-de-sapo",
+      "heading": "Cómo evitar la temida 'piel de sapo' y el sabor a amoníaco",
+      "level": 2,
+      "paragraphs": [
+        "La 'piel de sapo' ocurre cuando la corteza se arruga, se vuelve húmeda y el manto blanco se desprende de la pasta como un guante suelto. Se debe casi siempre a exceso de humedad en la caja de maduración (>95 % HR sin ventilación), a haber entrado en cava antes de secar la superficie tras el salado o a la ausencia de Geotrichum candidum.",
+        "Para lograr una corteza adherida, fina y sin amoníaco:"
+      ],
+      "bullets": [
+        "Seca las cajas de plástico por dentro con papel de cocina cada día para eliminar gotas de condensación en la tapa.",
+        "Voltea los quesos diariamente durante los primeros 10 días sobre esterillas limpias y secas.",
+        "Aireación diaria: abre la caja 5 minutos cada día para renovar el oxígeno que necesita el Penicillium.",
+        "En cuanto el manto blanco cubra toda la pieza (día 10-12), envuelve en papel dúplex transpirable y baja la temperatura a 4 °C - 6 °C."
+      ],
+      "callout": {
+        "label": "Por qué madurar en frío al envolver",
+        "text": "Si dejas el Camembert a 12 °C después del día 14, el exterior se licuará por completo antes de que el centro pierda su textura firme de tiza. Bajar a 5 °C ralentiza el moho superficial y permite que la cremosidad avance de forma pareja."
+      }
+    },
+    {
+      "id": "diagnostico-corte-camembert-brie",
+      "heading": "Cómo evaluar la maduración al corte",
+      "level": 2,
+      "paragraphs": [
+        "Al abrir un Camembert o Brie a las 3 semanas observarás dos zonas claras: un halo exterior cremoso y brillante bajo la corteza blanca y un núcleo central blanco más firme y ligeramente ácido. A medida que avanza la quinta semana en papel dúplex, ese núcleo se reduce hasta desaparecer por completo.",
+        "Si aparece un borde líquido amarillento con olor picante mientras el centro sigue duro como yeso, la cava estuvo demasiado cálida (>14 °C) durante las primeras semanas o la cuajada quedó demasiado ácida (pH <4,4) al desmoldar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar un trozo de Camembert o Brie comprado para inocular la leche?",
+      "answer": "Sí, como método casero funciona raspando un poco de corteza blanca limpia en un vaso de leche tibia y añadiéndolo a la cuba, aunque usar sobres liofilizados de Penicillium candidum y Geotrichum da resultados mucho más predecibles y libres de contaminantes."
+    },
+    {
+      "question": "¿Por qué mi Camembert huele fuerte a amoníaco?",
+      "answer": "El amoníaco es un subproducto normal cuando el Penicillium lleva demasiado tiempo activo a temperatura alta (>10 °C) o cuando el queso se envolvió en plástico hermético sin transpiración."
+    },
+    {
+      "question": "¿Cuándo está en su punto óptimo para comer?",
+      "answer": "Presiona suavemente el centro con la yema del dedo: cuando ceda con elasticidad uniforme sin hundirse por completo (normalmente entre las 4 y 5 semanas totales), está listo para atemperar y degustar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuajos-para-hacer-queso",
+    "mejores-fermentos-lacticos-cultivos-queseria",
+    "cuajo-liquido-nievi-analisis-dosis",
+    "cuajo-chr-hansen-chy-max-queseria",
+    "mejores-envasadoras-al-vacio-para-quesos"
+  ]
+}

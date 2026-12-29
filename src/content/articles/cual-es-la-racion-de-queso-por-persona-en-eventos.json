@@ -1,0 +1,193 @@
+{
+  "id": 264,
+  "slug": "cual-es-la-racion-de-queso-por-persona-en-eventos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "corte-cuchillos-servicio-queso",
+  "title": "Cuántos Gramos de Queso Calcular por Persona en una Tabla",
+  "metaDescription": "Guía práctica paso a paso sobre gramos queso por persona tabla eventos: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recome",
+  "primaryKeyword": "gramos queso por persona tabla eventos",
+  "secondaryKeywords": [
+    "gramos queso por persona tabla eventos",
+    "steinberg systems báscula inox",
+    "tabla de quesos bambú",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"gramos queso por persona tabla eventos\"",
+  "amazonBrandsModels": [
+    "Steinberg Systems Báscula Inox",
+    "Tabla de Quesos Bambú"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "60 g - 180 g por comensal según formato",
+    "phTarget": "Servicio a 18 °C - 21 °C",
+    "agingTemp": "Atemperado 45 min antes",
+    "milkType": "4-6 variedades de contraste",
+    "pressForce": "Porcionado limpio sin desperdicio"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-09",
+  "publishedAt": "2027-04-09",
+  "updatedAt": "2027-04-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular la ración de queso por persona en una tabla, aplica entre 60 g y 80 g por invitado si se sirve como aperitivo o postre tras una comida completa, 100 g - 120 g en un cóctel con embutidos y canapés, y 150 g - 180 g si la tabla de quesos es el plato principal de la cena o cata. Calcula siempre un 15 % extra de margen por mermas de corteza.",
+  "products": [
+    {
+      "name": "Steinberg Systems Báscula Inox",
+      "badge": "Control de costes",
+      "bestFor": "Pesar porciones exactas de cada variedad y evitar sobrecostes o tablas escasas en eventos",
+      "priceRange": "35 € - 65 €",
+      "keySpecs": [
+        "Plataforma amplia de acero inoxidable higiénico fácil de limpiar",
+        "Precisión de 1 g y capacidad hasta 10-30 kg según modelo",
+        "Función de tara rápida para pesar directamente sobre bandejas"
+      ],
+      "pros": [
+        "Permite cuadrar el presupuesto exacto por invitado en catering",
+        "Resistente a salpicaduras y apta para contacto alimentario",
+        "Pantalla nítida legible incluso con poca luz de cocina"
+      ],
+      "cons": [
+        "Más voluminosa que una báscula doméstica de cajón",
+        "Algunos modelos funcionan con batería interna recargable"
+      ],
+      "analysis": "Cuando preparas una tabla para 4 personas cualquier cálculo aproximado vale, pero en un evento de 25, 50 o 100 invitados, errar en 30 gramos por cabeza supone quedarse corto o tirar varios kilos de queso artesanal caro al final de la noche. La Steinberg Systems Báscula Inox permite tarar directamente la tabla de servicio e ir pesando las cuñas cortadas de cada familia quesera con precisión de gramo. Su plato ancho de acero inoxidable aguanta piezas enteras de 3 kilos sin tapar la pantalla y se desinfecta en segundos entre un queso azul y un queso de cabra.",
+      "queryES": "Steinberg Systems báscula inoxidable cocina",
+      "queryUS": "Steinberg Systems stainless steel kitchen scale"
+    },
+    {
+      "name": "Tabla de Quesos Bambú",
+      "badge": "Presentación estable",
+      "bestFor": "Servir y cortar tablas variadas sin absorber olores ni mellar el filo de los cuchillos",
+      "priceRange": "22 € - 45 €",
+      "keySpecs": [
+        "Bambú prensado de alta densidad de baja porosidad",
+        "Ranura perimetral para recoger migas, frutos secos o miel",
+        "Superficie amplia para distribuir de 4 a 6 variedades"
+      ],
+      "pros": [
+        "No absorbe grasa ni aromas intensos de quesos azules",
+        "Respeta el filo de cuchillos queseros mucho mejor que la pizarra o mármol",
+        "Ligera y fácil de transportar hasta la mesa"
+      ],
+      "cons": [
+        "Nunca debe meterse en lavavajillas",
+        "Requiere aceitado mineral ocasional para no resecarse"
+      ],
+      "analysis": "Aunque las tablas de pizarra negra son muy fotogénicas, su superficie mineral desafila los cuchillos al primer corte y deja marcas blancas de grasa difíciles de quitar. Una Tabla de Quesos Bambú de buena densidad ofrece un soporte cálido, higiénico y amable con el acero de tus cuchillos. Su formato rectangular amplio permite organizar los quesos siguiendo el sentido de las agujas del reloj —de menor a mayor intensidad— dejando espacio para que cada invitado corte su cuña sin tropezar con las uvas o los picos de pan.",
+      "queryES": "Tabla de quesos bambú grande",
+      "queryUS": "Large bamboo cheese board"
+    }
+  ],
+  "sections": [
+    {
+      "id": "raciones-exactas-segun-tipo-evento",
+      "heading": "Tabla de raciones exactas según el formato del evento",
+      "level": 2,
+      "paragraphs": [
+        "No es lo mismo montar una tabla de quesos como cierre dulce tras un menú de tres platos que organizar una mesa de quesos protagonista en una boda o una cata maridada con vino. Usa esta referencia por persona para ajustar tu compra:"
+      ],
+      "table": {
+        "caption": "Gramos de queso recomendados por comensal y ejemplo para 20 invitados",
+        "headers": [
+          "Tipo de servicio",
+          "Gramos / persona",
+          "Peso total (20 pax)",
+          "Nº de variedades"
+        ],
+        "rows": [
+          [
+            "Postre tras comida completa",
+            "50 g - 70 g",
+            "1,0 kg - 1,4 kg",
+            "3 - 4 quesos"
+          ],
+          [
+            "Aperitivo previo a comida",
+            "60 g - 80 g",
+            "1,2 kg - 1,6 kg",
+            "4 - 5 quesos"
+          ],
+          [
+            "Cóctel / Vino español con tapas",
+            "90 g - 120 g",
+            "1,8 kg - 2,4 kg",
+            "5 - 6 quesos"
+          ],
+          [
+            "Tabla protagonista / Cena informal",
+            "150 g - 180 g",
+            "3,0 kg - 3,6 kg",
+            "6 - 8 quesos"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reparto-proporcional-por-familias",
+      "heading": "Cómo repartir el peso entre quesos suaves, curados y azules",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico al comprar queso para eventos es dividir el peso total a partes iguales entre todas las variedades. En la práctica, los invitados consumen mucho más volumen de quesos accesibles (semicurados de vaca o mezcla, pasta blanda cremosa) que de quesos muy potentes o azules.",
+        "Reparte aproximadamente un 35 % del peso en quesos curados/semicurados populares, un 25 % en pastas blandas cremosas (tipo Brie o torta), un 25 % en quesos de cabra u oveja con personalidad y solo un 15 % en quesos azules o de corteza lavada muy aromáticos."
+      ]
+    },
+    {
+      "id": "merma-corteza-y-porcionado-previo",
+      "heading": "El factor invisible: la merma de corteza y el pre-corte",
+      "level": 2,
+      "paragraphs": [
+        "Si compras un manchego curado con corteza natural gruesa o un queso de corteza encerada/parafinada, entre un 10 % y un 18 % del peso en báscula no es comestible. Si calculaste 100 g justos por persona sobre peso bruto, tus invitados comerán en realidad unos 85 g.",
+        "Además, en eventos de más de 15 personas de pie (tipo cóctel), dejar las cuñas enteras frena la mesa y genera desperdicio: pre-corta al menos el 70 % de cada queso en triángulos, lascas o bastones de 15-20 g listos para pinchar, dejando una pequeña cuña entera solo como elemento visual."
+      ]
+    },
+    {
+      "id": "acompanamientos-y-temperatura-servicio",
+      "heading": "Acompañamientos y temperatura de servicio para que rinda más",
+      "level": 2,
+      "paragraphs": [
+        "Un queso servido frío de nevera a 4 °C sabe plano y obliga a comer más cantidad para notar sabor. Saca las tablas montadas y cubiertas con campana o paño húmedo 45 a 60 minutos antes de servir para que alcancen 18 °C - 21 °C."
+      ],
+      "bullets": [
+        "Calcula unos 40-50 g de pan artesanal, regañás o crackers neutros por invitado.",
+        "Añade fruta fresca (uva, higo, pera) y frutos secos tostados (~25 g/persona) para equilibrar la grasa.",
+        "Separa en cuencos las mermeladas, mieles o membrillo para no empapar las cortezas vecinas."
+      ],
+      "callout": {
+        "label": "Regla de oro de reposición",
+        "text": "En eventos largos de más de dos horas, nunca saques todo el queso de golpe: monta dos tandas de tablas y mantén la segunda refrigerada hasta 30 minutos antes del relevo."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos tipos de queso es ideal poner en una tabla para 10 personas?",
+      "answer": "Entre 4 y 6 variedades bien contrastadas (por leche, curación y textura). Poner más de 8 variedades suele saturar el paladar y dejar muchos restos pequeños."
+    },
+    {
+      "question": "¿Cómo corto cada queso para aprovechar bien las raciones?",
+      "answer": "Los quesos redondos pequeños (Brie, Camembert) y curados en rueda se cortan en cuñas radiales desde el centro hacia el borde para que cada porción lleve la misma proporción de pasta y corteza."
+    },
+    {
+      "question": "¿Qué hago con el queso que sobra tras un evento?",
+      "answer": "Envuelve cada variedad por separado en papel parafinado quesero o papel vegetal (evita el film plástico pegado semanas en quesos húmedos) y guárdalos en la zona menos fría de la nevera (cajón de verduras, 6 °C - 8 °C)."
+    },
+    {
+      "question": "¿Se come la corteza de los quesos en una tabla?",
+      "answer": "Las cortezas enmohecidas blancas (Brie, Camembert) y las naturales limpias comestibles se pueden comer si gustan; las cortezas de cera, plástico, tela o muy duras deben retirarse al porcionar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuchillos-para-queso-profesionales",
+    "mejores-cortadores-de-alambre-y-liras-para-queso",
+    "set-cuchillos-queso-boska-monaco-plus",
+    "como-cortar-cada-tipo-de-queso-sin-desmoronar",
+    "mejores-fermentos-lacticos-cultivos-queseria"
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": 90,
+  "slug": "como-hacer-queso-de-cabra-rulo-y-crottin-artesanal",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuajos-fermentos-cultivos",
+  "title": "Cómo Hacer Queso de Cabra Rulo, Crottin y Cenizado",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso de cabra rulo crottin: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recome",
+  "primaryKeyword": "como hacer queso de cabra rulo crottin",
+  "secondaryKeywords": [
+    "como hacer queso de cabra rulo crottin",
+    "moldes queso de cabra piramidal",
+    "cultivo mesófilo ma 4001",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso de cabra rulo crottin\"",
+  "amazonBrandsModels": [
+    "Moldes Queso de Cabra Piramidal",
+    "Cultivo Mesófilo MA 4001"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "18 % - 22 % fresco / 12 % maduro",
+    "phTarget": "4.4 - 4.6 coagulación láctica",
+    "agingTemp": "10 °C - 12 °C (88 - 92 % HR)",
+    "milkType": "Cabra entera fresca pasteurizada/cruda",
+    "pressForce": "Sin prensa (drenaje por gravedad)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-12",
+  "publishedAt": "2027-01-12",
+  "updatedAt": "2027-01-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso de cabra estilo rulo, crottin o cenizado se emplea coagulación láctica lenta (18 a 24 horas a 22 °C - 24 °C) combinando cultivo mesófilo con una dosis mínima de cuajo (solo 1-2 gotas por litro). La cuajada frágil no se corta: se trasvasa a cucharadas directamente a moldes piramidales o cilíndricos para drenar 24 horas, se sala al 1,5 % y, opcionalmente, se espolvorea con ceniza vegetal y Geotrichum candidum.",
+  "products": [
+    {
+      "name": "Moldes Queso de Cabra Piramidal",
+      "badge": "Formato francés",
+      "bestFor": "Moldear cuajada láctica frágil tipo Valençay, Crottin o Chabichou",
+      "priceRange": "14 € - 22 €",
+      "keySpecs": [
+        "Set de 4 a 6 moldes troncocónicos o piramidales sin fondo",
+        "Microperforación lateral completa para drenaje lento",
+        "Polipropileno alimentario apto para lavado a alta temperatura"
+      ],
+      "pros": [
+        "El tamaño pequeño (120-200 g) permite desuerado uniforme sin prensar",
+        "Fácil desmoldado al invertir sobre esterilla",
+        "Ideal para dividir una tanda de 4 L en varios quesos"
+      ],
+      "cons": [
+        "No incluye tapadera para prensado",
+        "Exige colocar rejilla y bandeja debajo para recoger el suero ácido"
+      ],
+      "analysis": "La cuajada láctica de cabra tiene una estructura proteica completamente distinta a la cuajada enzimática: es un gel delicado que se deshace si intentas cortarlo o prensarlo. Por eso los moldes específicos para queso de cabra son altos, estrechos y con múltiples orificios distribuidos por toda la pared: permiten cargar la masa con cucharón capa a capa para que el suero ácido escape por gravedad durante 24 horas sin aplastar la textura aireada.",
+      "queryES": "Moldes queso de cabra piramidal crottin",
+      "queryUS": "Pyramid Crottin Goat Cheese Molds"
+    },
+    {
+      "name": "Cultivo Mesófilo MA 4001",
+      "badge": "Acidificación lenta",
+      "bestFor": "Llevar la leche de cabra hasta pH 4,5 en 20 horas con aroma limpio",
+      "priceRange": "11 € - 18 €",
+      "keySpecs": [
+        "Cultivo láctico DVI con alta estabilidad en leche de cabra",
+        "Dosis baja recomendada para coagulación lenta",
+        "Combinable con Penicillium candidum y Geotrichum candidum"
+      ],
+      "pros": [
+        "Logra una cuajada brillante y cremosa sin sabor agrio",
+        "Compatible con maduración enmohecida de rulo",
+        "Muy fácil de dosificar para lotes pequeños de 3-5 litros"
+      ],
+      "cons": [
+        "Requiere mantener la olla entre 21 °C y 24 °C durante la noche",
+        "Para corteza enmohecida blanca hay que añadir moho blanco aparte"
+      ],
+      "analysis": "En los quesos de cabra lácticos, las bacterias mesófilas hacen el 90 % del trabajo coagulante al transformar la lactosa en ácido láctico hasta acercarse al punto isoeléctrico de la caseína (pH 4,5). Usando una dosis moderada de Danisco Choozit MA 4001 junto con apenas un par de gotas de cuajo por cada 4 litros, se consigue una pasta densa, untable y sin acidez agresiva.",
+      "queryES": "Danisco Choozit MA 4001",
+      "queryUS": "Danisco Choozit MA 4001 Culture"
+    }
+  ],
+  "sections": [
+    {
+      "id": "coagulacion-lactica-lenta",
+      "heading": "El principio de la coagulación láctica: mucha bacteria, casi nada de cuajo",
+      "level": 2,
+      "paragraphs": [
+        "Si intentas hacer un rulo de cabra con la dosis normal de cuajo a 35 °C obtendrás un queso gomoso, nunca la pasta fundente y terrosa de un buen Crottin de Chavignol. La clave reside en invertir la proporción: fermentación larga de 18 a 24 horas a temperatura ambiente templada (22 °C - 24 °C) con una dosis mínima de cuajo.",
+        "Calienta 4 litros de leche entera fresca de cabra a 23 °C. Espolvorea 1/16 cucharadita de cultivo mesófilo (y si vas a madurarlo, una punta de cuchillo de Penicillium candidum y Geotrichum candidum). Tras 30 minutos de rehidratación, añade solo 2 a 3 gotas de cuajo líquido diluidas en agua sin cloro. Tapa la olla y déjala quieta en un rincón templado entre 18 y 24 horas hasta que aparezca una capa de 1 cm de suero claro encima y el gel tenga fractura tipo yogur firme."
+      ]
+    },
+    {
+      "id": "enmoldado-con-cucharon-y-ceniza",
+      "heading": "Carga con cucharón, desuerado y aplicación de ceniza vegetal",
+      "level": 2,
+      "paragraphs": [
+        "Coloca los moldes sobre una esterilla de drenaje y una rejilla. Con una espumadera o cucharón plano, ve cortando láminas gruesas de cuajada y depositándolas suavemente dentro de los moldes sin romperlas ni batirlas. Si el molde no cabe entero al principio, espera 30 minutos a que baje el nivel y rellena con el resto.",
+        "Deja drenar a 20 °C durante 18 a 24 horas, volteando los quesos con cuidado a las 6 y 12 horas. Al desmoldar, sala todas las caras con un 1,5 % de sal fina sin yodo. Si quieres elaborar estilo cenizado (tipo Valençay o Selles-sur-Cher), mezcla 1 parte de carbón vegetal alimentario (ceniza de vid o madera alimentaria) con 1 parte de sal fina y espolvorea con un colador pequeño por toda la pieza."
+      ],
+      "bullets": [
+        "La ceniza vegetal neutraliza ligeramente la acidez superficial (sube el pH) y ayuda a que el Geotrichum forme una corteza arrugada uniforme.",
+        "Para formato rulo sin moldes específicos, escurre la cuajada en tela de muselina 18 horas, amasa con sal y enrolla en forma de cilindro apretado."
+      ]
+    },
+    {
+      "id": "tabla-evolucion-cabra-cava",
+      "heading": "Tabla técnica: evolución del Crottin del día 1 al día 25",
+      "level": 2,
+      "paragraphs": [
+        "El mismo queso de cabra cambia radicalmente según los días de oreado y maduración en cava."
+      ],
+      "table": {
+        "caption": "Fases de maduración para queso láctico de cabra (150-200 g/pieza)",
+        "headers": [
+          "Fase",
+          "Días",
+          "Temp. / Humedad",
+          "Perfil sensorial"
+        ],
+        "rows": [
+          [
+            "Chèvre fresco",
+            "Días 1 - 3",
+            "4 °C (nevera)",
+            "Untable, láctico, fresco y cítrico suave"
+          ],
+          [
+            "Oreado inicial",
+            "Días 2 - 4",
+            "15 °C / 75 % HR",
+            "Superficie seca antes de entrar a cava"
+          ],
+          [
+            "Afinado joven",
+            "Días 5 - 12",
+            "11 °C / 90 % HR",
+            "Aparece pelusa blanca aterciopelada"
+          ],
+          [
+            "Crottin maduro",
+            "Días 15 - 25",
+            "10 °C / 85 % HR",
+            "Corazón denso y crema fundente bajo la piel"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "defectos-corteza-arrugada-o-piel-de-sapo",
+      "heading": "Cómo evitar la «piel de sapo» (slip skin) en rulos madurados",
+      "level": 2,
+      "paragraphs": [
+        "Si ves que la corteza enmohecida se separa de la pasta como una funda suelta y resbaladiza, la causa es casi siempre un exceso de humedad en la superficie durante los primeros días o un crecimiento demasiado rápido de Geotrichum sobre un queso insuficientemente oreado.",
+        "Asegúrate de orear las piezas saladas entre 24 y 48 horas sobre rejilla hasta que el exterior esté seco al tacto antes de meterlas en cajas cerradas al 90 % HR."
+      ],
+      "callout": {
+        "label": "Usa leche fresca de cabra no UHT",
+        "text": "La leche de cabra comercial en brik UHT no forma gel láctico firme ni siquiera en 24 horas. Busca leche fresca de cabra pasteurizada refrigerada o leche cruda higienizada en casa."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi cuajada láctica tardó 24 horas y seguía líquida?",
+      "answer": "Suele deberse a una temperatura nocturna por debajo de 19 °C en invierno o al uso de leche UHT. Mantén la olla envuelta en una manta o dentro del horno apagado con la luz encendida (22 °C - 24 °C)."
+    },
+    {
+      "question": "¿Qué ceniza se usa para los quesos cenizados?",
+      "answer": "Nunca uses ceniza de chimenea doméstica. Compra carbón vegetal activo de grado alimentario (ceniza quesera) o mézclalo al 50 % con sal fina sin yodo."
+    },
+    {
+      "question": "¿Cuánto dura el queso de cabra fresco antes de enmohecerse si no quiero madurarlo?",
+      "answer": "Guardado en táper hermético a 3 °C - 4 °C sin haber añadido mohos, se conserva fresco entre 7 y 10 días."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuajos-para-hacer-queso",
+    "mejores-fermentos-lacticos-cultivos-queseria",
+    "cuajo-liquido-nievi-analisis-dosis",
+    "cuajo-chr-hansen-chy-max-queseria",
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria"
+  ]
+}

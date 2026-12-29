@@ -1,0 +1,210 @@
+{
+  "id": 178,
+  "slug": "como-hacer-queso-chanco-mantecoso-chileno",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensas-moldes-queso",
+  "title": "Cómo Hacer Queso Chanco Mantecoso Chileno Artesanal",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso chanco mantecoso chileno: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo rec",
+  "primaryKeyword": "como hacer queso chanco mantecoso chileno",
+  "secondaryKeywords": [
+    "como hacer queso chanco mantecoso chileno",
+    "prensa madera muelles",
+    "cultivo mesófilo ma 4001",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso chanco mantecoso chileno\"",
+  "amazonBrandsModels": [
+    "Prensa Madera Muelles",
+    "Cultivo Mesófilo MA 4001"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "11 % - 13 % (110-130 g/L)",
+    "phTarget": "5.25 - 5.40 tras prensado",
+    "agingTemp": "10 °C - 13 °C (15 a 30 días)",
+    "milkType": "Vaca entera fresca (cruda o pasteurizada)",
+    "pressForce": "Progresiva 6 - 14 kg"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "6 min de lectura",
+  "wordCount": 1045,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso chanco mantecoso chileno artesanal, coagula leche entera de vaca a 33 °C con cultivo mesófilo aromático y cuajo durante 40 minutos. Corta en cubos de 1,5 cm, desuera un 30 % del volumen y lava la cuajada con agua tibia a 40 °C para suavizar la acidez y lograr su característica pasta cremosa con pequeños ojos mecánicos. Prensa progresivamente 12 horas, sala y madura 20 días a 12 °C.",
+  "products": [
+    {
+      "name": "Prensa Madera Muelles",
+      "badge": "Prensado progresivo",
+      "bestFor": "Aplicar presión constante sin aplastar la cuajada lavada del queso Chanco",
+      "priceRange": "45 € - 75 €",
+      "keySpecs": [
+        "Estructura de madera dura tratada con varillas roscadas",
+        "Muelles calibrados que compensan el encogimiento del molde",
+        "Compatible con moldes cilíndricos de 1 a 3 kg"
+      ],
+      "pros": [
+        "Evita tener que apilar pesas inestables en la cocina",
+        "Mantiene la fuerza constante durante toda la noche",
+        "Permite prensado suave inicial y firme al final"
+      ],
+      "cons": [
+        "Requiere secado minucioso tras cada uso",
+        "No mide fuerza exacta sin marcas de referencia en el muelle"
+      ],
+      "analysis": "El queso Chanco mantecoso exige un prensado medido: si aplicas demasiado peso desde el minuto uno, cierras la corteza antes de expulsar el suero y atrapas humedad ácida; si prensas con poca fuerza, la pieza queda demasiado abierta y quebradiza. Una Prensa Madera Muelles resuelve este equilibrio permitiendo comenzar con apenas 3 o 4 kg durante los primeros 30 minutos y subir gradualmente hasta 12 kg tras el primer volteo. Al llevar resortes helicoidales, la presión no cae a cero cuando la cuajada cede de altura durante la noche.",
+      "queryES": "prensa queso madera muelles",
+      "queryUS": "wooden spring cheese press"
+    },
+    {
+      "name": "Cultivo Mesófilo MA 4001",
+      "badge": "Perfil mantecoso",
+      "bestFor": "Aportar sabor lácteo dulce, notas a mantequilla y microojos suaves",
+      "priceRange": "12 € - 18 €",
+      "keySpecs": [
+        "Cultivo mixto mesófilo con Lactococcus lactis biovar. diacetylactis",
+        "Fermentación lenta ideal para pasta lavada",
+        "Rendimiento para cientos de litros en uso doméstico"
+      ],
+      "pros": [
+        "Produce diacetilo responsable del aroma mantecoso",
+        "No acidifica en exceso durante el lavado de cuajada",
+        "Excelente estabilidad lote tras lote"
+      ],
+      "cons": [
+        "Almacenamiento obligatorio en congelador",
+        "Necesita báscula fina para dosis de 10 litros"
+      ],
+      "analysis": "La identidad del Chanco del sur de Chile está ligada a la cremosidad y al aroma a crema fresca sin acidez punzante. El Cultivo Mesófilo MA 4001 encaja a la perfección en este perfil porque incluye cepas productoras de diacetilo y una ligera actividad citrato-fermentadora que contribuye tanto al sabor mantecoso como a la formación discreta de pequeños ojos redondeados junto con los ojos mecánicos propios del prensado en paño.",
+      "queryES": "Cultivo Mesófilo MA 4001",
+      "queryUS": "Choozit MA 4001 cheese culture"
+    }
+  ],
+  "sections": [
+    {
+      "id": "identidad-del-queso-chanco",
+      "heading": "Qué define al auténtico queso Chanco mantecoso chileno",
+      "level": 2,
+      "paragraphs": [
+        "Originario de la zona centro-sur de Chile, el queso Chanco es una pasta semiblanda, cremosa, de color amarillo pálido y corteza fina y lisa. A diferencia de los quesos curados ibéricos de grano pequeño y muy cocido, el Chanco busca retener mayor humedad ligada a la caseína para fundir con facilidad y ofrecer una mordida untuosa.",
+        "Visualmente se reconoce por presentar pequeños ojos irregulares (ojos mecánicos y algunos fermentativos) repartidos de forma homogénea. Ese equilibrio entre firmeza rebanable y untuosidad se consigue combinando el lavado parcial de la cuajada con un prensado moderado."
+      ]
+    },
+    {
+      "id": "ingredientes-lote-10-litros",
+      "heading": "Ingredientes y preparación previa para 10 litros de leche",
+      "level": 2,
+      "paragraphs": [
+        "Para obtener una horma tradicional de aproximadamente 1,15 a 1,25 kg necesitarás:"
+      ],
+      "bullets": [
+        "10 litros de leche entera de vaca fresca pasteurizada (nunca UHT) o leche cruda recién higienizada.",
+        "2,5 ml de cloruro cálcico diluido en agua sin cloro (imprescindible si usas leche pasteurizada).",
+        "0,25 g de cultivo mesófilo aromático (como MA 4001).",
+        "2 ml de cuajo líquido de fuerza estándar (1:10.000) diluido en 40 ml de agua mineral.",
+        "Sal fina sin yodo (para salado en masa o salmuera al 18 %)."
+      ]
+    },
+    {
+      "id": "proceso-elaboracion-paso-a-paso",
+      "heading": "Elaboración paso a paso: coagulación, lavado y prensado",
+      "level": 2,
+      "paragraphs": [
+        "Calienta la leche a 33 °C, espolvorea el cultivo mesófilo sobre la superficie, deja rehidratar 3 minutos y mezcla suavemente. Tapa la olla y deja premadurar 35 minutos manteniendo la temperatura. Añade el cloruro cálcico, mezcla, incorpora el cuajo diluido removiendo 20 segundos y deja reposar 40 minutos hasta obtener corte limpio.",
+        "Corta la cuajada en cubos de 1,5 cm y deja reposar 5 minutos para que el grano cicatrice. Comienza a agitar suavemente durante 10 minutos. Luego retira 3 litros de suero (30 % del volumen inicial) y añade poco a poco unos 2,5 a 3 litros de agua caliente a 42 °C hasta llevar toda la cuba a 37 °C - 38 °C, agitando otros 20 minutos hasta que el grano tenga consistencia de huevo revuelto tierno."
+      ],
+      "callout": {
+        "label": "Clave del carácter mantecoso",
+        "text": "El lavado con agua tibia elimina parte de la lactosa, evitando que el queso se vuelva ácido durante el prensado y preservando su textura elástica y fundente."
+      }
+    },
+    {
+      "id": "tabla-tecnica-chanco",
+      "heading": "Ficha técnica de parámetros para queso Chanco artesanal",
+      "level": 2,
+      "paragraphs": [
+        "Usa esta tabla como referencia rápida durante toda la jornada de elaboración:"
+      ],
+      "table": {
+        "caption": "Parámetros de control del queso Chanco mantecoso (lote de 10 L)",
+        "headers": [
+          "Fase del proceso",
+          "Temperatura",
+          "Tiempo / Parámetro",
+          "Objetivo técnico"
+        ],
+        "rows": [
+          [
+            "Premaduración",
+            "33 °C",
+            "35 min",
+            "Activar cultivo mesófilo"
+          ],
+          [
+            "Coagulación",
+            "33 °C",
+            "40 min",
+            "Coágulo firme de corte limpio"
+          ],
+          [
+            "Lavado de grano",
+            "Subida a 37,5 °C",
+            "20 min agitación",
+            "Reducir lactosa y retraer grano"
+          ],
+          [
+            "Prensado",
+            "18 °C - 20 °C",
+            "12 h (4 kg a 12 kg)",
+            "Cerrar corteza y llegar a pH 5,3"
+          ],
+          [
+            "Maduración",
+            "10 °C - 13 °C",
+            "15 - 30 días (82 % HR)",
+            "Pasta untuosa y sabor mantecoso"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "salado-y-maduracion-final",
+      "heading": "Moldeado, salado y maduración en cava",
+      "level": 2,
+      "paragraphs": [
+        "Recoge la cuajada bajo el suero o pásala al molde forrado con gasa húmeda manteniendo los granos unidos sin amasarlos en exceso para conservar algunos pequeños intersticios. Prensa con 4 kg durante 30 minutos, voltea, cambia o alisa la tela y prensa 2 horas con 8 kg. Realiza un último volteo sin tela y deja 8-10 horas con 10-12 kg.",
+        "Para el salado, puedes sumergir la horma en salmuera fría al 18 % (180 g de sal por litro de agua a 12 °C) durante 4 a 5 horas por kilo de queso, o frotar sal seca por todas sus caras en dos días consecutivos. Madura entre 15 y 30 días a 11 °C - 13 °C y 80-85 % de humedad relativa, volteando cada 48 horas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi queso Chanco quedó muy seco y sin ojos?",
+      "answer": "Probablemente cortaste el grano demasiado pequeño (menos de 1 cm), elevaste la temperatura por encima de 40 °C durante el lavado o aplicaste excesivo peso desde el principio del prensado."
+    },
+    {
+      "question": "¿Puedo salar la cuajada directamente antes de moldear?",
+      "answer": "Sí, es una técnica habitual en campo chileno: tras escurrir el suero, añade entre un 1,5 % y 1,8 % de sal fina respecto al peso estimado de cuajada (unos 18-20 g para 10 L de leche) antes de llenar el molde."
+    },
+    {
+      "question": "¿Cuánto tiempo necesita madurar antes de consumirlo?",
+      "answer": "A partir de los 12-15 días ya presenta una textura mantecosa agradable y funde bien, aunque entre los 21 y 30 días desarrolla su aroma lácteo más complejo."
+    },
+    {
+      "question": "¿Se puede hacer queso Chanco con leche de supermercado?",
+      "answer": "Únicamente si es leche fresca pasteurizada de la sección refrigerada y añades cloruro cálcico. La leche UHT en caja no formará el coágulo elástico necesario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-prensas-para-queso-artesanal",
+    "mejores-moldes-para-hacer-queso",
+    "molde-queso-manchego-pleita-con-tapa",
+    "prensa-queso-acero-inoxidable-vevor-analisis",
+    "mejores-cuajos-para-hacer-queso"
+  ]
+}

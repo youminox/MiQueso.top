@@ -1,0 +1,203 @@
+{
+  "id": 56,
+  "slug": "como-armar-tabla-de-quesos-profesional-orden-cata",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "corte-cuchillos-servicio-queso",
+  "title": "Cómo Montar una Tabla de Quesos Artesanales y Orden de Cata",
+  "metaDescription": "Guía práctica paso a paso sobre como armar una tabla de quesos: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado en",
+  "primaryKeyword": "como armar una tabla de quesos",
+  "secondaryKeywords": [
+    "como armar una tabla de quesos",
+    "tabla quesos acacia",
+    "boska monaco+ set",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como armar una tabla de quesos\"",
+  "amazonBrandsModels": [
+    "Tabla Quesos Acacia",
+    "Boska Monaco+ Set"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "120 - 180 g por persona",
+    "phTarget": "Progresión láctica a picante",
+    "agingTemp": "Servicio: 18 °C - 21 °C",
+    "milkType": "Vaca, cabra, oveja y mezcla",
+    "pressForce": "5 a 7 variedades máximo"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 975,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para montar una tabla de quesos profesional, selecciona entre 4 y 6 piezas con variedad de leche, textura y curación, calcula entre 120 y 150 g por invitado como entrante (200 g si es plato único) y ordénalos en sentido horario de menor a mayor intensidad aromática: frescos o cabra joven, corteza florida, pasta prensada semicurada, curados añejos, corteza lavada y azules.",
+  "products": [
+    {
+      "name": "Tabla Quesos Acacia",
+      "badge": "Base amplia",
+      "bestFor": "Presentar 5 o 6 quesos con espacio suficiente para cortar sin invadir las guarniciones",
+      "priceRange": "22 € - 35 €",
+      "keySpecs": [
+        "Madera dura de acacia de alta densidad resistente a la humedad",
+        "Superficie mínima recomendada de 40 x 30 cm para 4-6 comensales",
+        "Canal perimetral o patas antideslizantes para corte seguro"
+      ],
+      "pros": [
+        "Veta natural contrastada que realza cortezas blancas y amarillas",
+        "No absorbe olores lácteos si se limpia tras su uso",
+        "Tamaño generoso para separar quesos azules del resto"
+      ],
+      "cons": [
+        "Debe lavarse a mano y secarse verticalmente",
+        "Las tablas demasiado estrechas dificultan el corte en mesa"
+      ],
+      "analysis": "El fallo más habitual al armar una tabla es elegir un plato pequeño donde los quesos quedan amontonados y se contaminan entre sí. Una tabla de acacia de al menos 40 cm permite distribuir las piezas en arco siguiendo el orden de cata, dejando aire alrededor de cada cuña para que el comensal pueda cortar cómodamente y colocar los acompañamientos en pequeños cuencos sin humedecer las cortezas.",
+      "queryES": "Tabla de quesos madera acacia grande",
+      "queryUS": "Acacia Wood Cheese Board Large"
+    },
+    {
+      "name": "Boska Monaco+ Set",
+      "badge": "Corte sin mezcla",
+      "bestFor": "Asignar un cuchillo distinto a cada familia de queso sobre la tabla",
+      "priceRange": "38 € - 52 €",
+      "keySpecs": [
+        "3 cuchillos especializados en acero inoxidable con tratamiento antiadherente",
+        "Cuchillo perforado (blandos), hoja ancha (semiduros) y punzón (duros)",
+        "Construcción monobloque higiénica sin juntas de madera"
+      ],
+      "pros": [
+        "Evita mezclar sabores de queso azul con pastas suaves",
+        "Corte limpio incluso en Camembert muy maduro",
+        "Equilibrio profesional en mano para los invitados"
+      ],
+      "cons": [
+        "Para tablas de 6 quesos conviene añadir un untador extra",
+        "El acero oscuro marca huellas si no se pule antes de servir"
+      ],
+      "analysis": "En una degustación ordenada, el mejor queso pierde precisión si se corta con un cuchillo impregnado de Roquefort. El set Boska Monaco+ aporta tres geometrías diferenciadas que cubren las familias principales de la tabla: el perforado para cortezas enmohecidas, el de hoja plana afilada para pastas prensadas y el de punta corta para lascas de quesos añejos.",
+      "queryES": "Boska Monaco+ set cuchillos queso",
+      "queryUS": "Boska Monaco+ Cheese Knife Set"
+    }
+  ],
+  "sections": [
+    {
+      "id": "regla-seleccion-y-cantidades",
+      "heading": "Cuántos quesos elegir y qué cantidad calcular por persona",
+      "level": 2,
+      "paragraphs": [
+        "Una tabla equilibrada no necesita doce quesos distintos que saturen el paladar; entre 4 y 6 referencias bien escogidas ofrecen un recorrido completo sin desperdicio. La regla clásica de los afinadores combina distintos tipos de leche (vaca, oveja, cabra), distintas tecnologías (láctica, pasta blanda, prensada, azul) y distintos grados de maduración.",
+        "En cuanto a cantidades, calcula entre 120 g y 150 g de queso total por persona si la tabla funciona como aperitivo o cierre tras una comida, y sube a 200 g - 220 g por persona si constituye el plato principal de la cena (unos 30-40 g de cada variedad)."
+      ]
+    },
+    {
+      "id": "orden-horario-de-cata",
+      "heading": "El orden de cata en sentido horario: de suave a intenso",
+      "level": 2,
+      "paragraphs": [
+        "Si empiezas por un queso azul o una corteza lavada muy potente, la grasa picante y los compuestos sulfurados anestesian las papilas y hacen que un queso de cabra delicado sepa a agua. Coloca los quesos en sentido horario (empezando a las 12 en punto y avanzando hacia las 11) siguiendo esta progresión:"
+      ],
+      "table": {
+        "caption": "Orden profesional de cata, familia y maridaje sugerido",
+        "headers": [
+          "Posición",
+          "Familia / Ejemplo",
+          "Intensidad",
+          "Acompañamiento ideal"
+        ],
+        "rows": [
+          [
+            "1 (12h)",
+            "Cabra láctico joven / Queso fresco",
+            "1 / 5 (cítrica, fresca)",
+            "Hierbas frescas, aceite virgen extra"
+          ],
+          [
+            "2 (2h)",
+            "Corteza florida (Brie, Camembert)",
+            "2 / 5 (láctica, champiñón)",
+            "Peras frescas, uvas, pan neutro"
+          ],
+          [
+            "3 (4h)",
+            "Semicurado prensado (Mahón, Gouda)",
+            "3 / 5 (mantequilla, avellana)",
+            "Almendras tostadas, manzana ácida"
+          ],
+          [
+            "4 (6h)",
+            "Curado / Añejo (Manchego 12m, Comté)",
+            "4 / 5 (tostado, umami)",
+            "Membrillo, nueces, higos secos"
+          ],
+          [
+            "5 (8h)",
+            "Corteza lavada (Taleggio, Munster)",
+            "4,5 / 5 (animal, especiado)",
+            "Pan de centeno, mermelada ligera"
+          ],
+          [
+            "6 (10h)",
+            "Pasta azul (Cabrales, Roquefort)",
+            "5 / 5 (salino, picante)",
+            "Miel de brezo, chocolate negro, pasas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "acompanamientos-panes-y-errores",
+      "heading": "Panes, frutas y el equilibrio de los acompañamientos",
+      "level": 2,
+      "paragraphs": [
+        "Los acompañamientos existen para limpiar el paladar entre quesos y aportar contraste dulce, ácido o crujiente, nunca para tapar la tabla. Coloca las mermeladas, mieles y encurtidos en cuencos pequeños aparte para que no mojen las pastas ni manchen los cuchillos.",
+        "Para el diseño visual y funcional de la tabla sigue estas pautas:"
+      ],
+      "bullets": [
+        "Deja al menos un 25 % de la tabla libre como espacio de corte para que las porciones no caigan sobre el mantel.",
+        "Pre-corta dos o tres porciones de cada queso como invitación visual, dejando el resto de la cuña entera para conservar su humedad.",
+        "Ofrece pan neutro (baguette crujiente o picos artesanales) junto a un pan con carácter (nueces o pasas) reservado para quesos curados y azules.",
+        "Incluye fruta fresca de acidez limpia (manzana verde, uva o pera) que corta la grasa en boca mejor que las galletas muy saladas."
+      ],
+      "callout": {
+        "label": "Aislamiento de azules",
+        "text": "Sirve siempre los quesos azules ligeramente separados en una esquina o sobre una hoja de parra/papel sulfurizado, con su propio cuchillo exclusivo, para no sembrar esporas o sabores picantes en el resto."
+      }
+    },
+    {
+      "id": "maridaje-bebidas-tabla-quesos",
+      "heading": "Maridaje de bebidas: cómo acompañar sin tapar la pasta",
+      "level": 2,
+      "paragraphs": [
+        "El error más extendido al maridar una tabla variada es servir un único vino tinto con mucha madera y taninos, que choca metálicamente con los quesos azules y aplasta a los quesos de cabra jóvenes. Los vinos blancos secos con buena acidez (Albariño, Sauvignon Blanc, Chardonnay sin crianza excesiva) y los espumosos brut limpian la grasa láctea con mucha mayor versatilidad.",
+        "Si prefieres cerveza artesanal o sidra natural, las estilos Saison, Dubbel belgas y sidras secas asturianas o vascas armonizan especialmente bien con cortezas lavadas y pastas prensadas semicuradas gracias a su burbuja fina y punto ácido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Con cuánta antelación puedo montar la tabla de quesos?",
+      "answer": "Puedes cortarla y montarla hasta 60 minutos antes de servir si la mantienes cubierta con una campana de cristal o film holgado sin tocar los quesos en una estancia fresca (18 °C - 20 °C). Los acompañamientos crujientes (picos, nueces) ponlos justo al final."
+    },
+    {
+      "question": "¿Se comen las cortezas de la tabla de quesos?",
+      "answer": "Las cortezas floridas (Brie, Camembert), lavadas artesanales y muchas naturales limpias son comestibles y aportan matices clave. En cambio, las cortezas de cera, plástico, tela o las muy duras y tratadas con antifúngicos industriales no se comen."
+    },
+    {
+      "question": "¿Cuántos cuchillos debo poner en una tabla de 5 quesos?",
+      "answer": "Lo ideal es poner al menos 3 o 4 cuchillos: uno para blandos, uno para semiduros/curados y uno exclusivo para el queso azul, evitando mezclar aromas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuchillos-para-queso-profesionales",
+    "mejores-cortadores-de-alambre-y-liras-para-queso",
+    "set-cuchillos-queso-boska-monaco-plus",
+    "como-cortar-cada-tipo-de-queso-sin-desmoronar",
+    "mejores-kits-queso-fresco-mozzarella"
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": 262,
+  "slug": "como-usar-lipasa-para-aroma-picante-en-quesos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuajos-fermentos-cultivos",
+  "title": "Cómo Usar Lipasa de Cabrito o Cordero para Aromas Intensos",
+  "metaDescription": "Guía práctica paso a paso sobre como usar lipasa en quesos: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado en Ama",
+  "primaryKeyword": "como usar lipasa en quesos",
+  "secondaryKeywords": [
+    "como usar lipasa en quesos",
+    "lipasa en polvo alimentaria",
+    "smart weigh gem20",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como usar lipasa en quesos\"",
+  "amazonBrandsModels": [
+    "Lipasa en Polvo Alimentaria",
+    "Smart Weigh GEM20"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "0,10 g - 0,50 g por cada 10 L",
+    "phTarget": "Óptimo enzimático 5,5 - 6,5",
+    "agingTemp": "Afinado 10 °C - 13 °C (30-180 días)",
+    "milkType": "Vaca pasteurizada (imita leche cruda)",
+    "pressForce": "Hidratación 20 min antes de cuajar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para usar lipasa en quesos sin provocar sabores jabonosos o rancios, disuelve entre 0,1 g y 0,4 g por cada 10 litros de leche en agua fría sin cloro 20 minutos antes de añadirla a la cuba, incorpórala junto al cuajo (nunca antes del fermento si no quieres exceso de lipólisis) y elige la cepa adecuada: ternera para notas suaves, cabrito para picante intenso tipo Provolone y cordero para perfiles rústicos tipo Romano.",
+  "products": [
+    {
+      "name": "Lipasa en Polvo Alimentaria",
+      "badge": "Enzima de afinado",
+      "bestFor": "Devolver complejidad aromática y toque picante tradicional a quesos hechos con leche pasteurizada",
+      "priceRange": "12 € - 24 €",
+      "keySpecs": [
+        "Polvo hidrosoluble de actividad lipolítica estandarizada",
+        "Disponible en perfil suave (ternera), picante (cabrito) o intenso (cordero)",
+        "Conservación en frío o congelador para mantener potencia"
+      ],
+      "pros": [
+        "Reproduce el carácter de leche cruda en quesos pasteurizados",
+        "Dosis mínima con gran rendimiento por envase",
+        "Funciona en pastas hiladas, azules y quesos curados"
+      ],
+      "cons": [
+        "Un exceso mínimo vuelve el queso rancio o jabonoso",
+        "Exige hidratación previa en agua fría sin cloro"
+      ],
+      "analysis": "La pasteurización de la leche destruye casi por completo la lipoproteína lipasa natural presente en la leche cruda. Por eso un Provolone, un Pecorino Romano o un queso azul elaborados con leche pasteurizada comercial suelen resultar planos y carentes de ese golpe aromático en boca. Añadir Lipasa en Polvo Alimentaria restituye esa reacción enzimática durante la maduración, liberando ácidos grasos de cadena corta (butírico, caproico y caprílico) que aportan desde un matiz mantecoso dulce hasta el característico picor elegante de los quesos italianos añejos.",
+      "queryES": "Lipasa en polvo para hacer queso",
+      "queryUS": "Lipase powder cheesemaking"
+    },
+    {
+      "name": "Smart Weigh GEM20",
+      "badge": "Pesaje exacto",
+      "bestFor": "Dosificar microgramos de lipasa sin pasarse de la dosis máxima segura",
+      "priceRange": "20 € - 32 €",
+      "keySpecs": [
+        "Resolución de 0,001 g (1 mg) hasta 20 g",
+        "Paravientos acrílico abatible y tara instantánea",
+        "Incluye pesa patrón de calibración de 10 g"
+      ],
+      "pros": [
+        "Evita el error crítico de sobredosificar a ojo con cucharillas",
+        "Sirve tanto para lipasa como para cultivos DVI y mohos",
+        "Lectura estable en segundos"
+      ],
+      "cons": [
+        "Requiere superficie nivelada sin vibraciones",
+        "Bandeja pequeña"
+      ],
+      "analysis": "Con la lipasa no hay margen para el 'más vale que sobre': pasar de 0,25 g a 0,60 g en un lote de 10 litros convierte un queso semicurado agradable en una pasta incomestible con sabor a vómito o jabón tras dos meses de cámara. La balanza Smart Weigh GEM20 te permite pesar exactamente 0,15 g o 0,20 g con repetibilidad total, registrando la dosis en tu ficha de lote para ajustar hacia arriba o hacia abajo tras la cata.",
+      "queryES": "Smart Weigh GEM20 balanza 0.001g",
+      "queryUS": "Smart Weigh GEM20 milligram scale"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-hace-la-lipasa-bioquimica",
+      "heading": "Qué hace exactamente la lipasa en la maduración del queso",
+      "level": 2,
+      "paragraphs": [
+        "Las lipasas son enzimas que rompen los enlaces éster de los triglicéridos de la grasa láctea, liberando ácidos grasos libres. Mientras que los ácidos grasos de cadena larga apenas aportan sabor, los ácidos grasos volátiles de cadena corta (como el ácido butírico, caproico y cáprico) son los responsables directos de los aromas intensos, lácticos y picantes de los quesos curados.",
+        "En quesos azules, además, esos ácidos grasos libres sirven de sustrato para que Penicillium roqueforti los transforme en metilcetonas, multiplicando la profundidad aromática del veteado."
+      ]
+    },
+    {
+      "id": "tipos-lipasa-ternera-cabrito-cordero",
+      "heading": "Ternera, cabrito o cordero: qué perfil aromático aporta cada lipasa",
+      "level": 2,
+      "paragraphs": [
+        "Elegir el origen de la lipasa determina el carácter final del queso tanto como el tipo de leche:"
+      ],
+      "table": {
+        "caption": "Comparativa de perfiles de lipasa en quesería artesanal",
+        "headers": [
+          "Tipo de lipasa",
+          "Perfil sensorial",
+          "Quesos recomendados",
+          "Dosis orientativa (10 L)"
+        ],
+        "rows": [
+          [
+            "Ternera (suave)",
+            "Mantecoso, lácteo limpio, leve toque cálido",
+            "Feta, Asiago dulce, Fontina, Manchego suave",
+            "0,15 g - 0,30 g"
+          ],
+          [
+            "Cabrito (picante)",
+            "Picante marcado, limpio, persistente en garganta",
+            "Provolone picante, Gorgonzola, Parmesano",
+            "0,10 g - 0,25 g"
+          ],
+          [
+            "Cordero (intenso)",
+            "Rústico, muy expresivo, notas caprinas/ovinas",
+            "Pecorino Romano, Quesos azules fuertes",
+            "0,10 g - 0,20 g"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "protocolo-hidratacion-e-incorporacion",
+      "heading": "Cómo hidratar e incorporar la lipasa paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Echar lipasa en polvo directamente sobre la leche caliente provoca grumos que concentran la enzima en puntos aislados de la cuajada. Sigue siempre este orden:"
+      ],
+      "bullets": [
+        "Pesa la dosis exacta en balanza de precisión y disuélvela en 50 ml de agua mineral sin cloro a temperatura ambiente (18 °C - 22 °C).",
+        "Deja reposar la mezcla 20 minutos antes de usarla para activar completamente la enzima en solución.",
+        "Añade la solución de lipasa a la cuba unos 2 a 5 minutos antes de verter el cuajo (nunca durante la pre-maduración larga de 45 minutos, o actuará demasiado pronto en leche líquida).",
+        "Remueve suavemente de arriba abajo durante 30 segundos y continúa con el cuajado habitual."
+      ]
+    },
+    {
+      "id": "errores-criticos-sabor-jabonoso",
+      "heading": "Por qué aparece sabor jabonoso o rancio y cómo evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "La lipólisis excesiva es irreversible. Si el queso desarrolla olor a mantequilla rancia o regusto a jabón en boca, suele deberse a una dosis demasiado alta para el tiempo de maduración previsto: un queso que va a curar 6 meses necesita la mitad de lipasa que uno que se va a consumir a los 45 días.",
+        "Otro detonante frecuente es usar leche homogeneizada con lipasa de cabrito o cordero: la homogeneización rompe los glóbulos de grasa en partículas diminutas, multiplicando la superficie expuesta a la enzima y disparando una lipólisis descontrolada."
+      ],
+      "callout": {
+        "label": "Regla con leche homogeneizada",
+        "text": "Si tu única leche disponible está homogeneizada, reduce la dosis de lipasa a la mitad (0,05 g - 0,10 g por 10 L) o utiliza únicamente lipasa suave de ternera."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La lipasa se inactiva al hilar el Provolone en agua caliente?",
+      "answer": "Parcialmente sí si el agua supera los 80 °C durante mucho rato, pero gran parte de los ácidos grasos ya se liberaron o la enzima residual sigue trabajando lentamente durante el afinado. Por eso el Provolone picante admite algo más de dosis que un queso fresco."
+    },
+    {
+      "question": "¿Puedo usar lipasa si ya utilizo leche cruda de granja?",
+      "answer": "Normalmente no hace falta, ya que la leche cruda conserva su lipasa natural. Solo se añade en dosis mínimas en leche cruda de vaca si buscas imitar un perfil intenso de oveja o cabra."
+    },
+    {
+      "question": "¿Existen lipasas vegetarianas o microbianas?",
+      "answer": "Sí, aunque las lipasas tradicionales de ternera, cabrito y cordero son de origen animal (pre-gástricas), algunos proveedores ofrecen lipasas fúngicas para quesos vegetarianos, con perfiles algo distintos."
+    },
+    {
+      "question": "¿Cómo se conserva la lipasa en polvo para que no pierda fuerza?",
+      "answer": "En su bote opaco bien cerrado dentro del congelador a -18 °C (o en nevera a 4 °C si la usas todas las semanas), protegida de la humedad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuajos-para-hacer-queso",
+    "mejores-fermentos-lacticos-cultivos-queseria",
+    "cuajo-liquido-nievi-analisis-dosis",
+    "cuajo-chr-hansen-chy-max-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso"
+  ]
+}

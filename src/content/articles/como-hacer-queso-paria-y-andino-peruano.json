@@ -1,0 +1,191 @@
+{
+  "id": 146,
+  "slug": "como-hacer-queso-paria-y-andino-peruano",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensas-moldes-queso",
+  "title": "Cómo Hacer Queso Paria y Queso Andino Peruano Artesanal",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso paria andino peruano: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomen",
+  "primaryKeyword": "como hacer queso paria andino peruano",
+  "secondaryKeywords": [
+    "como hacer queso paria andino peruano",
+    "molde cilíndrico 1 kg",
+    "thermopro tp17",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso paria andino peruano\"",
+  "amazonBrandsModels": [
+    "Molde Cilíndrico 1 kg",
+    "ThermoPro TP17"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "11 % - 13 % (110-130 g/L)",
+    "phTarget": "5.2 - 5.4 (Andino) / 5.4-5.6 (Paria)",
+    "agingTemp": "10 °C - 14 °C / 80-85 % HR",
+    "milkType": "Vaca entera fresca (altura/pasto)",
+    "pressForce": "3x - 5x peso del queso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso Paria o queso Andino peruano artesanal se parte de leche entera de vaca pasteurizada a 63 °C durante 30 minutos, se cuaja a 34 °C - 36 °C (con fermento mesófilo en el Andino y sin fermento o mínimo en el Paria tradicional), se corta en cubos de 1 cm, se lava un 20 % - 30 % del suero con agua tibia a 38 °C - 40 °C para suavizar la acidez, se sala y se prensa ligeramente en molde cilíndrico de 1 kg.",
+  "products": [
+    {
+      "name": "Molde Cilíndrico 1 kg",
+      "badge": "Formato estándar",
+      "bestFor": "Dar forma redonda clásica a quesos Paria y Andino de 1 kg con corteza lisa o rayada",
+      "priceRange": "14 € - 24 €",
+      "keySpecs": [
+        "Polipropileno alimentario microperforado con disco seguidor",
+        "Diámetro aproximado de 14-16 cm y altura de 10-12 cm",
+        "Soporta prensado ligero a medio de 3 a 8 kg"
+      ],
+      "pros": [
+        "Expulsa el suero lavado de forma uniforme sin necesidad de tela gruesa",
+        "Tamaño clásico de 1 kg que madura bien en 15 a 30 días",
+        "Fácil de limpiar y apilar en mesa de desuerado"
+      ],
+      "cons": [
+        "En quesos muy tiernos conviene usar una gasa fina las primeras horas",
+        "No incluye pesos externos (requiere prensa o peso superior)"
+      ],
+      "analysis": "Tanto el queso Paria del altiplano puneño como el queso Andino semiblando requieren un molde cilíndrico de pared recta que permita compactar la cuajada lavada sin deformar los laterales. Un Molde Cilíndrico 1 kg microperforado con tapa seguidora procesa exactamente la masa obtenida de 8 a 10 litros de leche entera de vaca. Al aplicar un peso moderado de 3 a 5 kg durante 6 a 8 horas —con dos volteos iniciales—, los granos tibios se sueldan dejando una pasta elástica, húmeda y de corte limpio sin grietas ni ojos grandes.",
+      "queryES": "molde cilindro queso 1 kg prensado",
+      "queryUS": "1kg cylindrical cheese mold with follower"
+    },
+    {
+      "name": "ThermoPro TP17",
+      "badge": "Control de lavado",
+      "bestFor": "Vigilar la pasteurización de leche y la temperatura exacta del agua de lavado de cuajada",
+      "priceRange": "22 € - 32 €",
+      "keySpecs": [
+        "Doble sonda inoxidable independiente con cable trenzado",
+        "Alarma programable para no pasarse de 63 °C o 40 °C",
+        "Base imantada para fijar fuera de la olla"
+      ],
+      "pros": [
+        "Una sonda controla la cuajada y la otra el agua tibia de lavado",
+        "Evita quemar la leche durante la pasteurización lenta",
+        "Lectura continua sin abrir la tapa de la olla"
+      ],
+      "cons": [
+        "Las sondas de cable no son sumergibles por la junta superior",
+        "Requiere pila AAA estándar"
+      ],
+      "analysis": "La técnica de cuajada lavada que define al queso Andino peruano —inspirada en los quesos suizos y holandeses adaptados a la sierra— depende de acertar dos temperaturas a la vez: la de la cuba y la del agua limpia con la que sustituyes parte del suero. Con el ThermoPro TP17 puedes dejar una sonda en la olla principal y usar la segunda en el cazo del agua de lavado a 40 °C - 42 °C, asegurándote de que la temperatura de la mezcla no suba de golpe por encima de 38 °C y endurezca demasiado el grano.",
+      "queryES": "ThermoPro TP17 termometro cocina doble sonda",
+      "queryUS": "ThermoPro TP17 Dual Probe Thermometer"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-entre-queso-paria-y-andino",
+      "heading": "Queso Paria vs. Queso Andino peruano: diferencias clave",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos son emblemas de la quesería serrana del Perú (Puno, Cajamarca, Arequipa, Junín), responden a técnicas distintas. El queso Paria tradicional es un queso fresco prensado o ligeramente oreado (de consumo en pocos días), de pasta blanca firme, sabor lácteo limpio y textura que no se derrite en exceso, pensado históricamente para conservar leche de altura sin largas maduraciones.",
+        "El queso Andino (tipo Gouda/Tilsit adaptado) incorpora cultivo láctico mesófilo, lavado de cuajada con agua tibia para reducir lactosa y evitar acidez, salado en salmuera y una maduración de 15 a 45 días en cámara fría que le otorga pasta semiblanda amarilla, cremosa y excelente fundido."
+      ]
+    },
+    {
+      "id": "elaboracion-paso-a-paso-andino-y-paria",
+      "heading": "Proceso paso a paso para 10 litros de leche entera",
+      "level": 2,
+      "paragraphs": [
+        "Partiendo de 10 litros de leche entera fresca pasteurizada a 63 °C durante 30 minutos y enfriada a 35 °C (añadiendo 2 ml de cloruro cálcico al 33 %), sigue esta secuencia:"
+      ],
+      "bullets": [
+        "Fermento: para queso Andino añade cultivo mesófilo (ej. Lactococcus lactis) y reposa 35 min a 34 °C; para Paria clásico puedes omitir fermento o usar una dosis muy baja.",
+        "Coagulación y corte: añade cuajo líquido, reposa 35-40 min hasta corte limpio y corta en cubos de 1 cm (Paria) o 8-10 mm (Andino).",
+        "Agitación y lavado (clave del Andino): agita suavemente 15 min, retira un 30 % del suero (unos 3 litros) y añade lentamente 2,5 litros de agua hervida tibia a 40 °C - 42 °C mientras remueves, llevando la olla a 37 °C - 38 °C durante 15 min.",
+        "Salado y moldeo: en el Paria tradicional se sala directo en cuajada (1,5 % - 2 % de sal sin yodo) antes de moldear; en el Andino se moldea sin salar, se prensa 6-8 h con 4-5 kg y se pasa a salmuera al 20 % durante 6-7 horas.",
+        "Oreo y maduración: el Paria se orea 24-48 h en frío y se consume; el Andino madura 20 a 40 días a 11 °C - 13 °C y 82 % HR."
+      ]
+    },
+    {
+      "id": "tabla-tecnica-paria-vs-andino",
+      "heading": "Comparativa técnica de parámetros: Paria vs. Andino",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla resume los ajustes exactos para diferenciar ambos estilos en la misma cocina:"
+      ],
+      "table": {
+        "caption": "Ficha técnica de elaboración: Queso Paria vs. Queso Andino",
+        "headers": [
+          "Parámetro",
+          "Queso Paria",
+          "Queso Andino"
+        ],
+        "rows": [
+          [
+            "Cultivo láctico",
+            "Sin fermento o dosis mínima",
+            "Mesófilo aromático (LD / Flora Danica)"
+          ],
+          [
+            "Lavado de cuajada",
+            "No (desuerado directo)",
+            "Sí (sustituye 25-30 % suero por agua)"
+          ],
+          [
+            "Temperatura máxima",
+            "35 °C - 36 °C",
+            "37 °C - 38 °C"
+          ],
+          [
+            "Método de salado",
+            "En masa (1,8 % sal) o frotado",
+            "Salmuera al 20 % (6-7 h/kg)"
+          ],
+          [
+            "Maduración",
+            "1 - 5 días (fresco/oreado)",
+            "20 - 45 días en cava"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-y-soluciones",
+      "heading": "Errores comunes: pasta ácida o exceso de ojos",
+      "level": 2,
+      "paragraphs": [
+        "Si tu queso Andino sale ácido y desmoronable en lugar de mantecoso y elástico, omitiste el lavado con agua tibia o añadiste agua demasiado fría que no detuvo el crecimiento bacteriano. Al retirar un tercio del suero rico en lactosa y reemplazarlo por agua a 40 °C, limitas cuánto ácido láctico pueden fabricar las bacterias durante las semanas siguientes.",
+        "Si aparecen cientos de microojos con olor agrio en el Paria durante las primeras 48 horas, hubo recontaminación tras pasteurizar: desinfecta molde, cuchillo y manos antes de manipular la cuajada."
+      ],
+      "callout": {
+        "label": "Agua sin cloro al lavar cuajada",
+        "text": "Usa siempre agua filtrada o hervida y enfriada a 40 °C para lavar la cuajada del queso Andino: el cloro del grifo mata el fermento mesófilo y deja sabor químico en la pasta."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué se lava la cuajada en el queso Andino peruano?",
+      "answer": "Al sustituir parte del suero por agua tibia se diluye la lactosa residual dentro del grano, logrando un pH final más suave (5,25 - 5,40), sabor dulzón sin acidez agresiva y una pasta muy elástica que funde genial."
+    },
+    {
+      "question": "¿Se puede comer el queso Paria al día siguiente de hacerlo?",
+      "answer": "Sí, es un queso de consumo rápido que se disfruta desde las 24 horas tras el prensado y salado, aunque 3 o 4 días de oreo en nevera concentran mejor su textura firme."
+    },
+    {
+      "question": "¿Cuánto queso sale de 10 litros de leche de vaca?",
+      "answer": "En estilo Paria fresco obtendrás entre 1,2 y 1,35 kg por su mayor humedad; en estilo Andino madurado 30 días el peso final ronda entre 1,05 y 1,15 kg."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-prensas-para-queso-artesanal",
+    "mejores-moldes-para-hacer-queso",
+    "molde-queso-manchego-pleita-con-tapa",
+    "prensa-queso-acero-inoxidable-vevor-analisis",
+    "mejores-ollas-acero-inoxidable-para-hacer-queso"
+  ]
+}

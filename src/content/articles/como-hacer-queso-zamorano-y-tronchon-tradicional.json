@@ -1,0 +1,191 @@
+{
+  "id": 134,
+  "slug": "como-hacer-queso-zamorano-y-tronchon-tradicional",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuajos-fermentos-cultivos",
+  "title": "Queso Estilo Zamorano y Tronchón: Técnica con Leche de Oveja",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso zamorano tronchon: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendad",
+  "primaryKeyword": "como hacer queso zamorano tronchon",
+  "secondaryKeywords": [
+    "como hacer queso zamorano tronchon",
+    "molde manchego con pleita",
+    "cuajo natural",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso zamorano tronchon\"",
+  "amazonBrandsModels": [
+    "Molde Manchego con Pleita",
+    "Cuajo Natural"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "15 % - 18 % (oveja pura)",
+    "phTarget": "5.0 - 5.2 al salir de prensa",
+    "agingTemp": "10 °C - 12 °C / 80-85 % HR",
+    "milkType": "Oveja entera (Churra/Castellana) o mezcla",
+    "pressForce": "6x - 10x peso del queso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-03",
+  "publishedAt": "2027-02-03",
+  "updatedAt": "2027-02-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso estilo Zamorano o Tronchón tradicional con leche de oveja se coagula entre 28 °C y 32 °C con cuajo natural de cordero durante 40-50 minutos, se corta la cuajada en grano de arroz (5-8 mm), se calienta suavemente hasta 36 °C - 38 °C para desuerar, se prensa en molde con pleita (o molde tradicional de Tronchón con hendiduras en flor) y se sala en salmuera antes de madurar al menos 60-100 días.",
+  "products": [
+    {
+      "name": "Molde Manchego con Pleita",
+      "badge": "Corteza tradicional",
+      "bestFor": "Prensado de quesos de oveja estilo Zamorano y pastas prensadas españolas",
+      "priceRange": "18 € - 32 €",
+      "keySpecs": [
+        "Polipropileno alimentario de pared gruesa apto para prensado fuerte",
+        "Grabado interior en zigzag tipo pleita de esparto y flor superior/inferior",
+        "Capacidad habitual de 1 kg a 1,5 kg con disco seguidor incluido"
+      ],
+      "pros": [
+        "Reproduce la estética artesanal de la pleita sin problemas sanitarios",
+        "Soporta presiones altas de prensa de palanca o tornillo",
+        "Microperforado que evacua el suero sin necesidad de paño grueso"
+      ],
+      "cons": [
+        "El relieve interior exige cepillado cuidadoso tras cada uso",
+        "No tiene la forma acampanada con cráter del Tronchón original"
+      ],
+      "analysis": "El Molde Manchego con Pleita es la pieza más práctica para replicar en casa el prensado de un queso Zamorano de leche de oveja. Su pared reforzada resiste presiones de 15 a 25 kg sin deformarse y su grabado interior imita las marcas de la pleita tradicional de esparto y las espigas en las caras planas. Frente a las esterillas antiguas de fibra natural —imposibles de desinfectar en cocina doméstica—, el plástico alimentario microperforado permite expulsar el lactosuero de forma uniforme y se higieniza en minutos con agua caliente.",
+      "queryES": "molde queso manchego con pleita",
+      "queryUS": "manchego cheese mold with follower"
+    },
+    {
+      "name": "Cuajo Natural",
+      "badge": "Perfil auténtico",
+      "bestFor": "Aportar el aroma láctico, mantecoso y ligeramente picante en quesos de oveja curados",
+      "priceRange": "10 € - 18 €",
+      "keySpecs": [
+        "Extracto enzimático natural rico en quimosina y pepsina",
+        "Formato líquido o en pasta tradicional de cordero",
+        "Conservación refrigerada a 4 °C protegido de la luz"
+      ],
+      "pros": [
+        "Desarrolla notas complejas y picantes tras 90 días de maduración",
+        "Coagulación firme adaptada al alto extracto seco de la oveja",
+        "Fidelidad organoléptica frente a quesos de pastoreo"
+      ],
+      "cons": [
+        "Menor estabilidad que la quimosina de fermentación si se conserva mal",
+        "No apto para consumidores vegetarianos"
+      ],
+      "analysis": "Aunque un cuajo microbiano estándar cuaja perfectamente la leche de oveja, el uso de Cuajo Natural de cordero (líquido o en pasta) marca la diferencia organoléptica en un Zamorano o Tronchón madurado más de tres meses. Las enzimas secundarias presentes de forma natural acompañan a las lipasas de la leche de oveja generando esa profundidad mantecosa, notas de frutos secos tostados y un punto picante limpio en el retrogusto sin llegar al amargor.",
+      "queryES": "cuajo natural liquido cordero queso",
+      "queryUS": "natural lamb rennet cheesemaking"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-entre-zamorano-y-tronchon",
+      "heading": "Zamorano vs. Tronchón: puntos comunes y diferencias técnicas",
+      "level": 2,
+      "paragraphs": [
+        "Tanto el queso Zamorano (Tierra del Pan, Sayago y Campos) como el Tronchón (Maestrazgo aragonés y valenciano) pertenecen a la familia de pastas prensadas de oveja con maduración media-larga. Comparten una cuajada firme cortada en grano pequeño y un prensado decidido para cerrar la pasta.",
+        "La diferencia clave reside en el formato y el tratamiento del grano: el Zamorano se moldea en cilindros con relieve de pleita y su temperatura de cocción sube apenas a 36 °C - 38 °C para mantener una pasta mantecosa pero firme; el Tronchón tradicional emplea moldes de madera o cerámica con un característico hueco central tipo volcán y suele trabajarse con grano algo más seco o ligeramente mezclado con cabra según temporada."
+      ]
+    },
+    {
+      "id": "elaboracion-paso-a-paso-leche-oveja",
+      "heading": "Proceso paso a paso con leche entera de oveja",
+      "level": 2,
+      "paragraphs": [
+        "Partiendo de 10 litros de leche entera de oveja (que rendirán unos 1,5 a 1,7 kg de queso curado gracias a su alto contenido en grasa y caseína), sigue estos parámetros:"
+      ],
+      "bullets": [
+        "Atemperado y fermento: calienta suavemente sin quemar hasta 30 °C - 32 °C; añade un cultivo mesófilo aromático (y cloruro cálcico solo si la leche es pasteurizada) dejando madurar 35 minutos.",
+        "Coagulación: incorpora el cuajo natural diluido en agua sin cloro, remueve 20 segundos y reposa 45 minutos hasta obtener corte limpio.",
+        "Corte y desuerado: corta en cubos de 5 a 8 mm (tamaño grano de arroz), reposa 5 minutos y agita con suavidad mientras subes la temperatura a 37 °C en 20 minutos.",
+        "Prensado en molde: trasvasa la cuajada tibia al molde con pleita y prensa progresivamente: 30 min a 4 kg, voltea, sube a 8 kg durante 2 horas, voltea y mantén 12-15 kg durante 12-16 horas hasta pH 5,1.",
+        "Salmuera: sumerge en salmuera saturada (18 % - 20 % sal) a 12 °C durante 8 a 10 horas por kilo de queso."
+      ]
+    },
+    {
+      "id": "tabla-tecnica-curacion-oveja",
+      "heading": "Parámetros técnicos de elaboración y maduración",
+      "level": 2,
+      "paragraphs": [
+        "La leche de oveja pierde humedad más despacio que la de vaca por su elevada grasa; respetar la temperatura de cava evita que sude aceite."
+      ],
+      "table": {
+        "caption": "Ficha técnica comparativa: estilo Zamorano vs. Tronchón",
+        "headers": [
+          "Parámetro",
+          "Estilo Zamorano",
+          "Estilo Tronchón"
+        ],
+        "rows": [
+          [
+            "Temperatura de cuajado",
+            "28 °C - 32 °C",
+            "30 °C - 33 °C"
+          ],
+          [
+            "Tamaño de grano",
+            "5 - 7 mm (arroz)",
+            "6 - 8 mm"
+          ],
+          [
+            "Temperatura máxima cocción",
+            "36 °C - 38 °C",
+            "36 °C - 39 °C"
+          ],
+          [
+            "Cava de maduración",
+            "10 °C - 12 °C / 82 % HR",
+            "11 °C - 13 °C / 80 % HR"
+          ],
+          [
+            "Curación mínima",
+            "60 - 120 días",
+            "45 - 90 días"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-de-la-corteza-en-maduracion",
+      "heading": "Cuidado de la corteza: volteos, cepillado y aceite de oliva",
+      "level": 2,
+      "paragraphs": [
+        "Durante los primeros 15 días de cava, voltea la pieza cada dos días sobre baldas de madera limpia o rejillas alimentarias para igualar la pérdida de humedad. Si aparece ligero moho superficial grisáceo o blanco, cepíllalo en seco con cepillo suave de cerdas naturales.",
+        "A partir del primer mes, puedes frotar la corteza con una película muy fina de aceite de oliva virgen extra para proteger la superficie de grietas y conservar ese tono amarillo pálido tradicional."
+      ],
+      "callout": {
+        "label": "Evita que sude grasa",
+        "text": "Nunca madures quesos de oveja por encima de 14 °C: la grasa de oveja empieza a exudar por la corteza, deja sabor rancio y cierra los poros impidiendo el secado."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer queso estilo Zamorano si solo consigo leche de vaca y cabra?",
+      "answer": "La textura prensada se puede imitar mezclando 70 % vaca y 30 % cabra, pero el perfil aromático y el rendimiento del 16 % son exclusivos de la leche de oveja. Con vaca el rendimiento bajará al 10 %."
+    },
+    {
+      "question": "¿Cuánto tiempo debe estar en salmuera una pieza de 1,5 kg?",
+      "answer": "En salmuera al 20 % (200 g de sal sin yodo por litro de agua) a 12 °C, calcula unas 8 a 10 horas por kilo, es decir, entre 12 y 15 horas totales para una pieza de 1,5 kg, volteándola a mitad de tiempo."
+    },
+    {
+      "question": "¿Por qué se me queda la pasta quebradiza y muy ácida en el centro?",
+      "answer": "Ocurre cuando la temperatura de sala es muy alta durante el prensado y el fermento sigue acidificando por debajo de pH 4,8 antes de entrar en salmuera. Controla el pH o acorta el prensado a 10-12 horas en sala fresca."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuajos-para-hacer-queso",
+    "mejores-fermentos-lacticos-cultivos-queseria",
+    "cuajo-liquido-nievi-analisis-dosis",
+    "cuajo-chr-hansen-chy-max-queseria",
+    "mejores-medidores-ph-para-queso-alimentos"
+  ]
+}

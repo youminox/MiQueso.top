@@ -1,0 +1,191 @@
+{
+  "id": 132,
+  "slug": "como-evitar-que-se-pegue-o-queme-leche-en-olla",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ollas-telas-utensilios-cuajada",
+  "title": "Cómo Evitar Que Se Queme la Leche al Calentar Grandes Lotes",
+  "metaDescription": "Guía práctica paso a paso sobre evitar quemar leche hacer queso: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado e",
+  "primaryKeyword": "evitar quemar leche hacer queso",
+  "secondaryKeywords": [
+    "evitar quemar leche hacer queso",
+    "lacor cazo baño maría",
+    "weck wat 24a",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"evitar quemar leche hacer queso\"",
+  "amazonBrandsModels": [
+    "Lacor Cazo Baño María",
+    "Weck WAT 24A"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "0 % pérdida por quemado",
+    "phTarget": "6.60 - 6.75 (leche sana)",
+    "agingTemp": "32 °C - 85 °C según proceso",
+    "milkType": "Vaca, cabra y especialmente oveja",
+    "pressForce": "N/A (control térmico)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1020,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para evitar que la leche se pegue o queme al hacer queso nunca debes calentarla a fuego alto en ollas de fondo fino ni superar 1 °C por minuto en leche de oveja o cabra; la solución más segura es usar una olla con triple fondo difusor y agitación continua en el fondo, trabajar al baño María (como el Lacor Cazo Baño María) o controlar la rampa térmica con una olla eléctrica termostatizada tipo Weck WAT 24A.",
+  "products": [
+    {
+      "name": "Lacor Cazo Baño María",
+      "badge": "Seguridad térmica",
+      "bestFor": "Pasteurización suave a 63 °C y calentamiento de leche de oveja sin contacto directo con llama",
+      "priceRange": "35 € - 55 €",
+      "keySpecs": [
+        "Doble pared en acero inoxidable 18/10 con cámara de agua",
+        "Válvula silbato o tapón de llenado para controlar vapor",
+        "Apto para inducción, vitrocerámica y gas"
+      ],
+      "pros": [
+        "Imposible superar los 100 °C en la pared interior",
+        "Protege las proteínas séricas de la desnaturalización local",
+        "Mantiene la temperatura estable durante los 40 min de cuajado"
+      ],
+      "cons": [
+        "Capacidad limitada frente a marmitas grandes de 20-30 L",
+        "Tiempos de calentamiento algo más lentos"
+      ],
+      "analysis": "Cuando trabajas con leche cruda de oveja o cabra —muy rica en sólidos totales y proteínas séricas—, el calor directo del quemador crea puntos calientes por encima de 95 °C en el fondo antes de que el centro supere los 40 °C. El Lacor Cazo Baño María interpone una camisa de agua entre la fuente de calor y la leche, distribuyendo la energía de forma homogénea por toda la pared. Esto evita la caramelización de la lactosa y el depósito de lactoalbúmina adherida al fondo, conservando intacto el sabor dulce de la leche y facilitando el lavado posterior sin tener que rascar costras quemadas.",
+      "queryES": "Lacor cazo bano maria acero inoxidable",
+      "queryUS": "double boiler stainless steel milk pot"
+    },
+    {
+      "name": "Weck WAT 24A",
+      "badge": "Gran capacidad",
+      "bestFor": "Lotes de 15 a 25 litros con control termostático estable para pasteurizar y cuajar",
+      "priceRange": "130 € - 165 €",
+      "keySpecs": [
+        "Cuba esmaltada o inoxidable de 29 litros con resistencia oculta",
+        "Termostato regulable de 30 °C a 100 °C y grifo de vaciado",
+        "Potencia de 1800-2000 W con protección contra sobrecalentamiento"
+      ],
+      "pros": [
+        "Libera los fogones de la cocina para lotes grandes",
+        "Permite fijar temperaturas de cuajado o cocción de cuajada",
+        "Grifo inferior útil para evacuar el suero sobrante"
+      ],
+      "cons": [
+        "El termostato integrado tiene histéresis de ±2 °C (conviene usar termómetro externo)",
+        "Si se calienta leche muy espesa sin remover puede adherirse en el centro del fondo"
+      ],
+      "analysis": "La Weck WAT 24A es una favorita entre queseros domésticos que procesan entre 15 y 25 litros semanales sin espacio para una cuba industrial de doble camisa. Aunque nació como esterilizador de conservas, su resistencia de base plana repartida y su termostato permiten programar rampas lentas hasta 63 °C o mantener el baño de agua caliente si introduces dentro otra olla de acero de 15 litros a modo de baño María improvisado. Al usarla como baño María externo eliminas por completo el riesgo de quemado, y cuando calientas directamente leche de vaca basta con remover con pala plana cada minuto.",
+      "queryES": "Weck WAT 24A olla electrica",
+      "queryUS": "Weck WAT 24A electric preserving pot"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-pega-y-quema-la-leche",
+      "heading": "Por qué se pega la leche al fondo de la olla: química del quemado",
+      "level": 2,
+      "paragraphs": [
+        "La leche no se quema igual que el agua o un caldo porque contiene proteínas séricas termosensibles (beta-lactoglobulina y alfa-lactoalbúmina), micelas de caseína y calcio soluble. Cuando la chapa del fondo supera los 78 °C - 82 °C, las proteínas séricas se despliegan y forman una película pegajosa sobre el metal.",
+        "Esa película actúa como aislante térmico: atrapa la lactosa contra el acero ardiente, la carameliza y genera el temido olor a leche quemada que arruina todo el lote de queso porque pasa íntegramente a la cuajada y no desaparece en la maduración."
+      ],
+      "callout": {
+        "label": "Dato crítico en leche de oveja",
+        "text": "La leche de oveja tiene casi el doble de sólidos totales y proteínas que la de vaca (18 % frente a 12 %). Se pega el doble de rápido si no la agitas continuamente desde el minuto uno."
+      }
+    },
+    {
+      "id": "tecnicas-efectivas-para-calentar-sin-quemar",
+      "heading": "Cinco reglas prácticas para calentar grandes lotes sin quemar",
+      "level": 2,
+      "paragraphs": [
+        "Tanto si pasteurizas a 63 °C como si subes a 88 °C para elaborar queso ácido, paneer o requesón, aplica estas medidas físicas en tu cocina:"
+      ],
+      "bullets": [
+        "Moja el fondo de la olla vacía con un hilo de agua fría antes de verter la leche: crea una microcapa protectora que reduce la adherencia proteica inicial.",
+        "Usa ollas con triple fondo encapsulado (acero-aluminio-acero) de al menos 4-5 mm de grosor; evita ollas ligeras de una sola capa.",
+        "Limita la potencia de inducción o gas al 40 % - 50 % y sube despacio (máximo 1 °C - 1,5 °C por minuto).",
+        "Agita en forma de ocho tocando suavemente toda la superficie del fondo con una espátula de silicona plana o pala inoxidable, nunca con varillas que solo baten arriba.",
+        "Apaga el fuego 1,5 °C antes de llegar a la temperatura objetivo para aprovechar la inercia del fondo sin sobrepasarte."
+      ]
+    },
+    {
+      "id": "comparativa-sistemas-calentamiento",
+      "heading": "Sistemas de calentamiento según volumen y tipo de leche",
+      "level": 2,
+      "paragraphs": [
+        "No todos los quesos exigen el mismo sistema térmico. Esta tabla resume el riesgo real de quemado y la mejor configuración según el tamaño de tu lote:"
+      ],
+      "table": {
+        "caption": "Guía de calentamiento seguro en quesería doméstica y micro-obrador",
+        "headers": [
+          "Sistema de calentamiento",
+          "Volumen óptimo",
+          "Riesgo de quemado",
+          "Uso recomendado"
+        ],
+        "rows": [
+          [
+            "Olla triple fondo a fuego bajo",
+            "4 - 12 litros",
+            "Bajo con agitación continua",
+            "Cuajado a 32-38 °C y cocción de grano"
+          ],
+          [
+            "Baño María (Lacor / doble olla)",
+            "2 - 15 litros",
+            "Prácticamente nulo",
+            "Pasteurización 63 °C y leche de oveja"
+          ],
+          [
+            "Olla eléctrica (Weck WAT 24A)",
+            "15 - 25 litros",
+            "Nulo si se usa como baño María",
+            "Lotes grandes y pastas cocidas"
+          ],
+          [
+            "Olla fina sin difusor a fuego alto",
+            "Cualquiera",
+            "Muy alto (>80 % en oveja)",
+            "Evitar siempre en quesería"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-hacer-si-ya-se-ha-pegado-el-fondo",
+      "heading": "Qué hacer si notas que la leche ya se ha pegado al fondo",
+      "level": 2,
+      "paragraphs": [
+        "Si percibes olor a tostado o notas resistencia al pasar la espátula por el fondo, detén el calentamiento al instante y NO rasques la costra quemada hacia la leche. Si rascas, dispersarás partículas carbonizadas amargas por todo el lote.",
+        "Trasvasa inmediatamente la leche limpia a otra olla templada sin arrastrar el poso del fondo, comprueba el sabor de una cucharada fría y continúa solo si no ha absorbido gusto a humo. Para limpiar la olla quemada, llena con agua tibia y limpiador alcalino tipo PBW o bicarbonato dejando en remojo antes de frotar con estropajo no abrasivo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es mejor usar inducción, vitrocerámica o gas para no quemar la leche?",
+      "answer": "La inducción con regulación fina por vatios y una olla de triple fondo ferromagnético es muy precisa porque corta el calor al instante al bajar potencia. El gas calienta muy rápido pero concentra llama en los bordes si no usas difusor, y la vitrocerámica radiante tiene mucha inercia térmica tras apagarla."
+    },
+    {
+      "question": "¿Puedo hacer baño María metiendo una olla de 12 L dentro de la Weck WAT 24A?",
+      "answer": "Sí, es uno de los mejores trucos en quesería doméstica: llenas la Weck con unos 6-8 litros de agua caliente a 68 °C y colocas dentro tu olla inoxidable con la leche apoyada sobre una rejilla baja. Tendrás pasteurización perfecta sin quemar una sola gota."
+    },
+    {
+      "question": "¿Por qué se quema más rápido la leche para hacer requesón o ricotta que para queso fresco?",
+      "answer": "Porque la ricotta o el paneer requieren subir hasta 88 °C - 92 °C, muy por encima del umbral de desnaturalización de las proteínas séricas (75 °C). En ese tramo final debes bajar el fuego y remover sin parar el centro del fondo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ollas-acero-inoxidable-para-hacer-queso",
+    "mejores-telas-de-queseria-gasas-muselina",
+    "olla-acero-inoxidable-lacor-15-litros-queseria",
+    "olla-electrica-termostato-weck-wat-24a-leche",
+    "mejores-moldes-para-hacer-queso"
+  ]
+}

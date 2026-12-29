@@ -1,0 +1,209 @@
+{
+  "id": 252,
+  "slug": "como-hacer-queso-doble-crema-acido-hilado",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "kits-hacer-queso",
+  "title": "Cómo Hacer Queso Doble Crema Artesanal con Leche Ácida",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso doble crema: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado en A",
+  "primaryKeyword": "como hacer queso doble crema",
+  "secondaryKeywords": [
+    "como hacer queso doble crema",
+    "apera ph60s",
+    "olla inox 18/10 lacor",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso doble crema\"",
+  "amazonBrandsModels": [
+    "Apera PH60S",
+    "Olla Inox 18/10 Lacor"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "11 % - 13 % (110-130 g/L)",
+    "phTarget": "4.85 - 5.05 al hilado",
+    "agingTemp": "Consumo fresco (4 °C)",
+    "milkType": "Mezcla leche fresca + leche ácida",
+    "pressForce": "Autoprensado en molde 12 h"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso doble crema artesanal se mezcla leche fresca entera con leche ácida madurada hasta alcanzar una acidez conjunta de 42 °D a 46 °D (pH cercano a 5,3), se cuaja con cuajo a 33 °C durante 30 minutos y se funde la cuajada desuerada en olla a 72 °C - 78 °C con sal hasta lograr una pasta elástica y brillante que se moldea en caliente.",
+  "products": [
+    {
+      "name": "Apera PH60S",
+      "badge": "Control de acidez",
+      "bestFor": "Verificar el pH exacto de la mezcla ácida y el punto de fundido de la pasta",
+      "priceRange": "110 € - 140 €",
+      "keySpecs": [
+        "Electrodo de lanza para líquidos y pasta fundida",
+        "Compensación térmica automática hasta 50 °C",
+        "Precisión de ±0,01 pH y cuerpo impermeable IP67"
+      ],
+      "pros": [
+        "Evita que la cuajada se corte o quede gomosa al fundir",
+        "Mide directamente dentro de la pasta hilada",
+        "Calibración rápida en dos puntos"
+      ],
+      "cons": [
+        "No debe sumergirse de continuo a más de 60 °C",
+        "Requiere limpieza de grasa tras medir doble crema"
+      ],
+      "analysis": "En el queso doble crema tradicional, el margen entre una pasta cremosa que funde como seda y una cuajada quebradiza que suelta mantequilla es de apenas dos décimas de pH. El Apera PH60S te permite medir con exactitud tanto la leche ácida antes de mezclarla con la leche fresca como una pequeña muestra enfriada de la cuajada antes de pasar a la paila de fundido. Gracias a su punta de lanza robusta, puedes comprobar si la acidificación alcanzó la ventana ideal de 4,90 a 5,05 sin depender únicamente del olfato o de pruebas empíricas que suelen fallar cuando cambia la temperatura ambiente.",
+      "queryES": "Apera PH60S pHmetro queso",
+      "queryUS": "Apera PH60S Spear pH Tester"
+    },
+    {
+      "name": "Olla Inox 18/10 Lacor",
+      "badge": "Paila de fundido",
+      "bestFor": "Fundir e hilar la cuajada sin que se agarre al fondo gracias a su fondo difusor",
+      "priceRange": "45 € - 75 €",
+      "keySpecs": [
+        "Acero inoxidable quirúrgico 18/10 apto para acidez láctea",
+        "Fondo termodifusor sándwich para inducción y gas",
+        "Capacidades domésticas de 10 a 20 litros"
+      ],
+      "pros": [
+        "Reparte el calor sin puntos calientes que quemen la caseína",
+        "No reacciona con el ácido láctico ni transfiere sabor metálico",
+        "Fácil higienización tras el hilado graso"
+      ],
+      "cons": [
+        "Sin control térmico automático integrado",
+        "Conviene remover con pala de madera o silicona de continuo"
+      ],
+      "analysis": "A diferencia de la mozzarella clásica que se hila sumergida en agua caliente, el queso doble crema colombiano se funde en seco dentro de la propia paila aprovechando la grasa láctea y la humedad retenida en la cuajada. Usar una Olla Inox 18/10 Lacor con triple fondo difusor marca una diferencia enorme durante esos diez minutos críticos de calentamiento a 75 °C: evita que las proteínas se tuesten en la base y facilita el amasado continuo con pala hasta que la masa se despega limpia de las paredes formando una cinta brillante y homogénea.",
+      "queryES": "Olla inoxidable 18/10 Lacor 15 litros",
+      "queryUS": "Lacor 18/10 stainless steel stock pot"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-queso-doble-crema-principio",
+      "heading": "Qué hace único al queso doble crema y por qué usa leche ácida",
+      "level": 2,
+      "paragraphs": [
+        "El queso doble crema pertenece a la familia de las pastas hiladas por acidificación directa previa al cuajado, a diferencia del provolone o la mozzarella tradicional que acidifican después de cortar la cuajada. Su textura untuosa, ligeramente ácida y de corte cerrado se logra mezclando leche fresca del día con leche previamente acidificada.",
+        "Al bajar el pH inicial de la cuba alrededor de 5,30 antes de añadir el cuajo, el calcio ligado a las micelas de caseína se solubiliza parcialmente. Esto permite que, horas después, al calentar la cuajada escurrida, las proteínas se estiren y fundan en una masa continua sin necesidad de agua hirviendo."
+      ]
+    },
+    {
+      "id": "preparacion-leche-acida-mezcla",
+      "heading": "Paso 1: Preparar la leche ácida y ajustar la mezcla en cuba",
+      "level": 2,
+      "paragraphs": [
+        "Para un lote doméstico de 10 litros totales, reserva 3 litros de leche fresca entera en un recipiente limpio a 24 °C - 26 °C durante 18 a 24 horas (o inocula con suero fermentado del día anterior) hasta que alcance 85 °D - 95 °D (pH 4,4 - 4,6). Si usas leche pasteurizada comercial, añade 15 g de yogur natural o cultivo mesófilo para garantizar una fermentación limpia sin sabores amargos.",
+        "Mezcla esos 3 litros de leche ácida con 7 litros de leche fresca entera en tu olla de acero inoxidable. La proporción exacta varía según la acidez de partida: el objetivo en cuba es situarse entre 42 °D y 46 °D (pH 5,25 - 5,35)."
+      ]
+    },
+    {
+      "id": "cuajado-corte-desuerado",
+      "heading": "Paso 2: Cuajado enzimático suave, corte y desuerado completo",
+      "level": 2,
+      "paragraphs": [
+        "Ajusta la mezcla a 32 °C - 33 °C. Como la leche ya está ácida, la acción del cuajo se acelera notablemente, por lo que debes usar aproximadamente un 60 % de la dosis habitual de cuajo líquido o en pastillas disuelto en agua sin cloro."
+      ],
+      "bullets": [
+        "Reposa tapado entre 25 y 35 minutos hasta obtener una cuajada firme de fractura limpia.",
+        "Corta en cubos de 2 cm con lira o cuchillo largo y deja reposar 5 minutos para que sude suero.",
+        "Agita suavemente durante 10 minutos elevando la temperatura hasta 36 °C para favorecer la sinéresis sin resecar el grano.",
+        "Retira todo el suero posible pasando la cuajada a una tela de queso o colador fino durante 45 minutos."
+      ]
+    },
+    {
+      "id": "fundido-hilado-en-paila",
+      "heading": "Paso 3: Fundido en seco, salado y moldeo en caliente",
+      "level": 2,
+      "paragraphs": [
+        "Coloca la cuajada bien escurrida (debe rondar un pH de 4,90 - 5,05) en la olla de fondo grueso a fuego bajo-medio. Añade entre un 1,4 % y un 1,6 % de sal fina sin yodo sobre el peso de la cuajada y comienza a trocearla y voltearla con una pala resistente al calor.",
+        "Conforme la masa alcanza entre 72 °C y 78 °C, la cuajada suelta algo de suero residual, se vuelve elástica y comienza a fundirse formando hebras largas y brillantes. Sigue amasando y estirando 4 o 5 minutos hasta que no queden grumos blancos sin fundir; entonces pasa la pasta caliente al molde y deja enfriar 12 horas en cámara antes de desmoldar."
+      ]
+    },
+    {
+      "id": "tabla-tecnica-doble-crema",
+      "heading": "Tabla técnica de parámetros críticos del queso doble crema",
+      "level": 2,
+      "paragraphs": [
+        "Controlar la acidez y la temperatura en cada etapa evita la pérdida de grasa libre durante el fundido:"
+      ],
+      "table": {
+        "caption": "Parámetros de proceso para 10 L de mezcla (7 L fresca + 3 L ácida)",
+        "headers": [
+          "Etapa",
+          "Temperatura",
+          "pH / Acidez objetivo",
+          "Duración"
+        ],
+        "rows": [
+          [
+            "Maduración leche ácida",
+            "24 °C - 26 °C",
+            "pH 4,4 - 4,6 (85-95 °D)",
+            "18 - 24 h"
+          ],
+          [
+            "Mezcla en cuba",
+            "32 °C - 33 °C",
+            "pH 5,25 - 5,35 (42-46 °D)",
+            "5 min"
+          ],
+          [
+            "Coagulación con cuajo",
+            "32 °C - 33 °C",
+            "Corte limpio",
+            "25 - 35 min"
+          ],
+          [
+            "Desuerado en tela",
+            "25 °C - 28 °C",
+            "pH 4,90 - 5,05",
+            "45 - 60 min"
+          ],
+          [
+            "Fundido e hilado",
+            "72 °C - 78 °C",
+            "Pasta elástica sin grumos",
+            "8 - 12 min"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Prueba rápida antes de fundir",
+        "text": "Si al calentar un trozo pequeño de cuajada en una cuchara se vuelve granuloso y suelta grasa amarilla en lugar de estirar, le falta acidez: deja reposar la cuajada escurrida 30 minutos más a 28 °C antes de fundir el lote."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo hacer queso doble crema usando ácido cítrico en lugar de leche ácida?",
+      "answer": "Sí, aunque el perfil aromático cambia. La leche ácida natural aporta notas lácticas fermentadas y diacetilo imposibles de lograr solo con ácido cítrico, pero en urgencias puedes acidificar leche fría a pH 5,30 con ácido cítrico diluido."
+    },
+    {
+      "question": "¿Por qué mi doble crema suelta mucha mantequilla al calentarlo?",
+      "answer": "Ocurre por dos motivos: exceso de temperatura por encima de 82 °C en la paila, o un pH fuera de rango (por debajo de 4,70 o por encima de 5,30) que impide que la red de caseína emulsione la grasa."
+    },
+    {
+      "question": "¿Qué leche da mejor rendimiento para doble crema?",
+      "answer": "Leche fresca entera de vaca sin homogeneizar o mínimamente procesada. La leche UHT no coagula bien con cuajo y la leche desnatada produce una pasta seca y elástica sin cremosidad."
+    },
+    {
+      "question": "¿Cuánto tiempo se conserva el queso doble crema casero?",
+      "answer": "Gracias al tratamiento térmico de 75 °C durante el hilado, reduce notablemente la carga microbiana y aguanta entre 15 y 21 días refrigerado a 4 °C bien envuelto o al vacío."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-kits-hacer-queso-en-casa",
+    "mejores-kits-queso-fresco-mozzarella",
+    "lekue-cheese-maker-opiniones-analisis",
+    "kefirko-cheese-maker-analisis-opiniones",
+    "mejores-envasadoras-al-vacio-para-quesos"
+  ]
+}

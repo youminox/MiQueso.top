@@ -1,0 +1,189 @@
+{
+  "id": 272,
+  "slug": "prueba-estirado-agua-caliente-pasta-filata",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-ph",
+  "title": "La Prueba del Estirado en Agua Caliente para Pasta Hilada",
+  "metaDescription": "Guía práctica paso a paso sobre prueba estirado cuajada agua caliente: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomen",
+  "primaryKeyword": "prueba estirado cuajada agua caliente",
+  "secondaryKeywords": [
+    "prueba estirado cuajada agua caliente",
+    "thermopro tp03h",
+    "apera ph60s",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"prueba estirado cuajada agua caliente\"",
+  "amazonBrandsModels": [
+    "ThermoPro TP03H",
+    "Apera PH60S"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Estirado óptimo > 30 cm sin romperse",
+    "phTarget": "5,15 - 5,30 (ventana de hilado)",
+    "agingTemp": "Agua de prueba 75 °C - 80 °C",
+    "milkType": "Mozzarella, Provolone, Oaxaca",
+    "pressForce": "Prueba cada 20-30 min en cuba"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La prueba del estirado en agua caliente (spin test) consiste en sumergir una nuez de cuajada cortada en tiras finas dentro de agua a 75 °C - 80 °C durante 30 segundos y estirarla con dos dedos: si se funde homogénea y forma una cinta lisa, brillante y elástica de más de 30 cm sin quebrarse, la cuajada ha alcanzado el pH 5,15 - 5,25 exacto para hilar mozzarella, provolone o queso Oaxaca.",
+  "products": [
+    {
+      "name": "ThermoPro TP03H",
+      "badge": "Lectura en 3 segundos",
+      "bestFor": "Clavar con precisión los 76 °C - 80 °C del agua de prueba e hilado sin hervir la cuajada",
+      "priceRange": "15 € - 22 €",
+      "keySpecs": [
+        "Sonda plegable de acero inoxidable con lectura en 3-4 segundos",
+        "Rango de -50 °C a 300 °C con precisión de ±0,5 °C",
+        "Cuerpo resistente a salpicaduras IPX6 e imán trasero"
+      ],
+      "pros": [
+        "Evita quemar o fundir en exceso la muestra por agua hirviendo",
+        "Muy rápido para comprobar baños de agua durante el hilado",
+        "Económico y fácil de calibrar en agua con hielo"
+      ],
+      "cons": [
+        "No mide pH (solo temperatura)",
+        "No debe sumergirse por completo en la olla"
+      ],
+      "analysis": "Muchos fallos en la prueba de estirado no se deben a la cuajada, sino a usar agua demasiado fría (62 °C) o hirviendo (98 °C). Si el agua está fría, la caseína no plastifica y parece que le falta acidez; si está hirviendo, la grasa se derrite al instante y la muestra se rompe engañándote. El ThermoPro TP03H te da la temperatura exacta del cazo de prueba en tres segundos, asegurando que cada test se haga exactamente entre 75 °C y 80 °C.",
+      "queryES": "ThermoPro TP03H termómetro cocina digital",
+      "queryUS": "ThermoPro TP03H digital instant read thermometer"
+    },
+    {
+      "name": "Apera PH60S",
+      "badge": "Precisión científica",
+      "bestFor": "Combinar la prueba física de estirado con la lectura exacta de pH 5,20 en la masa",
+      "priceRange": "110 € - 140 €",
+      "keySpecs": [
+        "Electrodo de lanza LabSen 753 para pinchar cuajada sólida",
+        "Resolución de 0,01 pH y compensación térmica automática",
+        "Maletín completo con tampones y KCl 3M"
+      ],
+      "pros": [
+        "Anticipa cuándo va a estar lista la cuajada sin gastar masa en pruebas",
+        "Evita pasarse de la ventana de hilado por fermentación rápida",
+        "Imprescindible si elaboras provolone o mozzarella tradicional con fermentos"
+      ],
+      "cons": [
+        "Inversión superior a un termómetro básico",
+        "Requiere limpieza de grasa tras cada jornada"
+      ],
+      "analysis": "En pastas hiladas fermentadas con cultivos termófilos (como TA 61), la caída desde pH 5,45 hasta 5,15 puede ocurrir en apenas 25 minutos si la cuba está tibia. Con el Apera PH60S pinchas la masa cada 30 minutos y ves la curva descender en tiempo real: cuando marca 5,30 sabes que es el momento de preparar el agua caliente y hacer la prueba del estirado definitiva entre pH 5,20 y 5,15, sin desperdiciar lotes por sobreacidificación.",
+      "queryES": "Apera PH60S medidor pH queso",
+      "queryUS": "Apera PH60S Spear pH Tester"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-hila-la-cuajada-quimica",
+      "heading": "La química del estirado: por qué la cuajada solo hila en un pH concreto",
+      "level": 2,
+      "paragraphs": [
+        "En la leche fresca y en una cuajada recién cortada (pH 6,4 - 6,6), las micelas de caseína están fuertemente enlazadas por puentes de fosfato cálcico coloidal. Si metes esa cuajada en agua a 80 °C, se vuelve gomosa como una pelota y se rompe al intentar estirarla.",
+        "Conforme las bacterias lácticas producen ácido láctico (o al añadir ácido cítrico), el calcio se va solubilizando hacia el suero. Al llegar a pH 5,25 - 5,15 queda la proporción exacta de calcio ligado para que, con calor, las proteínas se alineen en fibras elásticas paralelas capaces de retener la grasa."
+      ]
+    },
+    {
+      "id": "como-hacer-prueba-estirado-paso-a-paso",
+      "heading": "Protocolo paso a paso para hacer la prueba del estirado sin errores",
+      "level": 2,
+      "paragraphs": [
+        "No metas nunca todo el lote al agua caliente sin comprobar primero una muestra pequeña de unos 25-30 gramos:"
+      ],
+      "bullets": [
+        "Calienta 500 ml de agua limpia en un bol o cazo pequeño hasta 76 °C - 80 °C (comprueba con termómetro).",
+        "Corta un trozo de cuajada del centro de la masa —no del borde frío— y lamínalo en 3 o 4 tiras finas de unos 3 mm de grosor para que el calor penetre rápido.",
+        "Sumerge las tiras en el agua caliente durante 25-35 segundos hasta que se ablanden y comiencen a fusionarse.",
+        "Saca la masa con una cuchara o tenedor, junta los trozos con los dedos (usa guantes nitrilo o algodón + nitrilo para no quemarte) y tira suavemente hacia los lados."
+      ]
+    },
+    {
+      "id": "interpretacion-resultados-spin-test",
+      "heading": "Cómo interpretar el resultado de la prueba en el agua",
+      "level": 2,
+      "paragraphs": [
+        "Lo que ves y sientes en los dedos te indica exactamente en qué punto de acidificación está tu lote:"
+      ],
+      "table": {
+        "caption": "Interpretación práctica de la prueba de estirado a 78 °C",
+        "headers": [
+          "Comportamiento de la muestra",
+          "pH aproximado",
+          "Acción recomendada"
+        ],
+        "rows": [
+          [
+            "Se rompe al estirar 5 cm, aspecto mate y granuloso",
+            "> 5,45 (Falta acidez)",
+            "Esperar 30-45 min manteniendo masa a 36 °C y repetir prueba"
+          ],
+          [
+            "Estira 15-20 cm pero con rugosidad y algo de resistencia",
+            "5,30 - 5,40 (Casi lista)",
+            "Esperar 15-20 min más antes de hilar todo el lote"
+          ],
+          [
+            "Funde lisa, brillante y estira > 30-40 cm sin romperse",
+            "5,15 - 5,25 (ÓPTIMO)",
+            "Trocear e hilar toda la cuajada de inmediato"
+          ],
+          [
+            "Se deshace en sopa lechosa o suelta mucha grasa libre",
+            "< 4,95 (Pasada de acidez)",
+            "No hilará bien; usar para ricotta/crema o fundir con sal fundente"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "consejos-para-hilar-lote-completo",
+      "heading": "Del test al hilado real: errores que arruinan el lote tras pasar la prueba",
+      "level": 2,
+      "paragraphs": [
+        "Cuando la prueba da positivo, el tiempo corre en tu contra: si tardas una hora en picar toda la cuajada en una cocina calurosa, el pH seguirá bajando y la última tanda puede pasarse de punto.",
+        "Corta toda la cuajada en dados regulares de 1,5 cm nada más ver el estirado óptimo, trabaja por tandas manejables de 500 g en agua salada al 2 % a 78 °C - 82 °C (para no lavar la sal ni enfriar el baño) y pasa las bolas formadas directamente a agua fría con hielo para fijar la estructura brillante."
+      ],
+      "callout": {
+        "label": "Seguridad térmica",
+        "text": "Hilar pasta a 80 °C quema las manos desnudas. Ponte unos guantes finos de algodón limpio y encima unos guantes de nitrilo alimentario: tendrás aislamiento térmico y tacto perfecto."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi cuajada hecha con ácido cítrico no pasa la prueba del estirado?",
+      "answer": "En la mozzarella rápida de 30 minutos con ácido cítrico, la causa suele ser pasarse de ácido (pH < 5,0) o usar leche UHT/ultrapasteurizada cuyas proteínas del suero ligadas a la caseína impiden el alineamiento fibroso."
+    },
+    {
+      "question": "¿Puedo usar el suero caliente en lugar de agua para hacer la prueba y el hilado?",
+      "answer": "Sí, muchos queseros italianos hilan en suero o en agua ligeramente salada (1,5 % - 2 % de sal). El suero aporta más sabor láctico y evita lavar calcio y minerales de la masa."
+    },
+    {
+      "question": "¿Qué hago si el agua de hilado se vuelve muy blanca y grasienta?",
+      "answer": "Es señal de que el agua está demasiado caliente (> 85 °C) o de que estás amasando la pasta con demasiada violencia y rompiendo la emulsión de grasa. Baja la temperatura del baño a 75 °C - 78 °C y dobla la masa con suavidad."
+    },
+    {
+      "question": "¿Cuánto tiempo tarda una cuajada tradicional con fermentos en pasar la prueba?",
+      "answer": "Con un cultivo termófilo como TA 61 a 38 °C - 40 °C suele tardar entre 2,5 y 4 horas desde el corte de la cuajada hasta alcanzar pH 5,20."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-ph-para-queso-alimentos",
+    "mejores-termometros-para-leche-y-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso",
+    "apera-ph60s-z-bluetooth-zentest-analisis",
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria"
+  ]
+}

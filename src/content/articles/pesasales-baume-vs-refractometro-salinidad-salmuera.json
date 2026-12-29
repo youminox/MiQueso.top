@@ -1,0 +1,197 @@
+{
+  "id": 299,
+  "slug": "pesasales-baume-vs-refractometro-salinidad-salmuera",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "higiene-limpieza-emprendimiento-quesero",
+  "title": "Pesasales Baumé vs Refractómetro de Salinidad en Salmuera",
+  "metaDescription": "Comparativa directa Areómetro Pesasales Baumé 0-30° vs Refractómetro Salinidad 0-28% ATC: analizamos materiales, precisión en quesería, precio y cuál convi",
+  "primaryKeyword": "pesasales baume vs refractometro salmuera",
+  "secondaryKeywords": [
+    "areómetro pesasales baumé 0-30°",
+    "refractómetro salinidad 0-28% atc",
+    "amazon espana",
+    "queseria artesanal"
+  ],
+  "searchIntentSummary": "Página transaccional (vs-comparison) optimizada para \"pesasales baume vs refractometro salmuera\" con modelos reales de Amazon",
+  "amazonBrandsModels": [
+    "Areómetro Pesasales Baumé 0-30°",
+    "Refractómetro Salinidad 0-28% ATC"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-27",
+  "publishedAt": "2027-04-27",
+  "updatedAt": "2027-04-27",
+  "readTime": "7 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El refractómetro de salinidad 0-28 % ATC es más rápido, irrompible en la práctica diaria y preciso a cualquier temperatura de cava (10 °C - 14 °C) usando solo dos gotas de salmuera. El areómetro pesasales Baumé 0-30° es el estándar tradicional más económico y mide directamente grados Baumé en cubetas grandes, pero exige una probeta de 250 ml, es frágil por su cuerpo de vidrio y requiere corregir la lectura si la salmuera está fría en cava.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: Pesasales Baumé 0-30° vs Refractómetro Salinidad 0-28% ATC",
+    "headers": [
+      "Especificación",
+      "Areómetro Pesasales Baumé 0-30°",
+      "Refractómetro Salinidad 0-28% ATC"
+    ],
+    "rows": [
+      [
+        "Principio de medición",
+        "Densidad por flotación (grados Baumé °Bé)",
+        "Índice de refracción óptica (% NaCl p/p)"
+      ],
+      [
+        "Muestra necesaria",
+        "200 - 250 ml en probeta (o cuba honda)",
+        "2 - 3 gotas sobre el prisma"
+      ],
+      [
+        "Compensación térmica (ATC)",
+        "No (calibrado normalmente a 15 °C o 20 °C)",
+        "Sí (automática entre 10 °C y 30 °C)"
+      ],
+      [
+        "Resistencia física",
+        "Baja (vidrio fino muy frágil)",
+        "Alta (cuerpo metálico con prisma)"
+      ],
+      [
+        "Escala directa",
+        "0 - 30 °Bé (18 °Bé ≈ 18-19 % sal)",
+        "0 - 28 % NaCl (hasta saturación 26,4 %)"
+      ],
+      [
+        "Precio orientativo",
+        "10 € - 18 €",
+        "20 € - 32 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Areómetro Pesasales Baumé 0-30°",
+      "badge": "Tradicional económico",
+      "bestFor": "Obradores clásicos con depósitos grandes de salmuera que ya miden en grados Baumé",
+      "priceRange": "10 € - 18 €",
+      "keySpecs": [
+        "Escala graduada de 0 a 30 grados Baumé (°Bé) en cuerpo de vidrio",
+        "Calibrado estándar de referencia a 15 °C / 20 °C",
+        "Lectura directa sumergiéndolo en probeta alta o baño profundo"
+      ],
+      "pros": [
+        "Precio muy bajo sin piezas móviles ni calibración óptica",
+        "Lectura directa en grados Baumé, la unidad clásica de muchas recetas europeas",
+        "No depende de luz ambiental para leerse"
+      ],
+      "cons": [
+        "Se rompe con facilidad si golpea el fondo de la cuba o rueda por la mesa",
+        "Necesita 250 ml de muestra en probeta si la salmuera es poco profunda"
+      ],
+      "analysis": "El areómetro pesasales Baumé es el instrumento con el que generaciones de maestros queseros han comprobado la fuerza de sus salmueras. Su funcionamiento se basa en el principio de Arquímedes: cuanto mayor es la concentración de cloruro sódico disuelto, más denso es el líquido y más alto flota el tubo graduado. En salmueras queseras estándar (18 % - 20 % de sal para Manchego, Gouda o Raclette, o 24 % saturada para quesos duros), el pesasales marca aproximadamente entre 17 °Bé y 23 °Bé. Su principal inconveniente en la práctica doméstica es la fragilidad del vidrio y el volumen necesario: si mantienes 3 o 4 litros de salmuera en un táper bajo, no tiene profundidad suficiente para flotar y te obliga a llenar una probeta alta cada vez.",
+      "queryES": "pesasales baume 0 30 areometro salmuera",
+      "queryUS": "Baume hydrometer 0-30 brine salt"
+    },
+    {
+      "name": "Refractómetro Salinidad 0-28% ATC",
+      "badge": "Más rápido y robusto",
+      "bestFor": "Control rápido con dos gotas de salmuera fría en cava (10 °C - 14 °C) sin riesgo de rotura",
+      "priceRange": "20 € - 32 €",
+      "keySpecs": [
+        "Rango completo de 0 a 28 % de salinidad (cubre hasta saturación máxima del 26,4 %)",
+        "Compensación Automática de Temperatura (ATC) integrada de 10 °C a 30 °C",
+        "Cuerpo metálico con prisma óptico, pipeta y estuche rígido"
+      ],
+      "pros": [
+        "Solo requiere 2 gotas de salmuera con pipeta (ideal para baños pequeños)",
+        "Compensa automáticamente la temperatura fría de la salmuera en cava",
+        "Mucho más resistente a caídas accidentales que un tubo de vidrio"
+      ],
+      "cons": [
+        "Exige calibración inicial a 0 % con agua destilada mediante destornillador",
+        "Si la salmuera está muy turbia por proteínas, la línea de corte se difumina un poco"
+      ],
+      "analysis": "El refractómetro de salinidad 0-28 % ATC moderniza el control de la salmuera eliminando las dos grandes pegas del areómetro de vidrio: la fragilidad y la dependencia del volumen. Con una simple pipeta tomas dos gotas de tu baño de salmuera a 12 °C, las colocas sobre el prisma, cierras la tapa y miras hacia una fuente de luz para leer al instante el porcentaje exacto de salinidad (por ejemplo, 18,5 % o 20,0 %). Gracias a la compensación automática de temperatura (ATC), la lectura no se distorsiona aunque la salmuera esté recién sacada de la nevera o cava. Además, el rango hasta 28 % cubre sin problemas incluso las salmueras saturadas al 26,4 % que quedan por encima de muchos refractómetros pensados solo para acuarios marinos (que se quedan cortos en 10 %).",
+      "queryES": "refractometro salinidad 0 28 ATC",
+      "queryUS": "0-28% salinity refractometer ATC brine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-medir-la-salmuera-tras-cada-uso",
+      "heading": "Por qué se debilita la salmuera y por qué debes medirla",
+      "level": 2,
+      "paragraphs": [
+        "Muchos queseros preparan su salmuera al 20 % (200 g de sal por cada 800 ml de agua, o 250 g por litro) el primer día y asumen que siempre tendrá la misma fuerza. Sin embargo, en cada tanda de salado ocurre un doble intercambio osmótico: el queso absorbe sal y expulsa lactosuero acuoso hacia el baño.",
+        "Tras salar cuatro o cinco quesos de 1 kg, una salmuera inicialmente al 20 % puede haber caído al 15 % o 14 %. A esa concentración más baja, el queso absorbe menos sal, la corteza se vuelve blanda y babosa (porque la caseína se peptiza en salmueras débiles) y aumenta el riesgo de contaminación superficial."
+      ],
+      "callout": {
+        "label": "Equivalencia Baumé vs. % NaCl",
+        "text": "De forma práctica en salmueras queseras a temperatura de cava, 1 grado Baumé equivale aproximadamente a un 1 % de sal (18 °Bé ≈ 18,5 % NaCl; 22 °Bé ≈ 22,8 % NaCl)."
+      }
+    },
+    {
+      "id": "cuidado-con-el-rango-del-refractometro",
+      "heading": "Error habitual al comprar refractómetro: los de acuario no sirven",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar en Amazon verás decenas de refractómetros de salinidad baratos diseñados para acuarios de agua salada (escala 0 - 10 % o 0 - 100 ‰). Esos modelos son totalmente inútiles en quesería porque el agua de mar tiene un 3,5 % de sal, mientras que las salmueras queseras trabajan entre el 16 % y el 24 %. Comprueba siempre que la escala llegue explícitamente a 0 - 28 % NaCl."
+      ]
+    },
+    {
+      "id": "como-corregir-la-temperatura-y-reponer-sal",
+      "heading": "Corrección térmica y ajuste de la salmuera reutilizable",
+      "level": 2,
+      "paragraphs": [
+        "Para mantener un baño de salmuera estable durante meses en frío (10 °C - 12 °C), sigue este protocolo:"
+      ],
+      "bullets": [
+        "Mide la salinidad antes de introducir cada nuevo lote de quesos; si bajó del objetivo (por ejemplo de 20 % a 17 %), añade sal sin yodo hasta recuperar el punto.",
+        "Recuerda que las salmueras usadas contienen proteínas y minerales disueltos del suero que elevan ligeramente la densidad aparente con los meses (una desviación de 0,5 - 1 % tras muchos usos).",
+        "Ajusta el pH de la salmuera nueva al pH aproximado del queso (5,1 - 5,3) con unas gotas de vinagre blanco o ácido láctico y añade un poco de cloruro cálcico (1-2 g/L) para evitar que la corteza quede resbaladiza."
+      ]
+    },
+    {
+      "id": "limpieza-y-cuidado-de-ambos-instrumentos",
+      "heading": "Mantenimiento del vidrio frente al prisma óptico",
+      "level": 2,
+      "paragraphs": [
+        "Aclara siempre con agua dulce limpia y seca con paño suave tanto el pesasales de vidrio como el prisma del refractómetro inmediatamente después de medir: los cristales de sal secos sobre el prisma pueden rayar la superficie óptica si frotas en seco, y un pesasales guardado dentro de un cajón sin funda suele acabar roto en pocos meses."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: pesasales Baumé o refractómetro 0-28 %",
+    "paragraphs": [
+      "Elige el Refractómetro Salinidad 0-28 % ATC si buscas el instrumento más cómodo, resistente y preciso para quesería doméstica o pequeño obrador. Funciona con apenas dos gotas de salmuera sin importar lo pequeño que sea tu recipiente, compensa automáticamente el frío de la cava y no se rompe si se cae sobre la encimera. Solo asegúrate de verificar que es la versión 0-28 % y no la de acuarios (0-10 %).",
+      "Elige el Areómetro Pesasales Baumé 0-30° si manejas cubas profundas de salmuera (más de 20 litros), prefieres gastar lo mínimo posible o sigues recetas tradicionales francesas y españolas expresadas exclusivamente en grados Baumé sin querer hacer conversiones mentales."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la salinidad estándar para la mayoría de quesos semicurados y curados?",
+      "answer": "Entre el 18 % y el 20 % (18 - 19,5 °Bé) es el punto más polivalente para Gouda, Manchego casero, Raclette o Edam. El Feta suele ir en salmuera más suave de almacenamiento (6-8 %) tras un salado inicial."
+    },
+    {
+      "question": "¿Puedo usar un refractómetro Brix de vino o fruta para medir salmuera?",
+      "answer": "No da lectura directa en % de sal porque el índice de refracción de la sacarosa (Brix) y el del cloruro sódico son distintos, aunque existen tablas de conversión aproximadas. Es mucho mejor comprar uno específico de salinidad 0-28 %."
+    },
+    {
+      "question": "¿Por qué no disuelve más sal mi agua a partir del 26 %?",
+      "answer": "Porque el punto de saturación máxima del cloruro sódico en agua a temperatura ambiente está en torno al 26,4 %. Por encima de ese límite, la sal sobrante se deposita en el fondo sin disolverse."
+    },
+    {
+      "question": "¿Cada cuánto tiempo hay que tirar y hacer nueva la salmuera?",
+      "answer": "Bien mantenida en frío (10 °C - 12 °C), ajustada de sal y filtrada periódicamente si se enturbia, una salmuera puede durar de 6 meses a varios años; si desarrolla olor desagradable o película viscosa superficial, hiérvela 10 minutos, fíltrala por tela Grado 90 y reajusta o renueva."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria",
+    "desinfectante-star-san-five-star-queseria",
+    "limpiador-alcalino-pbw-five-star-piedra-leche",
+    "cuantos-litros-leche-para-hacer-un-kilo-de-queso",
+    "mejores-telas-de-queseria-gasas-muselina"
+  ]
+}

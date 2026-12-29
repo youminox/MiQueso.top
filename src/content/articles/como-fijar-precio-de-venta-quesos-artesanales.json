@@ -1,0 +1,189 @@
+{
+  "id": 60,
+  "slug": "como-fijar-precio-de-venta-quesos-artesanales",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "higiene-limpieza-emprendimiento-quesero",
+  "title": "Cómo Fijar el Precio de Venta de tus Quesos (Directo y Tiendas)",
+  "metaDescription": "Guía práctica paso a paso sobre como fijar precio venta queso artesanal: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recom",
+  "primaryKeyword": "como fijar precio venta queso artesanal",
+  "secondaryKeywords": [
+    "como fijar precio venta queso artesanal",
+    "phomemo m110 etiquetadora",
+    "foodsaver ffs017x",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como fijar precio venta queso artesanal\"",
+  "amazonBrandsModels": [
+    "Phomemo M110 Etiquetadora",
+    "FoodSaver FFS017X"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Margen bruto objetivo 45 % - 60 %",
+    "phTarget": "Estructura 3 canales (PVP / Tienda / Horeca)",
+    "agingTemp": "Inmovilizado financiero por curación",
+    "milkType": "Diferenciación artesanal vs industrial",
+    "pressForce": "PVP mínimo = Coste × 2,2"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "5 min de lectura",
+  "wordCount": 980,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para fijar el precio de venta de tus quesos artesanales sin perder dinero al entrar en tiendas, parte de tu coste real por kilo (incluyendo merma y mano de obra) y establece primero el PVP final (habitualmente Coste × 2,2 a 2,6). Sobre ese PVP, aplica un descuento del 30 % - 35 % para tiendas gourmet y un 20 % - 25 % para hostelería, asegurando margen sano en todos los canales.",
+  "products": [
+    {
+      "name": "Phomemo M110 Etiquetadora",
+      "badge": "Etiqueta de valor",
+      "bestFor": "Etiquetar cuñas y piezas enteras con código de barras, precio por kilo y lote profesional",
+      "priceRange": "35 € - 52 €",
+      "keySpecs": [
+        "Impresión térmica nítida en etiquetas blancas, kraft o transparentes",
+        "Generador integrado de códigos EAN/QR y peso variable",
+        "Batería recargable USB-C con autonomía para jornadas de feria"
+      ],
+      "pros": [
+        "Imagen profesional que justifica un PVP artesanal",
+        "Adaptable a formatos de venta directa y tienda gourmet",
+        "Cero gasto en cartuchos de tinta"
+      ],
+      "cons": [
+        "Las etiquetas térmicas no deben exponerse al sol directo prolongado",
+        "Requiere smartphone para diseñar nuevas plantillas"
+      ],
+      "analysis": "El consumidor acepta pagar 26 € o 32 €/kg por un queso artesanal cuando percibe cuidado en la presentación, origen claro de la leche y trazabilidad transparente. Con la Phomemo M110 puedes imprimir al momento etiquetas con el peso exacto de cada cuña, el precio final calculado, el número de lote y un QR a tu historia de quesería sin depender de imprentas caras.",
+      "queryES": "Phomemo M110 etiquetadora bluetooth",
+      "queryUS": "Phomemo M110 Thermal Label Printer"
+    },
+    {
+      "name": "FoodSaver FFS017X",
+      "badge": "Formato cuña",
+      "bestFor": "Porcionar ruedas grandes en cuñas de 250 g al vacío que aumentan la rotación en tiendas",
+      "priceRange": "85 € - 115 €",
+      "keySpecs": [
+        "Envasado al vacío limpio para cuñas de 200 g a 400 g",
+        "Sellado ancho compatible con bolsas gofradas de 95 micras",
+        "Modo pulso para respetar pastas semiblandas"
+      ],
+      "pros": [
+        "Multiplica la vida útil en vitrina refrigerada",
+        "Baja la barrera de compra frente a una pieza entera de 2 kg",
+        "Permite vender formatos de mayor margen por kilo"
+      ],
+      "cons": [
+        "Aumenta el tiempo de manipulado y coste de bolsa por unidad",
+        "No apta para quesos de corteza florida viva"
+      ],
+      "analysis": "Vender una rueda entera de 2 kg a 55 € cuesta mucho más que vender ocho cuñas de 250 g a 7,90 € cada una. La FoodSaver FFS017X permite preparar lotes de cuñas envasadas al vacío con una presentación higiénica que las tiendas especializadas colocan directamente en su mural de libre servicio.",
+      "queryES": "FoodSaver FFS017X envasadora vacio",
+      "queryUS": "FoodSaver Vacuum Sealer Machine"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-no-empezar-por-venta-directa",
+      "heading": "El error clásico: fijar primero el precio de venta directa y luego descontar",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los tropiezos financieros más frecuentes al emprender una quesería es fijar un precio barato en mercados locales —por ejemplo, 18 €/kg sobre un coste de 11,50 €/kg— pensando que deja 6,50 € de ganancia. El problema aparece cuando una tienda gourmet o un distribuidor te pide un 35 % de descuento sobre ese PVP.",
+        "Si vendes a la tienda a 11,70 €/kg, apenas cubres costes y trabajas gratis, pero tampoco puedes subir el PVP en la tienda a 25 €/kg mientras tú vendes el mismo queso a 18 € en la feria del pueblo porque destruirías la confianza de tus puntos de venta. La solución es diseñar la escala de precios de arriba abajo."
+      ]
+    },
+    {
+      "id": "estructura-tres-canales-precios",
+      "heading": "Estructura de precios para venta directa, tiendas y hostelería",
+      "level": 2,
+      "paragraphs": [
+        "Partiendo de un coste real de producción de 11,50 €/kg (ya con merma y mano de obra incluidas), así se construye una tarifa coherente donde todos los canales resultan rentables (precios base sin IVA para cálculo comercial):"
+      ],
+      "table": {
+        "caption": "Ejemplo de arquitectura de precios por canal (coste base 11,50 €/kg)",
+        "headers": [
+          "Canal de venta",
+          "Precio tarifa",
+          "Descuento s/PVP",
+          "Margen neto quesería"
+        ],
+        "rows": [
+          [
+            "Venta directa / Web / Feria (PVP)",
+            "26,00 €/kg",
+            "0 %",
+            "14,50 €/kg (55,7 %)"
+          ],
+          [
+            "Hostelería / Restauración (Horeca)",
+            "19,50 €/kg",
+            "-25 %",
+            "8,00 €/kg (41,0 %)"
+          ],
+          [
+            "Tienda gourmet / Quesería minorista",
+            "16,90 €/kg",
+            "-35 %",
+            "5,40 €/kg (32,0 %)"
+          ],
+          [
+            "Distribuidor regional (volumen)",
+            "14,30 €/kg",
+            "-45 %",
+            "2,80 €/kg (19,5 %)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-calcular-margen-y-multiplicador",
+      "heading": "Fórmula rápida de margen vs. multiplicador (markup)",
+      "level": 2,
+      "paragraphs": [
+        "No confundas margen sobre ventas con recargo sobre coste. Si un producto cuesta 10 € y lo vendes a 15 €, has aplicado un recargo del 50 %, pero tu margen real sobre la venta es solo del 33,3 % (5 € / 15 €).",
+        "Para calcular el precio de venta necesario a partir de un margen objetivo, utiliza siempre esta fórmula:"
+      ],
+      "bullets": [
+        "Precio de venta = Coste real por kg / (1 - Margen objetivo en decimal).",
+        "Ejemplo: si tu coste es 11,50 €/kg y quieres un margen del 32 % al vender a tiendas, divide 11,50 / (1 - 0,32) = 16,91 €/kg.",
+        "Después calcula el PVP recomendado dividiendo el precio a tienda entre 0,65 (asumiendo margen minorista del 35 %): 16,91 / 0,65 = 26,01 €/kg."
+      ],
+      "callout": {
+        "label": "Regla del IVA en España",
+        "text": "En España la mayoría de quesos tributan al tipo superreducido del 4 % de IVA (sujeto a normativa vigente). Trabaja siempre tus márgenes en base imponible sin IVA y suma el impuesto al final del ticket."
+      }
+    },
+    {
+      "id": "estrategias-subir-ticket-medio",
+      "heading": "Cómo defender un precio artesanal frente al supermercado",
+      "level": 2,
+      "paragraphs": [
+        "Competir por precio contra quesos industriales de gran volumen es imposible. Tu precio se defiende con formatos inteligentes: cuñas de 200-250 g al vacío con ticket inferior a 7 €, packs de degustación con 3 curaciones distintas, venta directa en obrador con cata guiada y comunicación transparente de la ganadería de origen."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué margen pide normalmente una tienda gourmet o quesería?",
+      "answer": "En España y Europa, las tiendas especializadas trabajan habitualmente con un margen comercial del 30 % al 40 % sobre el PVP (sin impuestos), mientras que los distribuidores que asumen logística y cobro añaden otro 15 % - 20 %."
+    },
+    {
+      "question": "¿Debo cobrar lo mismo por el queso en formato cuña que por la rueda entera?",
+      "answer": "No. Porcionar, pesar, envasar al vacío y etiquetar ocho cuñas de 250 g añade mano de obra, bolsa y mermas de corte, por lo que el precio por kilo de la cuña debe ser entre un 10 % y un 18 % superior al de la pieza entera."
+    },
+    {
+      "question": "¿Cómo fijo el precio si vendo en ferias con gastos de desplazamiento?",
+      "answer": "Mantén el PVP oficial de venta directa para no devaluar tu marca y asegúrate de que el volumen esperado en la feria cubra al menos el coste de stand, desplazamiento, frío y jornada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria",
+    "desinfectante-star-san-five-star-queseria",
+    "limpiador-alcalino-pbw-five-star-piedra-leche",
+    "cuantos-litros-leche-para-hacer-un-kilo-de-queso",
+    "lekue-cheese-maker-opiniones-analisis"
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": 210,
+  "slug": "como-hacer-queso-turrialba-costarricense",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "prensas-moldes-queso",
+  "title": "Cómo Hacer Queso Turrialba Fresco Semiprensado",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso turrialba: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado en Ama",
+  "primaryKeyword": "como hacer queso turrialba",
+  "secondaryKeywords": [
+    "como hacer queso turrialba",
+    "molde polipropileno con tapa",
+    "cloruro de calcio 33%",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso turrialba\"",
+  "amazonBrandsModels": [
+    "Molde Polipropileno con Tapa",
+    "Cloruro de Calcio 33%"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "13 % - 15 % (130-150 g/L)",
+    "phTarget": "6.1 - 6.4 (fresco dulce)",
+    "agingTemp": "Consumo fresco (2 °C - 4 °C)",
+    "milkType": "Vaca entera fresca pasteurizada",
+    "pressForce": "Ligera-media (4 - 8 kg)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-13",
+  "publishedAt": "2027-03-13",
+  "updatedAt": "2027-03-13",
+  "readTime": "6 min de lectura",
+  "wordCount": 995,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso Turrialba costarricense fresco y semiprensado, coagula leche entera de vaca a 34 °C - 35 °C con cloruro cálcico y cuajo durante 35-40 minutos, corta en cubos de 1 cm, agita suavemente sin subir de 36 °C para mantener humedad, sala la cuajada al 1,5 % - 1,8 % tras desuerar y prénsala ligeramente entre 4 y 8 kg durante 4 a 6 horas en un molde con tapa hasta lograr una pasta blanca, tierna y de corte limpio.",
+  "products": [
+    {
+      "name": "Molde Polipropileno con Tapa",
+      "badge": "Acabado uniforme",
+      "bestFor": "Dar forma cilíndrica o rectangular limpia al queso Turrialba semiprensado",
+      "priceRange": "14 € - 24 €",
+      "keySpecs": [
+        "Polipropileno alimentario perforado con disco seguidor incluido",
+        "Capacidad para piezas de 1 kg a 1,5 kg (8-10 litros de leche)",
+        "Bordes lisos que facilitan el desmoldeo sin romper la pasta tierna"
+      ],
+      "pros": [
+        "La tapa seguidora reparte un peso ligero de 4-8 kg de forma pareja",
+        "Drenaje controlado que conserva la humedad justa del Turrialba",
+        "Apto para higienización con agua caliente y uso frecuente"
+      ],
+      "cons": [
+        "Necesita gasa fina si se busca una piel completamente lisa sin marcas",
+        "No apto para prensados industriales muy pesados sin soporte lateral"
+      ],
+      "analysis": "El queso Turrialba auténtico requiere un equilibrio delicado: debe tener suficiente cohesión para rebanarse en lonchas limpias o dorarse ligeramente sin deshacerse, pero conservando la suavidad húmeda de un queso blanco fresco de montaña. Un Molde Polipropileno con Tapa resulta ideal porque permite aplicar un prensado moderado de 4 a 8 kg sobre el disco seguidor sin expulsar toda el agua ligada. Al mantener la cuajada protegida dentro del polímero alimentario durante las 4 a 6 horas de prensado, los granos se sueldan homogéneamente y el desmoldeo sale entero y simétrico.",
+      "queryES": "Molde Queso Polipropileno con Tapa Seguidora",
+      "queryUS": "Polypropylene Cheese Mold with Follower"
+    },
+    {
+      "name": "Cloruro de Calcio 33%",
+      "badge": "Clave en pasteurizada",
+      "bestFor": "Lograr corte limpio y buen rendimiento quesero con leche fresca comercial",
+      "priceRange": "9 € - 15 €",
+      "keySpecs": [
+        "Solución alimentaria estandarizada al 33 % de pureza",
+        "Dosis habitual de 0,2 ml (4-5 gotas) por litro de leche",
+        "Frasco con gotero de larga conservación en despensa fresca"
+      ],
+      "pros": [
+        "Restituye el calcio soluble perdido en la pasteurización",
+        "Reduce la pérdida de finos blancos en el lactosuero",
+        "Mejora la elasticidad del grano al agitar y prensar"
+      ],
+      "cons": [
+        "Un exceso amarga ligeramente el sabor final del queso",
+        "Debe diluirse en agua sin cloro antes de añadirse a la leche"
+      ],
+      "analysis": "Como el queso Turrialba se elabora sin fermentación láctica previa (coagulación puramente enzimática a pH cercano a 6,5), la fuerza del coágulo depende al 100 % del calcio disponible en la leche. Si trabajas fuera de Costa Rica con leche fresca pasteurizada de vaca, añadir Cloruro de Calcio 33 % unos minutos antes del cuajo marca la diferencia entre una cuajada firme que rinde 140 g/L y una masa frágil que se deshace en el suero. Basta diluir 2 ml en un poco de agua mineral para un lote de 10 litros.",
+      "queryES": "Cloruro de Calcio Alimentario 33% Queso",
+      "queryUS": "Calcium Chloride 33% Cheesemaking"
+    }
+  ],
+  "sections": [
+    {
+      "id": "caracteristicas-del-queso-turrialba",
+      "heading": "Qué diferencia al queso Turrialba de otros quesos frescos",
+      "level": 2,
+      "paragraphs": [
+        "Originario de las faldas del volcán Turrialba en Cartago, Costa Rica (con Denominación de Origen protegida), es un queso blanco fresco, semiduro-semiprensado, de sabor lácteo limpio, ligeramente salado y textura suave que no rechina al morder.",
+        "A diferencia del queso llanero duro, el Turrialba no busca un prensado extremo ni granos diminutos secos; retiene mayor humedad interior, lo que le da un corte cremoso y una gran versatilidad tanto en gallo pinto y tortillas como en lonchas frescas."
+      ]
+    },
+    {
+      "id": "ingredientes-lote-10-litros",
+      "heading": "Ingredientes exactos para un lote de 10 litros de leche",
+      "level": 2,
+      "paragraphs": [
+        "Con 10 litros de leche entera fresca pasteurizada obtendrás una pieza de aproximadamente 1,35 a 1,50 kg:"
+      ],
+      "bullets": [
+        "10 litros de leche entera fresca de vaca (nunca UHT).",
+        "2 ml de cloruro de calcio al 33 % diluidos en 30 ml de agua sin cloro.",
+        "Cuajo líquido o en pastilla para coagular en 35-40 minutos a 35 °C.",
+        "22 a 25 gramos de sal marina fina sin yodo (aprox. 1,5 % - 1,8 % sobre el peso de la cuajada desuerada)."
+      ]
+    },
+    {
+      "id": "paso-a-paso-queso-turrialba",
+      "heading": "Elaboración paso a paso: del cuajado al semiprensado",
+      "level": 2,
+      "paragraphs": [
+        "Calienta la leche suavemente a 34 °C - 35 °C. Añade el cloruro cálcico diluido, mezcla 30 segundos y deja reposar 5 minutos. Incorpora el cuajo diluido en agua mineral, remueve 20 segundos y deja reposar tapado 35-40 minutos hasta obtener fractura limpia.",
+        "Corta la cuajada en cubos de 1 a 1,2 cm, deja reposar 5 minutos y agita con suavidad durante 12 a 15 minutos manteniendo la temperatura en 35 °C - 36 °C (sin cocer fuerte para no resecar el grano). Deja decantar la cuajada 5 minutos y retira el suero sobrante.",
+        "Pasa los granos tibios a un colador con gasa para escurrir 10 minutos, desmenuza con suavidad, mezcla la sal fina sin yodo de manera uniforme y llena el molde de polipropileno forrado con tela húmeda. Coloca la tapa seguidora y prensa con 4 kg durante 1 hora; voltea la pieza y aumenta a 6 - 8 kg durante 4 a 5 horas."
+      ]
+    },
+    {
+      "id": "tabla-tecnica-turrialba",
+      "heading": "Tabla técnica de parámetros del queso Turrialba casero",
+      "level": 2,
+      "paragraphs": [
+        "Usa esta tabla como referencia rápida durante toda la elaboración en cocina."
+      ],
+      "table": {
+        "caption": "Parámetros técnicos recomendados para queso Turrialba semiprensado",
+        "headers": [
+          "Fase",
+          "Temperatura",
+          "Tiempo",
+          "Punto clave"
+        ],
+        "rows": [
+          [
+            "Coagulación",
+            "34 °C - 35 °C",
+            "35 - 40 min",
+            "Corte limpio sin acidificación previa"
+          ],
+          [
+            "Corte y agitado",
+            "35 °C - 36 °C",
+            "12 - 15 min",
+            "Cubos de 1 cm para retener humedad"
+          ],
+          [
+            "Salado en masa",
+            "30 °C - 33 °C",
+            "3 min",
+            "1,5 % - 1,8 % sal sin yodo"
+          ],
+          [
+            "Semiprensado",
+            "18 °C - 22 °C",
+            "4 - 6 h",
+            "4 a 8 kg con 1 o 2 volteos"
+          ],
+          [
+            "Conservación",
+            "2 °C - 4 °C",
+            "7 - 10 días",
+            "Envase hermético tras oreo de 2 h"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "conservacion-y-errores-comunes",
+      "heading": "Conservación y errores que estropean el Turrialba",
+      "level": 2,
+      "paragraphs": [
+        "Al desmoldar, deja reposar el queso en nevera sobre una rejilla unas horas para que cierre la piel antes de guardarlo en envase hermético o papel quesero. Se mantiene delicioso entre 7 y 10 días.",
+        "Evita prensarlo con más de 15 kg o durante toda la noche si buscas textura Turrialba: un exceso de peso lo convertirá en un queso seco tipo llanero y perderá su característica suavidad jugosa."
+      ],
+      "callout": {
+        "label": "Suero dulce de regalo",
+        "text": "El lactosuero sobrante del Turrialba tiene pH alto (~6,4) y es perfecto para preparar requesón o ricota casera calentándolo a 90 °C con un chorrito de limón."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El queso Turrialba se derrite al cocinarlo?",
+      "answer": "Al ser un queso fresco enzimático de pH alto (por encima de 6,0), se ablanda al calentarlo pero mantiene su forma en sartén o comal sin fundirse en hilos como una mozzarella."
+    },
+    {
+      "question": "¿Puedo usar sal común yodada para salar la cuajada?",
+      "answer": "Conviene evitar la sal yodada y con antiaglomerantes, ya que pueden dejar un ligero regusto metálico y afectar la flora natural. Usa siempre sal marina fina sin yodo."
+    },
+    {
+      "question": "¿Qué hago si no tengo prensa para aplicar 6 kg?",
+      "answer": "Para un queso semiprensado como el Turrialba basta colocar una olla llena con 5 o 6 litros de agua sobre la tapa seguidora del molde dentro de una bandeja de horno."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-prensas-para-queso-artesanal",
+    "mejores-moldes-para-hacer-queso",
+    "molde-queso-manchego-pleita-con-tapa",
+    "prensa-queso-acero-inoxidable-vevor-analisis",
+    "mejores-termometros-para-leche-y-queseria"
+  ]
+}

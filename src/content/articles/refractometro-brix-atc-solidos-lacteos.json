@@ -1,0 +1,216 @@
+{
+  "id": 155,
+  "slug": "refractometro-brix-atc-solidos-lacteos",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "higiene-limpieza-emprendimiento-quesero",
+  "title": "Refractómetro Brix y Salinidad ATC para Leche y Salmuera",
+  "metaDescription": "Análisis real de Refractómetro Óptico Brix 0-32% ATC para quesería artesanal: especificaciones técnicas, pros y contras y comparativa frente a Refractómetr",
+  "primaryKeyword": "refractometro brix leche salmuera queso",
+  "secondaryKeywords": [
+    "refractómetro óptico brix 0-32% atc",
+    "refractómetro salinidad 0-28%",
+    "pesasales baumé",
+    "amazon espana",
+    "queseria artesanal"
+  ],
+  "searchIntentSummary": "Página transaccional (single-product) optimizada para \"refractometro brix leche salmuera queso\" con modelos reales de Amazon",
+  "amazonBrandsModels": [
+    "Refractómetro Óptico Brix 0-32% ATC",
+    "Refractómetro Salinidad 0-28%",
+    "Pesasales Baumé"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "7 min de lectura",
+  "wordCount": 1380,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Refractómetro Óptico Brix 0-32% ATC permite estimar rápidamente los sólidos totales disueltos en leche y lactosuero con apenas dos gotas de muestra, ayudando a detectar aguado o variaciones estacionales de rendimiento quesero. Sin embargo, para medir con exactitud la concentración de sal en salmueras de maduración (18 % - 24 %), conviene elegir un Refractómetro de Salinidad 0-28% o un pesasales Baumé.",
+  "comparisonTable": {
+    "caption": "Comparativa de instrumentos ópticos y densímetros para leche y salmuera",
+    "headers": [
+      "Instrumento",
+      "Escala principal",
+      "Volumen de muestra",
+      "Compensación térmica",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Refractómetro Óptico Brix 0-32% ATC",
+        "0 - 32 % Brix (sólidos)",
+        "2 - 3 gotas",
+        "ATC automática (10-30 °C)",
+        "18 € - 28 €"
+      ],
+      [
+        "Refractómetro Salinidad 0-28%",
+        "0 - 28 % NaCl (sal)",
+        "2 - 3 gotas",
+        "ATC automática (10-30 °C)",
+        "20 € - 30 €"
+      ],
+      [
+        "Pesasales Baumé",
+        "0 - 25 °Bé / densidad",
+        "Probeta 250 ml",
+        "Manual a 15 °C - 20 °C",
+        "10 € - 18 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Refractómetro Óptico Brix 0-32% ATC",
+      "badge": "Control de sólidos",
+      "bestFor": "Evaluar sólidos totales en leche cruda, leche concentrada y pérdidas en suero",
+      "capacitySpec": "Rango 0 - 32 % Brix con resolución de 0,2 %",
+      "materialSpec": "Cuerpo de aluminio con prisma óptico y ocular ajustable",
+      "priceRange": "18 € - 28 €",
+      "keySpecs": [
+        "Compensación Automática de Temperatura (ATC) entre 10 °C y 30 °C",
+        "Calibración rápida a 0 % con agua destilada",
+        "Incluye pipeta, destornillador de ajuste y estuche rígido"
+      ],
+      "pros": [
+        "Requiere solo dos gotas de leche o lactosuero",
+        "Lectura instantánea sin pilas ni consumibles",
+        "Detecta lotes de leche con baja concentración de sólidos"
+      ],
+      "cons": [
+        "No lee directamente % de sal NaCl (hay que convertir escala)",
+        "La grasa de la leche entera difumina ligeramente la línea azul"
+      ],
+      "analysis": "En quesería artesanal, el rendimiento por litro depende directamente de los sólidos totales de la leche (caseína, lactosa, minerales y grasa). Aunque un Refractómetro Óptico Brix 0-32% ATC no sustituye un analizador lactoscópico de laboratorio, sí ofrece una lectura comparativa muy útil en segundos: la leche de vaca estándar suele situarse entre 10,5 % y 12,5 % Brix, mientras que la leche de oveja rica en sólidos supera a menudo el 14 % - 16 % Brix. Si recibes un lote que cae por debajo de 9,5 % Brix, sabrás al instante que tiene exceso de agua o baja riqueza proteica antes de gastar cuajo y fermentos. También resulta muy práctico para vigilar el suero dulce y verificar que no estás arrastrando finos ni sólidos en exceso tras el corte.",
+      "queryES": "Refractómetro Óptico Brix 0-32 ATC",
+      "queryUS": "Brix Refractometer 0-32% ATC"
+    },
+    {
+      "name": "Refractómetro Salinidad 0-28%",
+      "badge": "Ideal para salmuera",
+      "bestFor": "Medir con exactitud baños de salmuera saturada (18 % - 24 % NaCl) y salmuera de feta",
+      "capacitySpec": "Rango 0 - 28 % de salinidad (NaCl)",
+      "materialSpec": "Cuerpo metálico con prisma de vidrio óptico y cubierta de goma",
+      "priceRange": "20 € - 30 €",
+      "keySpecs": [
+        "Escala directa en porcentaje de cloruro sódico (0 - 28 %)",
+        "Sistema ATC para salmueras refrigeradas entre 10 °C y 30 °C",
+        "Cero riesgo de rotura de vidrio sumergido en el tanque"
+      ],
+      "pros": [
+        "Lectura directa de salmuera sin tablas de conversión",
+        "Mucho más robusto que un pesasales de vidrio flotante",
+        "Permite ajustar baños de feta (8-12 %) y prensa (18-22 %)"
+      ],
+      "cons": [
+        "No sirve para medir sólidos lácteos ni Brix",
+        "Requiere limpiar y secar el prisma tras cada uso para evitar corrosión"
+      ],
+      "analysis": "Cuando reutilizas una salmuera durante semanas, los quesos liberan agua y absorben sal, diluyendo progresivamente la concentración inicial. El Refractómetro Salinidad 0-28% resuelve ese control en cinco segundos: basta depositar dos gotas de la salmuera con una pipeta sobre el prisma para saber si tu baño de queso tipo Manchego ha bajado del 20 % al 16 % y necesita reposición de sal marina. Frente a los densímetros de cristal sumergibles, elimina el riesgo de que una rotura accidental contamine con esquirlas de vidrio o bolitas metálicas un tanque entero de salmuera en la quesería.",
+      "queryES": "Refractómetro Salinidad 0-28 ATC NaCl",
+      "queryUS": "Salinity Refractometer 0-28% ATC"
+    },
+    {
+      "name": "Pesasales Baumé",
+      "badge": "Económico clásico",
+      "bestFor": "Comprobación tradicional por flotación en probetas de quesería",
+      "capacitySpec": "Escala 0 - 25 °Bé o 0 - 100 % saturación",
+      "materialSpec": "Vidrio soplado calibrado con lastre interno",
+      "priceRange": "10 € - 18 €",
+      "keySpecs": [
+        "Lectura directa por flotación en grados Baumé",
+        "No necesita calibración con destornillador ni luz directa",
+        "Compatible con salmueras muy frías si se aplica corrección"
+      ],
+      "pros": [
+        "Precio muy bajo y cero piezas mecánicas",
+        "Estándar clásico en recetas tradicionales de quesería",
+        "Lectura nítida en líquidos transparentes"
+      ],
+      "cons": [
+        "Frágil ante golpes contra el borde de la cuba",
+        "Requiere extraer 250 ml en probeta para leer cómodo"
+      ],
+      "analysis": "El Pesasales Baumé sigue presente en muchas queserías rurales por su sencillez absoluta: flota más arriba cuanto mayor es la densidad de la salmuera, marcando entre 18 °Bé y 22 °Bé en baños estándar de quesos prensados. Su mayor inconveniente frente al refractómetro óptico es la fragilidad del vidrio y la necesidad de usar una probeta alta aparte para no introducirlo directamente en el baño de trabajo. Además, como la densidad varía con la temperatura de la cava (10 °C frente a 20 °C), exige atemperar la muestra o aplicar una pequeña tabla de corrección.",
+      "queryES": "Pesasales Baumé Salmuera Queso",
+      "queryUS": "Baume Hydrometer Brine Cheese"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-interpretar-grados-brix-en-leche",
+      "heading": "Qué miden realmente los grados Brix en leche y lactosuero",
+      "level": 2,
+      "paragraphs": [
+        "La escala Brix se diseñó originalmente para medir sacarosa en agua, pero en industria láctea ofrece una correlación práctica excelente con los sólidos totales no grasos (lactosa, proteínas solubles y minerales) y la materia seca aproximada.",
+        "En leche cruda de vaca sana, una lectura habitual oscila entre 10,5 % y 12,5 % Brix; en cabra entre 11 % y 13,5 %; y en oveja entre 14 % y 17 %. Una caída brusca respecto a tu histórico de granja alerta de leche aguada o cambios en la alimentación del ganado."
+      ],
+      "callout": {
+        "label": "Truco de lectura en leche entera",
+        "text": "Los glóbulos de grasa dispersan la luz y hacen algo difusa la línea de corte azul-blanco. Mira hacia una luz blanca uniforme y toma la lectura justo en el punto medio de la transición."
+      }
+    },
+    {
+      "id": "calibracion-y-uso-correcto-atc",
+      "heading": "Calibración con agua destilada y errores que falsean la lectura",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el sistema ATC compensa variaciones entre 10 °C y 30 °C, el instrumento debe estar estabilizado a la misma temperatura que la sala:",
+        "Coloca 2 gotas de agua destilada a 20 °C sobre el prisma, cierra la tapa sin burbujas y ajusta el tornillo superior hasta que la línea azul coincida exactamente con 0,0 %.",
+        "Evita medir leche recién salida de la pasteurizadora a 65 °C directamente sobre el prisma frío: el choque térmico daña el pegamento óptico y falsea la compensación ATC."
+      ]
+    },
+    {
+      "id": "control-de-salmueras-por-refractometria",
+      "heading": "Equivalencias clave para gestionar salmueras en quesería",
+      "level": 2,
+      "paragraphs": [
+        "Si vas a trabajar con salmueras de inmersión para queso feta (8 % - 10 % NaCl), mozzarella (15 % - 18 % NaCl) o pastas prensadas tipo Manchego (20 % - 22 % NaCl), un refractómetro de salinidad 0-28% te evita errores de dosificación.",
+        "Recuerda que 1 °Bé equivale aproximadamente a un 1,0 % - 1,05 % de sal en peso en el rango medio, aunque por encima del 22 % la relación deja de ser lineal y conviene usar la escala directa en porcentaje de salinidad."
+      ]
+    },
+    {
+      "id": "limpieza-y-cuidado-del-prisma",
+      "heading": "Limpieza obligatoria tras medir leche o salmuera",
+      "level": 2,
+      "paragraphs": [
+        "Nunca sumerjas el cuerpo completo del refractómetro bajo el grifo, ya que puede entrar agua en la óptica interna y empañar la escala.",
+        "Limpia únicamente el prisma y la tapa abatible con un paño húmedo suave y agua tibia nada más terminar la medición, seca con papel sin pelusa y guárdalo en su estuche rígido."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: Brix 0-32% o Salinidad 0-28%, ¿cuál necesitas?",
+    "paragraphs": [
+      "Compra el Refractómetro Óptico Brix 0-32% ATC si tu prioridad es controlar la calidad y riqueza de la leche que compras a un ganadero local, evaluar la concentración del lactosuero o comprobar leche condensada para recetas de dulce de leche y quesería láctea. Es el modelo más versátil para analizar fluidos antes del cuajado.",
+      "Por el contrario, si ya trabajas con cubas de salmuera reutilizables para quesos curados, feta o pasta hilada, invierte directamente en el Refractómetro Salinidad 0-28%. Te dará el porcentaje exacto de cloruro sódico sin hacer cálculos mentales y con mucha mayor seguridad e higiene que un pesasales de cristal."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo medir grasa de la leche con un refractómetro Brix?",
+      "answer": "No directamente. El refractómetro mide el índice de refracción de los sólidos disueltos en la fase acuosa; para medir grasa exacta se requiere un butirómetro Gerber o un analizador ultrasónico."
+    },
+    {
+      "question": "¿Sirve el refractómetro Brix 0-32% para medir salmuera?",
+      "answer": "De forma orientativa sí, pero la escala no es 1:1 con el porcentaje de sal (una salmuera al 20 % NaCl marca alrededor de 19-20 °Brix según temperatura). Es más cómodo usar uno específico de salinidad."
+    },
+    {
+      "question": "¿Por qué la línea azul se ve borrosa al medir leche entera?",
+      "answer": "Porque la emulsión de grasa y micelas de caseína dispersa la luz. Presiona suavemente la tapa del prisma para crear una película muy fina y mejora la nitidez."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria",
+    "desinfectante-star-san-five-star-queseria",
+    "limpiador-alcalino-pbw-five-star-piedra-leche",
+    "cuantos-litros-leche-para-hacer-un-kilo-de-queso",
+    "lekue-cheese-maker-opiniones-analisis"
+  ]
+}

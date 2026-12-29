@@ -1,0 +1,201 @@
+{
+  "id": 200,
+  "slug": "como-mantener-y-cambiar-alambre-lira-de-queso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "corte-cuchillos-servicio-queso",
+  "title": "Cómo Tensar y Reemplazar el Alambre de tu Lira Corta-Quesos",
+  "metaDescription": "Guía práctica paso a paso sobre cambiar alambre cortador de queso: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado",
+  "primaryKeyword": "cambiar alambre cortador de queso",
+  "secondaryKeywords": [
+    "cambiar alambre cortador de queso",
+    "prodyne tabla alambre",
+    "wmf profi plus lira",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"cambiar alambre cortador de queso\"",
+  "amazonBrandsModels": [
+    "Prodyne Tabla Alambre",
+    "WMF Profi Plus Lira"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Alambre inox 304 / 316",
+    "phTarget": "Calibre 0,30 - 0,50 mm",
+    "agingTemp": "Corte óptimo pasta 6-18 °C",
+    "milkType": "Para semiduros, blandos y azules",
+    "pressForce": "Tensión firme sin doblar brazo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para cambiar el alambre de un cortador o lira de queso, afloja el tornillo o rueda tensora del mango, retira el hilo roto y engancha el alambre de acero inoxidable de repuesto (0,30-0,50 mm) primero en el extremo fijo de la horquilla y luego en el pasador móvil. Tensa progresivamente hasta que suene firme al pellizcarlo sin llegar a arquear el brazo metálico, evitando cortar quesos demasiado duros o congelados que parten el hilo.",
+  "products": [
+    {
+      "name": "Prodyne Tabla Alambre",
+      "badge": "Repuesto fácil",
+      "bestFor": "Cortar lonchas uniformes de queso semiduro y blando con cambio rápido de hilo",
+      "priceRange": "24 € - 36 €",
+      "keySpecs": [
+        "Base de madera de haya o mármol con brazo abatible de acero",
+        "Mecanismo de sujeción con rueda tensora y alambres de repuesto incluidos",
+        "Corte guiado por ranura en la base para rebanadas rectas"
+      ],
+      "pros": [
+        "Cambio de alambre en menos de 2 minutos sin herramientas especiales",
+        "Permite regular grosores idénticos para sándwiches y tablas",
+        "Repuestos muy económicos y fáciles de encontrar"
+      ],
+      "cons": [
+        "No apta para quesos curados muy duros ni cortezas gruesas",
+        "La madera de haya debe limpiarse en seco o con paño húmedo sin sumergir"
+      ],
+      "analysis": "Las tablas con brazo abatible como la Prodyne Tabla Alambre son la herramienta más rápida para porcionar quesos tiernos, Chanco, Gouda joven o quesos azules cremosos sin aplastarlos. Su punto débil es intentar forzar el alambre contra un Manchego viejo o un queso frío recién salido de la nevera con corteza dura: ahí es donde el hilo parte. Aprender a sustituir y tensar su alambre de acero inoxidable en dos minutos alarga la vida útil de la tabla indefinidamente.",
+      "queryES": "Prodyne tabla cortador queso alambre",
+      "queryUS": "Prodyne cheese slicer with wire"
+    },
+    {
+      "name": "WMF Profi Plus Lira",
+      "badge": "Corte manual preciso",
+      "bestFor": "Porcionar cuñas de Brie, Roquefort y pastas blandas directamente sobre cualquier tabla",
+      "priceRange": "18 € - 26 €",
+      "keySpecs": [
+        "Arco de acero inoxidable Cromargan 18/10 con mango ergonómico",
+        "Rodillo guía paralelo para ajustar grosor de corte",
+        "Hilo fino de acero tensado reemplazable"
+      ],
+      "pros": [
+        "Desliza limpiamente sin pegar quesos azules ni pastas enmohecidas",
+        "Apto para lavavajillas tras el uso",
+        "Estructura rígida que mantiene bien la tensión"
+      ],
+      "cons": [
+        "Exige pulso recto para cuñas gruesas",
+        "Los alambres originales específicos son más finos que los de tabla"
+      ],
+      "analysis": "A diferencia de una tabla fija, la WMF Profi Plus Lira de mano permite cortar cuñas de Roquefort, Cabrales o rulos de cabra directamente sobre la tabla de presentación. Su rodillo guía evita que el hilo se hunda de forma irregular, y su construcción en acero Cromargan resiste perfectamente el contacto con quesos ácidos y salados.",
+      "queryES": "WMF Profi Plus cortador queso alambre",
+      "queryUS": "WMF Profi Plus cheese slicer wire"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-se-rompen-los-alambres-de-queso",
+      "heading": "Por qué se rompen los alambres y qué calibre necesitas",
+      "level": 2,
+      "paragraphs": [
+        "Un alambre cortador trabaja por concentración de presión en un hilo finísimo (habitualmente entre 0,30 mm y 0,50 mm de diámetro). Su enemigo principal no es el desgaste por uso, sino la fatiga por doblado en los puntos de anclaje y el impacto contra cortezas duras o cristales de tirosina en quesos curados.",
+        "Para reponerlo, utiliza siempre alambre de acero inoxidable grado alimentario (AISI 304 o 316) específico para cortadores de queso. Nunca improvises con alambre galvanizado de ferretería ni cuerdas de guitarra de acero al carbono recubiertas de níquel o latón, ya que se oxidan con el ácido láctico y pueden liberar metales en el queso."
+      ]
+    },
+    {
+      "id": "paso-a-paso-como-cambiar-el-alambre",
+      "heading": "Paso a paso: cómo instalar y tensar el alambre nuevo sin romperlo",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en tablas de brazo (estilo Prodyne) como en liras manuales de mano (estilo WMF o Boska), el montaje sigue la misma lógica:"
+      ],
+      "bullets": [
+        "Afloja por completo el tornillo de tensión o la rueda moleteada del mango hasta que el pasador móvil baje al mínimo.",
+        "Retira el alambre viejo y limpia los orificios de anclaje con un cepillo fino para eliminar restos de queso reseco.",
+        "Engancha primero el lazo superior del alambre nuevo en el extremo fijo de la horquilla (si tu hilo no trae lazo, consulta la longitud exacta del modelo antes de comprar).",
+        "Pasa el otro extremo por el gancho del tornillo tensor en el mango y comienza a girar la rueda poco a poco comprobando que el hilo asiente recto en la ranura guía.",
+        "Detente en cuanto el alambre quede tenso y firme al tacto; si sigues apretando de más, partirás el hilo en el primer corte o doblarás la horquilla."
+      ],
+      "callout": {
+        "label": "Prueba acústica de tensión",
+        "text": "Pellizca suavemente el alambre instalado como si fuera una cuerda: debe emitir un sonido claro y tenso, sin ceder más de 1-2 mm al presionarlo con el dedo."
+      }
+    },
+    {
+      "id": "tabla-compatibilidad-alambre-y-queso",
+      "heading": "Tabla guía: qué quesos cortar con alambre y cuáles prohibirle",
+      "level": 2,
+      "paragraphs": [
+        "Conocer el límite mecánico del alambre evita el 90 % de las roturas:"
+      ],
+      "table": {
+        "caption": "Idoneidad del cortador de alambre según la dureza del queso",
+        "headers": [
+          "Familia de queso",
+          "¿Apto para alambre?",
+          "Temperatura de corte",
+          "Herramienta alternativa si no aplica"
+        ],
+        "rows": [
+          [
+            "Cabra láctico / Queso fresco firme",
+            "Sí (óptimo)",
+            "6 °C - 10 °C",
+            "—"
+          ],
+          [
+            "Azules (Roquefort, Cabrales, Stilton)",
+            "Sí (óptimo)",
+            "6 °C - 12 °C",
+            "—"
+          ],
+          [
+            "Brie y Camembert",
+            "Sí (muy limpio)",
+            "8 °C - 12 °C",
+            "Cuchillo hoja perforada"
+          ],
+          [
+            "Semiduros sin corteza dura (Gouda joven)",
+            "Sí (retirar corteza)",
+            "10 °C - 15 °C",
+            "Cuchillo semiduro"
+          ],
+          [
+            "Curados duros (Manchego viejo, Parmigiano)",
+            "No (rompe el hilo)",
+            "—",
+            "Cuchillo doble mango o punzón"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mantenimiento-y-almacenamiento",
+      "heading": "Cómo limpiar y guardar la lira para duplicar la vida del hilo",
+      "level": 2,
+      "paragraphs": [
+        "Después de cortar quesos salados o azules, enjuaga el alambre inmediatamente con agua tibia y jabón neutro, y sécalo con papel de cocina. Dejar sal pegada al hilo durante días favorece la corrosión en las zonas de mayor tensión.",
+        "Guarda la lira colgada o en un cajón separado donde otros cuchillos o cazos no golpeen ni doblen el alambre tensado; una simple muesca o doblez en el acero provoca su rotura limpia en el siguiente uso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar hilo de pescar (nylon) de emergencia si se rompe el alambre?",
+      "answer": "El nylon se estira al tirar y corta de forma irregular, aunque puede sacarte de un apuro puntual con un rulo de cabra muy blando. Para uso habitual necesitas acero inoxidable rígido."
+    },
+    {
+      "question": "¿Por qué se afloja el alambre después de cortar varios quesos?",
+      "answer": "Es normal que un alambre nuevo ceda ligeramente en los primeros cortes al asentarse los lazos de los extremos. Basta darle media vuelta extra al tornillo tensor."
+    },
+    {
+      "question": "¿Sirve el mismo procedimiento para las liras grandes de cortar cuajada en olla?",
+      "answer": "El principio de tensión es similar, pero las liras de cuajada usan alambre inoxidable algo más grueso (0,5-0,8 mm) fijado con prisioneros o tornillos pasantes en un bastidor rectangular."
+    },
+    {
+      "question": "¿Qué hago si el alambre se queda clavado a mitad de un queso semiduro?",
+      "answer": "No tires hacia arriba con brusquedad; desliza el alambre ligeramente hacia atrás con un movimiento suave de vaivén y deja atemperar el queso 15 minutos antes de reintentarlo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuchillos-para-queso-profesionales",
+    "mejores-cortadores-de-alambre-y-liras-para-queso",
+    "set-cuchillos-queso-boska-monaco-plus",
+    "como-cortar-cada-tipo-de-queso-sin-desmoronar",
+    "mejores-kits-queso-fresco-mozzarella"
+  ]
+}

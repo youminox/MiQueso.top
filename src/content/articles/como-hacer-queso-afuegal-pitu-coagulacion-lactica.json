@@ -1,0 +1,189 @@
+{
+  "id": 150,
+  "slug": "como-hacer-queso-afuegal-pitu-coagulacion-lactica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuajos-fermentos-cultivos",
+  "title": "Cómo Hacer Queso Estilo Afuega'l Pitu de Coagulación Láctica",
+  "metaDescription": "Guía práctica paso a paso sobre como hacer queso afuegal pitu: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado en ",
+  "primaryKeyword": "como hacer queso afuegal pitu",
+  "secondaryKeywords": [
+    "como hacer queso afuegal pitu",
+    "regency wraps grade 90",
+    "cultivo mesófilo ma 4001",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como hacer queso afuegal pitu\"",
+  "amazonBrandsModels": [
+    "Regency Wraps Grade 90",
+    "Cultivo Mesófilo MA 4001"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "15 % - 18 % (150-180 g/L)",
+    "phTarget": "4.35 - 4.50 al desuerado",
+    "agingTemp": "10 °C - 13 °C / 85 % HR",
+    "milkType": "Vaca entera fresca pasteurizada o cruda",
+    "pressForce": "Gravedad (sin prensa mecánica)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-11",
+  "publishedAt": "2027-02-11",
+  "updatedAt": "2027-02-11",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para hacer queso estilo Afuega'l Pitu de coagulación láctica se inocula leche entera de vaca a 22 °C - 24 °C con Cultivo Mesófilo MA 4001 (u homofermentativo mesófilo) y apenas una dosis mínima de cuajo (1-2 gotas por 5 L), dejando fermentar 18-24 horas hasta pH 4,4; después se desuera la cuajada en gasa tupida (Regency Wraps Grade 90) si buscas el formato «trapu» o se llena directamente en molde troncocónico «atroncau» sin prensar.",
+  "products": [
+    {
+      "name": "Regency Wraps Grade 90",
+      "badge": "Formato Trapu",
+      "bestFor": "Escurrir la cuajada láctica ácida colgada en paño y moldear la clásica forma de calabaza",
+      "priceRange": "12 € - 18 €",
+      "keySpecs": [
+        "Algodón natural sin blanquear de trama cerrada Grade 90 (44×36 hilos/pulgada)",
+        "Retiene partículas lácticas finas sin dejar pasar la pasta ácida",
+        "Reutilizable tras hervido y secado al aire"
+      ],
+      "pros": [
+        "Imprescindible para la versión tradicional «de trapu» (amasado y atado en tela)",
+        "Evita pérdidas de cuajada láctica blanda en el suero ácido",
+        "No suelta pelusas ni sabores químicos"
+      ],
+      "cons": [
+        "Requiere lavado inmediato y ebullición sin detergentes perfumados",
+        "Un solo uso descuidado con lejía debilita las fibras"
+      ],
+      "analysis": "El Afuega'l Pitu en su variante «de trapu» (tanto blanco como roxu con pimentón) debe su textura untuosa, densa y ligeramente arenosa en el paladar a que el desuerado no se hace en molde rígido, sino colgando y amasando la cuajada dentro de un paño de algodón cerrado. La tela Regency Wraps Grade 90 tiene la densidad exacta para dejar escapar el lactosuero ácido transparente sin que la delicada pasta láctica se cuele por la trama, permitiendo además escurrir el exceso de humedad apretando suavemente el nudo antes de pasar a oreo.",
+      "queryES": "Regency Wraps tela queseria grado 90",
+      "queryUS": "Regency Wraps Grade 90 Cheesecloth"
+    },
+    {
+      "name": "Cultivo Mesófilo MA 4001",
+      "badge": "Fermento clave",
+      "bestFor": "Acidificación lenta de 20 horas a temperatura ambiente con notas lácticas y mantecosas",
+      "priceRange": "14 € - 22 €",
+      "keySpecs": [
+        "Mezcla mesófila con Lactococcus lactis, cremoris, diacetylactis y S. thermophilus",
+        "Sobre liofilizado de conservación en congelador (-18 °C)",
+        "Dosis baja de 0,15 - 0,20 g por 10 litros para coagulación láctica"
+      ],
+      "pros": [
+        "Bajada progresiva y limpia hasta pH 4,4 sin notas amargas",
+        "Aporta aroma láctico fresco y ligero toque a nata mantecosa",
+        "Gran regularidad frente a fermentos salvajes o suero viejo"
+      ],
+      "cons": [
+        "Exige báscula de 0,01 g para dosificar en lotes pequeños",
+        "Temperatura ambiente por debajo de 19 °C alarga el cuajado más de 26 horas"
+      ],
+      "analysis": "A diferencia de los quesos prensados rápidos, en el estilo Afuega'l Pitu quien coagula de verdad la leche es la acidez generada por las bacterias durante casi un día completo. El Cultivo Mesófilo MA 4001 trabaja de maravilla entre 21 °C y 24 °C: convierte la lactosa en ácido láctico de manera constante hasta alcanzar el punto isoeléctrico de la caseína (pH 4,6 - 4,4) y aporta diacetilo suave, responsable de ese fondo láctico tan agradable que equilibra la acidez cítrica y el pimentón en las versiones roxas.",
+      "queryES": "cultivo mesofilo MA 4001 Danisco queso",
+      "queryUS": "Danisco Choozit MA 4001 Cheese Culture"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-es-coagulacion-lactica-afuegal-pitu",
+      "heading": "La magia de la coagulación láctica (y el microtoque de cuajo)",
+      "level": 2,
+      "paragraphs": [
+        "El Afuega'l Pitu asturiano es uno de los grandes quesos españoles de coagulación predominantemente láctica. A diferencia de un queso fresco rápido con limón o un Manchego puramente enzimático, aquí la leche se acidifica lentamente durante 18 a 24 horas a temperatura ambiente (22 °C) gracias al fermento mesófilo.",
+        "Se añade apenas una gota simbólica de cuajo por cada 2-3 litros (alrededor del 10 % de la dosis habitual) únicamente para dar un mínimo de cohesión al gel y evitar que la cuajada se deshaga por completo al trasvasarla, manteniendo esa textura característica que «pega al paladar»."
+      ],
+      "callout": {
+        "label": "No te pases de cuajo",
+        "text": "Si echas la dosis normal de cuajo (6-8 gotas/L) junto con 20 horas de fermentación, obtendrás una pasta seca, gomosa y excesivamente ácida, muy lejos de la cremosidad friable del Afuega'l Pitu."
+      }
+    },
+    {
+      "id": "elaboracion-paso-a-paso-blanco-y-roxu",
+      "heading": "Elaboración paso a paso: versión Atroncau y versión Trapu (Blanco o Roxu)",
+      "level": 2,
+      "paragraphs": [
+        "Para 8 litros de leche entera fresca de vaca (obteniendo unos 1,2 - 1,4 kg de queso fresco láctico), sigue este proceso:"
+      ],
+      "bullets": [
+        "Inoculación (Hora 0): atempera la leche a 22 °C - 23 °C, añade 0,15 g de Cultivo Mesófilo MA 4001 prehidratado y 1 ml de cloruro cálcico (si es pasteurizada); espera 30 minutos y añade solo 3-4 gotas de cuajo líquido para los 8 litros.",
+        "Fermentación lenta (18-24 h): tapa la olla, mantenla en un rincón estable a 21 °C - 24 °C sin moverla hasta que forme un coágulo firme con una capa de suero transparente encima y pH cercano a 4,4.",
+        "Desuerado en Atroncau: coge la cuajada con cucharón plano sin romperla en exceso y llena moldes troncocónicos perforados (de maceta) en 2 o 3 tandas durante 24 horas.",
+        "Desuerado en Trapu (Blanco o Roxu): vuelca la cuajada sobre una tela Regency Wraps Grade 90 colocada en colador, deja escurrir 12 h, amasa suavemente la pasta con 1,5 % de sal sin yodo (y 1 % de pimentón de la Vera dulce/picante para el Roxu) y vuelve a colgar atado en el trapo 12-24 horas más."
+      ]
+    },
+    {
+      "id": "tabla-tecnica-atroncau-vs-trapu",
+      "heading": "Diferencias técnicas entre Afuega'l Pitu Atroncau y de Trapu",
+      "level": 2,
+      "paragraphs": [
+        "Ambas variantes parten de la misma cuajada láctica, pero el método de desuerado y amasado transforma por completo la textura final."
+      ],
+      "table": {
+        "caption": "Comparativa de las cuatro presentaciones clásicas estilo Afuega'l Pitu",
+        "headers": [
+          "Variante",
+          "Moldeo / Escurrido",
+          "Aditivos",
+          "Textura resultante"
+        ],
+        "rows": [
+          [
+            "Atroncau Blancu",
+            "Molde troncocónico sin amasar",
+            "Solo sal (1,2 - 1,5 %)",
+            "Tierna, húmeda y ligeramente friable"
+          ],
+          [
+            "Atroncau Roxu",
+            "Molde troncocónico",
+            "Sal + pimentón (1 %) amasado suave",
+            "Cremosa con toque especiado"
+          ],
+          [
+            "De Trapu Blancu",
+            "Amasado y atado en gasa",
+            "Sal integrada en masa",
+            "Densa, untuosa y sin huecos"
+          ],
+          [
+            "De Trapu Roxu",
+            "Amasado en masa + atado en gasa",
+            "Sal + pimentón dulce y picante",
+            "Pastosa, intensa y muy aromática"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "oreo-y-maduracion-en-cava",
+      "heading": "Oreo, evolución de corteza y consumo",
+      "level": 2,
+      "paragraphs": [
+        "Una vez desmoldado o sacado del trapo, puedes consumirlo fresco a los 3-5 días o dejarlo madurar entre 15 y 45 días a 11 °C - 13 °C y 85 % de humedad sobre rejilla con esterilla. Durante la maduración suele aparecer de forma natural una fina flora superficial blanca-grisácea (Geotrichum) que desacidifica suavemente la pasta y vuelve el borde aún más cremoso."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi cuajada láctica no ha espesado tras 24 horas?",
+      "answer": "La causa casi siempre es temperatura demasiado baja (por debajo de 19 °C el cultivo mesófilo se duerme) o haber olvidado añadir la microdosis de cuajo o usar leche con restos de antibióticos."
+    },
+    {
+      "question": "¿Qué proporción de pimentón dulce y picante se usa en el Afuega'l Pitu Roxu?",
+      "answer": "Suele emplearse alrededor de un 0,8 % a 1,2 % del peso de la cuajada escurrida (unos 8 a 12 g por kilo de pasta), combinando por ejemplo 75 % de pimentón dulce de la Vera y 25 % de pimentón picante al gusto."
+    },
+    {
+      "question": "¿Se puede congelar la cuajada o el queso estilo Afuega'l Pitu?",
+      "answer": "No es recomendable: al descongelar se rompe la emulsión y suelta agua, perdiendo esa untuosidad característica en el paladar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuajos-para-hacer-queso",
+    "mejores-fermentos-lacticos-cultivos-queseria",
+    "cuajo-liquido-nievi-analisis-dosis",
+    "cuajo-chr-hansen-chy-max-queseria",
+    "mejores-moldes-para-hacer-queso"
+  ]
+}

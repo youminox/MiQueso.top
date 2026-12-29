@@ -1,0 +1,214 @@
+{
+  "id": 139,
+  "slug": "lactodensimetro-quevenne-densidad-leche",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "higiene-limpieza-emprendimiento-quesero",
+  "title": "Lactodensímetro Quevenne con Termómetro para Control de Leche",
+  "metaDescription": "Análisis real de Lactodensímetro Quevenne 15-40° para quesería artesanal: especificaciones técnicas, pros y contras y comparativa frente a Refractómetro Br",
+  "primaryKeyword": "lactodensimetro quevenne densidad leche",
+  "secondaryKeywords": [
+    "lactodensímetro quevenne 15-40°",
+    "refractómetro brix 0-32% atc",
+    "probeta vidrio 250 ml",
+    "amazon espana",
+    "queseria artesanal"
+  ],
+  "searchIntentSummary": "Página transaccional (single-product) optimizada para \"lactodensimetro quevenne densidad leche\" con modelos reales de Amazon",
+  "amazonBrandsModels": [
+    "Lactodensímetro Quevenne 15-40°",
+    "Refractómetro Brix 0-32% ATC",
+    "Probeta Vidrio 250 ml"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-06",
+  "publishedAt": "2027-02-06",
+  "updatedAt": "2027-02-06",
+  "readTime": "8 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Lactodensímetro Quevenne 15-40° con termómetro integrado es el instrumento de referencia para verificar en segundos la densidad real de la leche cruda o fresca (1,028 a 1,034 g/ml en vaca) y detectar aguado o desnatado antes de pagar un lote. Para calcular sólidos totales y rendimiento quesero conviene complementarlo con una Probeta Vidrio 250 ml de base estable, o bien optar por un Refractómetro Brix 0-32% ATC si buscas medir con solo dos gotas.",
+  "comparisonTable": {
+    "caption": "Comparativa de instrumentos para control físico y densidad de leche",
+    "headers": [
+      "Instrumento",
+      "Magnitud medida",
+      "Muestra necesaria",
+      "Compensación térmica",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Lactodensímetro Quevenne 15-40°",
+        "Grados Quevenne (1,015-1,040)",
+        "200 - 250 ml",
+        "Termómetro integrado (corrige a 15/20 °C)",
+        "14 € - 25 €"
+      ],
+      [
+        "Refractómetro Brix 0-32% ATC",
+        "Sólidos solubles (% Brix)",
+        "2 - 3 gotas",
+        "Automática (ATC)",
+        "18 € - 28 €"
+      ],
+      [
+        "Probeta Vidrio 250 ml",
+        "Recipiente de flotación",
+        "250 ml exactos",
+        "N/A (vidrio borosilicato)",
+        "10 € - 16 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lactodensímetro Quevenne 15-40°",
+      "badge": "Estándar lácteo",
+      "bestFor": "Control de recepción de leche cruda, detección de aguado y estimación de extracto seco",
+      "priceRange": "14 € - 25 €",
+      "keySpecs": [
+        "Escala Quevenne de 15 a 40 (densidad 1,015 a 1,040 g/ml) con lectura en 0,5°",
+        "Termómetro interno integrado de 0 °C a 40 °C sin mercurio",
+        "Cuerpo de vidrio calibrado con lastre de precisión"
+      ],
+      "pros": [
+        "Lectura directa de densidad real frente a estándares de vaca, cabra y oveja",
+        "Termómetro integrado para corregir la lectura si la leche está fría",
+        "Coste muy bajo sin pilas ni electrónica que se averíe"
+      ],
+      "cons": [
+        "Vidrio frágil si cae sobre suelo de obrador o fregadero",
+        "Necesita unos 250 ml de leche en probeta alta para flotar"
+      ],
+      "analysis": "El Lactodensímetro Quevenne 15-40° es una herramienta clásica insustituible cuando compras leche cruda directamente a ganaderías o notas variaciones bruscas en el rendimiento de tus quesos. Funciona por principio de Arquímedes: los sólidos no grasos (proteínas, lactosa y minerales) aumentan la densidad por encima del agua (1,000), mientras que la grasa la aligera ligeramente. En leche entera de vaca sana, el menisco marca entre 28° y 34° Quevenne (1,028 a 1,034 g/ml). Si un lote marca 24° Quevenne tras corregir la temperatura, delata inmediatamente un aporte accidental de agua de lavado en la ordeñadora; si supera 35°, suele indicar leche desnatada a la que han retirado la crema.",
+      "queryES": "lactodensimetro quevenne termometro leche",
+      "queryUS": "Quevenne lactometer with thermometer"
+    },
+    {
+      "name": "Refractómetro Brix 0-32% ATC",
+      "badge": "Muestra mínima",
+      "bestFor": "Evaluar calostro, sólidos totales rápidos o concentración del suero con solo 2 gotas",
+      "priceRange": "18 € - 28 €",
+      "keySpecs": [
+        "Rango de 0 a 32 % Brix con resolución de 0,2 %",
+        "Compensación automática de temperatura (ATC) entre 10 °C y 30 °C",
+        "Prisma óptico con calibración rápida con agua destilada"
+      ],
+      "pros": [
+        "Solo consume 2 o 3 gotas de leche sin desperdiciar 250 ml",
+        "Irrompible frente a la fragilidad de un hidrómetro de vidrio",
+        "Muy útil también para medir concentración de salmueras suaves o suero"
+      ],
+      "cons": [
+        "La línea de lectura en leche entera rica en grasa es algo difusa",
+        "No distingue directamente entre aguado y desnatado como el Quevenne"
+      ],
+      "analysis": "El Refractómetro Brix 0-32% ATC es el complemento moderno cuando trabajas con lotes muy pequeños o quieres evitar manipular probetas de vidrio en la sala de elaboración. Con dos gotas de leche sobre el prisma obtienes un valor Brix correlacionado con el extracto seco total (en leche entera de vaca suele rondar 11,5 % - 13 % Brix, y en oveja sube a 16 % - 19 %). Su principal limitación óptica frente al lactodensímetro de Quevenne es que los glóbulos de grasa dispersan la luz y dejan una frontera azul-blanca menos nítida que en líquidos transparentes, aunque con práctica permite detectar rápidamente leche aguada.",
+      "queryES": "refractometro brix 0-32 ATC leche",
+      "queryUS": "Brix refractometer 0-32% ATC dairy"
+    },
+    {
+      "name": "Probeta Vidrio 250 ml",
+      "badge": "Accesorio esencial",
+      "bestFor": "Alojar el lactodensímetro Quevenne en vertical sin que toque las paredes",
+      "priceRange": "10 € - 16 €",
+      "keySpecs": [
+        "Vidrio borosilicato 3.3 resistente a choques térmicos y limpieza ácida",
+        "Base hexagonal estable antivuelco y pico vertedor",
+        "Diámetro interior amplio (aprox. 38-40 mm) para flotación libre"
+      ],
+      "pros": [
+        "Transparencia total para leer el menisco superior sin errores",
+        "Base ancha que evita vuelcos accidentales sobre la mesa",
+        "Sirve también para dosificar agua sin cloro o suero"
+      ],
+      "cons": [
+        "Si es de vidrio puede romperse; existen versiones en PMP plástico",
+        "Debe limpiarse con escobilla larga tras cada medición"
+      ],
+      "analysis": "Un lactodensímetro Quevenne resulta inútil si intentas meterlo en un vaso bajo o en una jarra opaca donde la ampolla toca el fondo o se pega a la pared por tensión superficial. La Probeta Vidrio 250 ml de borosilicato ofrece la altura exacta (alrededor de 30-33 cm) y el diámetro holgado necesarios para que el lactodensímetro flote libremente en el centro del cilindro. Gracias a la transparencia del borosilicato puedes alinear la vista exactamente con el borde superior del menisco de leche y leer la escala con medio grado de precisión antes de devolver la muestra limpia —siempre que la probeta esté desinfectada— a la olla de proceso.",
+      "queryES": "probeta vidrio 250 ml laboratorio",
+      "queryUS": "250ml borosilicate glass graduated cylinder"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-leer-y-corregir-grados-quevenne",
+      "heading": "Cómo leer grados Quevenne y corregir la temperatura de la leche",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de lactodensímetros Quevenne están calibrados a 15 °C o 20 °C. Como la leche fría recién llegada del tanque a 4 °C es más densa y la leche tibia a 30 °C es más ligera, nunca leas el valor sin anotar el termómetro integrado.",
+        "La regla práctica de corrección es muy sencilla: suma 0,2 °Q por cada grado Celsius que la leche esté por encima de la temperatura de calibración (15 °C), o resta 0,2 °Q por cada grado por debajo. Por ejemplo, si lees 30 °Q a 20 °C (5 grados por encima de 15 °C), la densidad corregida es 30 + (5 × 0,2) = 31 °Q (1,031 g/ml)."
+      ],
+      "callout": {
+        "label": "Evita la espuma al medir",
+        "text": "Vierte la leche despacio por la pared inclinada de la probeta 250 ml y deja reposar 2 minutos para que suban las microburbujas de aire; la espuma falsea la flotación y oculta el menisco."
+      }
+    },
+    {
+      "id": "valores-normales-vaca-cabra-oveja",
+      "heading": "Valores de densidad normales según especie lechera",
+      "level": 2,
+      "paragraphs": [
+        "Cada especie presenta un rango de densidad propio ligado a su riqueza en caseína, lactosa y grasa:"
+      ],
+      "bullets": [
+        "Leche de vaca entera: 1,028 a 1,034 g/ml (28° - 34° Quevenne).",
+        "Leche de cabra entera: 1,029 a 1,035 g/ml (29° - 35° Quevenne).",
+        "Leche de oveja entera: 1,034 a 1,039 g/ml (34° - 39° Quevenne).",
+        "Leche desnatada de vaca: 1,034 a 1,037 g/ml (al quitar grasa, que flota, la densidad sube)."
+      ]
+    },
+    {
+      "id": "como-detectar-aguado-vs-desnatado",
+      "heading": "Cómo interpretar lecturas anómalas: ¿agua añadida o leche desnatada?",
+      "level": 2,
+      "paragraphs": [
+        "Si recibes leche de vaca y tras corregir la temperatura el lactodensímetro marca 25° Quevenne (1,025 g/ml), existe un aguado aproximado del 10 % (el agua tiene densidad 1,000 g/ml y tira de la lectura hacia abajo).",
+        "En cambio, si la leche marca 36° Quevenne pero al cuajar ves un rendimiento muy bajo y pasta seca, sospecha de desnatado previo: al retirar la nata (densidad ~0,93 g/ml), los sólidos proteicos concentran la densidad por encima de lo normal."
+      ]
+    },
+    {
+      "id": "limpieza-y-manejo-del-lactodensimetro",
+      "heading": "Cuidado, desinfección y almacenaje del equipo",
+      "level": 2,
+      "paragraphs": [
+        "Lava el lactodensímetro y la probeta de vidrio inmediatamente después de cada medición con agua tibia y detergente neutro; si dejas secar la leche sobre el vástago graduado, la película proteica altera su peso y falsea lecturas futuras.",
+        "Desinféctalos con solución Star San o alcohol antes de introducirlos en leche que vayas a cuajar después, y guarda el lactodensímetro dentro de su funda cilíndrica acolchada."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: Lactodensímetro Quevenne vs. Refractómetro Brix",
+    "paragraphs": [
+      "Para cualquier quesero que trabaje con leche cruda de ganadería o quiera controlar la calidad de sus lotes en recepción, el combo formado por un Lactodensímetro Quevenne 15-40° con termómetro integrado y una Probeta Vidrio 250 ml es la compra más fiable y económica (menos de 35 euros en total). Da una lectura física directa sin depender de pilas ni calibraciones electrónicas.",
+      "Añade un Refractómetro Brix 0-32% ATC si elaboras micro-lotes de 2 a 4 litros donde no quieres sacar 250 ml para probeta, o si te interesa controlar también la concentración de salmueras suaves y calostros con apenas dos gotas de muestra."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo devolver a la olla la leche usada en la probeta para medir la densidad?",
+      "answer": "Sí, siempre que tanto la probeta como el lactodensímetro hayan sido limpiados y desinfectados con producto grado alimentario justo antes de tomar la muestra y el lactodensímetro no contenga mercurio (los modernos usan alcohol teñido)."
+    },
+    {
+      "question": "¿Por qué la lectura cambia si mido leche recién ordeñada frente a leche reposada?",
+      "answer": "Durante las primeras 2-3 horas tras el ordeño la leche contiene microburbujas de gas disuelto y la grasa aún está cristalizando (fenómeno Recknagel), lo que hace que marque hasta 1° Quevenne menos. Lo ideal es medir pasadas al menos 3 horas del ordeño."
+    },
+    {
+      "question": "¿Sirve el lactodensímetro Quevenne para medir la densidad de la salmuera?",
+      "answer": "No. La escala Quevenne solo llega hasta 1,040 g/ml, mientras que una salmuera al 20 % tiene densidad cercana a 1,148 g/ml. Para salmuera necesitas un pesasales Baumé específico."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria",
+    "desinfectante-star-san-five-star-queseria",
+    "limpiador-alcalino-pbw-five-star-piedra-leche",
+    "cuantos-litros-leche-para-hacer-un-kilo-de-queso",
+    "mejores-moldes-para-hacer-queso"
+  ]
+}

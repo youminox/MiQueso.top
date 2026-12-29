@@ -1,0 +1,194 @@
+{
+  "id": 260,
+  "slug": "equipo-basico-para-lotes-de-10-vs-50-litros-leche",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "ollas-telas-utensilios-cuajada",
+  "title": "Qué Equipo Necesitas para 10 Litros vs 50 Litros de Leche",
+  "metaDescription": "Guía práctica paso a paso sobre equipo hacer queso 10 litros vs 50 litros: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo rec",
+  "primaryKeyword": "equipo hacer queso 10 litros vs 50 litros",
+  "secondaryKeywords": [
+    "equipo hacer queso 10 litros vs 50 litros",
+    "lacor olla 15l",
+    "royal catering marmita 30l",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"equipo hacer queso 10 litros vs 50 litros\"",
+  "amazonBrandsModels": [
+    "Lacor Olla 15L",
+    "Royal Catering Marmita 30L"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "1 kg - 1,2 kg (10 L) vs 5 - 6 kg (50 L)",
+    "phTarget": "Control uniforme en cuba",
+    "agingTemp": "Inversión cámara según volumen",
+    "milkType": "Vaca, cabra u oveja entera",
+    "pressForce": "Prensa 15 kg vs Prensa múltiple"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-07",
+  "publishedAt": "2027-04-07",
+  "updatedAt": "2027-04-07",
+  "readTime": "6 min de lectura",
+  "wordCount": 1030,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El salto de 10 a 50 litros de leche no consiste solo en comprar una olla cinco veces más grande: a partir de 30-50 litros una cocina doméstica tarda demasiado en calentar, levantar la olla llena (más de 55 kg) resulta inseguro sin grifo de vaciado, necesitas una lira doble de corte en lugar de cuchillo y la maduración exige una cámara dedicada en vez de tuppers en la nevera.",
+  "products": [
+    {
+      "name": "Lacor Olla 15L",
+      "badge": "Escala 10 litros",
+      "bestFor": "Elaborar lotes domésticos de 8 a 12 litros en vitrocerámica, inducción o gas",
+      "priceRange": "50 € - 80 €",
+      "keySpecs": [
+        "Acero inoxidable 18/10 con fondo termodifusor triple",
+        "Diámetro estándar de 28 cm compatible con fuego doméstico",
+        "Asas remachadas ergonómicas y tapa incluida"
+      ],
+      "pros": [
+        "Peso manejable llena (~13-14 kg) para mover o verter en fregadero",
+        "Calentamiento homogéneo sin quemar la lactosa del fondo",
+        "Fácil de lavar en fregadero doméstico normal"
+      ],
+      "cons": [
+        "Sin grifo de desuerado integrado",
+        "Insuficiente si quieres producir más de 1,5 kg por tanda"
+      ],
+      "analysis": "La Lacor Olla 15L representa el techo práctico de la quesería doméstica en cocina convencional. Con 15 litros nominales trabajas cómodamente lotes de 10 a 12 litros de leche fresca dejando margen superior para remover la cuajada y subir temperatura sin salpicaduras. Su acero inoxidable 18/10 resiste la acidez del lactosuero y su fondo sándwich evita puntos calientes en cocinas de inducción o gas. Además, su altura permite cortar la cuajada con un cuchillo largo de repostería o una lira manual pequeña y volcar el contenido en un colador grande sobre el fregadero sin riesgo de lesión lumbar.",
+      "queryES": "Olla acero inoxidable Lacor 15 litros",
+      "queryUS": "Lacor 15L 18/10 stainless steel pot"
+    },
+    {
+      "name": "Royal Catering Marmita 30L",
+      "badge": "Escala semi-profesional",
+      "bestFor": "Escalar a lotes de 25 a 50 litros (en 1 o 2 tandas) con grifo de desuerado o resistencia",
+      "priceRange": "95 € - 180 €",
+      "keySpecs": [
+        "Acero inoxidable de pared gruesa en formatos 30 L a 50 L",
+        "Modelos disponibles con grifo inferior de vaciado y termostato",
+        "Asas reforzadas de carga para transporte seguro"
+      ],
+      "pros": [
+        "El grifo inferior permite evacuar 35 litros de suero sin volcar la olla",
+        "Ahorra horas de trabajo al duplicar o triplicar el rendimiento por jornada",
+        "Control térmico más estable por inercia del volumen"
+      ],
+      "cons": [
+        "No cabe en un fregadero doméstico ni en fuegos pequeños",
+        "Exige quemador paellero potente o resistencia eléctrica dedicada"
+      ],
+      "analysis": "Cuando intentas hacer 50 litros usando tres ollas pequeñas a la vez, cada recipiente acidifica a un ritmo distinto y terminas agotado fregando el triple. Pasar a una Royal Catering Marmita 30L (o su hermana de 50 L con grifo) cambia por completo la ergonomía del obrador: en lugar de levantar 40 kg de suero hirviendo, abres la llave de paso inferior para drenar el lactosuero directamente a un bidón de recogida antes de recoger la cuajada. Además, en versiones eléctricas con termostato integrado evitas depender de la placa de la cocina y puedes mantener 32 °C o 38 °C de forma estable durante toda la fermentación.",
+      "queryES": "Marmita acero inoxidable Royal Catering 30L grifo",
+      "queryUS": "Royal Catering 30L stainless steel pot tap"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-termica-y-energetica",
+      "heading": "El cuello de botella térmico: calentar 10 L frente a 50 L",
+      "level": 2,
+      "paragraphs": [
+        "Calentar 10 litros de leche desde 4 °C hasta 34 °C en un fuego doméstico de 2.000 W lleva unos 15 a 18 minutos. Hacer exactamente lo mismo con 50 litros en la misma placa tardaría más de hora y media, tiempo durante el cual la leche empieza a desarrollar flora indeseada en el fondo mientras la superficie sigue fría.",
+        "Por eso, al dar el salto a 30-50 litros necesitas pasar a un quemador de gas de alta potencia (8-12 kW) con difusor o a una marmita eléctrica de 2.500 W - 3.500 W (idealmente al baño María para no requemar la proteína en la resistencia)."
+      ]
+    },
+    {
+      "id": "corte-cuajada-y-manejo-suero",
+      "heading": "Corte de cuajada y evacuación de 40 litros de lactosuero",
+      "level": 2,
+      "paragraphs": [
+        "En 10 litros de leche generas unos 8,5 litros de suero que puedes escurrir fácilmente volcando la olla con las manos. En 50 litros tienes más de 42 litros de lactosuero caliente que pesan 43 kilos: intentar volcar esa olla a pulso es un accidente laboral garantizado.",
+        "Además, cortar un diámetro de 40-45 cm con un cuchillo de cocina destroza los cubos en las esquinas y deja tamaños irregulares. A partir de 25-30 litros se vuelve imprescindible usar una lira quesera con cuerdas de acero inoxidable verticales y horizontales, más un colador o sifón con grifo."
+      ]
+    },
+    {
+      "id": "tabla-comparativa-equipo-10-vs-50",
+      "heading": "Lista comparativa de equipo completo: 10 L vs 50 L",
+      "level": 2,
+      "paragraphs": [
+        "Esta tabla resume exactamente qué herramientas cambian y cuáles puedes conservar al quintuplicar el volumen de leche:"
+      ],
+      "table": {
+        "caption": "Equipamiento necesario según volumen de cuba",
+        "headers": [
+          "Elemento del obrador",
+          "Lote de 10 litros (~1,1 kg queso)",
+          "Lote de 50 litros (~5,5 kg queso)"
+        ],
+        "rows": [
+          [
+            "Cuba / Olla",
+            "Olla inox 15 L en placa cocina",
+            "Marmita 50-60 L con grifo + quemador/baño María"
+          ],
+          [
+            "Corte de cuajada",
+            "Cuchillo largo o batidor varillas",
+            "Lira quesera profesional de hilos inox"
+          ],
+          [
+            "Desuerado",
+            "Espumadera y colador sobre fregadero",
+            "Bomba/sifón o grifo inferior + mesa desuerado"
+          ],
+          [
+            "Moldes y prensa",
+            "1 molde de 1 kg + prensa simple",
+            "4-5 moldes de 1 kg + prensa múltiple o neumática"
+          ],
+          [
+            "Maduración",
+            "Vinoteca pequeña o táper en nevera",
+            "Armario refrigerado dedicado con controlador humedad"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "capacidad-maduracion-y-salmuera",
+      "heading": "El problema oculto: dónde salar y madurar 5,5 kg de queso cada semana",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente compra una olla de 50 litros ilusionada y descubre tarde que no tiene dónde meter cinco quesos de kilo cada fin de semana. Un lote de 50 litros exige un baño de salmuera de al menos 15-20 litros (un táper industrial de 30 L en frío) y estanterías reales en cámara.",
+        "Si elaboras dos veces al mes lotes de 50 litros de queso semicurado, en dos meses acumularás 20 kg de queso en maduración simultánea, algo imposible de gestionar en cajas de plástico dentro del frigorífico familiar."
+      ],
+      "bullets": [
+        "Calcula siempre 1 metro cuadrado de estantería útil por cada 15-20 kg de queso en afinado.",
+        "Asegura un desagüe en el suelo de la sala antes de mover volúmenes de 40+ litros de agua y suero de lavado.",
+        "Si vendes o compartes en microescala, valora hacer dos tandas de 25 L antes de invertir en maquinaria industrial trifásica."
+      ],
+      "callout": {
+        "label": "Punto dulce artesanal",
+        "text": "Para aficionados avanzados, el tamaño ideal está entre 15 y 25 litros: obtienes 2 quesos de kilo por tanda (uno para consumir tierno y otro para curar) sin necesitar grúa ni desagües industriales."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos litros de leche hacen falta para empezar a vender en una microquesería?",
+      "answer": "Las microqueserías rurales más pequeñas suelen arrancar con cubas de 100 a 300 litros, ya que lotes de 50 litros raramente amortizan el tiempo de limpieza, análisis y registro sanitario."
+    },
+    {
+      "question": "¿Puedo usar dos ollas de 15 L a la vez en lugar de una de 30 L?",
+      "answer": "Puedes hacerlo puntualmente, pero requiere el doble de atención en temperaturas y tiempos de corte. Una sola cuba de 30 L garantiza que toda la cuajada tenga exactamente la misma acidez."
+    },
+    {
+      "question": "¿Qué hago con 40 litros de lactosuero sobrante en casa?",
+      "answer": "No lo viertas todo de golpe sin diluir a desagües domésticos antiguos porque su DBO es alta y acidifica tuberías: puedes recuperar ricotta de una parte, usarlo en panadería/horticultura muy diluido o cederlo para alimentación animal."
+    },
+    {
+      "question": "¿Cuánto peso necesito en la prensa para 5 moldes de 1 kg?",
+      "answer": "Si prensas en columna (un molde encima de otro en prensa vertical), la fuerza aplicada arriba se transmite hacia abajo, pero conviene usar una prensa de palanca o neumática capaz de entregar 40-60 kg estables."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-ollas-acero-inoxidable-para-hacer-queso",
+    "mejores-telas-de-queseria-gasas-muselina",
+    "olla-acero-inoxidable-lacor-15-litros-queseria",
+    "olla-electrica-termostato-weck-wat-24a-leche",
+    "mejores-medidores-ph-para-queso-alimentos"
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "id": 251,
+  "slug": "kits-control-acidez-dornic-leche-queseria",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "higiene-limpieza-emprendimiento-quesero",
+  "title": "Kits de Acidez Dornic (Acidímetro) para Leche de Quesería",
+  "metaDescription": "Comparativa experta de kit acidez dornic leche queseria: probamos y comparamos Acidímetro Dornic con Bureta 10 ml y Hidróxido de Sodio N/9 + Fenolftaleína ",
+  "primaryKeyword": "kit acidez dornic leche queseria",
+  "secondaryKeywords": [
+    "acidímetro dornic con bureta 10 ml",
+    "hidróxido de sodio n/9 + fenolftaleína",
+    "apera ph60s",
+    "amazon espana",
+    "queseria artesanal"
+  ],
+  "searchIntentSummary": "Página transaccional (product-type) optimizada para \"kit acidez dornic leche queseria\" con modelos reales de Amazon",
+  "amazonBrandsModels": [
+    "Acidímetro Dornic con Bureta 10 ml",
+    "Hidróxido de Sodio N/9 + Fenolftaleína",
+    "Apera PH60S"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "8 min de lectura",
+  "wordCount": 1420,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Acidímetro Dornic con Bureta 10 ml es el estándar de referencia para medir la acidez titulable de la leche y el lactosuero con precisión de 1 °D (0,1 ml de sosa N/9 por cada 10 ml de muestra). Si ya dispones de material de vidrio, el pack de Hidróxido de Sodio N/9 + Fenolftaleína cubre las reposiciones periódicas, mientras que el Apera PH60S complementa la titulación con lectura instantánea de pH en cuajada sólida.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica de equipos para control de acidez Dornic y pH en quesería",
+    "headers": [
+      "Modelo",
+      "Método de medición",
+      "Resolución",
+      "Aplicación principal",
+      "Precio"
+    ],
+    "rows": [
+      [
+        "Acidímetro Dornic con Bureta 10 ml",
+        "Valoración ácido-base (NaOH N/9)",
+        "1 °D (0,1 ml)",
+        "Recepción de leche y suero en cuba",
+        "55 € - 85 €"
+      ],
+      [
+        "Hidróxido de Sodio N/9 + Fenolftaleína",
+        "Reactivos de titulación Dornic",
+        "0,111 mol/L exacto",
+        "Reposición de valorante e indicador",
+        "18 € - 28 €"
+      ],
+      [
+        "Apera PH60S",
+        "Electrodo de lanza pH digital",
+        "0,01 pH",
+        "Pasta sólida, cuajada y maduración",
+        "110 € - 140 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Acidímetro Dornic con Bureta 10 ml",
+      "badge": "Estándar de obrador",
+      "bestFor": "Controlar la acidez de recepción de leche cruda y el avance del desuerado en °D",
+      "priceRange": "55 € - 85 €",
+      "keySpecs": [
+        "Bureta graduada de 10 ml con divisiones de 0,1 ml (1 °D)",
+        "Frasco reservorio de vidrio ámbar con pera de llenado",
+        "Pipeta aforada de 10 ml y vaso de precipitado incluidos"
+      ],
+      "pros": [
+        "Lectura directa en grados Dornic sin cálculos",
+        "Puesta a cero automática por rebose en la bureta",
+        "Válido para leche, nata y lactosuero en cuba"
+      ],
+      "cons": [
+        "Vidrio borosilicato frágil en zonas húmedas",
+        "Exige lavar la llave tras cada jornada para evitar atascos"
+      ],
+      "analysis": "El Acidímetro Dornic con Bureta 10 ml sigue siendo insustituible en cualquier quesería que trabaje con leche fresca o cruda, porque mide la acidez titulable total (láctica más tampón fosfato-caseína) y no solo los protones libres. Su diseño tipo Pellet incorpora un depósito inferior con pera de goma que impulsa el hidróxido de sodio N/9 hasta la marca de enrase superior, devolviendo el exceso automáticamente al frasco. Cada 0,1 ml gastado sobre 10 ml de muestra equivale exactamente a 1 °D (0,1 g de ácido láctico por litro). En recepción de leche de vaca sana, buscarás valores entre 15 °D y 18 °D; si supera 21 °D, la leche presenta acidificación microbiana previa y conviene destinarla a pasta hilada o rechazarla. En lactosuero, seguir la subida desde 11 °D hasta 18 °D te indica el momento exacto de corte de suero o inicio del desmoldeo con repetibilidad absoluta.",
+      "queryES": "Acidímetro Dornic con bureta 10 ml",
+      "queryUS": "Dornic acidimeter burette 10 ml milk"
+    },
+    {
+      "name": "Hidróxido de Sodio N/9 + Fenolftaleína",
+      "badge": "Consumible esencial",
+      "bestFor": "Reponer la solución valorante Dornic y el indicador al 1 % con factor exacto",
+      "priceRange": "18 € - 28 €",
+      "keySpecs": [
+        "Solución valorante de NaOH 0,111 N (N/9) certificada",
+        "Frasco cuentagotas de fenolftaleína al 1 % en solución hidroalcohólica",
+        "Envase opaco para proteger frente al CO2 atmosférico"
+      ],
+      "pros": [
+        "Evita errores de pesada y dilución en casa",
+        "Viraje rosa pálido nítido durante 30 segundos",
+        "Rendimiento para cientos de valoraciones de 10 ml"
+      ],
+      "cons": [
+        "El NaOH absorbe CO2 si queda abierto y pierde título",
+        "Requiere almacenar lejos de la luz y del calor"
+      ],
+      "analysis": "La fiabilidad de una titulación Dornic depende íntegramente de la concentración exacta del hidróxido de sodio N/9 (0,111 mol/L). Preparar esta disolución en un obrador doméstico sin balanza analítica ni agua destilada desgasificada introduce desviaciones de 2 °D o 3 °D que arruinan la trazabilidad del lote. Este pack comercial incluye la sosa valorada lista para conectar a la bureta y el frasco de fenolftaleína al 1 % en etanol-agua, que actúa como indicador de punto final virando de blanco a rosa tenue alrededor de pH 8,3. Como regla de buenas prácticas en laboratorio lácteo, mantén siempre el frasco bien cerrado tras llenar el reservorio del acidímetro, ya que el dióxido de carbono del aire carbonata la sosa formando carbonato sódico y reduce su normalidad real. Reemplaza el reactivo cada seis meses o cuando notes precipitados blancos en la llave.",
+      "queryES": "Hidróxido de sodio N/9 solución Dornic fenolftaleína",
+      "queryUS": "Sodium hydroxide N/9 Dornic solution phenolphthalein"
+    },
+    {
+      "name": "Apera PH60S",
+      "badge": "Complemento digital",
+      "bestFor": "Medir pH directo por punción en cuajada, pasta hilada y queso madurado",
+      "priceRange": "110 € - 140 €",
+      "keySpecs": [
+        "Sonda de lanza Swiss LabSen 753 para sólidos y semisólidos",
+        "Compensación automática de temperatura (ATC) de 0 a 50 °C",
+        "Protección IP67 sumergible y calibración en 1 a 3 puntos"
+      ],
+      "pros": [
+        "Lectura en 10 segundos sin gastar reactivos",
+        "Penetra directamente en la cuajada y la pasta prensada",
+        "Cabezal reemplazable cuando envejece el bulbo"
+      ],
+      "cons": [
+        "No sustituye al °D en leche fresca de recepción",
+        "Exige limpieza enzimática de proteínas tras cada uso"
+      ],
+      "analysis": "Mientras el acidímetro Dornic domina la fase líquida (leche cruda y lactosuero), el Apera PH60S resuelve el control cuando la masa ya está moldeada o en cámara de maduración. Su electrodo de lanza de vidrio sólido permite pinchar directamente un bloque de mozzarella para verificar el punto exacto de hilado (pH 5,15 - 5,25) o comprobar si una pasta prensada alcanzó el pH objetivo de 5,30 antes de entrar en salmuera. A diferencia de los pH-metros de varilla plana económicos, el diafragma abierto del PH60S resiste mejor la obstrucción por grasa láctea y caseína, aunque sigue siendo obligatorio sumergir la punta en solución limpiadora de pepsina-HCl semanalmente y conservarla en KCl 3M. Combinado con un kit Dornic de bureta, cubres toda la curva de acidificación desde el tanque frío hasta el afinado.",
+      "queryES": "Apera PH60S pHmetro queso",
+      "queryUS": "Apera PH60S Spear pH Tester cheese"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-medir-acidez-dornic-queseria",
+      "heading": "Por qué la acidez Dornic sigue siendo el estándar en leche de quesería",
+      "level": 2,
+      "paragraphs": [
+        "Muchos queseros principiantes confunden el pH con la acidez titulable, pero en tecnología láctea miden fenómenos distintos. El pH refleja únicamente la concentración de iones hidrógeno libres en un instante, mientras que la escala Dornic cuantifica toda la reserva ácida de la leche, incluyendo las proteínas y fosfatos que actúan como tampón natural.",
+        "Una leche de cabra u oveja con alto extracto seco puede mostrar un pH aparentemente normal de 6,65 y, sin embargo, registrar 20 °D o 22 °D debido a su elevada concentración de caseína. Si no titulas con sosa N/9, corres el riesgo de sobreestimar la frescura de la partida o de dosificar mal los fermentos lácticos en cuba."
+      ]
+    },
+    {
+      "id": "protocolo-paso-a-paso-titulacion-dornic",
+      "heading": "Protocolo paso a paso para titular 10 ml de leche o suero",
+      "level": 2,
+      "paragraphs": [
+        "Realizar una valoración Dornic lleva menos de dos minutos si mantienes el puesto limpio y calibrado:"
+      ],
+      "bullets": [
+        "Homogeneiza la leche o el lactosuero sin generar espuma excesiva y toma exactamente 10 ml con la pipeta aforada.",
+        "Vierte la muestra en el vaso blanco de porcelana o precipitado sobre fondo claro y añade 3 o 4 gotas de fenolftaleína al 1 %.",
+        "Enrasa la bureta de 10 ml a cero presionando la pera de goma del acidímetro con hidróxido de sodio N/9.",
+        "Deja caer el reactivo gota a gota mientras agitas suavemente en círculos hasta obtener un color rosa pálido persistente durante 30 segundos.",
+        "Lee el volumen consumido en la escala: si gastaste 1,7 ml, la muestra tiene 17 °D."
+      ]
+    },
+    {
+      "id": "valores-referencia-dornic-proceso",
+      "heading": "Valores de referencia Dornic desde la recepción hasta el desmoldeo",
+      "level": 2,
+      "paragraphs": [
+        "Interpretar correctamente los grados Dornic te permite anticipar el comportamiento de la cuajada antes de que aparezcan defectos irreversibles en prensa:"
+      ],
+      "table": {
+        "caption": "Rangos orientativos de acidez Dornic en leche y lactosuero",
+        "headers": [
+          "Fase / Producto",
+          "Rango óptimo (°D)",
+          "Alerta técnica"
+        ],
+        "rows": [
+          [
+            "Leche fresca de vaca",
+            "15 °D - 18 °D",
+            "> 20 °D indica acidificación previa"
+          ],
+          [
+            "Leche fresca de cabra",
+            "14 °D - 17 °D",
+            "< 13 °D sugiere mastitis o aguado"
+          ],
+          [
+            "Leche fresca de oveja",
+            "18 °D - 22 °D",
+            "> 25 °D riesgo de corte prematuro"
+          ],
+          [
+            "Suero al corte (pasta prensada)",
+            "11 °D - 13 °D",
+            "Punto de partida para medir subida ácida"
+          ],
+          [
+            "Suero al desmoldeo (semicurado)",
+            "18 °D - 24 °D",
+            "Indica actividad correcta del fermento"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-titulacion-dornic",
+      "heading": "Errores frecuentes que falsean la lectura del acidímetro",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual consiste en superar el punto final buscando un rosa fucsia intenso: el viraje válido es un rosa asalmonado muy tenue que aguante medio minuto sin decolorarse. Pasarse tres gotas suma 1,5 °D falsos a tu registro de lote.",
+        "Otro error crítico es usar agua del grifo para enjuagar la pipeta antes de aspirar la leche, o dejar la bureta llena de sosa N/9 durante días sin tapón. La evaporación concentra el hidróxido y la llave esmerilada de vidrio puede quedar soldada por carbonatos."
+      ],
+      "callout": {
+        "label": "Consejo de laboratorio",
+        "text": "Enjuaga siempre la bureta con agua destilada tras finalizar la jornada de quesería y aplica una película mínima de vaselina técnica o PTFE en la llave si es de vidrio esmerilado."
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Cómo elegir tu equipo de control de acidez según el tamaño del obrador",
+    "paragraphs": [
+      "Si estás montando una microquesería o elaboras lotes de 10 a 50 litros en casa con leche fresca de ganadería, el Acidímetro Dornic con Bureta 10 ml es la inversión prioritaria. Su coste por análisis es mínimo, no depende de baterías ni electrodos delicados y te permite aceptar o rechazar la leche en recepción con un criterio objetivo aceptado por cualquier inspección sanitaria.",
+      "Para elaboradores que ya producen quesos de pasta hilada (mozzarella, provolone, scamorza) o pastas prensadas donde el desuerado continúa fuera de la cuba, el acidímetro se queda corto en cuanto la cuajada solidifica. En ese escenario, combinar la bureta Dornic para la cuba con el Apera PH60S de sonda de lanza para la masa te da control total sobre la sinéresis, el punto de salado y la estabilidad de la corteza durante la maduración."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la equivalencia exacta entre grados Dornic y ácido láctico?",
+      "answer": "Cada grado Dornic (1 °D) equivale a 0,1 gramos de ácido láctico por litro de leche o suero, es decir, un 0,01 % de acidez expresada en ácido láctico."
+    },
+    {
+      "question": "¿Por qué se utiliza hidróxido de sodio N/9 y no N/10?",
+      "answer": "Porque el peso molecular del ácido láctico es 90 g/mol. Al usar NaOH de normalidad 1/9 (0,111 N) sobre una muestra de 10 ml, cada 0,1 ml de sosa neutraliza exactamente 0,001 g de ácido láctico, haciendo que la lectura en décimas de mililitro sea directa en °D."
+    },
+    {
+      "question": "¿Puedo medir la acidez Dornic de una cuajada ya prensada?",
+      "answer": "No directamente con pipeta. Para sólidos necesitas triturar 10 g de queso con agua destilada tibia y filtrar, o utilizar mucho más cómodamente un pH-metro de lanza como el Apera PH60S."
+    },
+    {
+      "question": "¿Cuánto dura la solución de hidróxido de sodio N/9 una vez abierta?",
+      "answer": "Bien cerrada en frasco opaco y lejos del calor conserva su título fiable entre 4 y 6 meses. Si observas poso blanco o turbidez, deséchala y repón el reactivo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria",
+    "desinfectante-star-san-five-star-queseria",
+    "limpiador-alcalino-pbw-five-star-piedra-leche",
+    "cuantos-litros-leche-para-hacer-un-kilo-de-queso",
+    "kefirko-cheese-maker-analisis-opiniones"
+  ]
+}

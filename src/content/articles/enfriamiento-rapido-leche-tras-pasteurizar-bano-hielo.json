@@ -1,0 +1,199 @@
+{
+  "id": 112,
+  "slug": "enfriamiento-rapido-leche-tras-pasteurizar-bano-hielo",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "termometros-medidores-ph",
+  "title": "Por Qué Debes Enfriar la Leche Rápido Tras Pasteurizar",
+  "metaDescription": "Guía práctica paso a paso sobre enfriamiento rapido leche pasteurizada: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recome",
+  "primaryKeyword": "enfriamiento rapido leche pasteurizada",
+  "secondaryKeywords": [
+    "enfriamiento rapido leche pasteurizada",
+    "thermopro tp17",
+    "olla acero inoxidable lacor 15l",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"enfriamiento rapido leche pasteurizada\"",
+  "amazonBrandsModels": [
+    "ThermoPro TP17",
+    "Olla Acero Inoxidable Lacor 15L"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Evita pérdidas de cuajada y sabor cocido",
+    "phTarget": "6.6 - 6.7 leche fresca estable",
+    "agingTemp": "Bajar de 63 °C a 32 °C en <20 min",
+    "milkType": "Leche cruda de vaca, cabra u oveja",
+    "pressForce": "No aplica (tratamiento térmico previo)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Debes enfriar la leche rápidamente tras pasteurizar (de 63 °C a 32 °C - 35 °C en menos de 20 minutos) mediante baño de agua fría y hielo para evitar que las esporas termorresistentes germinen en la zona de peligro térmico (45 °C - 55 °C), impedir la desnaturalización excesiva de proteínas séricas y frenar la aparición de sabores cocidos o sulfurosos. Una olla de acero inoxidable y un termómetro con alarma agilizan el proceso.",
+  "products": [
+    {
+      "name": "ThermoPro TP17",
+      "badge": "Alarma térmica",
+      "bestFor": "Vigilar en tiempo real cuándo alcanza exactamente 63 °C y cuándo baja a 32 °C",
+      "priceRange": "18 € - 25 €",
+      "keySpecs": [
+        "Doble sonda de acero inoxidable con cable trenzado",
+        "Alarma programable de temperatura máxima y mínima",
+        "Base imantada con pantalla retroiluminada"
+      ],
+      "pros": [
+        "Avisa acústicamente al llegar a la temperatura de inoculación",
+        "Permite medir leche y agua del baño simultáneamente",
+        "Lectura continua sin destapar la olla"
+      ],
+      "cons": [
+        "Las sondas no deben sumergirse enteras por la junta del cable",
+        "Sin conectividad móvil"
+      ],
+      "analysis": "Durante el enfriamiento en baño de hielo, pasarse de largo y bajar la leche hasta 24 °C obliga a volver a calentarla antes de añadir el fermento, perdiendo tiempo y ritmo de trabajo. Con el ThermoPro TP17 puedes fijar una alarma en 63 °C para sostener la pasteurización lenta 30 minutos y otra al bajar a 33 °C, logrando detener el enfriamiento en el punto exacto para añadir el cloruro cálcico y los cultivos lácticos.",
+      "queryES": "ThermoPro TP17",
+      "queryUS": "ThermoPro TP17 Dual Probe Thermometer"
+    },
+    {
+      "name": "Olla Acero Inoxidable Lacor 15L",
+      "badge": "Transferencia rápida",
+      "bestFor": "Pasteurizar y enfriar lotes de 8 a 12 litros en fregadero con hielo",
+      "priceRange": "55 € - 80 €",
+      "keySpecs": [
+        "Acero inoxidable 18/10 con fondo termodifusor sándwich",
+        "Paredes finas de rápida conducción térmica lateral",
+        "Asas remachadas resistentes para mover la olla llena"
+      ],
+      "pros": [
+        "Conduce el frío del baño de hielo mucho mejor que ollas gruesas",
+        "Asas firmes y seguras al trasladar 10 kg de leche caliente",
+        "Sin recubrimientos que puedan desprenderse"
+      ],
+      "cons": [
+        "Requiere un fregadero amplio o barreño para el baño exterior",
+        "Pesa bastante llena de leche al levantarla"
+      ],
+      "analysis": "Enfriar 10 litros de leche dejándola simplemente sobre la encimera puede tardar más de tres horas. Al usar una Olla Acero Inoxidable Lacor 15L cuyas paredes laterales son de acero inoxidable limpio sin capas aislantes, el intercambio térmico con el agua helada del fregadero es muy rápido y uniforme, reduciendo el enfriamiento a menos de 20 minutos mientras remueves suavemente.",
+      "queryES": "Olla Acero Inoxidable Lacor 15L",
+      "queryUS": "Stainless Steel Stockpot 15L"
+    }
+  ],
+  "sections": [
+    {
+      "id": "peligro-de-la-zona-termica-45-55",
+      "heading": "Qué ocurre si dejas enfriar la leche lentamente sobre la encimera",
+      "level": 2,
+      "paragraphs": [
+        "Cuando pasteurizas leche cruda en casa a 63 °C durante 30 minutos (pasteurización lenta LTLT), eliminas bacterias patógenas y gran parte de la flora competitiva. Sin embargo, algunas esporas bacterianas sobreviven al calor.",
+        "Si dejas la olla enfriándose a temperatura ambiente durante dos o tres horas, la leche permanece muchísimo tiempo entre 40 °C y 55 °C, la franja ideal para que esas esporas germinen y se multipliquen sin competencia, además de prolongar el daño térmico sobre las proteínas y la grasa."
+      ]
+    },
+    {
+      "id": "metodo-bano-hielo-paso-a-paso",
+      "heading": "Cómo enfriar la leche paso a paso en baño de agua y hielo",
+      "level": 2,
+      "paragraphs": [
+        "Prepara el fregadero o un barreño amplio antes de que terminen los 30 minutos de pasteurización para no perder ni un minuto:"
+      ],
+      "bullets": [
+        "Llena el fregadero con agua fría del grifo hasta la mitad de la altura de la olla (evita que flote o entre agua).",
+        "Traslada la olla tapada al baño y remueve la leche suavemente con una espumadera esterilizada para renovar la capa en contacto con la pared fría.",
+        "Cuando el agua del fregadero se temple a los 5 minutos, vacíala o añade bloques de hielo y sal gruesa para acelerar el choque térmico.",
+        "Detén el baño cuando el termómetro marque 34 °C - 35 °C si vas a hacer queso fresco o 31 °C - 32 °C para pastas prensadas."
+      ]
+    },
+    {
+      "id": "tabla-tiempos-y-efectos-pasteurizacion",
+      "heading": "Tabla técnica: tiempos objetivo y riesgos según velocidad de enfriamiento",
+      "level": 2,
+      "paragraphs": [
+        "La rapidez del descenso térmico marca tanto la seguridad alimentaria como el rendimiento en cuajada."
+      ],
+      "table": {
+        "caption": "Comparativa de enfriamiento tras pasteurización lenta a 63 °C / 30 min",
+        "headers": [
+          "Método de enfriamiento",
+          "Tiempo hasta 32 °C (10 L)",
+          "Sabor cocido",
+          "Seguridad microbiológica"
+        ],
+        "rows": [
+          [
+            "Al aire sobre encimera",
+            "140 - 180 minutos",
+            "Alto (notas sulfurosas)",
+            "Riesgo de germinación de esporas"
+          ],
+          [
+            "Baño de agua corriente fría",
+            "30 - 40 minutos",
+            "Bajo",
+            "Aceptable con agitación suave"
+          ],
+          [
+            "Baño de agua + hielo + agitación",
+            "14 - 20 minutos",
+            "Mínimo / limpio",
+            "Óptima (estándar quesero)"
+          ],
+          [
+            "Serpentín inox de inmersión",
+            "8 - 12 minutos",
+            "Nulo",
+            "Profesional"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "recuperar-el-calcio-tras-pasteurizar",
+      "heading": "Por qué debes añadir cloruro cálcico al llegar a 32 °C",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un enfriamiento rápido impecable, el calentamiento a 63 °C durante media hora precipita parte del calcio soluble de la leche hacia fosfato cálcico coloidal, debilitando la futura red de caseína.",
+        "En cuanto la leche alcance la temperatura de trabajo (32 °C - 35 °C) y antes de echar el cuajo, disuelve 0,2 g de cloruro cálcico por litro de leche en un poco de agua sin cloro y mézclalo suavemente."
+      ]
+    },
+    {
+      "id": "higiene-del-agitado-y-condensacion",
+      "heading": "Cuidados de higiene al remover durante el baño frío",
+      "level": 2,
+      "paragraphs": [
+        "Un descuido muy frecuente es salpicar agua del fregadero dentro de la olla o meter una cuchara que estuvo apoyada en la encimera. Mantén siempre el nivel de agua del baño 5 cm por debajo del borde de la olla.",
+        "Si vas a guardar la leche pasteurizada hasta el día siguiente en lugar de cuajarla de inmediato, sigue enfriando en el baño de hielo hasta bajar de 6 °C y métela enseguida en nevera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo enfriar la leche metiendo la olla caliente directamente en la nevera?",
+      "answer": "No. Una olla de 10 litros a 63 °C tardará horas en enfriarse dentro de la nevera y además subirá la temperatura interior del frigorífico, poniendo en riesgo el resto de alimentos."
+    },
+    {
+      "question": "¿Se puede usar un serpentín de enfriamiento de cerveza casera?",
+      "answer": "Sí, un serpentín de acero inoxidable previamente sanitizado y hervido es uno de los métodos más rápidos para bajar 15 o 20 litros de leche en menos de 12 minutos."
+    },
+    {
+      "question": "¿Por qué no debo echar hielo directamente dentro de la leche?",
+      "answer": "Porque diluirías la concentración de proteína y grasa de la leche, reduciendo el rendimiento quesero y alterando la firmeza de la cuajada."
+    },
+    {
+      "question": "¿Cuántos grados baja la leche por minuto con baño de hielo?",
+      "answer": "Removiendo suavemente la leche y renovando el agua tibia del baño, puedes bajar entre 1,5 °C y 2 °C por minuto en lotes de 8 a 10 litros."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-ph-para-queso-alimentos",
+    "mejores-termometros-para-leche-y-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso",
+    "apera-ph60s-z-bluetooth-zentest-analisis",
+    "mejores-ollas-acero-inoxidable-para-hacer-queso"
+  ]
+}

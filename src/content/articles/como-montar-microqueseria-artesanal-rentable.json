@@ -1,0 +1,204 @@
+{
+  "id": 126,
+  "slug": "como-montar-microqueseria-artesanal-rentable",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "higiene-limpieza-emprendimiento-quesero",
+  "title": "Cómo Montar una Microquesería Artesanal: Flujo y Equipamiento",
+  "metaDescription": "Guía práctica paso a paso sobre como montar una microqueseria artesanal: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recom",
+  "primaryKeyword": "como montar una microqueseria artesanal",
+  "secondaryKeywords": [
+    "como montar una microqueseria artesanal",
+    "royal catering marmita 30l",
+    "hanna hi98165",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"como montar una microqueseria artesanal\"",
+  "amazonBrandsModels": [
+    "Royal Catering Marmita 30L",
+    "Hanna HI98165"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "10 % - 16 % (según pasta)",
+    "phTarget": "4.6 - 5.4 al desmoldeo",
+    "agingTemp": "10 °C - 13 °C / 80-88 % HR",
+    "milkType": "Vaca, cabra u oveja local",
+    "pressForce": "Variable (1x - 10x peso)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1080,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para montar una microquesería artesanal rentable conviene dimensionar un obrador de 25 a 45 m² con flujo unidireccional sin cruces entre leche cruda y producto acabado, una cuba o marmita de 30 a 100 litros con control térmico, mesa de desuerado en acero AISI 304, cámara de maduración independiente y un pH-metro de lanza profesional para estandarizar cada lote y cumplir el plan APPCC.",
+  "products": [
+    {
+      "name": "Royal Catering Marmita 30L",
+      "badge": "Cuba de inicio",
+      "bestFor": "Pruebas piloto, lotes de especialidad y micro-obrador de 30 litros",
+      "priceRange": "140 € - 210 €",
+      "keySpecs": [
+        "Acero inoxidable AISI 304 apto para contacto alimentario",
+        "Capacidad útil de 30 litros con fondo difusor multicapa",
+        "Asas remachadas y tapa ajustada para higienización térmica"
+      ],
+      "pros": [
+        "Escala ideal para validar recetas antes de invertir en cuba doble camisa",
+        "Compatible con inducción, gas y quemadores industriales",
+        "Limpieza alcalina y ácida sin deterioro del metal"
+      ],
+      "cons": [
+        "Sin camisa de agua integrada para enfriado rápido",
+        "Requiere agitación manual o agitador acoplado"
+      ],
+      "analysis": "La Royal Catering Marmita 30L funciona como unidad de arranque realista cuando quieres validar el rendimiento quesero de una ganadería local o producir lotes limitados de quesos de pasta blanda y semicurada sin desembolsar miles de euros en una cuba automática. Con 30 litros de leche de oveja o cabra obtienes entre 3,5 y 5 kg de queso terminado por tanda, suficiente para calcular mermas, ajustar dosis de fermento y estandarizar tiempos de desuerado. Su acero inoxidable grueso resiste ciclos diarios de limpieza alcalina con sosa o PBW y desinfección ácida, manteniendo las soldaduras libres de porosidad si se cepillan tras cada jornada.",
+      "queryES": "Royal Catering Marmita 30L",
+      "queryUS": "Royal Catering Stock Pot 30L Stainless Steel"
+    },
+    {
+      "name": "Hanna HI98165",
+      "badge": "Control APPCC",
+      "bestFor": "Medición directa de pH en cuajada, salmuera y pasta semisólida",
+      "priceRange": "450 € - 560 €",
+      "keySpecs": [
+        "Electrodo cónico FC2423 de acero inox y cuerpo PVDF grado alimentario",
+        "Unión abierta resistente al taponamiento por grasa y caseína",
+        "Registro GLP de calibraciones para auditorías sanitarias"
+      ],
+      "pros": [
+        "Pincha directamente en la pasta sin preparar papilla",
+        "Compensación automática de temperatura en cuba",
+        "Cumple exigencias de trazabilidad en registros sanitarios"
+      ],
+      "cons": [
+        "Inversión elevada frente a pH-metros domésticos",
+        "Exige limpieza enzimática semanal de la unión"
+      ],
+      "analysis": "En una microquesería comercial, medir el tiempo por reloj termina provocando lotes ácidos o quebradizos cuando cambia la estacionalidad de la leche. El Hanna HI98165 incorpora la sonda FC2423 diseñada específicamente para lácteos: su punta cónica penetra directamente en el bloque de cuajada o en el queso recién salido de prensa sin que la grasa obstruya el diafragma. Además, almacena los datos de calibración con sello de fecha y hora (GLP), un requisito habitual cuando los inspectores de sanidad revisan el cumplimiento del sistema APPCC en pequeños obradores.",
+      "queryES": "Hanna HI98165 medidor pH queso",
+      "queryUS": "Hanna HI98165 Cheese pH Meter"
+    }
+  ],
+  "sections": [
+    {
+      "id": "flujo-unidireccional-y-zonificacion",
+      "heading": "Diseño del obrador: flujo en línea recta y zonas separadas",
+      "level": 2,
+      "paragraphs": [
+        "El error más caro al proyectar cómo montar una microquesería artesanal es distribuir los equipos por comodidad doméstica en lugar de seguir el principio de marcha adelante. La leche entra por la zona de recepción, pasa a la sala de elaboración (zona sucia a limpia), continúa hacia el saladero y termina en las cámaras de oreo y maduración.",
+        "Las paredes deben ser lavables hasta al menos dos metros de altura, los suelos antideslizantes con pendiente hacia sumideros sifónicos con rejilla desmontable y las uniones entre pared y suelo redondeadas en media caña para evitar acumulación de materia orgánica."
+      ],
+      "callout": {
+        "label": "Clave normativa",
+        "text": "Antes de firmar el alquiler de un local, consulta con la autoridad sanitaria autonómica la posibilidad de acogerte a la flexibilización de requisitos para pequeñas queserías artesanales de bajo volumen."
+      }
+    },
+    {
+      "id": "equipamiento-minimo-viable",
+      "heading": "Equipamiento mínimo viable por capacidad de proceso",
+      "level": 2,
+      "paragraphs": [
+        "No necesitas empezar con una cuba automatizada de 500 litros si tu canal de venta directa aún absorbe 150 litros semanales. Es mucho más rentable trabajar con lotes frecuentes de 30 a 100 litros que inmovilizar capital en maquinaria sobredimensionada:"
+      ],
+      "bullets": [
+        "Recepción y pasteurización: marmita de acero AISI 304 de 30-50 L o cuba de doble camisa con termorregulación.",
+        "Corte y moldeo: lira de hilos inoxidables calibrados a 10-15 mm, mesa de desuerado con reborde y moldes microperforados.",
+        "Control analítico: pH-metro de lanza alimentaria (como el Hanna HI98165), termómetro calibrado y densímetro de leche.",
+        "Maduración: cámara panelable o vinoteca adaptada con controlador de temperatura y humidificador ultrasónico."
+      ]
+    },
+    {
+      "id": "numeros-y-rentabilidad-por-litro",
+      "heading": "Escandallo real: litros, rendimiento y margen por tipo de queso",
+      "level": 2,
+      "paragraphs": [
+        "La rentabilidad de una microquesería depende de equilibrar quesos de rotación rápida (que generan liquidez en 48 horas) con quesos de maduración media que aportan mayor valor añadido por kilo."
+      ],
+      "table": {
+        "caption": "Comparativa de rendimiento y flujo de caja según estilo quesero",
+        "headers": [
+          "Tipo de queso",
+          "Rendimiento medio",
+          "Ciclo hasta venta",
+          "pH objetivo salado",
+          "Margen relativo"
+        ],
+        "rows": [
+          [
+            "Fresco / Burgos",
+            "18 % - 22 %",
+            "1 - 2 días",
+            "6,2 - 6,4",
+            "Medio (alta rotación)"
+          ],
+          [
+            "Láctico de cabra",
+            "14 % - 16 %",
+            "7 - 15 días",
+            "4,3 - 4,5",
+            "Alto (formato pequeño)"
+          ],
+          [
+            "Pasta semidura vaca",
+            "10 % - 11,5 %",
+            "30 - 60 días",
+            "5,1 - 5,3",
+            "Medio-alto"
+          ],
+          [
+            "Prensado oveja curado",
+            "15 % - 17 %",
+            "90 - 180 días",
+            "5,0 - 5,2",
+            "Alto (inmoviliza stock)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "higiene-appcc-y-trazabilidad",
+      "heading": "Plan APPCC, trazabilidad de lotes y análisis de leche",
+      "level": 2,
+      "paragraphs": [
+        "Cada lote diario debe quedar registrado en una ficha de fabricación que vincule la fecha de entrada de la leche, su temperatura de recepción (máximo 4 °C - 6 °C), el lote de fermento y cuajo utilizado, la curva de pH y la fecha de salida a cámara.",
+        "Si trabajas con leche cruda, la maduración mínima legal de 60 días es obligatoria para quesos de pasta prensada en la mayoría de marcos sanitarios, además de controles periódicos de inhibidores, recuento de células somáticas y ausencia de Listeria monocytogenes y Salmonella."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-emprender",
+      "heading": "Errores financieros y técnicos al abrir un obrador",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual consiste en destinar todo el presupuesto a la sala de elaboración y quedarse sin espacio de maduración ni presupuesto para envases, etiquetas y logística en frío. Calcula siempre que el volumen de cámara debe albergar al menos ocho semanas de producción acumulada si vendes quesos curados.",
+        "Otro error crítico es depender de un único proveedor de leche sin contrato de calidad estacional: las caídas de proteína y grasa al final de la lactación pueden reducir el rendimiento quesero hasta en un 20 % y desequilibrar tus precios de coste."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos litros diarios necesito para que una microquesería sea viable?",
+      "answer": "Con venta directa en tienda propia, mercados locales y hostelería de proximidad, muchos obradores familiares alcanzan el punto de equilibrio procesando entre 150 y 300 litros diarios, siempre que combinen quesos frescos o lácticos rápidos con curados de mayor margen."
+    },
+    {
+      "question": "¿Es obligatorio pasteurizar la leche en una microquesería?",
+      "answer": "No es obligatorio si elaboras quesos con maduración superior a 60 días que cumplan los criterios microbiológicos oficiales, pero para quesos frescos, tiernos o lácticos de menos de dos meses la pasteurización controlada (63 °C durante 30 min o 72 °C durante 15 s) es la vía sanitaria estándar."
+    },
+    {
+      "question": "¿Qué potencia eléctrica y agua necesito en el local?",
+      "answer": "Si calientas con resistencia eléctrica o cuba de doble camisa eléctrica necesitarás acometida trifásica y al menos 15-20 kW contratados, además de agua potable con presión estable, termo de agua caliente a 60-70 °C para limpieza y desagües con separador de grasas si la ordenanza local lo exige."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-desinfectantes-limpiadores-grado-alimentario-queseria",
+    "desinfectante-star-san-five-star-queseria",
+    "limpiador-alcalino-pbw-five-star-piedra-leche",
+    "cuantos-litros-leche-para-hacer-un-kilo-de-queso",
+    "mejores-fermentos-lacticos-cultivos-queseria"
+  ]
+}

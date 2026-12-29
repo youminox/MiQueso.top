@@ -1,0 +1,190 @@
+{
+  "id": 44,
+  "slug": "como-calcular-fuerza-cuajo-imcu-gotas-ml",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "cuajos-fermentos-cultivos",
+  "title": "Cómo Calcular la Fuerza del Cuajo (IMCU y 1:10.000) y Dosis",
+  "metaDescription": "Guía práctica paso a paso sobre calcular fuerza cuajo imcu dosis: temperaturas exactas, control de pH, tabla técnica, errores comunes y equipo recomendado ",
+  "primaryKeyword": "calcular fuerza cuajo imcu dosis",
+  "secondaryKeywords": [
+    "calcular fuerza cuajo imcu dosis",
+    "cuajo líquido nievi",
+    "chr. hansen chy-max m",
+    "hacer queso artesanal"
+  ],
+  "searchIntentSummary": "Guía informativa experta basada en tendencias de búsqueda para \"calcular fuerza cuajo imcu dosis\"",
+  "amazonBrandsModels": [
+    "Cuajo Líquido Nievi",
+    "Chr. Hansen CHY-MAX M"
+  ],
+  "cheeseSpecBadge": {
+    "yieldRange": "Estándar: 30 - 50 IMCU por litro",
+    "phTarget": "Actividad óptima a pH 6.3 - 6.6",
+    "agingTemp": "Conservación del cuajo a 4 °C - 8 °C",
+    "milkType": "Vaca (100 %), cabra (85 %), oveja (75 %)",
+    "pressForce": "Conversión exacta entre 1:10.000 e IMCU"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-28",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La fuerza del cuajo se expresa en IMCU/ml (Unidades Internacionales de Coagulación de Leche) o en título Soxhlet antiguo (1:10.000 ≈ 140 IMCU/ml; doble fuerza ≈ 280 IMCU/ml; 1:15.000 ≈ 200 IMCU/ml). Para una coagulación enzimática estándar en 35-40 minutos a 32 °C - 35 °C necesitas aportar entre 35 y 45 IMCU por cada litro de leche, lo que equivale a unos 0,25 - 0,30 ml (5-6 gotas) de cuajo 1:10.000 por litro.",
+  "products": [
+    {
+      "name": "Cuajo Líquido Nievi",
+      "badge": "Uso doméstico",
+      "bestFor": "Dosificar por gotas en lotes pequeños de 2 a 10 litros de leche",
+      "priceRange": "8 € - 14 €",
+      "keySpecs": [
+        "Fuerza tradicional estandarizada en torno a 1:10.000 (~140 IMCU/ml)",
+        "Frasco cuentagotas cómodo para recetas caseras",
+        "Cuajo de origen animal (quimosina + pepsina bovina)"
+      ],
+      "pros": [
+        "Muy fácil de dosificar sin jeringuillas de insulina en tandas de 4-5 L",
+        "Disponible en farmacias, tiendas locales y Amazon",
+        "Excelente aroma tradicional en quesos frescos y curados de oveja"
+      ],
+      "cons": [
+        "Menor concentración que los cuajos industriales de doble fuerza",
+        "No apto para consumidores vegetarianos estrictos"
+      ],
+      "analysis": "El Cuajo Líquido Nievi es el punto de partida más habitual en España porque su concentración moderada (fuerza simple ~140 IMCU/ml) perdona pequeños errores de medición en casa. Si una receta pide 5 o 6 gotas por litro en una olla de 4 litros, contar 20-24 gotas es sencillo y seguro. En cambio, con un cuajo industrial de 600 o 1.000 IMCU/ml una sola gota de más en 2 litros de leche aceleraría el cuajado en exceso.",
+      "queryES": "Cuajo Líquido Nievi",
+      "queryUS": "Liquid Animal Rennet Single Strength"
+    },
+    {
+      "name": "Chr. Hansen CHY-MAX M",
+      "badge": "Precisión profesional",
+      "bestFor": "Lotes de 10 a 50 litros con dosificación exacta en mililitros",
+      "priceRange": "18 € - 28 €",
+      "keySpecs": [
+        "Quimosina pura por fermentación (FPC) de alta especificidad",
+        "Concentración habitual de 200 IMCU/ml o 600 IMCU/ml según formato",
+        "Apto para quesos madurados de larga duración sin amargor"
+      ],
+      "pros": [
+        "Fuerza declarada en IMCU exactos en etiqueta para cálculos precisos",
+        "Larga estabilidad refrigerada sin pérdida rápida de potencia",
+        "Máximo rendimiento quesero con mínima proteólisis inespecífica"
+      ],
+      "cons": [
+        "Requiere jeringuilla graduada de 1 ml o 3 ml para tandas pequeñas",
+        "Hay que revisar siempre el envase para ver si es M200 o M1000"
+      ],
+      "analysis": "Cuando cambias de un cuajo casero a un estándar profesional como Chr. Hansen CHY-MAX M, mirar solo 'mililitros por litro' de una receta de internet es un error peligroso: existen versiones de 200 IMCU/ml y otras ultraconcentradas de 600 o 1.000 IMCU/ml. Trabajar calculando las IMCU totales por litro te garantiza exactamente el mismo tiempo de floculación independientemente del frasco que tengas en la nevera.",
+      "queryES": "Cuajo Chr. Hansen CHY-MAX M",
+      "queryUS": "Chr. Hansen CHY-MAX M Rennet"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-imcu-y-1-10000",
+      "heading": "Qué significan IMCU/ml y la escala tradicional 1:10.000 o 1:15.000",
+      "level": 2,
+      "paragraphs": [
+        "Antiguamente, la fuerza del cuajo se expresaba en título Soxhlet: '1:10.000' indicaba que 1 ml de cuajo coagulaba 10.000 ml (10 litros) de leche cruda a 35 °C en 40 minutos. Sin embargo, esa prueba variaba según la leche utilizada, por lo que la industria adoptó el estándar internacional IMCU (International Milk Clotting Units) por mililitro o por gramo.",
+        "Como referencia práctica de conversión: un cuajo fuerza simple 1:10.000 equivale aproximadamente a 140 - 150 IMCU/ml; un cuajo 1:15.000 ronda los 200 IMCU/ml; y un cuajo doble fuerza (1:20.000) alcanza unos 280 - 300 IMCU/ml."
+      ]
+    },
+    {
+      "id": "formula-exacta-para-calcular-dosis",
+      "heading": "Fórmula universal para calcular mililitros y gotas sin equivocarse",
+      "level": 2,
+      "paragraphs": [
+        "Para calcular la dosis exacta de cualquier cuajo líquido cuya fuerza conozcas, aplica esta fórmula sencilla:"
+      ],
+      "bullets": [
+        "Dosis (ml) = (Litros de leche × IMCU objetivo por litro) ÷ Fuerza del cuajo (IMCU/ml).",
+        "Ejemplo 1 (Nievi ~140 IMCU/ml en 10 L de leche de vaca, objetivo 40 IMCU/L): (10 × 40) ÷ 140 = 2,85 ml (unos 55-60 gotas, ya que 1 ml ≈ 20 gotas).",
+        "Ejemplo 2 (CHY-MAX M 200 IMCU/ml en 10 L de leche, objetivo 40 IMCU/L): (10 × 40) ÷ 200 = 2,0 ml exactos.",
+        "Ejemplo 3 (Cuajo doble fuerza ~280 IMCU/ml en 10 L): (10 × 40) ÷ 280 = 1,42 ml."
+      ],
+      "callout": {
+        "label": "Regla de las gotas vs. jeringuilla",
+        "text": "Un gotero estándar entrega aproximadamente 20 gotas por mililitro, pero la viscosidad del cuajo y el tamaño de la boquilla cambian ese valor. Para lotes de más de 5 litros, usa siempre una jeringuilla sin aguja de 1 ml o 5 ml."
+      }
+    },
+    {
+      "id": "tabla-equivalencias-cuajo",
+      "heading": "Tabla rápida de dosis por cada 10 litros de leche de vaca",
+      "level": 2,
+      "paragraphs": [
+        "Valores orientativos para coagulación enzimática estándar (35-40 minutos a 32 °C - 35 °C). En leche de cabra reduce la dosis un 15 %, y en leche de oveja un 25 %:"
+      ],
+      "table": {
+        "caption": "Dosis recomendadas para 10 litros de leche según fuerza del cuajo",
+        "headers": [
+          "Fuerza declarada",
+          "Equivalencia IMCU",
+          "Dosis para 10 L (queso estándar)",
+          "Dosis para 10 L (pasta láctica 24 h)"
+        ],
+        "rows": [
+          [
+            "1:10.000 (Fuerza simple)",
+            "~140 - 150 IMCU/ml",
+            "2,5 - 3,0 ml (50-60 gotas)",
+            "0,2 - 0,3 ml (4-6 gotas)"
+          ],
+          [
+            "1:15.000 (Estándar pro)",
+            "~200 IMCU/ml",
+            "1,8 - 2,2 ml",
+            "0,15 - 0,2 ml (3-4 gotas)"
+          ],
+          [
+            "Doble fuerza (2x)",
+            "~280 - 300 IMCU/ml",
+            "1,3 - 1,6 ml",
+            "0,1 ml (2 gotas)"
+          ],
+          [
+            "Concentrado 600 IMCU",
+            "600 IMCU/ml",
+            "0,6 - 0,75 ml",
+            "Diluir 1:10 antes de dosificar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dilucion-y-caducidad-del-cuajo",
+      "heading": "Cómo diluir el cuajo y cuánto dura activo en la nevera",
+      "level": 2,
+      "paragraphs": [
+        "Nunca viertas el cuajo concentrado directamente sobre la leche: se formarán grumos locales instantáneos y zonas sin cuajar. Diluye siempre la dosis medida en 30 a 50 ml de agua mineral fría sin cloro (o agua hervida y enfriada) justo en el momento de usarlo; si lo dejas diluido más de 15 minutos antes de verterlo, pierde actividad.",
+        "Guarda la botella original en el frigorífico a 4 °C - 6 °C protegida de la luz. El cuajo líquido pierde en torno a un 1 % - 2 % de fuerza al mes; si tiene más de un año abierto, realiza una prueba de floculación o aumenta la dosis un 15 % - 20 %."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cómo convierto una receta que pide '1/4 de pastilla de cuajo' a cuajo líquido?",
+      "answer": "Las pastillas estándar de quesería casera (como las de Mad Millie o Junket/Walcoren) suelen equivaler a unos 250-350 IMCU por pastilla completa. Un cuarto de pastilla equivale aproximadamente a 0,5 - 0,6 ml (10-12 gotas) de cuajo líquido 1:10.000."
+    },
+    {
+      "question": "¿Qué pasa si echo el doble de cuajo por error?",
+      "answer": "La leche cuajará muy rápido (quizá en 12 minutos), pero en quesos curados un exceso de enzima residual provoca proteólisis acelerada, pastas pastosas y sabores amargos a partir del segundo mes."
+    },
+    {
+      "question": "¿El cuajo vegetal de cardo (Cynara cardunculus) se mide en IMCU igual?",
+      "answer": "No suele estandarizarse en IMCU industriales debido a su variabilidad natural por cosecha; se dosifica siguiendo la recomendación del extracto específico y comprobando el punto de corte por floculación."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-cuajos-para-hacer-queso",
+    "mejores-fermentos-lacticos-cultivos-queseria",
+    "cuajo-liquido-nievi-analisis-dosis",
+    "cuajo-chr-hansen-chy-max-queseria",
+    "mejores-medidores-ph-para-queso-alimentos"
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "id": 145,
+  "slug": "bascula-precision-001g-fermentos-cuajo",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "termometros-medidores-ph",
+  "title": "Báscula de Precisión 0,01 g Smart Weigh GEM20 para Fermentos",
+  "metaDescription": "Análisis real de Smart Weigh GEM20 0.01g para quesería artesanal: especificaciones técnicas, pros y contras y comparativa frente a Tanita KD-321 en Amazon.",
+  "primaryKeyword": "bascula precision 0.01g fermentos queso",
+  "secondaryKeywords": [
+    "smart weigh gem20 0.01g",
+    "tanita kd-321",
+    "báscula joyería 0,01 g inox",
+    "amazon espana",
+    "queseria artesanal"
+  ],
+  "searchIntentSummary": "Página transaccional (single-product) optimizada para \"bascula precision 0.01g fermentos queso\" con modelos reales de Amazon",
+  "amazonBrandsModels": [
+    "Smart Weigh GEM20 0.01g",
+    "Tanita KD-321",
+    "Báscula Joyería 0,01 g Inox"
+  ],
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "8 min de lectura",
+  "wordCount": 1350,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Smart Weigh GEM20 0.01g es la báscula de precisión más fiable para pesar dosis mínimas de fermentos lácticos, Penicillium candidum o cuajo en polvo (0,05 g a 0,50 g) en lotes domésticos de 5 a 20 litros, gracias a su resolución real de 0,01 g, cubierta protectora antiviento y pesas de calibración incluidas. Frente a la Tanita KD-321 (resolución 0,1 g) resulta indispensable para cultivos concentrados, mientras que supera a una Báscula Joyería 0,01 g Inox genérica en estabilidad del sensor.",
+  "comparisonTable": {
+    "caption": "Comparativa de básculas de precisión para dosificación de fermentos y cuajos",
+    "headers": [
+      "Modelo",
+      "Resolución",
+      "Capacidad máx.",
+      "Calibración incluida",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Smart Weigh GEM20 0.01g",
+        "0,01 g (10 mg)",
+        "20 g",
+        "Sí (2 pesas de 10 g)",
+        "22 € - 32 €"
+      ],
+      [
+        "Tanita KD-321",
+        "0,1 g (hasta 300 g)",
+        "3.000 g",
+        "Calibración de fábrica",
+        "45 € - 60 €"
+      ],
+      [
+        "Báscula Joyería 0,01 g Inox",
+        "0,01 g",
+        "100 - 200 g",
+        "Opcional / variable",
+        "12 € - 18 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Smart Weigh GEM20 0.01g",
+      "badge": "Máxima precisión",
+      "bestFor": "Pesar cultivos liofilizados, mohos (Geotrichum / P. roqueforti) y lipasa en lotes de 5-20 L",
+      "priceRange": "22 € - 32 €",
+      "keySpecs": [
+        "Resolución real de 0,01 g (0,001 g en modo miligramo según versión; 20 g máx.)",
+        "Tapa transparente abatible que bloquea corrientes de aire durante el pesaje",
+        "Incluye pinzas, platillo pesasustancias y dos pesas patrón de 10 g"
+      ],
+      "pros": [
+        "Detecta incrementos reales desde 0,02 g sin quedarse congelada",
+        "El protector antiviento evita oscilaciones por campana extractora",
+        "Permite recalibrar en 10 segundos con las pesas incluidas"
+      ],
+      "cons": [
+        "Capacidad máxima de 20 g: solo sirve para aditivos, no para pesar sal o queso",
+        "Platillo pequeño que exige usar papel de pesaje o barquilla"
+      ],
+      "analysis": "Cuando pasas de usar sobres monodosis a comprar sobres profesionales de fermento Danisco, Chr. Hansen o mohos liofilizados para 500 litros, medir «a ojo con cucharillas» arruina la reproducibilidad: un 0,10 g de más en Penicillium roqueforti o un exceso de cultivo termófilo acelera la acidificación y deja pastas amargas. La Smart Weigh GEM20 0.01g destaca en ese rango diminuto (entre 0,05 g y 0,50 g) donde las básculas de cocina normales ni siquiera registran peso. Su tapa abatible corta las corrientes de aire de la cocina y el platillo incluido facilita recoger el polvo seco y volcarlo limpio en el vaso de prehidratación sin pérdidas.",
+      "queryES": "Smart Weigh GEM20 bascula 0.01g",
+      "queryUS": "Smart Weigh GEM20 Milligram Scale"
+    },
+    {
+      "name": "Tanita KD-321",
+      "badge": "Multiuso de obrador",
+      "bestFor": "Pesar sal sin yodo (10-100 g), cuajada, piezas de queso y dosis medias de ácido cítrico",
+      "priceRange": "45 € - 60 €",
+      "keySpecs": [
+        "Doble rango: 0,1 g hasta 300 g; 0,5 g hasta 1.500 g; 1 g hasta 3.000 g",
+        "Plato extraíble de acero inoxidable fácil de desinfectar",
+        "Sensor japonés de respuesta rápida y alta durabilidad"
+      ],
+      "pros": [
+        "Cubre desde 1 g de ácido cítrico hasta una rueda de queso de 3 kg",
+        "Plato metálico lavable apto para contacto alimentario directo",
+        "Construcción muy fiable tras años de uso en obrador"
+      ],
+      "cons": [
+        "Su resolución de 0,1 g es insuficiente para esporas de mohos (0,03-0,08 g)",
+        "Precio superior al de una báscula de bolsillo"
+      ],
+      "analysis": "La Tanita KD-321 es la compañera ideal de la GEM20, pero no su sustituta directa para cultivos concentrados. Con su precisión de 0,1 g hasta 300 g pesa con total solvencia la sal sin yodo para una salmuera, el ácido cítrico para una mozzarella de 4 litros o el peso exacto de cada queso recién desmoldado para calcular mermas y rendimiento. Sin embargo, cuando necesitas pesar 0,05 g de Geotrichum candidum para 10 litros de leche de cabra, una resolución de 0,1 g redondea arriba o abajo con un 100 % de error relativo.",
+      "queryES": "Tanita KD-321 bascula cocina precision",
+      "queryUS": "Tanita KD-321 Digital Kitchen Scale"
+    },
+    {
+      "name": "Báscula Joyería 0,01 g Inox",
+      "badge": "Opción económica",
+      "bestFor": "Presupuestos mínimos que buscan medir entre 0,1 g y 2 g con mayor detalle",
+      "priceRange": "12 € - 18 €",
+      "keySpecs": [
+        "Plataforma metálica de acero inox de 100 o 200 g de capacidad",
+        "Pantalla LCD retroiluminada con función Tara",
+        "Formato bolsillo con tapa plástica sencilla"
+      ],
+      "pros": [
+        "Muy barata y fácil de encontrar en Amazon",
+        "Sirve tanto para 0,2 g de fermento como para 30 g de sal",
+        "Ocupa el espacio de un teléfono móvil"
+      ],
+      "cons": [
+        "Zona muerta inicial: suele ignorar los primeros 0,03 - 0,05 g añadidos",
+        "Sin protector antiviento ni pesas de calibración en la mayoría de lotes"
+      ],
+      "analysis": "Las clásicas Básculas de Joyería 0,01 g Inox genéricas cumplen si pesas cantidades a partir de 0,20 - 0,30 g (por ejemplo, fermentos en lotes de 20-30 litros o cuajo en polvo). Su truco técnico oculto es el filtro de estabilidad de software: muchas básculas baratas tienen una zona muerta en cero que no muestra nada hasta que superas 0,04 g, obligándote a usar el método de tarar un papel con una moneda encima para estar en la zona lineal del sensor. La Smart Weigh GEM20 evita ese problema y entrega lecturas repetibles desde el primer miligramo.",
+      "queryES": "bascula precision 0.01g joyeria acero",
+      "queryUS": "0.01g pocket jewelry scale stainless"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-necesitas-001g-en-queseria",
+      "heading": "Por qué las cucharillas dosificadoras fallan con los fermentos",
+      "level": 2,
+      "paragraphs": [
+        "Un sobre profesional de cultivo láctico liofilizado (como Danisco MA 4001 o TA 61) suele traer 5 o 10 DCU para 500 litros de leche, con un peso neto de apenas 10 a 15 gramos. Para un lote casero de 10 litros, la dosis correcta oscila entre 0,15 g y 0,25 g.",
+        "Medir eso con cucharillas «smidgen» o «pinch» introduce errores enormes porque los fermentos se apelmazan con la humedad y su densidad varía según la cepa. Pesar en gramos con una báscula de 0,01 g como la Smart Weigh GEM20 convierte una receta impredecible en un proceso repetible."
+      ],
+      "callout": {
+        "label": "El truco de la dilución previa",
+        "text": "Si tu báscula duda por debajo de 0,05 g (por ejemplo, para 2 litros de leche), pesa 0,20 g de fermento, disuélvelo en 100 ml de leche fría estéril y añade exactamente 20 ml a tu olla (1/5 parte = 0,04 g exactos)."
+      }
+    },
+    {
+      "id": "como-pesar-polvos-sin-error-de-tara",
+      "heading": "Técnica correcta de pesaje sin desperdiciar cultivo",
+      "level": 2,
+      "paragraphs": [
+        "Nunca eches el fermento directamente sobre el plato metálico de la báscula: perderás la mitad pegada por electricidad estática y arriesgas contaminar el sobre:"
+      ],
+      "bullets": [
+        "Coloca la báscula sobre una encimera rígida lejos de corrientes de aire o vibración de neveras.",
+        "Pon un cuadradito doblado de papel de hornear (o la barquilla incluida en la GEM20) y pulsa TARE.",
+        "Añade el cultivo poco a poco con la punta de una espátula limpia y seca hasta alcanzar el peso objetivo; cierra la tapa antiviento para confirmar la lectura estable."
+      ]
+    },
+    {
+      "id": "calibracion-y-cuidado-de-la-celda-de-carga",
+      "heading": "Calibración periódica y protección de la celda de carga",
+      "level": 2,
+      "paragraphs": [
+        "Las celdas de carga de alta sensibilidad (hasta 20 g) se dañan de forma irreversible si apoyas peso excesivo encima o las guardas con objetos apoyados sobre el plato. Usa siempre la tapa protectora cuando la guardes en el cajón.",
+        "Una vez al mes, enciende la báscula en frío, deja que estabilice 30 segundos y comprueba con las dos pesas patrón de 10 g incluidas en la Smart Weigh GEM20 que marca exactamente 10,00 g y 20,00 g; si desvía más de 0,02 g, ejecuta la autocalibración de dos pasos."
+      ]
+    },
+    {
+      "id": "que-bateria-necesitas-segun-tu-escala",
+      "heading": "Una báscula para aditivos y otra para sal y queso",
+      "level": 2,
+      "paragraphs": [
+        "No existe una única báscula perfecta para todo en quesería. La Smart Weigh GEM20 (0,01 g / 20 g máx.) cubre fermentos, mohos, lipasa y cuajo en polvo; para pesar 200 g de sal para salmuera o comprobar la merma semanal de un queso de 1,5 kg en cava necesitas una báscula de obrador de 2-3 kg con plato inoxidable como la Tanita KD-321."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: Smart Weigh GEM20 vs. Tanita KD-321 y genéricas",
+    "paragraphs": [
+      "Si ya compras fermentos liofilizados en sobres grandes o elaboras quesos con mohos de corteza (Camembert, Roquefort, cabra láctico), la Smart Weigh GEM20 0.01g es la mejor inversión de menos de 35 euros que puedes hacer para ganar consistencia entre lotes.",
+      "Compleméntala con una Tanita KD-321 (o similar de plato inox hasta 3 kg) para sal, ácido cítrico y control de rendimiento. Evita confiar dosis críticas de mohos a una báscula de joyería genérica de 12 euros sin protector de viento ni pesas de calibración, ya que su zona muerta inicial suele falsear las cantidades por debajo de 0,10 g."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo pesar 50 gramos de sal en la Smart Weigh GEM20?",
+      "answer": "No. La capacidad máxima de la GEM20 es de 20 gramos; si superas ese peso marcará error de sobrecarga y podrías dañar su sensor de alta precisión. Para sal y queso usa una báscula de cocina estándar."
+    },
+    {
+      "question": "¿Es necesario usar las pesas de calibración antes de cada uso?",
+      "answer": "No antes de cada uso, pero sí conviene comprobar con la pesa de 10 g cada pocas semanas o si trasladas la báscula de sitio, ya que los cambios bruscos de temperatura afectan ligeramente a las celdas de precisión."
+    },
+    {
+      "question": "¿Cómo limpio el platillo después de pesar fermentos o mohos?",
+      "answer": "Limpia el platillo extraíble con un paño humedecido en alcohol alimentario al 70 % y sécalo bien antes de guardarlo; nunca sumerjas el cuerpo de la báscula en agua."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-medidores-ph-para-queso-alimentos",
+    "mejores-termometros-para-leche-y-queseria",
+    "apera-instruments-ph60s-medidor-ph-queso",
+    "apera-ph60s-z-bluetooth-zentest-analisis",
+    "mejores-fermentos-lacticos-cultivos-queseria"
+  ]
+}
