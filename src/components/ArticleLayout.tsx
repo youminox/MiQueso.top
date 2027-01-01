@@ -1,8 +1,27 @@
 import Link from "next/link";
 import ReadingProgress from "@/components/ReadingProgress";
-import AmazonProductCard from "@/components/AmazonProductCard";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import { getClusterMeta, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/site";
-import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData } from "@/lib/types";
+import { SUBTYPE_LABELS, type ArticleCardDTO, type ArticleData, type ArticleTable } from "@/lib/types";
+
+const STATIC_PRICE_HEADER_RE = /^precio(\s|$|\.)/i;
+
+function sanitizeComparisonTable(table?: ArticleTable): ArticleTable | null {
+  if (!table || !Array.isArray(table.headers) || !Array.isArray(table.rows) || table.rows.length === 0) {
+    return null;
+  }
+  const keepIndices = table.headers
+    .map((h, idx) => ({ h, idx }))
+    .filter(({ h }) => !STATIC_PRICE_HEADER_RE.test(h.trim()))
+    .map(({ idx }) => idx);
+
+  if (keepIndices.length === 0) return null;
+  return {
+    caption: table.caption,
+    headers: keepIndices.map((i) => table.headers[i]),
+    rows: table.rows.map((row) => keepIndices.map((i) => row[i] ?? "")),
+  };
+}
 
 function slugifyId(text: string, idx: number): string {
   const base = text
@@ -29,8 +48,9 @@ export default function ArticleLayout({
     article.type === "transactional" && article.requiresImage && article.image
   );
 
+  const cleanComparisonTable = sanitizeComparisonTable(article.comparisonTable);
   const tocItems: { id: string; label: string }[] = [];
-  if (article.comparisonTable?.rows?.length) {
+  if (cleanComparisonTable) {
     tocItems.push({ id: "tabla-comparativa", label: "Tabla comparativa rápida" });
   }
   if (article.products && article.products.length > 0) {
@@ -296,17 +316,17 @@ export default function ArticleLayout({
                 </p>
               </section>
 
-              {/* Top Comparison Table */}
-              {article.comparisonTable && article.comparisonTable.rows.length > 0 && (
+              {/* Top Comparison Table (static price columns stripped for Amazon Associates compliance) */}
+              {cleanComparisonTable && (
                 <section id="tabla-comparativa" className="scroll-mt-24 space-y-4">
                   <h2 className="text-2xl font-black tracking-tight text-[#100d0c] sm:text-3xl">
-                    {article.comparisonTable.caption || "Tabla comparativa técnica"}
+                    {cleanComparisonTable.caption || "Tabla comparativa técnica"}
                   </h2>
                   <div className="overflow-x-auto rounded-[1.5rem] border border-[#100d0c]/14 bg-white shadow-sm">
                     <table className="w-full min-w-[560px] border-collapse text-left text-sm">
                       <thead className="bg-[#100d0c] text-[#ece0d8]">
                         <tr>
-                          {article.comparisonTable.headers.map((h) => (
+                          {cleanComparisonTable.headers.map((h) => (
                             <th key={h} className="px-4 py-3.5 font-mono text-xs uppercase">
                               {h}
                             </th>
@@ -314,7 +334,7 @@ export default function ArticleLayout({
                         </tr>
                       </thead>
                       <tbody className="divide-y divide-[#100d0c]/10">
-                        {article.comparisonTable.rows.map((row, rIdx) => (
+                        {cleanComparisonTable.rows.map((row, rIdx) => (
                           <tr key={rIdx} className="transition-colors hover:bg-[#f6eee9]/65">
                             {row.map((cell, cIdx) => (
                               <td
@@ -338,20 +358,17 @@ export default function ArticleLayout({
               {article.type === "transactional" &&
                 article.products &&
                 article.products.length > 0 && (
-                  <section id="modelos-analizados" className="scroll-mt-24 space-y-6">
-                    <h2 className="text-2xl font-black tracking-tight text-[#100d0c] sm:text-3xl">
-                      {article.transactionalSubtype === "single-product"
+                  <AmazonLiveComparisonBlock
+                    id="modelos-analizados"
+                    heading={
+                      article.transactionalSubtype === "single-product"
                         ? "Análisis detallado del modelo y alternativas reales en Amazon"
                         : article.transactionalSubtype === "vs-comparison"
                           ? "Modelos enfrentados cara a cara en Amazon"
-                          : "Selección de modelos recomendados en Amazon"}
-                    </h2>
-                    <div className="space-y-6">
-                      {article.products.map((prod, idx) => (
-                        <AmazonProductCard key={prod.name} product={prod} index={idx} />
-                      ))}
-                    </div>
-                  </section>
+                          : "Selección de modelos recomendados en Amazon"
+                    }
+                    products={article.products}
+                  />
                 )}
 
               {/* Editorial Sections */}
@@ -444,16 +461,11 @@ export default function ArticleLayout({
               {article.type === "informational" &&
                 article.products &&
                 article.products.length > 0 && (
-                  <section id="modelos-analizados" className="scroll-mt-24 space-y-5">
-                    <h2 className="text-2xl font-black tracking-tight text-[#100d0c] sm:text-3xl">
-                      Equipamiento real recomendado en Amazon para este proceso
-                    </h2>
-                    <div className="space-y-5">
-                      {article.products.map((prod, idx) => (
-                        <AmazonProductCard key={prod.name} product={prod} index={idx} />
-                      ))}
-                    </div>
-                  </section>
+                  <AmazonLiveComparisonBlock
+                    id="modelos-analizados"
+                    heading="Equipamiento real recomendado en Amazon para este proceso"
+                    products={article.products}
+                  />
                 )}
 
               {/* Buyer's Guide */}

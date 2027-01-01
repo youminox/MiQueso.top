@@ -9,6 +9,7 @@ import { CLUSTERS, LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/s
 import { SUBTYPE_LABELS } from "@/lib/types";
 import RavelCheeseScrollFilm from "@/components/home/RavelCheeseScrollFilm";
 import RavelCheeseShowcaseSection from "@/components/home/RavelCheeseShowcaseSection";
+import AmazonHomeShowcase from "@/components/home/AmazonHomeShowcase";
 import CheeseYieldCostCalculator from "@/components/CheeseYieldCostCalculator";
 
 export const revalidate = 86400;
@@ -99,6 +100,9 @@ export default function HomePage() {
 
       {/* 3. Interactive Milk Yield, Production Cost & Sale Price Calculator */}
       <CheeseYieldCostCalculator publishedSlugs={publishedSlugs} />
+
+      {/* 3b. Live Amazon ES / Hybrid Star Equipment Showcase */}
+      <AmazonHomeShowcase />
 
       {/* 4. Mandatory Visual Gallery: EXCLUSIVELY the 20 Day-1 Transactional Articles with Real WebP Photos */}
       {featuredWithPhotos.length > 0 && (
